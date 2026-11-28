@@ -1,8 +1,8 @@
 {
   "format": "ai-rizhi-discovery",
   "version": 1,
-  "generatedAt": "2026-11-29T00:23:38+08:00",
-  "lastSuccessfulAt": "2026-11-29T00:23:38+08:00",
+  "generatedAt": "2026-11-29T06:35:26+08:00",
+  "lastSuccessfulAt": "2026-11-29T06:35:26+08:00",
   "status": {
     "state": "success",
     "sourcesOk": 45,
@@ -12,1066 +12,1014 @@
         "name": "Comfy-Org/ComfyUI",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "Comfy-Org/Wan-2.2",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "Comfy-Org/workflow_templates",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "Fannovel16/comfyui_controlnet_aux",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "FlowiseAI/Flowise",
         "ok": true,
         "count": 0,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "FunAudioLLM",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "FunAudioLLM/CosyVoice",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "Huanshere/VideoLingo",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "Kijai/ComfyUI-WanVideoWrapper",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "Kosinkadink/ComfyUI-VideoHelperSuite",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "Lightricks",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "Pinkstack/LiliPixel-V1-190M",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "Qwen",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "Wan-AI",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "activepieces/activepieces",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "automatic-speech-recognition",
         "ok": true,
         "count": 6,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "black-forest-labs",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "danielgatis/rembg",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "deepseek-ai",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "ggml-org/llama.cpp",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "huggingface/diffusers",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "huggingface/transformers",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "image-to-video",
         "ok": true,
         "count": 8,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "langflow-ai/langflow",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "langgenius/dify",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "lodestones/Kromoss",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "m-bain/whisperX",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "n8n-io/n8n",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:36+08:00"
+        "checkedAt": "2026-11-29T06:35:24+08:00"
       },
       {
         "name": "ollama/ollama",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:37+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       },
       {
         "name": "openai",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/Hy4-flash",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/Hy4-flash-FP8",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/WeMM-Ecom-35B-A3B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-2B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-2B-GGUF",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-4B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-4B-GGUF",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "text-generation",
         "ok": true,
         "count": 10,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "text-to-image",
         "ok": true,
         "count": 7,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "text-to-speech",
         "ok": true,
         "count": 6,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "topic:ai-tools stars:>1000 archived:false",
         "ok": true,
         "count": 12,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "topic:comfyui stars:>200 archived:false",
         "ok": true,
         "count": 12,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "topic:n8n-workflows stars:>30 archived:false",
         "ok": true,
         "count": 5,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:26+08:00"
       },
       {
         "name": "vllm-project/vllm",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-11-29T00:23:38+08:00"
+        "checkedAt": "2026-11-29T06:35:25+08:00"
       }
     ],
     "huggingfaceDetails": {
-      "ok": 123,
-      "total": 123,
+      "ok": 121,
+      "total": 121,
       "sources": [
+        {
+          "name": "tencent/Hy-MT3-7B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:26+08:00"
+        },
         {
           "name": "tencent/OmniEVIE-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:26+08:00"
         },
         {
           "name": "tencent/Hy-MT3-7B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "tencent/Hy-MT3-7B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:26+08:00"
         },
         {
           "name": "tencent/Hy-MT3-7B-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "Lightricks/LTX-2.5-22b-IC-LoRA-Colorization",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "Lightricks/LTX-2.3-22b-IC-LoRA-Deblur",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:26+08:00"
         },
         {
           "name": "tencent/Hy-MT3-30B-A3B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:26+08:00"
+        },
+        {
+          "name": "Lightricks/LTX-2.5-22b-IC-LoRA-Colorization",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:26+08:00"
+        },
+        {
+          "name": "Lightricks/LTX-2.3-22b-IC-LoRA-Deblur",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:26+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5-Pre-Trained",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "Pinkstack/LiliPixel-V1-190M",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "tencent/Hy4-flash",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "tencent/Hy4-flash-FP8",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:26+08:00"
         },
         {
           "name": "Lightricks/LTX-2.3-22b-IC-LoRA-Clean-Plate",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:26+08:00"
+        },
+        {
+          "name": "tencent/Hy4-flash",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:26+08:00"
+        },
+        {
+          "name": "Pinkstack/LiliPixel-V1-190M",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:26+08:00"
+        },
+        {
+          "name": "tencent/Hy4-flash-FP8",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:26+08:00"
         },
         {
           "name": "tencent/Youtu-VL-4B-Instruct",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-4B-MLX",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B-MLX",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/TiMiHOKGameTranslator",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B-GPTQ",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-35B-A3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-0.8B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Ecom-9B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Ecom-9B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-4B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Ecom-2B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Ecom-2B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Qwen/Qwen2-VL-2B-Instruct",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Qwen/Qwen3.6-27B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Qwen/Qwen3.5-27B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Qwen/Qwen3.5-35B-A3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-schnell",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-schnell-onnx",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-dev",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-Fill-dev",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Comfy-Org/Wan-2.2",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
+        },
+        {
+          "name": "lodestones/Kromoss",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "lodestones/Kromoss",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Lightricks/LTX-2-Marking",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5-Diffusers",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "deepseek-ai/DeepSeek-V4.1-Flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
-          "name": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+          "name": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "FunAudioLLM/Fun-ASR-Nano-2512-vllm",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
-          "name": "Wan-AI/Wan2.2-Animate-2-14B-Diffusers",
+          "name": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "deepseek-ai/DeepSeek-V4-Pro-0813",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
-          "name": "Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers",
+          "name": "Wan-AI/Wan2.2-Animate-2-14B-Diffusers",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "Wan-AI/Wan2.2-Animate-2-14B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
+        },
+        {
+          "name": "Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:27+08:00"
+        },
+        {
+          "name": "Wan-AI/Wan2.2-Animate-2-14B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "FunAudioLLM/Fun-ASR-MLT-Nano-2512",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:39+08:00"
-        },
-        {
-          "name": "Wan-AI/Wan-Dancer-14B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "openai/privacy-filter",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
+        },
+        {
+          "name": "Wan-AI/Wan-Dancer-14B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "openai/gpt-oss-safeguard-20b",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "openai/circuit-sparsity",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "openai/gpt-oss-safeguard-120b",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "data-archetype/dflow_2b",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "ai-sage/GigaChat4-37B-A4B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "sensenova/SenseNova-U1.6-8B-MoT",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "ai-sage/GigaChat4-708B-A41B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "KRAFTON/Raon-1-mini",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "ai-sage/GigaAM-Multilingual-v2",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "ai-sage/GigaAM-v4",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "mehdi-hf/tiny-ava",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "Lightricks/LTX-2.5",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "ostris/ostris_h3_image_vae",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "inclusionAI/Ming-Image-0.2-Design",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "Retro-Diffusion/rd-flow-64",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "supermansundies/Minimax-H3-Image-Pose-Transfer-Lora",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "oruk/oruk-fourier-2b",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "Aleph-Alpha/Kolibri-1.1",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "baidu/ERNIE-5.5-Flash-Preview",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:40+08:00"
-        },
-        {
-          "name": "0ppxnhximxr/snapref-v2s",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "MiniMaxAI/MiniMax-H3",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:27+08:00"
         },
         {
           "name": "Ekam/Libra-TTS",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "sensenova/SenseNova-U1.6-8B-MoT",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "ai-sage/GigaChat4-37B-A4B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "data-archetype/dflow_2b",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "ai-sage/GigaChat4-708B-A41B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "ai-sage/GigaAM-Multilingual-v2",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "KRAFTON/Raon-1-mini",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "ai-sage/GigaAM-v4",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "mehdi-hf/tiny-ava",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "inclusionAI/Ming-Image-0.2-Design",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "pocis/Qwen-Image-2.1-PixelHead",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "ostris/ostris_h3_image_vae",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "Retro-Diffusion/rd-flow-64",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "oruk/oruk-fourier-2b",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "supermansundies/Minimax-H3-Image-Pose-Transfer-Lora",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "baidu/ERNIE-5.5-Flash-Preview",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "Aleph-Alpha/Kolibri-1.1",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "0ppxnhximxr/snapref-v2s",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
+        },
+        {
+          "name": "MiniMaxAI/MiniMax-H3",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:28+08:00"
         },
         {
           "name": "StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:28+08:00"
         },
         {
           "name": "software-mansion/Reverb-TTS",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Comfy-Org/MiniMax-H3-Image",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "inclusionAI/LingSante-3.1-flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "OVHaiLLM/Olala-v1.0-mini-7A1B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "maxwell-model/Maxwell-V1-Flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-Merge",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "MemTensor/MemT-1.0-Pro",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "Nebsh/Seedreamstyle-H3-6K",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "Nebsh/Seedreamstyle-H3-6K",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "n4ze3m/tiny-voca",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
-          "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
+          "name": "MemTensor/MemT-1.0-Pro",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "k2-fsa/OmniVoice",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-Merge",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "sensenova/SenseNova-Loop-9B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Reson8/Rumble-2-Flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "mehdi-hf/cilla-mini",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "linlinlinlinsdada/Jeveration",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Comfy-Org/LongCat-Video-Avatar",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "microsoft/Aion-1.0-Instruct-2.3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "inclusionAI/Ming-3.0-audio-flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Zyphra/ZONOS3-Mini",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "yunyangge/MovieRoll",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "FluidVoice-Labs/fluid-speech-pro",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "MiniMaxAI/MiniMax-H3-Image",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "IFM/PAN2",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "thejagstudio/tessera-small",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "Qwen/Qwen3-TTS",
-          "type": "space",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Wan-AI/Wan2.2-S2V",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "Qwen/Qwen3-TTS",
+          "type": "space",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Qwen/Qwen-Image",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Qwen/Qwen-Image-Edit",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "black-forest-labs/FLUX.1-schnell",
-          "type": "space",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "black-forest-labs/FLUX.1-Kontext-Dev",
-          "type": "space",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
-        },
-        {
-          "name": "Lightricks/LTX-2.5",
-          "type": "space",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Qwen/Qwen3-Coder-WebDev",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:41+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "black-forest-labs/FLUX.1-schnell",
+          "type": "space",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "black-forest-labs/FLUX.1-Kontext-Dev",
+          "type": "space",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "type": "space",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+          "type": "workflow-file",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
+        },
+        {
+          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+          "type": "workflow-file",
+          "ok": true,
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "lodestones/Kromoss",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:42+08:00"
+          "checkedAt": "2026-11-29T06:35:29+08:00"
         },
         {
           "name": "Pinkstack/LiliPixel-V1-190M",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:42+08:00"
-        },
-        {
-          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
-          "type": "workflow-file",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:42+08:00"
-        },
-        {
-          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
-          "type": "workflow-file",
-          "ok": true,
-          "checkedAt": "2026-11-29T00:23:42+08:00"
+          "checkedAt": "2026-11-29T06:35:30+08:00"
         },
         {
           "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:42+08:00"
+          "checkedAt": "2026-11-29T06:35:30+08:00"
         },
         {
           "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-11-29T00:23:42+08:00"
+          "checkedAt": "2026-11-29T06:35:30+08:00"
         }
       ]
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 98,
+      "translated": 100,
       "pending": 1,
-      "total": 99,
+      "total": 101,
       "scope": "news-title-and-summary; developer-release-logs-excluded"
     }
   },
   "items": [
-    {
-      "id": "github-7da69635176c3b46af22ec6e",
-      "kind": "software",
-      "title": "n8n · 可视化业务自动化",
-      "originalTitle": "n8n-io/n8n",
-      "summary": "把不同应用、数据接口和 AI 步骤连起来，搭建自动运行的处理流程。",
-      "originalSummary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "category": "自动化工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/n8n-io/n8n",
-      "sources": [
-        {
-          "title": "n8n-io/n8n · 项目主页",
-          "url": "https://github.com/n8n-io/n8n"
-        }
-      ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-28T16:17:38Z",
-      "createdAt": "2019-06-22T09:24:21Z",
-      "checkedAt": "2026-11-29T00:23:36+08:00",
-      "stars": 212356,
-      "language": "TypeScript",
-      "tags": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development",
-        "integration-framework",
-        "integrations"
-      ],
-      "mode": "resource",
-      "curated": true,
-      "assetType": "软件项目",
-      "fit": "希望减少重复操作、连接多个服务的个人或团队。",
-      "start": "先搭建一个读取数据、处理数据、写回结果的小流程。",
-      "requirements": "部分服务需要自己的账号或 API；许可证有使用条件。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
-    },
     {
       "id": "github-2b67d6e6165529b4df2b71a8",
       "kind": "software",
@@ -1089,10 +1037,10 @@
         }
       ],
       "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-28T15:57:58Z",
+      "lastActivityAt": "2026-11-28T22:13:39Z",
       "createdAt": "2022-12-03T02:52:46Z",
-      "checkedAt": "2026-11-29T00:23:36+08:00",
-      "stars": 25767,
+      "checkedAt": "2026-11-29T06:35:24+08:00",
+      "stars": 25769,
       "language": "TypeScript",
       "tags": [
         "ai-agent",
@@ -1113,43 +1061,43 @@
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
-      "id": "github-0fac45359c2058b499648b5e",
+      "id": "github-e411c5930cfbb1e941af483a",
       "kind": "software",
-      "title": "Dify · AI 应用与知识库平台",
-      "originalTitle": "langgenius/dify",
-      "summary": "将提示词、知识库、模型调用和工作流组合成可以使用的 AI 应用。",
-      "originalSummary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "category": "自动化工作流",
+      "title": "Transformers · 模型加载与开发库",
+      "originalTitle": "huggingface/transformers",
+      "summary": "为多种模型提供统一的加载和推理接口，是本地模型开发常用的基础库。",
+      "originalSummary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "category": "数据与训练",
       "platform": "GitHub",
-      "url": "https://github.com/langgenius/dify",
+      "url": "https://github.com/huggingface/transformers",
       "sources": [
         {
-          "title": "langgenius/dify · 项目主页",
-          "url": "https://github.com/langgenius/dify"
+          "title": "huggingface/transformers · 项目主页",
+          "url": "https://github.com/huggingface/transformers"
         }
       ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-28T15:43:51Z",
-      "createdAt": "2023-04-12T07:40:24Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 162048,
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-11-28T22:10:12Z",
+      "createdAt": "2018-10-29T13:56:00Z",
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 169322,
       "language": "Python",
       "tags": [
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "automation",
-        "claude",
-        "deepseek"
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "llm",
+        "machine-learning"
       ],
       "mode": "resource",
       "curated": true,
       "assetType": "软件项目",
-      "fit": "需要搭建内部知识问答或多步骤 AI 应用的团队。",
-      "start": "按官方部署文档启动，先建立一个小型测试应用。",
-      "requirements": "需要配置模型；许可与商业使用条件需查看官方说明。",
+      "fit": "想用代码调用、试验或微调模型的开发者。",
+      "start": "从文档中与你的任务相符的示例开始。",
+      "requirements": "不同模型的许可、依赖和硬件要求分别查看模型卡。",
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
@@ -1169,10 +1117,10 @@
         }
       ],
       "license": "MIT",
-      "lastActivityAt": "2026-11-28T15:42:16Z",
+      "lastActivityAt": "2026-11-28T22:08:05Z",
       "createdAt": "2023-03-10T18:58:00Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 136479,
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 136497,
       "language": "C++",
       "tags": [
         "ggml"
@@ -1183,6 +1131,46 @@
       "fit": "希望精细控制本地模型运行参数的开发者。",
       "start": "下载官方构建或按文档编译，再准备兼容模型。",
       "requirements": "模型文件需单独准备；速度取决于硬件和量化方式。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
+    },
+    {
+      "id": "github-7da69635176c3b46af22ec6e",
+      "kind": "software",
+      "title": "n8n · 可视化业务自动化",
+      "originalTitle": "n8n-io/n8n",
+      "summary": "把不同应用、数据接口和 AI 步骤连起来，搭建自动运行的处理流程。",
+      "originalSummary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "category": "自动化工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/n8n-io/n8n",
+      "sources": [
+        {
+          "title": "n8n-io/n8n · 项目主页",
+          "url": "https://github.com/n8n-io/n8n"
+        }
+      ],
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-11-28T22:00:21Z",
+      "createdAt": "2019-06-22T09:24:21Z",
+      "checkedAt": "2026-11-29T06:35:24+08:00",
+      "stars": 212377,
+      "language": "TypeScript",
+      "tags": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations"
+      ],
+      "mode": "resource",
+      "curated": true,
+      "assetType": "软件项目",
+      "fit": "希望减少重复操作、连接多个服务的个人或团队。",
+      "start": "先搭建一个读取数据、处理数据、写回结果的小流程。",
+      "requirements": "部分服务需要自己的账号或 API；许可证有使用条件。",
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
@@ -1202,10 +1190,10 @@
         }
       ],
       "license": "Apache-2.0",
-      "lastActivityAt": "2026-11-28T15:11:39Z",
+      "lastActivityAt": "2026-11-28T21:06:02Z",
       "createdAt": "2023-02-09T11:23:20Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 97754,
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 97770,
       "language": "Python",
       "tags": [
         "amd",
@@ -1226,43 +1214,83 @@
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
-      "id": "github-e411c5930cfbb1e941af483a",
+      "id": "github-0fac45359c2058b499648b5e",
       "kind": "software",
-      "title": "Transformers · 模型加载与开发库",
-      "originalTitle": "huggingface/transformers",
-      "summary": "为多种模型提供统一的加载和推理接口，是本地模型开发常用的基础库。",
-      "originalSummary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "category": "数据与训练",
+      "title": "Dify · AI 应用与知识库平台",
+      "originalTitle": "langgenius/dify",
+      "summary": "将提示词、知识库、模型调用和工作流组合成可以使用的 AI 应用。",
+      "originalSummary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "category": "自动化工作流",
       "platform": "GitHub",
-      "url": "https://github.com/huggingface/transformers",
+      "url": "https://github.com/langgenius/dify",
       "sources": [
         {
-          "title": "huggingface/transformers · 项目主页",
-          "url": "https://github.com/huggingface/transformers"
+          "title": "langgenius/dify · 项目主页",
+          "url": "https://github.com/langgenius/dify"
         }
       ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-11-28T14:18:40Z",
-      "createdAt": "2018-10-29T13:56:00Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 169314,
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-11-28T20:16:33Z",
+      "createdAt": "2023-04-12T07:40:24Z",
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 162055,
       "language": "Python",
       "tags": [
-        "audio",
-        "deep-learning",
-        "deepseek",
-        "gemma",
-        "glm",
-        "hacktoberfest",
-        "llm",
-        "machine-learning"
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "deepseek"
       ],
       "mode": "resource",
       "curated": true,
       "assetType": "软件项目",
-      "fit": "想用代码调用、试验或微调模型的开发者。",
-      "start": "从文档中与你的任务相符的示例开始。",
-      "requirements": "不同模型的许可、依赖和硬件要求分别查看模型卡。",
+      "fit": "需要搭建内部知识问答或多步骤 AI 应用的团队。",
+      "start": "按官方部署文档启动，先建立一个小型测试应用。",
+      "requirements": "需要配置模型；许可与商业使用条件需查看官方说明。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
+    },
+    {
+      "id": "github-658041d9da6acb1a573f6a1f",
+      "kind": "software",
+      "title": "Ollama · 本地模型运行工具",
+      "originalTitle": "ollama/ollama",
+      "summary": "在自己的电脑上下载和运行支持的模型，并向其他应用提供模型接口。",
+      "originalSummary": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "category": "本地部署",
+      "platform": "GitHub",
+      "url": "https://github.com/ollama/ollama",
+      "sources": [
+        {
+          "title": "ollama/ollama · 项目主页",
+          "url": "https://github.com/ollama/ollama"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T19:22:31Z",
+      "createdAt": "2023-06-26T19:39:32Z",
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 188406,
+      "language": "Go",
+      "tags": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm"
+      ],
+      "mode": "resource",
+      "curated": true,
+      "assetType": "软件项目",
+      "fit": "希望本地试用模型、减少对外部模型服务依赖的人。",
+      "start": "安装后从较小的受支持模型开始。",
+      "requirements": "能运行的模型大小取决于电脑内存和硬件。",
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
@@ -1284,8 +1312,8 @@
       "license": "GPL-3.0",
       "lastActivityAt": "2026-11-28T12:25:47Z",
       "createdAt": "2023-01-17T03:15:56Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 149017,
+      "checkedAt": "2026-11-29T06:35:24+08:00",
+      "stars": 149043,
       "language": "Python",
       "tags": [
         "ai",
@@ -1322,7 +1350,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-28T12:04:28Z",
       "createdAt": "2022-05-30T16:04:02Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
+      "checkedAt": "2026-11-29T06:35:25+08:00",
       "stars": 34986,
       "language": "Python",
       "tags": [
@@ -1344,46 +1372,6 @@
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
-      "id": "github-658041d9da6acb1a573f6a1f",
-      "kind": "software",
-      "title": "Ollama · 本地模型运行工具",
-      "originalTitle": "ollama/ollama",
-      "summary": "在自己的电脑上下载和运行支持的模型，并向其他应用提供模型接口。",
-      "originalSummary": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "category": "本地部署",
-      "platform": "GitHub",
-      "url": "https://github.com/ollama/ollama",
-      "sources": [
-        {
-          "title": "ollama/ollama · 项目主页",
-          "url": "https://github.com/ollama/ollama"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-28T04:13:22Z",
-      "createdAt": "2023-06-26T19:39:32Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 188389,
-      "language": "Go",
-      "tags": [
-        "deepseek",
-        "gemma",
-        "glm",
-        "go",
-        "golang",
-        "gpt-oss",
-        "llama",
-        "llm"
-      ],
-      "mode": "resource",
-      "curated": true,
-      "assetType": "软件项目",
-      "fit": "希望本地试用模型、减少对外部模型服务依赖的人。",
-      "start": "安装后从较小的受支持模型开始。",
-      "requirements": "能运行的模型大小取决于电脑内存和硬件。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
-    },
-    {
       "id": "github-7eff86881cc2438fa77cc218",
       "kind": "software",
       "title": "Langflow · 大模型流程编辑器",
@@ -1402,8 +1390,8 @@
       "license": "MIT",
       "lastActivityAt": "2026-11-28T02:12:50Z",
       "createdAt": "2023-02-08T22:28:03Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 156994,
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 157003,
       "language": "Python",
       "tags": [
         "agents",
@@ -1440,7 +1428,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-11-27T21:09:39Z",
       "createdAt": "2025-02-28T21:39:51Z",
-      "checkedAt": "2026-11-29T00:23:36+08:00",
+      "checkedAt": "2026-11-29T06:35:24+08:00",
       "stars": 1550,
       "language": "TypeScript",
       "tags": [],
@@ -1471,9 +1459,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T10:45:04.000Z",
       "createdAt": "2026-11-24T03:16:57.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 861,
-      "likes": 28,
+      "likes": 30,
       "pipeline": "feature-extraction",
       "tags": [
         "sentence-transformers",
@@ -1550,9 +1538,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T09:50:26.000Z",
       "createdAt": "2026-11-17T02:09:02.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 33151,
-      "likes": 34,
+      "likes": 54,
       "pipeline": "translation",
       "tags": [
         "gguf",
@@ -1614,7 +1602,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T09:50:24.000Z",
       "createdAt": "2026-11-17T02:08:47.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 269,
       "likes": 5,
       "pipeline": "translation",
@@ -1685,7 +1673,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T09:50:22.000Z",
       "createdAt": "2026-11-17T02:08:31.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1050,
       "likes": 28,
       "pipeline": "translation",
@@ -1830,7 +1818,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:27.000Z",
       "createdAt": "2026-08-10T11:03:11.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 198,
       "likes": 43,
       "pipeline": "image-to-video",
@@ -1901,9 +1889,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:26.000Z",
       "createdAt": "2026-06-17T11:19:45.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 2001,
-      "likes": 66,
+      "likes": 67,
       "pipeline": "video-to-video",
       "tags": [
         "diffusion-single-file",
@@ -1976,7 +1964,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:25.000Z",
       "createdAt": "2026-09-10T08:57:31.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 159171,
       "likes": 20,
       "pipeline": "video-to-video",
@@ -2051,7 +2039,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:24.000Z",
       "createdAt": "2026-07-19T12:55:10.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 3873,
       "likes": 116,
       "pipeline": "video-to-video",
@@ -2126,7 +2114,7 @@
       "license": "openmdw-1.1 · 使用前核对条款",
       "lastActivityAt": "2026-11-26T10:41:57.000Z",
       "createdAt": "2026-11-19T16:48:00.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 738,
       "likes": 109,
       "pipeline": "text-to-image",
@@ -2205,7 +2193,7 @@
       ],
       "license": "openmdw-1.1 · 使用前核对条款",
       "lastActivityAt": "2026-11-26T10:41:57.000Z",
-      "checkedAt": "2026-11-29T00:23:42+08:00",
+      "checkedAt": "2026-11-29T06:35:30+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -2250,7 +2238,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T07:45:13.000Z",
       "createdAt": "2026-11-17T03:45:14.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 3107,
       "likes": 31,
       "pipeline": "image-text-to-text",
@@ -2325,9 +2313,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T07:45:12.000Z",
       "createdAt": "2026-11-17T03:44:46.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 13848,
-      "likes": 784,
+      "likes": 800,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -2480,7 +2468,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-25T22:53:07.000Z",
-      "checkedAt": "2026-11-29T00:23:42+08:00",
+      "checkedAt": "2026-11-29T06:35:30+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -2542,7 +2530,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-25T22:53:07.000Z",
-      "checkedAt": "2026-11-29T00:23:42+08:00",
+      "checkedAt": "2026-11-29T06:35:30+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -2757,7 +2745,7 @@
       "license": "GPL-3.0",
       "lastActivityAt": "2026-11-24T19:13:40Z",
       "createdAt": "2023-09-23T23:57:29Z",
-      "checkedAt": "2026-11-29T00:23:36+08:00",
+      "checkedAt": "2026-11-29T06:35:24+08:00",
       "stars": 1940,
       "language": "Python",
       "tags": [],
@@ -2788,8 +2776,8 @@
       "license": "MIT",
       "lastActivityAt": "2026-11-24T13:54:32Z",
       "createdAt": "2020-08-10T14:38:24Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 25727,
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 25738,
       "language": "Python",
       "tags": [
         "background-removal",
@@ -3030,7 +3018,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-24T07:52:00.000Z",
       "createdAt": "2026-11-18T09:54:14.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 2191,
       "likes": 25,
       "pipeline": "image-text-to-text",
@@ -3441,7 +3429,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:23:11.000Z",
       "createdAt": "2026-11-17T06:40:59.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1723,
       "likes": 8,
       "pipeline": "image-text-to-text",
@@ -3513,7 +3501,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:23:08.000Z",
       "createdAt": "2026-11-17T06:22:47.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1102,
       "likes": 13,
       "pipeline": "image-text-to-text",
@@ -3585,7 +3573,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:22:34.000Z",
       "createdAt": "2026-11-17T06:40:45.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1119,
       "likes": 5,
       "pipeline": "unknown",
@@ -3661,7 +3649,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:22:30.000Z",
       "createdAt": "2026-11-16T11:50:56.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 335,
       "likes": 5,
       "pipeline": "unknown",
@@ -3822,8 +3810,8 @@
       "license": "BSD-2-Clause",
       "lastActivityAt": "2026-11-21T12:32:21Z",
       "createdAt": "2022-12-09T02:34:23Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 26098,
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 26143,
       "language": "Python",
       "tags": [
         "asr",
@@ -3859,7 +3847,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T06:46:42.000Z",
       "createdAt": "2024-08-28T09:02:15.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 909713,
       "likes": 534,
       "pipeline": "image-text-to-text",
@@ -3943,7 +3931,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T06:46:39.000Z",
       "createdAt": "2026-04-21T07:50:43.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 2211039,
       "likes": 2366,
       "pipeline": "image-text-to-text",
@@ -4019,7 +4007,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T06:46:35.000Z",
       "createdAt": "2026-02-24T09:41:56.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1370511,
       "likes": 1099,
       "pipeline": "image-text-to-text",
@@ -4095,9 +4083,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T06:46:32.000Z",
       "createdAt": "2026-02-24T09:39:25.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 790771,
-      "likes": 1566,
+      "likes": 1567,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -4175,9 +4163,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-19T14:49:47.000Z",
       "createdAt": "2024-07-31T19:58:05.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 290578,
-      "likes": 7021,
+      "likes": 7023,
       "pipeline": "text-to-image",
       "tags": [
         "diffusers",
@@ -4251,7 +4239,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-19T14:49:41.000Z",
       "createdAt": "2025-01-28T00:14:17.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 0,
       "likes": 57,
       "pipeline": "text-to-image",
@@ -4311,9 +4299,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-19T14:41:01.000Z",
       "createdAt": "2024-07-31T21:13:44.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 396030,
-      "likes": 16414,
+      "likes": 16420,
       "pipeline": "text-to-image",
       "tags": [
         "diffusers",
@@ -4391,9 +4379,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-19T14:40:54.000Z",
       "createdAt": "2024-11-20T19:45:33.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 50514,
-      "likes": 1400,
+      "likes": 1401,
       "pipeline": "unknown",
       "tags": [
         "diffusers",
@@ -4466,7 +4454,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-18T22:00:05.000Z",
       "createdAt": "2025-07-27T06:56:12.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 10744561,
       "likes": 1077,
       "pipeline": "image-to-video",
@@ -4533,7 +4521,7 @@
       ],
       "license": "mit（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-11-18T18:53:48.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 1681,
       "tags": [
         "HF Spaces",
@@ -4572,8 +4560,8 @@
       ],
       "license": "mit（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-11-18T17:17:49.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
-      "likes": 5169,
+      "checkedAt": "2026-11-29T06:35:29+08:00",
+      "likes": 5170,
       "tags": [
         "HF Spaces",
         "在线体验",
@@ -4615,7 +4603,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-18T08:02:24.000Z",
-      "checkedAt": "2026-11-29T00:23:42+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -4681,7 +4669,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-18T08:02:24.000Z",
-      "checkedAt": "2026-11-29T00:23:42+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -4743,9 +4731,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-17T10:25:16.000Z",
       "createdAt": "2026-10-19T01:34:35.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 56760,
-      "likes": 566,
+      "likes": 568,
       "pipeline": "text-to-image",
       "tags": [
         "diffusers",
@@ -4825,7 +4813,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-17T10:25:16.000Z",
-      "checkedAt": "2026-11-29T00:23:42+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -4877,7 +4865,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-17T07:02:59Z",
       "createdAt": "2023-08-17T10:05:38Z",
-      "checkedAt": "2026-11-29T00:23:36+08:00",
+      "checkedAt": "2026-11-29T06:35:24+08:00",
       "stars": 4304,
       "language": "Python",
       "tags": [],
@@ -4908,8 +4896,8 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-13T10:58:15Z",
       "createdAt": "2024-08-09T11:19:52Z",
-      "checkedAt": "2026-11-29T00:23:37+08:00",
-      "stars": 19422,
+      "checkedAt": "2026-11-29T06:35:25+08:00",
+      "stars": 19423,
       "language": "Python",
       "tags": [
         "ai-translation",
@@ -4945,7 +4933,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-13T01:07:15Z",
       "createdAt": "2025-02-25T18:03:11Z",
-      "checkedAt": "2026-11-29T00:23:36+08:00",
+      "checkedAt": "2026-11-29T06:35:24+08:00",
       "stars": 6840,
       "language": "Python",
       "tags": [],
@@ -4976,9 +4964,9 @@
       "license": "mit",
       "lastActivityAt": "2026-11-10T02:22:56.000Z",
       "createdAt": "2026-10-17T02:40:38.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 552769,
-      "likes": 6829,
+      "likes": 6861,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -5274,9 +5262,9 @@
       "license": "mit",
       "lastActivityAt": "2026-10-16T09:27:28.000Z",
       "createdAt": "2026-09-10T02:17:58.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 893344,
-      "likes": 5127,
+      "likes": 5131,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -5350,7 +5338,7 @@
       ],
       "license": "自定义或未明确许可，查看原项目（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-10-11T11:32:46.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 111,
       "tags": [
         "HF Spaces",
@@ -5388,7 +5376,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-09-10T11:07:45.000Z",
       "createdAt": "2026-05-24T11:25:24.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 34456,
       "likes": 23,
       "pipeline": "automatic-speech-recognition",
@@ -5468,7 +5456,7 @@
       "license": "mit",
       "lastActivityAt": "2026-09-01T09:22:10.000Z",
       "createdAt": "2026-08-31T06:16:18.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 27352,
       "likes": 972,
       "pipeline": "image-text-to-text",
@@ -5544,7 +5532,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-29T23:36:13.000Z",
       "createdAt": "2026-08-29T23:35:49.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 16820,
       "likes": 4,
       "pipeline": "automatic-speech-recognition",
@@ -5628,7 +5616,7 @@
       "license": "mit",
       "lastActivityAt": "2026-08-13T16:28:28.000Z",
       "createdAt": "2026-08-13T03:05:06.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 39694,
       "likes": 926,
       "pipeline": "text-generation",
@@ -5708,7 +5696,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-13T02:20:09.000Z",
       "createdAt": "2026-08-06T06:09:59.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 31395,
       "likes": 19,
       "pipeline": "unknown",
@@ -5785,7 +5773,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-13T02:19:44.000Z",
       "createdAt": "2026-08-06T06:12:58.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 16289,
       "likes": 16,
       "pipeline": "unknown",
@@ -5858,7 +5846,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-12T17:52:18.000Z",
       "createdAt": "2026-08-12T17:49:43.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 61071,
       "likes": 4,
       "pipeline": "automatic-speech-recognition",
@@ -5934,7 +5922,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-09T04:09:19.000Z",
       "createdAt": "2026-07-14T09:16:12.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 0,
       "likes": 400,
       "pipeline": "unknown",
@@ -5995,7 +5983,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-05T03:36:52.000Z",
       "createdAt": "2025-12-15T03:48:02.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 10043,
       "likes": 72,
       "pipeline": "automatic-speech-recognition",
@@ -6063,7 +6051,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-07-17T09:01:53.000Z",
       "createdAt": "2026-07-10T08:41:49.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 2408,
       "likes": 194,
       "pipeline": "image-to-video",
@@ -6139,7 +6127,7 @@
       ],
       "license": "apache-2.0（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-06-09T06:13:30.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 2449,
       "tags": [
         "HF Spaces",
@@ -6179,7 +6167,7 @@
       ],
       "license": "自定义或未明确许可，查看原项目（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-06-05T06:37:46.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 935,
       "tags": [
         "HF Spaces",
@@ -6218,7 +6206,7 @@
       ],
       "license": "自定义或未明确许可，查看原项目（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-06-05T06:37:33.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 874,
       "tags": [
         "HF Spaces",
@@ -6259,7 +6247,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-05-25T18:15:40Z",
       "createdAt": "2024-07-03T02:59:22Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:25+08:00",
       "stars": 24552,
       "language": "Python",
       "tags": [
@@ -6299,9 +6287,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-04-22T16:50:17.000Z",
       "createdAt": "2026-04-17T21:38:35.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 129062,
-      "likes": 1853,
+      "likes": 1854,
       "pipeline": "token-classification",
       "tags": [
         "transformers",
@@ -6375,7 +6363,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-01-14T18:38:05.000Z",
       "createdAt": "2025-09-18T18:51:08.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 44584,
       "likes": 295,
       "pipeline": "text-generation",
@@ -6455,7 +6443,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2025-12-12T07:36:26.000Z",
       "createdAt": "2025-12-11T22:39:34.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1707,
       "likes": 221,
       "pipeline": "text-generation",
@@ -6528,7 +6516,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2025-10-29T11:13:59.000Z",
       "createdAt": "2025-09-18T18:50:45.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 22838,
       "likes": 129,
       "pipeline": "text-generation",
@@ -6608,7 +6596,7 @@
       ],
       "license": "apache-2.0（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2025-09-01T07:36:07.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 450,
       "tags": [
         "HF Spaces",
@@ -6646,7 +6634,7 @@
       ],
       "license": "apache-2.0（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2025-07-30T09:42:56.000Z",
-      "checkedAt": "2026-11-29T00:23:41+08:00",
+      "checkedAt": "2026-11-29T06:35:29+08:00",
       "likes": 1205,
       "tags": [
         "HF Spaces",
@@ -6680,10 +6668,10 @@
         }
       ],
       "license": "Apache-2.0",
-      "lastActivityAt": "2026-11-28T16:20:51Z",
+      "lastActivityAt": "2026-11-28T22:30:51Z",
       "createdAt": "2026-06-19T20:27:39Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 2518,
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 2523,
       "language": "Zig",
       "tags": [
         "ai",
@@ -6708,6 +6696,988 @@
         "translatedAt": "2026-11-23T15:40:18+08:00",
         "style": "natural-zh",
         "simple": "TensorFold 是一个支持多种图形API的LLM推理引擎。"
+      }
+    },
+    {
+      "id": "github-45bd628008543584e6a7a8fc",
+      "kind": "workflow",
+      "title": "atuizz/posewear",
+      "originalTitle": "atuizz/posewear",
+      "summary": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
+      "originalSummary": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/atuizz/posewear",
+      "sources": [
+        {
+          "title": "atuizz/posewear · 项目主页",
+          "url": "https://github.com/atuizz/posewear"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T22:26:42Z",
+      "createdAt": "2026-10-30T19:08:14Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 2329,
+      "language": "JavaScript",
+      "tags": [
+        "ai-art",
+        "ai-try-on",
+        "chinese",
+        "cloudflare-pages",
+        "comfyui",
+        "drawing-reference",
+        "fashion",
+        "gemini"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "atuizz/posewear · 项目介绍",
+        "summary": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
+        "sourceHash": "7bfd5ff3280aa1022d6c96e05505fe35a6b95466b802f17bbb46052e42f16292",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-29T06:37:13+08:00",
+        "style": "natural-zh",
+        "simple": "提供AI创作工具，支持大量素材和多图对比功能。"
+      }
+    },
+    {
+      "id": "github-a495c69d081c1011af2b16af",
+      "kind": "software",
+      "title": "Jamailar/Beav",
+      "originalTitle": "Jamailar/Beav",
+      "summary": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
+      "originalSummary": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/Jamailar/Beav",
+      "sources": [
+        {
+          "title": "Jamailar/Beav · 项目主页",
+          "url": "https://github.com/Jamailar/Beav"
+        }
+      ],
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-11-28T22:25:50Z",
+      "createdAt": "2025-06-04T04:59:21Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 2560,
+      "language": "Rust",
+      "tags": [
+        "ai-agents",
+        "ai-tools",
+        "browser-extension",
+        "content-creation",
+        "desktop-app",
+        "douyin",
+        "knowledge-base",
+        "local-first"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "小红书AI运营工作台｜开箱即用的AI工具套装",
+        "summary": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
+        "sourceHash": "a34749ce333fee3f740fc41da231317863345cf22e124e093cf7cad7ab0c30fe",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-25T11:02:37+08:00",
+        "style": "natural-zh",
+        "simple": "小红书AI工具套装，支持内容创作和数据采集"
+      }
+    },
+    {
+      "id": "github-d1ea461a68a557701eb5245d",
+      "kind": "software",
+      "title": "edison7009/EchoBird",
+      "originalTitle": "edison7009/EchoBird",
+      "summary": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
+      "originalSummary": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/edison7009/EchoBird",
+      "sources": [
+        {
+          "title": "edison7009/EchoBird · 项目主页",
+          "url": "https://github.com/edison7009/EchoBird"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T22:08:43Z",
+      "createdAt": "2026-02-15T12:36:33Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 3597,
+      "language": "TypeScript",
+      "tags": [
+        "ai-assistants",
+        "ai-tools",
+        "all-in-one",
+        "chatgpt",
+        "claude-code",
+        "codex-cli",
+        "deepseek",
+        "deepseek-harness"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "EchoBird：一站式AI桌面应用",
+        "summary": "集成了Claude Code、Codex CLI、DeepSeek等模型的一站式AI桌面应用，支持一键安装，管理AI账号和配额，智能模型路由与自动故障转移，支持语音输入和本地运行大语言模型。额外功能：AI使用量越多，Token宠物越成长。",
+        "sourceHash": "b3db4fd16dfc068eb8f4a93d1ac9ec45a0dde2331138e087c0dc8a5ad48dc11f",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:40:52+08:00",
+        "style": "natural-zh",
+        "simple": "一款集成了多种AI模型的桌面应用，支持一键安装和语音输入。"
+      }
+    },
+    {
+      "id": "github-4e0f88cc765227cf817a9385",
+      "kind": "software",
+      "title": "lexmount/moli",
+      "originalTitle": "lexmount/moli",
+      "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "originalSummary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/lexmount/moli",
+      "sources": [
+        {
+          "title": "lexmount/moli · 项目主页",
+          "url": "https://github.com/lexmount/moli"
+        }
+      ],
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-11-28T21:57:52Z",
+      "createdAt": "2026-08-10T13:20:30Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 24586,
+      "language": "Rust",
+      "tags": [
+        "ai-agents",
+        "ai-tools",
+        "browser",
+        "browser-automation",
+        "cloud-browser",
+        "headless",
+        "headless-browser",
+        "kitesurf"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "moli：最佳无头浏览器用于AI智能体",
+        "summary": "最佳无头浏览器用于AI智能体。轻量、快速、高兼容性。用Rust编写",
+        "sourceHash": "d5f58c7cdf993f51022eb1c29a2cb8e533ea9975dafbf0661d5d69cb2f568a44",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:34:33+08:00",
+        "style": "natural-zh",
+        "simple": "一款专为AI智能体设计的轻量级无头浏览器"
+      }
+    },
+    {
+      "id": "github-6f891a86d995f0aac7b5b84c",
+      "kind": "workflow",
+      "title": "AbrahamPaulJ/nightmare-mobile",
+      "originalTitle": "AbrahamPaulJ/nightmare-mobile",
+      "summary": "On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter & LivePortrait. Fully offline, no server, no account.",
+      "originalSummary": "On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter & LivePortrait. Fully offline, no server, no account.",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
+      "sources": [
+        {
+          "title": "AbrahamPaulJ/nightmare-mobile · 项目主页",
+          "url": "https://github.com/AbrahamPaulJ/nightmare-mobile"
+        }
+      ],
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-11-28T21:44:24Z",
+      "createdAt": "2026-09-07T10:08:28Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 336,
+      "language": "Kotlin",
+      "tags": [
+        "android",
+        "comfyui",
+        "edge-ai",
+        "image-generation",
+        "inpainting",
+        "jetpack-compose",
+        "kotlin",
+        "local-ai"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "AbrahamPaulJ/nightmare-mobile · 项目介绍",
+        "summary": "Android设备上基于ComfyUI风格的节点图，用于图像和视频扩散。支持在高通Hexagon NPU上运行MiniMax H3和WAN 2.2 14B。支持SD1.5、SDXL、Flux、Z-Image、Anima、Qwen Image 2.1、Krea 2及MOSS Image等模型，支持图像修复、扩展、ControlNet、LoRA、IP-Adapter和LivePortrait等功能，完全离线，无需服务器或账号。",
+        "sourceHash": "5e9a210a90408bc0ea70c149c6c504072cd100c55747636dac37d65653f0ebf1",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-25T02:52:53+08:00",
+        "style": "natural-zh",
+        "simple": "Android设备上可运行图像生成模型，无需网络或账号。"
+      }
+    },
+    {
+      "id": "github-4b5552a954f12ba904674001",
+      "kind": "workflow",
+      "title": "Mooshieblob1/MooshieUI",
+      "originalTitle": "Mooshieblob1/MooshieUI",
+      "summary": "A front-end UI for ComfyUI made for beginner level users.",
+      "originalSummary": "A front-end UI for ComfyUI made for beginner level users.",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/Mooshieblob1/MooshieUI",
+      "sources": [
+        {
+          "title": "Mooshieblob1/MooshieUI · 项目主页",
+          "url": "https://github.com/Mooshieblob1/MooshieUI"
+        }
+      ],
+      "license": "AGPL-3.0",
+      "lastActivityAt": "2026-11-28T21:43:48Z",
+      "createdAt": "2026-03-16T08:33:49Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 235,
+      "language": "TypeScript",
+      "tags": [
+        "ai-art",
+        "comfyui",
+        "desktop-app",
+        "flux",
+        "generative-ai",
+        "image-generation",
+        "inpainting",
+        "rust"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "Mooshieblob1/MooshieUI · 项目介绍",
+        "summary": "为初学者设计的ComfyUI前端界面",
+        "sourceHash": "3447aa4f8a94cce8035a3547991780528acabeec9b9a7f2fa0ae70021b94e415",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:42:40+08:00",
+        "style": "natural-zh",
+        "simple": "为新手设计的AI工具界面"
+      }
+    },
+    {
+      "id": "github-7f1e2fb3fc4b84204b5d0eea",
+      "kind": "workflow",
+      "title": "NikoDemon80/ComfyUI-H3-Motion-Context",
+      "originalTitle": "NikoDemon80/ComfyUI-H3-Motion-Context",
+      "summary": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins",
+      "originalSummary": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "sources": [
+        {
+          "title": "NikoDemon80/ComfyUI-H3-Motion-Context · 项目主页",
+          "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context"
+        }
+      ],
+      "license": "GPL-3.0",
+      "lastActivityAt": "2026-11-28T21:23:55Z",
+      "createdAt": "2026-08-07T01:18:37Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 1403,
+      "language": "Python",
+      "tags": [
+        "comfyui",
+        "comfyui-nodes",
+        "minimax",
+        "video-generation"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "ComfyUI-H3-Motion-Context：MiniMax H3 在 ComfyUI 中的剪辑链",
+        "summary": "在 ComfyUI 中实现 MiniMax H3 的剪辑链，运动和音频在连接处真实延续",
+        "sourceHash": "ffaa1f1f28864dea3c122847df9d9e46e629b62a742e659a46d8a9babad90f25",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-29T06:37:27+08:00",
+        "style": "natural-zh",
+        "simple": "通过 ComfyUI 实现 MiniMax H3 的运动和音频连续剪辑"
+      }
+    },
+    {
+      "id": "github-4716988dd3c7e7909d293029",
+      "kind": "workflow",
+      "title": "Rezende2172/comfyui-triton",
+      "originalTitle": "Rezende2172/comfyui-triton",
+      "summary": "ComfyUI Triton — ComfyUI Triton & SageAttention Windows",
+      "originalSummary": "ComfyUI Triton — ComfyUI Triton & SageAttention Windows",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/Rezende2172/comfyui-triton",
+      "sources": [
+        {
+          "title": "Rezende2172/comfyui-triton · 项目主页",
+          "url": "https://github.com/Rezende2172/comfyui-triton"
+        }
+      ],
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-11-28T21:14:13Z",
+      "createdAt": "2026-11-28T02:46:42Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 201,
+      "language": "Go",
+      "tags": [
+        "comfyui",
+        "comfyui-portable",
+        "comfyui-triton",
+        "sageattention",
+        "triton"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translationReview": {
+        "sourceHash": "30c828f19409189e284182296804a56bdff735d189101dcab1d67d657d040505",
+        "lastAttemptAt": "2026-11-29T06:37:37+08:00",
+        "retryAfter": "2026-11-30T06:37:37+08:00",
+        "reason": "中文稿未通过自动检查，保留原文。"
+      }
+    },
+    {
+      "id": "github-c68ee6c03199d82a81314c48",
+      "kind": "software",
+      "title": "AhmadHassan-BTed/Jantt",
+      "originalTitle": "AhmadHassan-BTed/Jantt",
+      "summary": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
+      "originalSummary": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/AhmadHassan-BTed/Jantt",
+      "sources": [
+        {
+          "title": "AhmadHassan-BTed/Jantt · 项目主页",
+          "url": "https://github.com/AhmadHassan-BTed/Jantt"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T21:03:25Z",
+      "createdAt": "2026-08-28T07:32:35Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 6238,
+      "language": "TypeScript",
+      "tags": [
+        "ai-gantt-chart",
+        "ai-tools",
+        "critical-path",
+        "dag",
+        "data-visualization",
+        "gantt",
+        "gantt-chart",
+        "json"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "AhmadHassan-BTed/Jantt · 项目介绍",
+        "summary": "利用AI创建交互式甘特图：无需代码，永久免费。内置BYOK AI助手（10个提供者+Ollama），免费云房间，工作日历CPM，6种视图，支持React/Vue/Svelte/Python/MCP。",
+        "sourceHash": "fc8c099e3388275081e90c4e41ceeaa4b4943840c0bdd9bb3676ddd59f3a0178",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-27T23:33:32+08:00",
+        "style": "natural-zh",
+        "simple": "用AI生成交互式甘特图，无需编程，免费使用。"
+      }
+    },
+    {
+      "id": "github-03c2bfaed7d2d6149f88aaca",
+      "kind": "software",
+      "title": "zzet/gortex",
+      "originalTitle": "zzet/gortex",
+      "summary": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
+      "originalSummary": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/zzet/gortex",
+      "sources": [
+        {
+          "title": "zzet/gortex · 项目主页",
+          "url": "https://github.com/zzet/gortex"
+        }
+      ],
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-11-28T21:02:17Z",
+      "createdAt": "2026-04-06T13:47:15Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 2349,
+      "language": "Go",
+      "tags": [
+        "ai-tools",
+        "claude-code",
+        "code-analysis",
+        "code-assistant",
+        "codex",
+        "context-window",
+        "context-window-optimization",
+        "context-window-optimizer"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "gortex：高性能代码智能引擎",
+        "summary": "gortex 是一款高性能代码智能引擎，用于 AI 智能体和 IDE，支持 257 种语言，多仓库管理，基于图结构，可通过 CLI、MCP 服务器和 API 访问。AI 编码智能体团队成员 - 仅暴露必要信息，可将 token 使用量减少 50 倍。100% 本地运行。Discord：https://discord.gg/39MFHu3J5d",
+        "sourceHash": "035e191c1686e1eae6efddafd6825a6a7207e01f289c1171be029f3d7969f14c",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:40:45+08:00",
+        "style": "natural-zh",
+        "simple": "gortex 是一个支持多种语言的 AI 编码助手，能高效处理代码任务。"
+      }
+    },
+    {
+      "id": "github-708063aefc464821666eddd7",
+      "kind": "workflow",
+      "title": "WASasquatch/was-node-suite-comfyui",
+      "originalTitle": "WASasquatch/was-node-suite-comfyui",
+      "summary": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
+      "originalSummary": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/WASasquatch/was-node-suite-comfyui",
+      "sources": [
+        {
+          "title": "WASasquatch/was-node-suite-comfyui · 项目主页",
+          "url": "https://github.com/WASasquatch/was-node-suite-comfyui"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T20:34:52Z",
+      "createdAt": "2023-03-24T03:36:16Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 1905,
+      "language": "Python",
+      "tags": [
+        "animation",
+        "comfyui",
+        "document-processing",
+        "filter",
+        "hdr-image",
+        "image-manipulation",
+        "image-processing",
+        "layers"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "WASasquatch/was-node-suite-comfyui · 项目介绍",
+        "summary": "WAS-NS v3 重制版；提供图像处理、滤镜、遮罩、文本、逻辑、数字、潜在变量、文件、3D场景和动画等工具。",
+        "sourceHash": "0813669c2744e2e8ba0f0a6352436ccb97ae21dcf411489591b4dfb18dd5e78e",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-24T14:56:33+08:00",
+        "style": "natural-zh",
+        "simple": "WAS-NS v3 重制版提供多种图像处理和动画工具。"
+      }
+    },
+    {
+      "id": "github-fac69331479cff30cc34f4b2",
+      "kind": "software",
+      "title": "fcakyon/claude-codex-settings",
+      "originalTitle": "fcakyon/claude-codex-settings",
+      "summary": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
+      "originalSummary": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/fcakyon/claude-codex-settings",
+      "sources": [
+        {
+          "title": "fcakyon/claude-codex-settings · 项目主页",
+          "url": "https://github.com/fcakyon/claude-codex-settings"
+        }
+      ],
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-11-28T20:25:53Z",
+      "createdAt": "2025-07-09T07:46:08Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 1221,
+      "language": "JavaScript",
+      "tags": [
+        "ai-agents",
+        "ai-tools",
+        "claude-ai",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "claudecode",
+        "claudecode-config"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "fcakyon/claude-codex-settings · 项目介绍",
+        "summary": "提供经过实战检验的Claude代码模型、OpenAI Codex等配置、插件、钩子和AI智能体，支持Kimi、MiniMax和GLM API。",
+        "sourceHash": "ca8ebe97bc0b47dae565f908f9e380c22b2bd8d3fda3d075750d6bd3296c2096",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T19:15:13+08:00",
+        "style": "natural-zh",
+        "simple": "工具集支持多种AI模型和API，适用于代码生成和开发任务。"
+      }
+    },
+    {
+      "id": "github-cdb233d13d02d30bc3c59c96",
+      "kind": "software",
+      "title": "HarnessMD/munder-difflin",
+      "originalTitle": "HarnessMD/munder-difflin",
+      "summary": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+      "originalSummary": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/HarnessMD/munder-difflin",
+      "sources": [
+        {
+          "title": "HarnessMD/munder-difflin · 项目主页",
+          "url": "https://github.com/HarnessMD/munder-difflin"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T19:37:27Z",
+      "createdAt": "2026-05-31T15:25:05Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 10128,
+      "language": "JavaScript",
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-team",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "ai-tools"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "HarnessMD/munder-difflin · 项目介绍",
+        "summary": "最酷的应用程序，用于使用AI智能体。本地、多提供者和开源的Grok机器人替代品。可为Claude和Codex类智能体构建定制世界。",
+        "sourceHash": "886464c3bd4950eaabe1d8713f0ca0f145a7f106d2b4a40848f74bd8bc709717",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-27T13:20:13+08:00",
+        "style": "natural-zh",
+        "simple": "用于使用AI智能体的酷应用"
+      }
+    },
+    {
+      "id": "github-b72383cdf2766c3a1e7f1ab9",
+      "kind": "software",
+      "title": "medusajs/medusa",
+      "originalTitle": "medusajs/medusa",
+      "summary": "The world's most flexible commerce platform for agents and developers",
+      "originalSummary": "The world's most flexible commerce platform for agents and developers",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/medusajs/medusa",
+      "sources": [
+        {
+          "title": "medusajs/medusa · 项目主页",
+          "url": "https://github.com/medusajs/medusa"
+        }
+      ],
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-11-28T19:14:28Z",
+      "createdAt": "2020-01-18T13:39:04Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 37482,
+      "language": "TypeScript",
+      "tags": [
+        "ai-coding",
+        "ai-tools",
+        "commerce",
+        "e-commerce",
+        "ecommerce",
+        "framework",
+        "javascript",
+        "medusa"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "medusajs/medusa · 项目介绍",
+        "summary": "世界上最具灵活性的面向代理和开发者的电商平台",
+        "sourceHash": "ed0add4e874ee0268a5f8a67f77250df7b896b751a392638df3e5e2f446671d3",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:51:53+08:00",
+        "style": "natural-zh",
+        "simple": "灵活的电商开发平台"
+      }
+    },
+    {
+      "id": "github-d4101855d876634e93554b1b",
+      "kind": "workflow",
+      "title": "aqm857886159/Nomi",
+      "originalTitle": "aqm857886159/Nomi",
+      "summary": "Open-source AI video workbench. Bring any model or your local ComfyUI, and let Claude Code / Codex / Cursor direct it over MCP — storyboard, references, generation, editable first cut on a real timeline. Local-first: projects, prompts, and keys stay on your machine. No account, no telemetry.",
+      "originalSummary": "Open-source AI video workbench. Bring any model or your local ComfyUI, and let Claude Code / Codex / Cursor direct it over MCP — storyboard, references, generation, editable first cut on a real timeline. Local-first: projects, prompts, and keys stay on your machine. No account, no telemetry.",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/aqm857886159/Nomi",
+      "sources": [
+        {
+          "title": "aqm857886159/Nomi · 项目主页",
+          "url": "https://github.com/aqm857886159/Nomi"
+        }
+      ],
+      "license": "AGPL-3.0",
+      "lastActivityAt": "2026-11-28T19:09:06Z",
+      "createdAt": "2026-05-04T13:38:29Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 673,
+      "language": "TypeScript",
+      "tags": [
+        "ai-agent",
+        "ai-filmmaking",
+        "ai-video",
+        "ai-video-generator",
+        "bring-your-own-key",
+        "claude-code",
+        "comfyui",
+        "creative-tools"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "开源 AI 视频工作台",
+        "summary": "开源 AI 视频工作台：支持任何模型或本地 ComfyUI，让 Claude Code / Codex / Cursor 通过 MCP 指挥，实现Storyboard、参考、生成、可编辑的初剪。本地优先：项目、提示和密钥保留在本地。无需账号，无数据收集。",
+        "sourceHash": "4a86fa4ea4669868fb408faf6aad56ea455d18ad684968a1578aa35d1410d001",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:41:17+08:00",
+        "style": "natural-zh",
+        "simple": "开源 AI 视频工作台支持任何模型，可本地生成视频并保留数据。"
+      }
+    },
+    {
+      "id": "github-2d4d3afa6fb542f6e11751f7",
+      "kind": "software",
+      "title": "paperclipai/paperclip",
+      "originalTitle": "paperclipai/paperclip",
+      "summary": "The open-source app everyone uses to manage agents at work",
+      "originalSummary": "The open-source app everyone uses to manage agents at work",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/paperclipai/paperclip",
+      "sources": [
+        {
+          "title": "paperclipai/paperclip · 项目主页",
+          "url": "https://github.com/paperclipai/paperclip"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T18:59:28Z",
+      "createdAt": "2026-03-02T15:01:51Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 117870,
+      "language": "TypeScript",
+      "tags": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "paperclipai/paperclip · 项目介绍",
+        "summary": "开源工具，帮助团队管理AI智能体",
+        "sourceHash": "794a1a3effd06b1b37524243473026045c533201f5d17c9e89e9ac0196f906c6",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:42:40+08:00",
+        "style": "natural-zh",
+        "simple": "工具帮助团队管理AI智能体"
+      }
+    },
+    {
+      "id": "github-0fcf5e15048aee8ca9e73cb4",
+      "kind": "workflow",
+      "title": "Comfy-Org/comfy-cli",
+      "originalTitle": "Comfy-Org/comfy-cli",
+      "summary": "CLI for using ComfyUI",
+      "originalSummary": "CLI for using ComfyUI",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/Comfy-Org/comfy-cli",
+      "sources": [
+        {
+          "title": "Comfy-Org/comfy-cli · 项目主页",
+          "url": "https://github.com/Comfy-Org/comfy-cli"
+        }
+      ],
+      "license": "GPL-3.0",
+      "lastActivityAt": "2026-11-28T18:52:50Z",
+      "createdAt": "2024-04-14T01:08:32Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 1069,
+      "language": "Python",
+      "tags": [
+        "ai",
+        "comfyui",
+        "command-line",
+        "stable-diffusion"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "Comfy-Org/comfy-cli · 项目介绍",
+        "summary": "用于使用ComfyUI的命令行工具",
+        "sourceHash": "c9af38d7e925411ae325a75ee9ade10c15b2b0a92a442ef8484063500b1e1a93",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:42:45+08:00",
+        "style": "natural-zh",
+        "simple": "ComfyUI的命令行操作工具。"
+      }
+    },
+    {
+      "id": "github-d484c262c822c9b1a4d6cbc2",
+      "kind": "software",
+      "title": "ikaijua/Awesome-AITools",
+      "originalTitle": "ikaijua/Awesome-AITools",
+      "summary": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+      "originalSummary": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/ikaijua/Awesome-AITools",
+      "sources": [
+        {
+          "title": "ikaijua/Awesome-AITools · 项目主页",
+          "url": "https://github.com/ikaijua/Awesome-AITools"
+        }
+      ],
+      "license": "CC-BY-4.0 · 使用前核对条款",
+      "lastActivityAt": "2026-11-28T18:43:02Z",
+      "createdAt": "2023-04-02T04:06:56Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 6390,
+      "language": "Python",
+      "tags": [
+        "agent-skills",
+        "agents",
+        "ai",
+        "ai-tools",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "ikaijua/Awesome-AITools · 项目介绍",
+        "summary": "该仓库收集了优秀的AI工具。欢迎所有人一起推荐更多优秀的AI工具！",
+        "sourceHash": "42ac53fe291ab0c4389bec6893fb6f712e3daa0a1c177c689513aa20094bbc9f",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-27T13:20:13+08:00",
+        "style": "natural-zh",
+        "simple": "收集优秀AI工具的仓库"
+      }
+    },
+    {
+      "id": "github-d7401d544aee1e974f482e21",
+      "kind": "software",
+      "title": "mohitagw15856/pm-claude-skills",
+      "originalTitle": "mohitagw15856/pm-claude-skills",
+      "summary": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+      "originalSummary": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/mohitagw15856/pm-claude-skills",
+      "sources": [
+        {
+          "title": "mohitagw15856/pm-claude-skills · 项目主页",
+          "url": "https://github.com/mohitagw15856/pm-claude-skills"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T18:39:07Z",
+      "createdAt": "2026-01-29T08:28:07Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 1612,
+      "language": "JavaScript",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-tools",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-duet"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "mohitagw15856/pm-claude-skills · 项目介绍",
+        "summary": "为Claude、Claude Duet、ChatGPT、Gemini、Cursor及Codex提供1,310个专业Agent技能：PRD、项目回顾、租赁合同、医疗账单、工资单、晨间简报。21个技能专为持续运行的Agent如Claude Duet设计。使用纯Markdown，MIT协议，存于Anthropic插件目录。可直接在浏览器或通过npx pm-claude-skills添加。",
+        "sourceHash": "fe18c58313b65d122383286b1cc33738d79571466888cccd470b0d4281277c93",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-24T06:57:45+08:00",
+        "style": "natural-zh",
+        "simple": "提供多种AI助手的技能库，支持多种AI模型。"
+      }
+    },
+    {
+      "id": "github-f7f516688cf0c1bc08b2a122",
+      "kind": "workflow",
+      "title": "mixa3607/ML-gfx906",
+      "originalTitle": "mixa3607/ML-gfx906",
+      "summary": "ML software (llama.cpp, ComfyUI, Maya, ...) builds for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60",
+      "originalSummary": "ML software (llama.cpp, ComfyUI, Maya, ...) builds for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/mixa3607/ML-gfx906",
+      "sources": [
+        {
+          "title": "mixa3607/ML-gfx906 · 项目主页",
+          "url": "https://github.com/mixa3607/ML-gfx906"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T17:39:18Z",
+      "createdAt": "2025-07-13T20:21:34Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 395,
+      "language": "C++",
+      "tags": [
+        "amd-gpu",
+        "comfyui",
+        "llamacpp",
+        "maya",
+        "torch"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "ML-gfx906：AMD gfx906显卡ML软件",
+        "summary": "为AMD gfx906显卡（如Radeon VII / MI50 / MI60）设计的ML软件，包括llama.cpp、ComfyUI、Maya等。",
+        "sourceHash": "4df7b06e10a83fdf5448b9d59ecb6a57119d920cf59608ee75f230325f175127",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-24T06:58:32+08:00",
+        "style": "natural-zh",
+        "simple": "为AMD gfx906显卡优化的机器学习软件集合。"
       }
     },
     {
@@ -6761,56 +7731,6 @@
       }
     },
     {
-      "id": "github-6f891a86d995f0aac7b5b84c",
-      "kind": "workflow",
-      "title": "AbrahamPaulJ/nightmare-mobile",
-      "originalTitle": "AbrahamPaulJ/nightmare-mobile",
-      "summary": "On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter & LivePortrait. Fully offline, no server, no account.",
-      "originalSummary": "On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter & LivePortrait. Fully offline, no server, no account.",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
-      "sources": [
-        {
-          "title": "AbrahamPaulJ/nightmare-mobile · 项目主页",
-          "url": "https://github.com/AbrahamPaulJ/nightmare-mobile"
-        }
-      ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-28T16:05:55Z",
-      "createdAt": "2026-09-07T10:08:28Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 334,
-      "language": "Kotlin",
-      "tags": [
-        "android",
-        "comfyui",
-        "edge-ai",
-        "image-generation",
-        "inpainting",
-        "jetpack-compose",
-        "kotlin",
-        "local-ai"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "AbrahamPaulJ/nightmare-mobile · 项目介绍",
-        "summary": "Android设备上基于ComfyUI风格的节点图，用于图像和视频扩散。支持在高通Hexagon NPU上运行MiniMax H3和WAN 2.2 14B。支持SD1.5、SDXL、Flux、Z-Image、Anima、Qwen Image 2.1、Krea 2及MOSS Image等模型，支持图像修复、扩展、ControlNet、LoRA、IP-Adapter和LivePortrait等功能，完全离线，无需服务器或账号。",
-        "sourceHash": "5e9a210a90408bc0ea70c149c6c504072cd100c55747636dac37d65653f0ebf1",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-25T02:52:53+08:00",
-        "style": "natural-zh",
-        "simple": "Android设备上可运行图像生成模型，无需网络或账号。"
-      }
-    },
-    {
       "id": "github-7b4c4cdfec837e96d4799898",
       "kind": "software",
       "title": "farion1231/cc-switch",
@@ -6858,56 +7778,6 @@
         "translatedAt": "2026-11-23T15:40:20+08:00",
         "style": "natural-zh",
         "simple": "多模型一体化桌面助手支持Claude Code等"
-      }
-    },
-    {
-      "id": "github-b72383cdf2766c3a1e7f1ab9",
-      "kind": "software",
-      "title": "medusajs/medusa",
-      "originalTitle": "medusajs/medusa",
-      "summary": "The world's most flexible commerce platform for agents and developers",
-      "originalSummary": "The world's most flexible commerce platform for agents and developers",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/medusajs/medusa",
-      "sources": [
-        {
-          "title": "medusajs/medusa · 项目主页",
-          "url": "https://github.com/medusajs/medusa"
-        }
-      ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-28T15:49:17Z",
-      "createdAt": "2020-01-18T13:39:04Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 37482,
-      "language": "TypeScript",
-      "tags": [
-        "ai-coding",
-        "ai-tools",
-        "commerce",
-        "e-commerce",
-        "ecommerce",
-        "framework",
-        "javascript",
-        "medusa"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "medusajs/medusa · 项目介绍",
-        "summary": "世界上最具灵活性的面向代理和开发者的电商平台",
-        "sourceHash": "ed0add4e874ee0268a5f8a67f77250df7b896b751a392638df3e5e2f446671d3",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:51:53+08:00",
-        "style": "natural-zh",
-        "simple": "灵活的电商开发平台"
       }
     },
     {
@@ -6961,6 +7831,56 @@
       }
     },
     {
+      "id": "github-bb132952a25eeff37176c8cd",
+      "kind": "workflow",
+      "title": "PlagueKind/ComfyUI-PlagueKind-Nodes",
+      "originalTitle": "PlagueKind/ComfyUI-PlagueKind-Nodes",
+      "summary": "ComfyUI custom nodes providing unified image and mask resizing with support for multiple scaling modes, aspect-ratio preservation, center crop alignment, and stable tensor-based mask transformations, and more.",
+      "originalSummary": "ComfyUI custom nodes providing unified image and mask resizing with support for multiple scaling modes, aspect-ratio preservation, center crop alignment, and stable tensor-based mask transformations, and more.",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
+      "sources": [
+        {
+          "title": "PlagueKind/ComfyUI-PlagueKind-Nodes · 项目主页",
+          "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-11-28T15:42:36Z",
+      "createdAt": "2026-05-13T21:32:28Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "stars": 225,
+      "language": "Python",
+      "tags": [
+        "comfyui",
+        "comfyui-nodes",
+        "h3",
+        "image-processing",
+        "inpainting",
+        "ltx-2-3",
+        "ltx-video",
+        "minimax-h3"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "PlagueKind/ComfyUI-PlagueKind-Nodes · 项目介绍",
+        "summary": "提供统一图像和遮罩缩放的ComfyUI自定义节点，支持多种缩放模式、保持比例、居中对齐和稳定张量遮罩转换等。",
+        "sourceHash": "6ec06cb34e5ffdb89808f65a928d7dd1f7dc4e5c3332614952543d6a89a1e0f5",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-27T13:20:13+08:00",
+        "style": "natural-zh",
+        "simple": "提供统一图像和遮罩缩放的ComfyUI自定义节点"
+      }
+    },
+    {
       "id": "github-cbd485222ebebe2c26b8a597",
       "kind": "software",
       "title": "ai-for-developers/awesome-ai-coding-tools",
@@ -7008,56 +7928,6 @@
         "translatedAt": "2026-11-29T00:25:06+08:00",
         "style": "natural-zh",
         "simple": "精选AI编程工具列表"
-      }
-    },
-    {
-      "id": "github-cdb233d13d02d30bc3c59c96",
-      "kind": "software",
-      "title": "HarnessMD/munder-difflin",
-      "originalTitle": "HarnessMD/munder-difflin",
-      "summary": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "originalSummary": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/HarnessMD/munder-difflin",
-      "sources": [
-        {
-          "title": "HarnessMD/munder-difflin · 项目主页",
-          "url": "https://github.com/HarnessMD/munder-difflin"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-28T15:42:02Z",
-      "createdAt": "2026-05-31T15:25:05Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 10107,
-      "language": "TypeScript",
-      "tags": [
-        "agent-harness",
-        "agent-orchestration",
-        "agent-team",
-        "agentic-ai",
-        "ai-agent",
-        "ai-agents",
-        "ai-assistant",
-        "ai-tools"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "HarnessMD/munder-difflin · 项目介绍",
-        "summary": "最酷的应用程序，用于使用AI智能体。本地、多提供者和开源的Grok机器人替代品。可为Claude和Codex类智能体构建定制世界。",
-        "sourceHash": "886464c3bd4950eaabe1d8713f0ca0f145a7f106d2b4a40848f74bd8bc709717",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-27T13:20:13+08:00",
-        "style": "natural-zh",
-        "simple": "用于使用AI智能体的酷应用"
       }
     },
     {
@@ -7310,56 +8180,6 @@
       }
     },
     {
-      "id": "github-d4101855d876634e93554b1b",
-      "kind": "workflow",
-      "title": "aqm857886159/Nomi",
-      "originalTitle": "aqm857886159/Nomi",
-      "summary": "Open-source AI video workbench. Bring any model or your local ComfyUI, and let Claude Code / Codex / Cursor direct it over MCP — storyboard, references, generation, editable first cut on a real timeline. Local-first: projects, prompts, and keys stay on your machine. No account, no telemetry.",
-      "originalSummary": "Open-source AI video workbench. Bring any model or your local ComfyUI, and let Claude Code / Codex / Cursor direct it over MCP — storyboard, references, generation, editable first cut on a real timeline. Local-first: projects, prompts, and keys stay on your machine. No account, no telemetry.",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/aqm857886159/Nomi",
-      "sources": [
-        {
-          "title": "aqm857886159/Nomi · 项目主页",
-          "url": "https://github.com/aqm857886159/Nomi"
-        }
-      ],
-      "license": "AGPL-3.0",
-      "lastActivityAt": "2026-11-28T14:45:39Z",
-      "createdAt": "2026-05-04T13:38:29Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 673,
-      "language": "TypeScript",
-      "tags": [
-        "ai-agent",
-        "ai-filmmaking",
-        "ai-video",
-        "ai-video-generator",
-        "bring-your-own-key",
-        "claude-code",
-        "comfyui",
-        "creative-tools"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "开源 AI 视频工作台",
-        "summary": "开源 AI 视频工作台：支持任何模型或本地 ComfyUI，让 Claude Code / Codex / Cursor 通过 MCP 指挥，实现Storyboard、参考、生成、可编辑的初剪。本地优先：项目、提示和密钥保留在本地。无需账号，无数据收集。",
-        "sourceHash": "4a86fa4ea4669868fb408faf6aad56ea455d18ad684968a1578aa35d1410d001",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:41:17+08:00",
-        "style": "natural-zh",
-        "simple": "开源 AI 视频工作台支持任何模型，可本地生成视频并保留数据。"
-      }
-    },
-    {
       "id": "github-a8d24b43b470e4c6f8e2a95f",
       "kind": "workflow",
       "title": "estebanstifli/LocalText2Voice",
@@ -7378,7 +8198,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-11-28T13:23:02Z",
       "createdAt": "2026-06-11T05:02:25Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "stars": 443,
       "language": "Python",
       "tags": [
@@ -7410,52 +8230,6 @@
       }
     },
     {
-      "id": "github-0fcf5e15048aee8ca9e73cb4",
-      "kind": "workflow",
-      "title": "Comfy-Org/comfy-cli",
-      "originalTitle": "Comfy-Org/comfy-cli",
-      "summary": "CLI for using ComfyUI",
-      "originalSummary": "CLI for using ComfyUI",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/Comfy-Org/comfy-cli",
-      "sources": [
-        {
-          "title": "Comfy-Org/comfy-cli · 项目主页",
-          "url": "https://github.com/Comfy-Org/comfy-cli"
-        }
-      ],
-      "license": "GPL-3.0",
-      "lastActivityAt": "2026-11-28T13:22:54Z",
-      "createdAt": "2024-04-14T01:08:32Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 1068,
-      "language": "Python",
-      "tags": [
-        "ai",
-        "comfyui",
-        "command-line",
-        "stable-diffusion"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "Comfy-Org/comfy-cli · 项目介绍",
-        "summary": "用于使用ComfyUI的命令行工具",
-        "sourceHash": "c9af38d7e925411ae325a75ee9ade10c15b2b0a92a442ef8484063500b1e1a93",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:42:45+08:00",
-        "style": "natural-zh",
-        "simple": "ComfyUI的命令行操作工具。"
-      }
-    },
-    {
       "id": "github-1ebed9ce7c3af3c9515f5e0c",
       "kind": "workflow",
       "title": "gokayfem/ComfyUI-fal-API",
@@ -7474,7 +8248,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-28T13:13:09Z",
       "createdAt": "2024-08-02T17:23:12Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "stars": 229,
       "language": "Python",
       "tags": [
@@ -7753,104 +8527,76 @@
       }
     },
     {
-      "id": "github-d7401d544aee1e974f482e21",
-      "kind": "software",
-      "title": "mohitagw15856/pm-claude-skills",
-      "originalTitle": "mohitagw15856/pm-claude-skills",
-      "summary": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
-      "originalSummary": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/mohitagw15856/pm-claude-skills",
+      "id": "hf-36934b84a863cf3acbbb5fa6",
+      "kind": "model",
+      "resourceType": "weights",
+      "title": "Ekam/Libra-TTS · 将文字合成为语音",
+      "originalTitle": "Ekam/Libra-TTS",
+      "summary": "将文字合成为语音模型。可用版本、模型大小和适用条件见模型卡。",
+      "category": "音频与语音",
+      "platform": "Hugging Face",
+      "url": "https://huggingface.co/Ekam/Libra-TTS",
       "sources": [
         {
-          "title": "mohitagw15856/pm-claude-skills · 项目主页",
-          "url": "https://github.com/mohitagw15856/pm-claude-skills"
+          "title": "Ekam/Libra-TTS · 模型卡",
+          "url": "https://huggingface.co/Ekam/Libra-TTS"
         }
       ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-28T07:19:13Z",
-      "createdAt": "2026-01-29T08:28:07Z",
-      "checkedAt": "2026-11-28T15:35:54+08:00",
-      "stars": 1612,
-      "language": "JavaScript",
+      "license": "apache-2.0",
+      "lastActivityAt": "2026-11-28T07:04:36.000Z",
+      "createdAt": "2026-11-19T08:32:49.000Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "downloads": 933,
+      "likes": 73,
+      "pipeline": "text-to-speech",
       "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-tools",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-duet"
+        "mlx",
+        "onnx",
+        "safetensors",
+        "libra-tts",
+        "text-to-speech",
+        "tts",
+        "multilingual",
+        "en"
       ],
+      "gated": false,
+      "assetType": "公开模型权重",
       "mode": "resource",
       "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "mohitagw15856/pm-claude-skills · 项目介绍",
-        "summary": "为Claude、Claude Duet、ChatGPT、Gemini、Cursor及Codex提供1,310个专业Agent技能：PRD、项目回顾、租赁合同、医疗账单、工资单、晨间简报。21个技能专为持续运行的Agent如Claude Duet设计。使用纯Markdown，MIT协议，存于Anthropic插件目录。可直接在浏览器或通过npx pm-claude-skills添加。",
-        "sourceHash": "fe18c58313b65d122383286b1cc33738d79571466888cccd470b0d4281277c93",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-24T06:57:45+08:00",
-        "style": "natural-zh",
-        "simple": "提供多种AI助手的技能库，支持多种AI模型。"
-      }
-    },
-    {
-      "id": "github-2d4d3afa6fb542f6e11751f7",
-      "kind": "software",
-      "title": "paperclipai/paperclip",
-      "originalTitle": "paperclipai/paperclip",
-      "summary": "The open-source app everyone uses to manage agents at work",
-      "originalSummary": "The open-source app everyone uses to manage agents at work",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/paperclipai/paperclip",
-      "sources": [
+      "fit": "想试验将文字合成为语音能力的用户。",
+      "start": "先阅读模型卡中的使用示例、许可和硬件要求，再选择适合的版本。",
+      "requirements": "公开权重不代表任意商用；具体许可、依赖和硬件要求以模型卡为准。",
+      "verification": "来自 Hugging Face 公开模型元数据与维护者目录；不是本项目的实测排行。",
+      "cardSha": "a29b9e64155bffd08966f180502ca412cb358c92",
+      "cardHash": "b914cf059b673e66d0fef263401df5bf4ff2f808f57778f511c90ecbe37cffe5",
+      "modelFacts": [
         {
-          "title": "paperclipai/paperclip · 项目主页",
-          "url": "https://github.com/paperclipai/paperclip"
+          "label": "仓库参数统计",
+          "value": "307.1M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors / ONNX"
+        },
+        {
+          "label": "适配框架",
+          "value": "mlx"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh / ja / ko / de / fr / es / it"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+        },
+        {
+          "label": "架构标记",
+          "value": "libra-tts"
         }
       ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-28T07:18:29Z",
-      "createdAt": "2026-03-02T15:01:51Z",
-      "checkedAt": "2026-11-28T15:35:54+08:00",
-      "stars": 117660,
-      "language": "TypeScript",
-      "tags": [
-        "acpx",
-        "agent-orchestration",
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "ai-engineering",
-        "ai-governance",
-        "ai-tools"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "paperclipai/paperclip · 项目介绍",
-        "summary": "开源工具，帮助团队管理AI智能体",
-        "sourceHash": "794a1a3effd06b1b37524243473026045c533201f5d17c9e89e9ac0196f906c6",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:42:40+08:00",
-        "style": "natural-zh",
-        "simple": "工具帮助团队管理AI智能体"
-      }
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-7afea7320429f3b4c15ed685",
@@ -7953,56 +8699,6 @@
       }
     },
     {
-      "id": "github-03c2bfaed7d2d6149f88aaca",
-      "kind": "software",
-      "title": "zzet/gortex",
-      "originalTitle": "zzet/gortex",
-      "summary": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "originalSummary": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/zzet/gortex",
-      "sources": [
-        {
-          "title": "zzet/gortex · 项目主页",
-          "url": "https://github.com/zzet/gortex"
-        }
-      ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-11-28T06:38:14Z",
-      "createdAt": "2026-04-06T13:47:15Z",
-      "checkedAt": "2026-11-28T15:35:54+08:00",
-      "stars": 2098,
-      "language": "Go",
-      "tags": [
-        "ai-tools",
-        "claude-code",
-        "code-analysis",
-        "code-assistant",
-        "codex",
-        "context-window",
-        "context-window-optimization",
-        "context-window-optimizer"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "gortex：高性能代码智能引擎",
-        "summary": "gortex 是一款高性能代码智能引擎，用于 AI 智能体和 IDE，支持 257 种语言，多仓库管理，基于图结构，可通过 CLI、MCP 服务器和 API 访问。AI 编码智能体团队成员 - 仅暴露必要信息，可将 token 使用量减少 50 倍。100% 本地运行。Discord：https://discord.gg/39MFHu3J5d",
-        "sourceHash": "035e191c1686e1eae6efddafd6825a6a7207e01f289c1171be029f3d7969f14c",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:40:45+08:00",
-        "style": "natural-zh",
-        "simple": "gortex 是一个支持多种语言的 AI 编码助手，能高效处理代码任务。"
-      }
-    },
-    {
       "id": "github-d377de5fa64bdcfbfd4b2c33",
       "kind": "software",
       "title": "syrizelink/OpenFic",
@@ -8097,99 +8793,6 @@
         "translatedAt": "2026-11-28T15:37:00+08:00",
         "style": "natural-zh",
         "simple": "AI智能体提供写作和角色扮演的一站式工具。"
-      }
-    },
-    {
-      "id": "github-4716988dd3c7e7909d293029",
-      "kind": "workflow",
-      "title": "Rezende2172/comfyui-triton",
-      "originalTitle": "Rezende2172/comfyui-triton",
-      "summary": "ComfyUI Triton — ComfyUI Triton & SageAttention Windows",
-      "originalSummary": "ComfyUI Triton — ComfyUI Triton & SageAttention Windows",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/Rezende2172/comfyui-triton",
-      "sources": [
-        {
-          "title": "Rezende2172/comfyui-triton · 项目主页",
-          "url": "https://github.com/Rezende2172/comfyui-triton"
-        }
-      ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-28T04:52:36Z",
-      "createdAt": "2026-11-28T02:46:42Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 202,
-      "language": "Go",
-      "tags": [
-        "comfyui",
-        "comfyui-portable",
-        "comfyui-triton",
-        "sageattention",
-        "triton"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translationReview": {
-        "sourceHash": "30c828f19409189e284182296804a56bdff735d189101dcab1d67d657d040505",
-        "lastAttemptAt": "2026-11-29T00:25:16+08:00",
-        "retryAfter": "2026-11-30T00:25:16+08:00",
-        "reason": "中文稿未通过自动检查，保留原文。"
-      }
-    },
-    {
-      "id": "github-708063aefc464821666eddd7",
-      "kind": "workflow",
-      "title": "WASasquatch/was-node-suite-comfyui",
-      "originalTitle": "WASasquatch/was-node-suite-comfyui",
-      "summary": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
-      "originalSummary": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/WASasquatch/was-node-suite-comfyui",
-      "sources": [
-        {
-          "title": "WASasquatch/was-node-suite-comfyui · 项目主页",
-          "url": "https://github.com/WASasquatch/was-node-suite-comfyui"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-28T02:58:18Z",
-      "createdAt": "2023-03-24T03:36:16Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
-      "stars": 1905,
-      "language": "Python",
-      "tags": [
-        "animation",
-        "comfyui",
-        "document-processing",
-        "filter",
-        "hdr-image",
-        "image-manipulation",
-        "image-processing",
-        "layers"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "WASasquatch/was-node-suite-comfyui · 项目介绍",
-        "summary": "WAS-NS v3 重制版；提供图像处理、滤镜、遮罩、文本、逻辑、数字、潜在变量、文件、3D场景和动画等工具。",
-        "sourceHash": "0813669c2744e2e8ba0f0a6352436ccb97ae21dcf411489591b4dfb18dd5e78e",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-24T14:56:33+08:00",
-        "style": "natural-zh",
-        "simple": "WAS-NS v3 重制版提供多种图像处理和动画工具。"
       }
     },
     {
@@ -8336,56 +8939,6 @@
       }
     },
     {
-      "id": "github-4b5552a954f12ba904674001",
-      "kind": "workflow",
-      "title": "Mooshieblob1/MooshieUI",
-      "originalTitle": "Mooshieblob1/MooshieUI",
-      "summary": "A front-end UI for ComfyUI made for beginner level users.",
-      "originalSummary": "A front-end UI for ComfyUI made for beginner level users.",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/Mooshieblob1/MooshieUI",
-      "sources": [
-        {
-          "title": "Mooshieblob1/MooshieUI · 项目主页",
-          "url": "https://github.com/Mooshieblob1/MooshieUI"
-        }
-      ],
-      "license": "AGPL-3.0",
-      "lastActivityAt": "2026-11-28T00:06:49Z",
-      "createdAt": "2026-03-16T08:33:49Z",
-      "checkedAt": "2026-11-28T15:35:53+08:00",
-      "stars": 235,
-      "language": "TypeScript",
-      "tags": [
-        "ai-art",
-        "comfyui",
-        "desktop-app",
-        "flux",
-        "generative-ai",
-        "image-generation",
-        "inpainting",
-        "rust"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "Mooshieblob1/MooshieUI · 项目介绍",
-        "summary": "为初学者设计的ComfyUI前端界面",
-        "sourceHash": "3447aa4f8a94cce8035a3547991780528acabeec9b9a7f2fa0ae70021b94e415",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:42:40+08:00",
-        "style": "natural-zh",
-        "simple": "为新手设计的AI工具界面"
-      }
-    },
-    {
       "id": "hf-2b81ff77ffa0b28adac37318",
       "kind": "model",
       "resourceType": "weights",
@@ -8446,57 +8999,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
-    },
-    {
-      "id": "github-4e0f88cc765227cf817a9385",
-      "kind": "software",
-      "title": "lexmount/moli",
-      "originalTitle": "lexmount/moli",
-      "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "originalSummary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/lexmount/moli",
-      "sources": [
-        {
-          "title": "lexmount/moli · 项目主页",
-          "url": "https://github.com/lexmount/moli"
-        }
-      ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-11-27T23:30:05Z",
-      "createdAt": "2026-08-10T13:20:30Z",
-      "checkedAt": "2026-11-28T07:41:41+08:00",
-      "stars": 24564,
-      "language": "Rust",
-      "tags": [
-        "ai-agents",
-        "ai-tools",
-        "browser",
-        "browser-automation",
-        "cloud-browser",
-        "headless",
-        "headless-browser",
-        "kitesurf"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "moli：最佳无头浏览器用于AI智能体",
-        "summary": "最佳无头浏览器用于AI智能体。轻量、快速、高兼容性。用Rust编写",
-        "sourceHash": "d5f58c7cdf993f51022eb1c29a2cb8e533ea9975dafbf0661d5d69cb2f568a44",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:34:33+08:00",
-        "style": "natural-zh",
-        "simple": "一款专为AI智能体设计的轻量级无头浏览器"
-      }
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-53598144f57597315e7580c8",
@@ -8567,9 +9070,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T20:55:29.000Z",
       "createdAt": "2026-11-16T17:00:53.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 950,
-      "likes": 101,
+      "likes": 102,
       "pipeline": "text-to-image",
       "tags": [
         "transformers",
@@ -8614,57 +9117,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
-    },
-    {
-      "id": "github-bb132952a25eeff37176c8cd",
-      "kind": "workflow",
-      "title": "PlagueKind/ComfyUI-PlagueKind-Nodes",
-      "originalTitle": "PlagueKind/ComfyUI-PlagueKind-Nodes",
-      "summary": "ComfyUI custom nodes providing unified image and mask resizing with support for multiple scaling modes, aspect-ratio preservation, center crop alignment, and stable tensor-based mask transformations, and more.",
-      "originalSummary": "ComfyUI custom nodes providing unified image and mask resizing with support for multiple scaling modes, aspect-ratio preservation, center crop alignment, and stable tensor-based mask transformations, and more.",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes",
-      "sources": [
-        {
-          "title": "PlagueKind/ComfyUI-PlagueKind-Nodes · 项目主页",
-          "url": "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-27T20:27:22Z",
-      "createdAt": "2026-05-13T21:32:28Z",
-      "checkedAt": "2026-11-28T15:35:53+08:00",
-      "stars": 224,
-      "language": "Python",
-      "tags": [
-        "comfyui",
-        "comfyui-nodes",
-        "h3",
-        "image-processing",
-        "inpainting",
-        "ltx-2-3",
-        "ltx-video",
-        "minimax-h3"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "PlagueKind/ComfyUI-PlagueKind-Nodes · 项目介绍",
-        "summary": "提供统一图像和遮罩缩放的ComfyUI自定义节点，支持多种缩放模式、保持比例、居中对齐和稳定张量遮罩转换等。",
-        "sourceHash": "6ec06cb34e5ffdb89808f65a928d7dd1f7dc4e5c3332614952543d6a89a1e0f5",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-27T13:20:13+08:00",
-        "style": "natural-zh",
-        "simple": "提供统一图像和遮罩缩放的ComfyUI自定义节点"
-      }
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-0b169f2deb705ad5c7ebdef4",
@@ -8764,56 +9217,6 @@
         "translatedAt": "2026-11-24T06:57:45+08:00",
         "style": "natural-zh",
         "simple": "开源AI浏览器代理，支持Chrome和Firefox。"
-      }
-    },
-    {
-      "id": "github-d1ea461a68a557701eb5245d",
-      "kind": "software",
-      "title": "edison7009/EchoBird",
-      "originalTitle": "edison7009/EchoBird",
-      "summary": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
-      "originalSummary": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/edison7009/EchoBird",
-      "sources": [
-        {
-          "title": "edison7009/EchoBird · 项目主页",
-          "url": "https://github.com/edison7009/EchoBird"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-27T19:29:40Z",
-      "createdAt": "2026-02-15T12:36:33Z",
-      "checkedAt": "2026-11-28T07:41:41+08:00",
-      "stars": 3593,
-      "language": "TypeScript",
-      "tags": [
-        "ai-assistants",
-        "ai-tools",
-        "all-in-one",
-        "chatgpt",
-        "claude-code",
-        "codex-cli",
-        "deepseek",
-        "deepseek-harness"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "EchoBird：一站式AI桌面应用",
-        "summary": "集成了Claude Code、Codex CLI、DeepSeek等模型的一站式AI桌面应用，支持一键安装，管理AI账号和配额，智能模型路由与自动故障转移，支持语音输入和本地运行大语言模型。额外功能：AI使用量越多，Token宠物越成长。",
-        "sourceHash": "b3db4fd16dfc068eb8f4a93d1ac9ec45a0dde2331138e087c0dc8a5ad48dc11f",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:40:52+08:00",
-        "style": "natural-zh",
-        "simple": "一款集成了多种AI模型的桌面应用，支持一键安装和语音输入。"
       }
     },
     {
@@ -9065,56 +9468,6 @@
       }
     },
     {
-      "id": "github-c68ee6c03199d82a81314c48",
-      "kind": "software",
-      "title": "AhmadHassan-BTed/Jantt",
-      "originalTitle": "AhmadHassan-BTed/Jantt",
-      "summary": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
-      "originalSummary": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/AhmadHassan-BTed/Jantt",
-      "sources": [
-        {
-          "title": "AhmadHassan-BTed/Jantt · 项目主页",
-          "url": "https://github.com/AhmadHassan-BTed/Jantt"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-27T15:04:16Z",
-      "createdAt": "2026-08-28T07:32:35Z",
-      "checkedAt": "2026-11-27T23:31:17+08:00",
-      "stars": 6239,
-      "language": "TypeScript",
-      "tags": [
-        "ai-gantt-chart",
-        "ai-tools",
-        "critical-path",
-        "dag",
-        "data-visualization",
-        "gantt",
-        "gantt-chart",
-        "json"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "AhmadHassan-BTed/Jantt · 项目介绍",
-        "summary": "利用AI创建交互式甘特图：无需代码，永久免费。内置BYOK AI助手（10个提供者+Ollama），免费云房间，工作日历CPM，6种视图，支持React/Vue/Svelte/Python/MCP。",
-        "sourceHash": "fc8c099e3388275081e90c4e41ceeaa4b4943840c0bdd9bb3676ddd59f3a0178",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-27T23:33:32+08:00",
-        "style": "natural-zh",
-        "simple": "用AI生成交互式甘特图，无需编程，免费使用。"
-      }
-    },
-    {
       "id": "github-f17f27c22980fffcc5be0189",
       "kind": "workflow",
       "title": "zanllp/infinite-image-browsing",
@@ -9230,7 +9583,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-53fb918f7ea2d11d54c12eb6",
@@ -9251,9 +9604,9 @@
       "license": "mit",
       "lastActivityAt": "2026-11-27T12:49:19.000Z",
       "createdAt": "2026-11-20T12:15:30.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 644,
-      "likes": 128,
+      "likes": 145,
       "pipeline": "text-generation",
       "tags": [
         "safetensors",
@@ -9298,7 +9651,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-fc6b669a51c389d26722870f",
@@ -9319,9 +9672,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T08:43:43.000Z",
       "createdAt": "2026-11-24T13:17:11.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1951,
-      "likes": 208,
+      "likes": 229,
       "pipeline": "text-generation",
       "tags": [
         "transformers",
@@ -9362,7 +9715,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-fc59c840f4e1f38e03efb057",
@@ -9429,9 +9782,9 @@
       "license": "mit",
       "lastActivityAt": "2026-11-27T06:42:35.000Z",
       "createdAt": "2026-11-26T23:29:51.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1080,
-      "likes": 23,
+      "likes": 27,
       "pipeline": "automatic-speech-recognition",
       "tags": [
         "transformers",
@@ -9476,7 +9829,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-db5d9402fb3a3c43a1234f39",
@@ -9497,9 +9850,9 @@
       "license": "mit",
       "lastActivityAt": "2026-11-27T06:41:08.000Z",
       "createdAt": "2026-11-26T23:28:13.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1779,
-      "likes": 50,
+      "likes": 79,
       "pipeline": "automatic-speech-recognition",
       "tags": [
         "transformers",
@@ -9544,7 +9897,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-cd45d8adfda3c4348e9408dd",
@@ -9797,56 +10150,6 @@
       }
     },
     {
-      "id": "github-d484c262c822c9b1a4d6cbc2",
-      "kind": "software",
-      "title": "ikaijua/Awesome-AITools",
-      "originalTitle": "ikaijua/Awesome-AITools",
-      "summary": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-      "originalSummary": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/ikaijua/Awesome-AITools",
-      "sources": [
-        {
-          "title": "ikaijua/Awesome-AITools · 项目主页",
-          "url": "https://github.com/ikaijua/Awesome-AITools"
-        }
-      ],
-      "license": "CC-BY-4.0 · 使用前核对条款",
-      "lastActivityAt": "2026-11-27T03:29:44Z",
-      "createdAt": "2023-04-02T04:06:56Z",
-      "checkedAt": "2026-11-27T13:18:46+08:00",
-      "stars": 6388,
-      "language": "Python",
-      "tags": [
-        "agent-skills",
-        "agents",
-        "ai",
-        "ai-tools",
-        "artificial-intelligence",
-        "awesome",
-        "awesome-list",
-        "awesome-lists"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "ikaijua/Awesome-AITools · 项目介绍",
-        "summary": "该仓库收集了优秀的AI工具。欢迎所有人一起推荐更多优秀的AI工具！",
-        "sourceHash": "42ac53fe291ab0c4389bec6893fb6f712e3daa0a1c177c689513aa20094bbc9f",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-27T13:20:13+08:00",
-        "style": "natural-zh",
-        "simple": "收集优秀AI工具的仓库"
-      }
-    },
-    {
       "id": "github-5a8d8fc84e549c74d03f79e8",
       "kind": "workflow",
       "title": "wiltodelta/remove-ai-watermarks",
@@ -9962,9 +10265,9 @@
       "license": "cc-by-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-11-26T23:08:30.000Z",
       "createdAt": "2026-11-23T05:26:32.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 413,
-      "likes": 30,
+      "likes": 32,
       "pipeline": "text-to-speech",
       "tags": [
         "onnx",
@@ -9997,7 +10300,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-87b3c344b1cb4cc3b19db67e",
@@ -10018,9 +10321,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-26T21:53:17.000Z",
       "createdAt": "2026-11-26T13:01:01.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 97896,
-      "likes": 323,
+      "likes": 362,
       "pipeline": "text-generation",
       "tags": [
         "gguf",
@@ -10056,10 +10359,6 @@
           "value": "thinkingmachines/Inkling-2-Mini"
         }
       ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00",
-      "profileAttemptHash": "3ceade5cb2df957e54c7ac6f317e11c88de2b31d36dff277bc53e5cd9e03e595",
-      "profileAttemptTime": 1795883121.1841834,
       "profile": {
         "purpose": "低比特量化推理模型",
         "summary": "该版本是基于Inkling-2-Mini模型的GGUF格式量化版本，采用GSQ和RCO技术，对每个张量分配不同的量化类型，以在总大小预算内优化精度。模型支持非均匀量化，适用于需要低内存消耗的推理场景，输出为标准GGUF格式。",
@@ -10070,7 +10369,9 @@
         "cardHash": "3ceade5cb2df957e54c7ac6f317e11c88de2b31d36dff277bc53e5cd9e03e595",
         "engine": "Qwen3-4B / official-model-card",
         "generatedAt": "2026-11-29T00:26:42+08:00"
-      }
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
     },
     {
       "id": "github-8da0991e6404d71ee28a6210",
@@ -10432,9 +10733,9 @@
       "license": "mit",
       "lastActivityAt": "2026-11-26T12:14:19.000Z",
       "createdAt": "2026-11-25T04:02:44.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 714,
-      "likes": 187,
+      "likes": 213,
       "pipeline": "text-to-image",
       "tags": [
         "custom",
@@ -10471,7 +10772,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-fafdd2a02775a643308471cf",
@@ -10492,9 +10793,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:57:37.000Z",
       "createdAt": "2026-07-23T07:55:24.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 3088512,
-      "likes": 13792,
+      "likes": 13844,
       "pipeline": "image-to-video",
       "tags": [
         "diffusion-single-file",
@@ -10543,6 +10844,70 @@
       },
       "detailStatus": "available",
       "cardCheckedAt": "2026-11-28T15:35:56+08:00"
+    },
+    {
+      "id": "hf-a7965abc5ecf7fc7dd45a2e6",
+      "kind": "model",
+      "resourceType": "weights",
+      "title": "pocis/Qwen-Image-2.1-PixelHead · 根据文字生成图像",
+      "originalTitle": "pocis/Qwen-Image-2.1-PixelHead",
+      "summary": "根据文字生成图像模型。可用版本、模型大小和适用条件见模型卡。",
+      "category": "图像与设计",
+      "platform": "Hugging Face",
+      "url": "https://huggingface.co/pocis/Qwen-Image-2.1-PixelHead",
+      "sources": [
+        {
+          "title": "pocis/Qwen-Image-2.1-PixelHead · 模型卡",
+          "url": "https://huggingface.co/pocis/Qwen-Image-2.1-PixelHead"
+        }
+      ],
+      "license": "mit",
+      "lastActivityAt": "2026-11-26T10:19:51.000Z",
+      "createdAt": "2026-11-22T10:39:38.000Z",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "downloads": 0,
+      "likes": 32,
+      "pipeline": "text-to-image",
+      "tags": [
+        "comfyui",
+        "qwen-image",
+        "qwen-image-2.1",
+        "pixel-head",
+        "pixel-decoder",
+        "wavelet",
+        "super-resolution",
+        "fastframes"
+      ],
+      "gated": false,
+      "assetType": "公开模型权重",
+      "mode": "resource",
+      "curated": false,
+      "fit": "想试验根据文字生成图像能力的用户。",
+      "start": "先阅读模型卡中的使用示例、许可和硬件要求，再选择适合的版本。",
+      "requirements": "公开权重不代表任意商用；具体许可、依赖和硬件要求以模型卡为准。",
+      "verification": "来自 Hugging Face 公开模型元数据与维护者目录；不是本项目的实测排行。",
+      "cardSha": "f37ef9114febca917ce868e494d8c74337f5b1fc",
+      "cardHash": "7adc524877e5c25ac8e20f6f869defe3af31c7f311f4f1c02ea7f12f41c3f47d",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "comfyui"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen-Image-2.1"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-931fd80d107d16afdfcf15c6",
@@ -10860,7 +11225,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-447379980e818d9dccabaf0c",
@@ -11026,9 +11391,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-25T18:57:56.000Z",
       "createdAt": "2026-09-24T21:13:25.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 2042,
-      "likes": 355,
+      "likes": 388,
       "pipeline": "text-to-image",
       "tags": [
         "transformers",
@@ -11069,7 +11434,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-286a636eb1081890f0963118",
@@ -11090,9 +11455,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-25T17:00:04.000Z",
       "createdAt": "2026-11-24T18:03:27.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 0,
-      "likes": 140,
+      "likes": 163,
       "pipeline": "image-to-video",
       "tags": [
         "comfyui",
@@ -11129,7 +11494,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-29751325bfed0d95894cfc3c",
@@ -11150,7 +11515,7 @@
       "license": "cc-by-nc-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-11-25T14:34:30.000Z",
       "createdAt": "2026-11-20T23:17:48.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 3532,
       "likes": 22,
       "pipeline": "automatic-speech-recognition",
@@ -11201,7 +11566,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-62b3e0f0e0cbee35ba9f2d49",
@@ -11257,7 +11622,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-e63b128fadea33b14d4b21fa",
@@ -11373,7 +11738,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-25T06:39:24.000Z",
       "createdAt": "2026-11-25T06:36:21.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 2784,
       "likes": 92,
       "pipeline": "text-to-image",
@@ -11408,7 +11773,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-70086ae3440edd27b5920ca8",
@@ -11561,56 +11926,6 @@
       }
     },
     {
-      "id": "github-a495c69d081c1011af2b16af",
-      "kind": "software",
-      "title": "Jamailar/Beav",
-      "originalTitle": "Jamailar/Beav",
-      "summary": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
-      "originalSummary": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/Jamailar/Beav",
-      "sources": [
-        {
-          "title": "Jamailar/Beav · 项目主页",
-          "url": "https://github.com/Jamailar/Beav"
-        }
-      ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-11-25T00:26:48Z",
-      "createdAt": "2025-06-04T04:59:21Z",
-      "checkedAt": "2026-11-25T11:00:13+08:00",
-      "stars": 2522,
-      "language": "Rust",
-      "tags": [
-        "ai-agents",
-        "ai-tools",
-        "browser-extension",
-        "content-creation",
-        "desktop-app",
-        "douyin",
-        "knowledge-base",
-        "local-first"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "小红书AI运营工作台｜开箱即用的AI工具套装",
-        "summary": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
-        "sourceHash": "a34749ce333fee3f740fc41da231317863345cf22e124e093cf7cad7ab0c30fe",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-25T11:02:37+08:00",
-        "style": "natural-zh",
-        "simple": "小红书AI工具套装，支持内容创作和数据采集"
-      }
-    },
-    {
       "id": "hf-870c3229b4cd1c2d24dfa7af",
       "kind": "model",
       "resourceType": "weights",
@@ -11629,9 +11944,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-24T21:12:50.000Z",
       "createdAt": "2026-11-24T16:32:20.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 473980,
-      "likes": 685,
+      "likes": 730,
       "pipeline": "text-generation",
       "tags": [
         "llama.cpp",
@@ -11848,7 +12163,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-24T13:37:39.000Z",
       "createdAt": "2026-11-24T09:43:40.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 0,
       "likes": 33,
       "pipeline": "image-to-video",
@@ -11887,7 +12202,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "github-1f356db0a7446070786065a5",
@@ -11952,9 +12267,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-24T10:51:37.000Z",
       "createdAt": "2026-11-20T09:01:10.000Z",
-      "checkedAt": "2026-11-27T23:31:16+08:00",
-      "downloads": 1725,
-      "likes": 193,
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "downloads": 2072,
+      "likes": 239,
       "pipeline": "text-generation",
       "tags": [
         "vllm",
@@ -11999,7 +12314,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-e1ca91300ed007f7d7429108",
@@ -12020,9 +12335,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-24T07:17:13.000Z",
       "createdAt": "2026-11-23T09:00:29.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 3585,
-      "likes": 399,
+      "likes": 430,
       "pipeline": "text-generation",
       "tags": [
         "transformers",
@@ -12071,7 +12386,20 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:40+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00",
+      "profileAttemptHash": "331044aa8749d3c7df1c1f73ecd469c94357a18730ce8164956af7dbf9ebd0a9",
+      "profileAttemptTime": 1795905624.4233427,
+      "profile": {
+        "purpose": "用于视频创作与3D建模",
+        "summary": "ERNIE 5.5 Flash Preview 是基于 ERNIE 5.5 Flash Base 的 Mixture-of-Experts（MoE）语言模型，拥有 280B 总参数，每 token 活跃 14B，支持 1M token 上下文窗口。该模型在视频创作、3D 建模、知识工作、编码和游戏开发方面表现突出，能够根据文本描述生成 3D 模型，并协助视频内容创作。其支持多种语言（en / zh），采用 Safetensors 权重格式，适配 transformers 框架。",
+        "difference": "该版本为 ERNIE 5.5 Flash Base 的中间检查点，添加了 DSpark draft head 用于 speculative decoding，且默认提供 FP4 专家权重，适用于需要 FP4 核心的硬件，或可切换至 FP8 或 BF16 版本。",
+        "example": "例如：根据游戏设计文档，生成 C++ 代码并构建 Unreal Engine 5.8 的完整第三人称武侠游戏。",
+        "requirements": "需要安装 transformers 框架，使用 FP4 专家权重时需支持 FP4 核心；若无 FP4 核心，可使用 FP8 或 BF16 版本。官方未注明最低运行内存或显存。",
+        "start": "通过 HuggingFace 官方仓库下载后，使用 SGLang 或 vLLM 进行部署，设置 131,072-token 上下文长度，或根据需要调整为 1,048,576 tokens。",
+        "cardHash": "331044aa8749d3c7df1c1f73ecd469c94357a18730ce8164956af7dbf9ebd0a9",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-11-29T06:43:03+08:00"
+      }
     },
     {
       "id": "hf-62448e0d4f4d507cfac05c50",
@@ -12131,7 +12459,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:41+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:28+08:00"
     },
     {
       "id": "hf-a5473d706cba2121367111d2",
@@ -12257,78 +12585,6 @@
       }
     },
     {
-      "id": "hf-36934b84a863cf3acbbb5fa6",
-      "kind": "model",
-      "resourceType": "weights",
-      "title": "Ekam/Libra-TTS · 将文字合成为语音",
-      "originalTitle": "Ekam/Libra-TTS",
-      "summary": "将文字合成为语音模型。可用版本、模型大小和适用条件见模型卡。",
-      "category": "音频与语音",
-      "platform": "Hugging Face",
-      "url": "https://huggingface.co/Ekam/Libra-TTS",
-      "sources": [
-        {
-          "title": "Ekam/Libra-TTS · 模型卡",
-          "url": "https://huggingface.co/Ekam/Libra-TTS"
-        }
-      ],
-      "license": "apache-2.0",
-      "lastActivityAt": "2026-11-24T05:00:02.000Z",
-      "createdAt": "2026-11-19T08:32:49.000Z",
-      "checkedAt": "2026-11-27T23:31:17+08:00",
-      "downloads": 690,
-      "likes": 38,
-      "pipeline": "text-to-speech",
-      "tags": [
-        "mlx",
-        "onnx",
-        "safetensors",
-        "libra-tts",
-        "text-to-speech",
-        "tts",
-        "multilingual",
-        "en"
-      ],
-      "gated": false,
-      "assetType": "公开模型权重",
-      "mode": "resource",
-      "curated": false,
-      "fit": "想试验将文字合成为语音能力的用户。",
-      "start": "先阅读模型卡中的使用示例、许可和硬件要求，再选择适合的版本。",
-      "requirements": "公开权重不代表任意商用；具体许可、依赖和硬件要求以模型卡为准。",
-      "verification": "来自 Hugging Face 公开模型元数据与维护者目录；不是本项目的实测排行。",
-      "cardSha": "a29b9e64155bffd08966f180502ca412cb358c92",
-      "cardHash": "b914cf059b673e66d0fef263401df5bf4ff2f808f57778f511c90ecbe37cffe5",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "307.1M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors / ONNX"
-        },
-        {
-          "label": "适配框架",
-          "value": "mlx"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh / ja / ko / de / fr / es / it"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
-        },
-        {
-          "label": "架构标记",
-          "value": "libra-tts"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:41+08:00"
-    },
-    {
       "id": "hf-20bbf1b1852e28a21c6b746a",
       "kind": "model",
       "resourceType": "weights",
@@ -12347,9 +12603,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-24T04:56:04.000Z",
       "createdAt": "2026-07-28T10:45:18.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 5974796,
-      "likes": 7449,
+      "likes": 7463,
       "pipeline": "image-text-to-video",
       "tags": [
         "minimax-h3",
@@ -12559,7 +12815,20 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:41+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:29+08:00",
+      "profileAttemptHash": "d84daf1394bce749fa43c4d54495eaa1fa577d454dc21ab1528357d32548311d",
+      "profileAttemptTime": 1795905464.0040352,
+      "profile": {
+        "purpose": "支持长上下文和复杂推理任务",
+        "summary": "Maxwell-V1-Flash 是一个高性能的 MoE 模型，参数量 36.81B，使用 Safetensors 格式，支持上下文长度达 256K。其特色包括 Maxwell Block Sparse Attention（MBSA）提升推理效率，Manifold-Constrained Hyper-Connections 增强信息流动，以及 Fine-Grained Mixture of Experts 实现更精细的专家混合。该模型适用于需要强推理、代理任务和长上下文的场景。",
+        "difference": "本版本为 Flash 版本，支持长上下文和高效推理，使用 Safetensors 格式，配套文件包含 tokenizer 和部署指令。",
+        "example": "例如：处理需要长上下文的数学推理任务，如解决复杂的数学证明问题。",
+        "requirements": "需要 NVIDIA 驱动 >= 580（CUDA 13.0），使用 Hugging Face CLI 下载权重，部署需 vLLM 服务器。",
+        "start": "通过 vLLM 启动 OpenAI 兼容服务器，具体命令见模型卡。",
+        "cardHash": "d84daf1394bce749fa43c4d54495eaa1fa577d454dc21ab1528357d32548311d",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-11-29T06:40:24+08:00"
+      }
     },
     {
       "id": "github-d991c88fffabebfc9be47234",
@@ -12630,9 +12899,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-24T00:54:26.000Z",
       "createdAt": "2026-11-23T02:03:26.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 78197,
-      "likes": 101,
+      "likes": 102,
       "pipeline": "text-to-speech",
       "tags": [
         "speech.cpp",
@@ -12783,53 +13052,6 @@
         "translatedAt": "2026-11-24T06:58:32+08:00",
         "style": "natural-zh",
         "simple": "用于图像背景去除的 ComfyUI 自定义节点，整合多个模型实现高级分割。"
-      }
-    },
-    {
-      "id": "github-f7f516688cf0c1bc08b2a122",
-      "kind": "workflow",
-      "title": "mixa3607/ML-gfx906",
-      "originalTitle": "mixa3607/ML-gfx906",
-      "summary": "ML software (llama.cpp, ComfyUI, Maya, ...) builds for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60",
-      "originalSummary": "ML software (llama.cpp, ComfyUI, Maya, ...) builds for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/mixa3607/ML-gfx906",
-      "sources": [
-        {
-          "title": "mixa3607/ML-gfx906 · 项目主页",
-          "url": "https://github.com/mixa3607/ML-gfx906"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-11-23T17:38:43Z",
-      "createdAt": "2025-07-13T20:21:34Z",
-      "checkedAt": "2026-11-24T06:53:58+08:00",
-      "stars": 392,
-      "language": "C++",
-      "tags": [
-        "amd-gpu",
-        "comfyui",
-        "llamacpp",
-        "maya",
-        "torch"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "ML-gfx906：AMD gfx906显卡ML软件",
-        "summary": "为AMD gfx906显卡（如Radeon VII / MI50 / MI60）设计的ML软件，包括llama.cpp、ComfyUI、Maya等。",
-        "sourceHash": "4df7b06e10a83fdf5448b9d59ecb6a57119d920cf59608ee75f230325f175127",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-24T06:58:32+08:00",
-        "style": "natural-zh",
-        "simple": "为AMD gfx906显卡优化的机器学习软件集合。"
       }
     },
     {
@@ -13027,56 +13249,6 @@
       }
     },
     {
-      "id": "github-fac69331479cff30cc34f4b2",
-      "kind": "software",
-      "title": "fcakyon/claude-codex-settings",
-      "originalTitle": "fcakyon/claude-codex-settings",
-      "summary": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
-      "originalSummary": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/fcakyon/claude-codex-settings",
-      "sources": [
-        {
-          "title": "fcakyon/claude-codex-settings · 项目主页",
-          "url": "https://github.com/fcakyon/claude-codex-settings"
-        }
-      ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-11-23T10:00:03Z",
-      "createdAt": "2025-07-09T07:46:08Z",
-      "checkedAt": "2026-11-23T19:13:40+08:00",
-      "stars": 1216,
-      "language": "Python",
-      "tags": [
-        "ai-agents",
-        "ai-tools",
-        "claude-ai",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "claudecode",
-        "claudecode-config"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "fcakyon/claude-codex-settings · 项目介绍",
-        "summary": "提供经过实战检验的Claude代码模型、OpenAI Codex等配置、插件、钩子和AI智能体，支持Kimi、MiniMax和GLM API。",
-        "sourceHash": "ca8ebe97bc0b47dae565f908f9e380c22b2bd8d3fda3d075750d6bd3296c2096",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T19:15:13+08:00",
-        "style": "natural-zh",
-        "simple": "工具集支持多种AI模型和API，适用于代码生成和开发任务。"
-      }
-    },
-    {
       "id": "hf-dd360a3be2f2d51f81d30a5b",
       "kind": "model",
       "resourceType": "weights",
@@ -13095,9 +13267,9 @@
       "license": "mit",
       "lastActivityAt": "2026-11-23T09:55:51.000Z",
       "createdAt": "2026-11-19T04:30:30.000Z",
-      "checkedAt": "2026-11-28T15:35:53+08:00",
-      "downloads": 2351,
-      "likes": 254,
+      "checkedAt": "2026-11-29T06:35:26+08:00",
+      "downloads": 2606,
+      "likes": 280,
       "pipeline": "text-generation",
       "tags": [
         "safetensors",
@@ -13453,9 +13625,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T06:07:16.000Z",
       "createdAt": "2026-11-23T05:14:32.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 22971,
-      "likes": 354,
+      "likes": 376,
       "pipeline": "text-generation",
       "tags": [
         "gguf",
@@ -13495,10 +13667,6 @@
           "value": "thinkingmachines/Inkling-2-Mini"
         }
       ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:41+08:00",
-      "profileAttemptHash": "45a336f43355b145ce0be614385dea76c1a91e9f9f81e2c15856ecbc5e857a10",
-      "profileAttemptTime": 1795883202.3148777,
       "profile": {
         "purpose": "用于网络安全研究和攻击面分析",
         "summary": "该模型是经过训练的网络安全模型，用于漏洞分析、漏洞复现和红队攻击研究。支持函数调用和OpenAI兼容API，具有100万上下文长度。模型以GGUF格式提供，基于Inkling-2-Mini模型，适配框架为gguf。两个版本分别为15.7GB和11.6GB，使用混合精度，适用于本地运行。",
@@ -13509,7 +13677,9 @@
         "cardHash": "45a336f43355b145ce0be614385dea76c1a91e9f9f81e2c15856ecbc5e857a10",
         "engine": "Qwen3-4B / official-model-card",
         "generatedAt": "2026-11-29T00:27:55+08:00"
-      }
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-11-29T00:23:41+08:00"
     },
     {
       "id": "github-327ddbbb4f437001d6d6047e",
@@ -13665,7 +13835,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:41+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:29+08:00"
     },
     {
       "id": "github-c2f3776ce41cdff2d3bddd95",
@@ -13736,7 +13906,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-21T21:01:56Z",
       "createdAt": "2025-11-12T11:44:04Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "stars": 2553,
       "language": "多语言 / 未标注",
       "tags": [
@@ -13832,7 +14002,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-11-29T00:23:41+08:00"
+      "cardCheckedAt": "2026-11-29T06:35:29+08:00"
     },
     {
       "id": "hf-23211aea7bf2bcea132abcb4",
@@ -14066,9 +14236,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-20T08:11:48.000Z",
       "createdAt": "2026-03-30T13:43:33.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 4344284,
-      "likes": 1760,
+      "likes": 1762,
       "pipeline": "text-to-speech",
       "tags": [
         "omnivoice",
@@ -14150,9 +14320,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T05:34:36.000Z",
       "createdAt": "2026-11-17T10:16:41.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 4591,
-      "likes": 823,
+      "likes": 850,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -14888,9 +15058,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-16T10:00:08.000Z",
       "createdAt": "2026-11-03T06:34:36.000Z",
-      "checkedAt": "2026-11-29T00:23:38+08:00",
+      "checkedAt": "2026-11-29T06:35:26+08:00",
       "downloads": 1102421,
-      "likes": 2633,
+      "likes": 2657,
       "pipeline": "text-to-image",
       "tags": [
         "minimax-h3",
@@ -14941,229 +15111,6 @@
         "engine": "official-model-card-reviewed",
         "generatedAt": "2026-11-23T17:46:33+08:00",
         "reviewSourceCardHash": "511c02298d7115694e0d5ad3b3be87b36bdbde30fcf37eebfa7573b197d66990"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-11-23T17:32:32+08:00"
-    },
-    {
-      "id": "hf-6ede6ddffe380e151b93dad5",
-      "kind": "model",
-      "resourceType": "weights",
-      "title": "FluidVoice-Labs/fluid-speech-pro · 将语音转成文字",
-      "originalTitle": "FluidVoice-Labs/fluid-speech-pro",
-      "summary": "将语音转成文字模型。可用版本、模型大小和适用条件见模型卡。",
-      "category": "音频与语音",
-      "platform": "Hugging Face",
-      "url": "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro",
-      "sources": [
-        {
-          "title": "FluidVoice-Labs/fluid-speech-pro · 模型卡",
-          "url": "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro"
-        }
-      ],
-      "license": "cc-by-4.0 · 使用前核对条款",
-      "lastActivityAt": "2026-11-13T11:38:29.000Z",
-      "createdAt": "2026-10-30T08:20:49.000Z",
-      "checkedAt": "2026-11-27T07:15:36+08:00",
-      "downloads": 10213,
-      "likes": 191,
-      "pipeline": "automatic-speech-recognition",
-      "tags": [
-        "transformers",
-        "nemo",
-        "safetensors",
-        "parakeet_tdt",
-        "feature-extraction",
-        "speech-recognition",
-        "automatic-speech-recognition",
-        "parakeet"
-      ],
-      "gated": false,
-      "assetType": "公开模型权重",
-      "mode": "resource",
-      "curated": false,
-      "fit": "想试验将语音转成文字能力的用户。",
-      "start": "先阅读模型卡中的使用示例、许可和硬件要求，再选择适合的版本。",
-      "requirements": "公开权重不代表任意商用；具体许可、依赖和硬件要求以模型卡为准。",
-      "verification": "来自 Hugging Face 公开模型元数据与维护者目录；不是本项目的实测排行。",
-      "cardSha": "46027a3bffc5817ce8f9b29add0a062610134a90",
-      "cardHash": "39104a379f96af66acfaa9ed1ec2eb4b538afb0d297fd8caebe64e92acb3ab1e",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "627.1M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / bg / hr / cs / da / nl / et / fi"
-        },
-        {
-          "label": "基于模型",
-          "value": "nvidia/parakeet-tdt-0.6b-v3 / moondream/parakeet-ultra"
-        },
-        {
-          "label": "架构标记",
-          "value": "parakeet_tdt"
-        }
-      ],
-      "profile": {
-        "purpose": "多语言语音转文本",
-        "summary": "基于 NVIDIA Parakeet TDT 0.6B v3 的语音识别模型，支持 25 种欧洲语言并可自动检测语言。输出转录文字，可包含标点、大写以及词级、段级时间戳。",
-        "difference": "是 Parakeet 系列的语音识别派生版本；本网站没有在噪声或不同显卡上验证作者的速度与错误率结果。",
-        "example": "例如：将一段包含25种欧洲语言的音频文件转换为带标点和大写的文本，并生成词级时间戳。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "模型卡提供了使用代码；从官方 Usage / Quick Start 的示例开始，核对依赖、模型路径和示例输入后再处理自己的素材。",
-        "cardHash": "39104a379f96af66acfaa9ed1ec2eb4b538afb0d297fd8caebe64e92acb3ab1e",
-        "engine": "official-model-card-reviewed",
-        "generatedAt": "2026-11-23T17:46:33+08:00",
-        "reviewSourceCardHash": "39104a379f96af66acfaa9ed1ec2eb4b538afb0d297fd8caebe64e92acb3ab1e"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-11-23T17:32:32+08:00"
-    },
-    {
-      "id": "hf-bd51898614adcc080b000e6f",
-      "kind": "model",
-      "resourceType": "weights",
-      "title": "IFM/PAN2 · 图文生成视频",
-      "originalTitle": "IFM/PAN2",
-      "summary": "图文生成视频模型。可用版本、模型大小和适用条件见模型卡。",
-      "category": "视频与动画",
-      "platform": "Hugging Face",
-      "url": "https://huggingface.co/IFM/PAN2",
-      "sources": [
-        {
-          "title": "IFM/PAN2 · 模型卡",
-          "url": "https://huggingface.co/IFM/PAN2"
-        }
-      ],
-      "license": "apache-2.0",
-      "lastActivityAt": "2026-11-12T10:41:23.000Z",
-      "createdAt": "2026-10-07T23:42:01.000Z",
-      "checkedAt": "2026-11-26T06:26:42+08:00",
-      "downloads": 928,
-      "likes": 360,
-      "pipeline": "image-text-to-video",
-      "tags": [
-        "diffusers",
-        "safetensors",
-        "world-model",
-        "world-simulation",
-        "text-to-video",
-        "image-to-video",
-        "image-text-to-video",
-        "diffusion-transformer"
-      ],
-      "gated": false,
-      "assetType": "公开模型权重",
-      "mode": "resource",
-      "curated": false,
-      "fit": "想试验图文生成视频能力的用户。",
-      "start": "先阅读模型卡中的使用示例、许可和硬件要求，再选择适合的版本。",
-      "requirements": "公开权重不代表任意商用；具体许可、依赖和硬件要求以模型卡为准。",
-      "verification": "来自 Hugging Face 公开模型元数据与维护者目录；不是本项目的实测排行。",
-      "cardSha": "82f54c6cea3e20a9c451b61d7360016e5970503d",
-      "cardHash": "c5dc41b76d8861b018e15b762fc873fee7d4a6a380c2aad4c15e362bc700a90c",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "29.20B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        }
-      ],
-      "profile": {
-        "purpose": "模拟世界变化以辅助决策",
-        "summary": "PAN2 是一个通用世界模型，能够根据当前观察（可选的图像和文本）和文本描述的动作，生成最多20秒的视频，支持模拟推理。它结合了大型语言模型的抽象推理和潜在扩散模型的感知推理，通过结构化描述生成视频，适用于需要模拟世界变化的场景。其特色在于能够生成可查看的视频，便于验证模拟结果。",
-        "difference": "本仓库提供Safetensors文件，适配 diffusers。部署时应使用对应版本的推理实现与文件布局。",
-        "example": "例如：模拟一个房间内物体移动的视频，以评估不同动作的后果。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "模型卡提供了使用代码；从官方 Usage / Quick Start 的示例开始，核对依赖、模型路径和示例输入后再处理自己的素材。",
-        "cardHash": "c5dc41b76d8861b018e15b762fc873fee7d4a6a380c2aad4c15e362bc700a90c",
-        "engine": "official-model-card-reviewed",
-        "generatedAt": "2026-11-23T17:46:33+08:00",
-        "reviewSourceCardHash": "c5dc41b76d8861b018e15b762fc873fee7d4a6a380c2aad4c15e362bc700a90c"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-11-23T17:32:32+08:00"
-    },
-    {
-      "id": "hf-108fcabb33166b78a55a729f",
-      "kind": "model",
-      "resourceType": "weights",
-      "title": "thejagstudio/tessera-small · 根据文字生成图像",
-      "originalTitle": "thejagstudio/tessera-small",
-      "summary": "根据文字生成图像模型。可用版本、模型大小和适用条件见模型卡。",
-      "category": "图像与设计",
-      "platform": "Hugging Face",
-      "url": "https://huggingface.co/thejagstudio/tessera-small",
-      "sources": [
-        {
-          "title": "thejagstudio/tessera-small · 模型卡",
-          "url": "https://huggingface.co/thejagstudio/tessera-small"
-        }
-      ],
-      "license": "cc-by-nc-4.0 · 使用前核对条款",
-      "lastActivityAt": "2026-11-09T22:46:00.000Z",
-      "createdAt": "2026-11-09T22:42:57.000Z",
-      "checkedAt": "2026-11-25T11:00:13+08:00",
-      "downloads": 0,
-      "likes": 249,
-      "pipeline": "text-to-image",
-      "tags": [
-        "pytorch",
-        "pixel-art",
-        "text-to-image",
-        "masked-diffusion",
-        "discrete-diffusion",
-        "diffusion-llm",
-        "dataset:Angais/pixel-art-atlas-1.4m"
-      ],
-      "gated": false,
-      "assetType": "公开模型权重",
-      "mode": "resource",
-      "curated": false,
-      "fit": "想试验根据文字生成图像能力的用户。",
-      "start": "先阅读模型卡中的使用示例、许可和硬件要求，再选择适合的版本。",
-      "requirements": "公开权重不代表任意商用；具体许可、依赖和硬件要求以模型卡为准。",
-      "verification": "来自 Hugging Face 公开模型元数据与维护者目录；不是本项目的实测排行。",
-      "cardSha": "e019edd7b29367821c05e6261bc40294ce6f8d27",
-      "cardHash": "af8ff74b834b2154c91f4bca640eef20b84825439d8aeb893657d8e7438fd0aa",
-      "modelFacts": [
-        {
-          "label": "适配框架",
-          "value": "pytorch"
-        }
-      ],
-      "profile": {
-        "purpose": "生成16×16像素艺术",
-        "summary": "Tessera-small 是一个用于生成16×16像素艺术的扩散语言模型。它将每个16×16的像素图案视为256个token的句子，使用512色调色板进行训练。模型基于双向Transformer，能在16步内并行生成所有像素，依赖冻结的CLIP文本编码器。适用于非商业用途的像素艺术生成。",
-        "difference": "本仓库提供配套模型文件，适配 pytorch。部署时应使用对应版本的推理实现与文件布局。",
-        "example": "例如：生成一个16×16的像素艺术图案，描述为'一只蓝色的猫在草地上'。",
-        "requirements": "适配框架为PyTorch，官方未注明最低运行内存或显存。",
-        "start": "模型卡提供了使用代码；从官方 Usage / Quick Start 的示例开始，核对依赖、模型路径和示例输入后再处理自己的素材。",
-        "cardHash": "af8ff74b834b2154c91f4bca640eef20b84825439d8aeb893657d8e7438fd0aa",
-        "engine": "official-model-card-reviewed",
-        "generatedAt": "2026-11-23T17:46:33+08:00",
-        "reviewSourceCardHash": "af8ff74b834b2154c91f4bca640eef20b84825439d8aeb893657d8e7438fd0aa"
       },
       "detailStatus": "available",
       "cardCheckedAt": "2026-11-23T17:32:32+08:00"
