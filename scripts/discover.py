@@ -48,6 +48,7 @@ def hf_item(raw,config):
     pipeline=raw.get('pipeline_tag') or card.get('pipeline_tag') or config.get('pipeline','unknown')
     tasks={'text-generation':('开源模型','文本生成与对话'),'image-text-to-text':('开源模型','图文理解与对话'),'text-to-image':('图像与设计','根据文字生成图像'),'image-to-image':('图像与设计','图像编辑与转换'),'text-to-video':('视频与动画','根据文字生成视频'),'image-to-video':('视频与动画','根据图像生成视频'),'text-to-speech':('音频与语音','将文字合成为语音'),'text-to-audio':('音频与语音','生成声音'),'automatic-speech-recognition':('音频与语音','将语音转成文字')}
     tasks.update({'video-text-to-text':('视频与动画','视频内容理解与问答'),'image-text-to-video':('视频与动画','图文生成视频'),'token-classification':('数据与训练','文本标注与信息抽取')})
+    tasks.update({'feature-extraction':('数据与训练','查找相似内容'),'text-ranking':('数据与训练','整理搜索结果'),'robotics':('行业观察','机器人动作研究'),'translation':('产品动态','翻译文字'),'audio-classification':('音频与语音','识别声音'),'audio-to-audio':('音频与语音','处理声音'),'video-to-video':('视频与动画','修改视频')})
     notes=config.get('notes',{}).get(name,{})
     category,purpose=tasks.get(pipeline,(config.get('category','开源模型'),config.get('purpose','其他模型资料')))
     category=notes.get('category',category);purpose=notes.get('purpose',purpose)
@@ -94,7 +95,7 @@ def collect_resources(config,previous=None,client=None):
             except Exception as exc:health.append({'name':name,'ok':False,'error':type(exc).__name__,'checkedAt':stamp()})
     valid=[a for a in items.values() if a.get('originalTitle') not in config.get('excludedModels',[]) and safe_url(a.get('url')) and not re.search(r'uncensored|nsfw|porn|erotic',a.get('originalTitle',''),re.I)]
     # Keep the directory bounded; old resources remain distinguishable from fresh news.
-    valid=sorted(valid,key=lambda a:(bool(a.get('curated')),a.get('lastActivityAt') or ''),reverse=True)[:240]
+    valid=sorted(valid,key=lambda a:(bool(a.get('curated')),a.get('lastActivityAt') or ''),reverse=True)[:360]
     ok=sum(h['ok'] for h in health)
     return {'format':'ai-rizhi-discovery','version':1,'generatedAt':stamp(),'lastSuccessfulAt':stamp() if ok else (previous or {}).get('lastSuccessfulAt'),'status':{'state':'success' if ok==len(jobs) else 'partial' if ok else 'failed','sourcesOk':ok,'sourcesTotal':len(jobs),'sources':sorted(health,key=lambda a:a['name'])},'items':valid}
 
@@ -103,6 +104,8 @@ def main():
     config=json.loads((ROOT/'scripts/resource_sources.json').read_text());data=collect_resources(config,previous)
     from hf_resources import extend_catalog
     data=extend_catalog(data,config,previous,JSONClient())
+    from templates import add_templates
+    add_templates(data)
     from translation import translation_status
     data['status']['translation']=translation_status([a for a in data['items'] if a.get('platform')=='GitHub' and not a.get('curated')])
     temp=target.with_suffix('.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2));temp.replace(target)

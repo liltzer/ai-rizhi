@@ -242,6 +242,18 @@
       "category": "音频与语音",
       "limit": 6,
       "purpose": "将语音转成文字"
+    },
+    {
+      "pipeline": "video-text-to-text",
+      "limit": 5
+    },
+    {
+      "pipeline": "image-to-image",
+      "limit": 5
+    },
+    {
+      "pipeline": "translation",
+      "limit": 5
     }
   ],
   "hfAuthors": [
@@ -495,6 +507,22 @@
     },
     {
       "repo": "lodestones/Kromoss",
+      "curated": true
+    },
+    {
+      "repo": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
+      "curated": true
+    },
+    {
+      "repo": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+      "curated": true
+    },
+    {
+      "repo": "tencent/WeMM-Embedding-Omni-5B",
+      "curated": true
+    },
+    {
+      "repo": "tencent/WeMM-Embedding-Omni-9B",
       "curated": true
     }
   ],

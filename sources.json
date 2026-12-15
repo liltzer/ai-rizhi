@@ -122,5 +122,16 @@
     ],
     "stableOnly": true,
     "channel": "tool-update"
+  },
+  {
+    "name": "ComfyUI 官方博客",
+    "url": "https://blog.comfy.org/feed",
+    "category": "ComfyUI 工作流",
+    "type": "official"
+  },
+  {
+    "name": "AI 超元域",
+    "url": "https://www.aivi.fyi/feed.xml",
+    "type": "media"
   }
 ]

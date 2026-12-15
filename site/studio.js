@@ -1,7 +1,7 @@
 'use strict';
 (() => {
- const root=document.documentElement, canvas=document.querySelector('#ambient-effects'), glow=document.querySelector('#cursor-glow'), orb=document.querySelector('#signal-orb'), stage=document.querySelector('.signal-art'), modeSelect=document.querySelector('#motion-mode');
- const palettes={day:['#5552dc','#67cce2','#f3f6fc'],night:['#b1a5ff','#64dace','#101521'],forest:['#24705b','#8bc99d','#edf4f0'],cyber:['#00e5ff','#fb43d6','#0a1224'],sakura:['#ca4e91','#9c8bf1','#fff5fa'],sunset:['#d35838','#eeb65d','#fff4ed'],ocean:['#167ca7','#37c5c8','#effbff'],grape:['#8139a6','#ce7ecc','#f7f1fc'],mono:['#232323','#858585','#f6f6f6'],aurora:['#8ce4c8','#b9a1ff','#101d28']};
+ const root=document.documentElement, canvas=document.querySelector('#ambient-effects'), glow=document.querySelector('#cursor-glow'), modeSelect=document.querySelector('#motion-mode');
+ const palettes={day:['#17655a','#d65b38','#f7f7f4'],night:['#a2dbcc','#64dace','#11171d'],forest:['#24705b','#8bc99d','#edf4f0'],cyber:['#00e5ff','#fb43d6','#0a1224'],sakura:['#ca4e91','#9c8bf1','#fff5fa'],sunset:['#d35838','#eeb65d','#fff4ed'],ocean:['#167ca7','#37c5c8','#effbff'],grape:['#8139a6','#ce7ecc','#f7f1fc'],mono:['#232323','#858585','#f6f6f6'],aurora:['#8ce4c8','#b9a1ff','#101d28']};
  let mode='rich';try{mode=localStorage.getItem('rizhi-motion')||(matchMedia('(prefers-reduced-motion: reduce)').matches?'soft':'rich');}catch{}
  if(!['rich','soft','off'].includes(mode))mode='rich';
  root.dataset.motion=mode;modeSelect.value=mode;

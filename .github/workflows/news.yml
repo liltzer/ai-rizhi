@@ -32,6 +32,8 @@ jobs:
       - name: 采集公开新闻源并保留结果
         id: collect
         run: python scripts/collect.py
+      - name: 更新要闻、主机与 PC、电影和小说
+        run: python scripts/channels.py
       - name: 更新 Hugging Face 与 GitHub 资源目录
         env:
           GH_TOKEN: ${{ github.token }}
@@ -56,7 +58,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/library.json site/discovery.json
+          git add site/library.json site/discovery.json site/channels.json
           if ! git diff --cached --quiet; then
             git commit -m '更新新闻与检查状态'
             git push
