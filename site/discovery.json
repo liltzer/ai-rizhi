@@ -1,8 +1,8 @@
 {
   "format": "ai-rizhi-discovery",
   "version": 1,
-  "generatedAt": "2026-12-15T17:32:51+08:00",
-  "lastSuccessfulAt": "2026-12-15T17:32:51+08:00",
+  "generatedAt": "2026-12-15T17:43:54+08:00",
+  "lastSuccessfulAt": "2026-12-15T17:43:54+08:00",
   "status": {
     "state": "success",
     "sourcesOk": 52,
@@ -12,313 +12,313 @@
         "name": "Comfy-Org/ComfyUI",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:48+08:00"
+        "checkedAt": "2026-12-15T17:43:51+08:00"
       },
       {
         "name": "Comfy-Org/Wan-2.2",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "Comfy-Org/workflow_templates",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:48+08:00"
+        "checkedAt": "2026-12-15T17:43:51+08:00"
       },
       {
         "name": "Fannovel16/comfyui_controlnet_aux",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "FlowiseAI/Flowise",
         "ok": true,
         "count": 0,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "FunAudioLLM",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:54+08:00"
       },
       {
         "name": "FunAudioLLM/CosyVoice",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "Huanshere/VideoLingo",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "Kijai/ComfyUI-WanVideoWrapper",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:48+08:00"
+        "checkedAt": "2026-12-15T17:43:51+08:00"
       },
       {
         "name": "Kosinkadink/ComfyUI-VideoHelperSuite",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:48+08:00"
+        "checkedAt": "2026-12-15T17:43:51+08:00"
       },
       {
         "name": "Lightricks",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:54+08:00"
       },
       {
         "name": "Pinkstack/LiliPixel-V1-190M",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "Qwen",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "Wan-AI",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:54+08:00"
       },
       {
         "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "activepieces/activepieces",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "automatic-speech-recognition",
         "ok": true,
         "count": 6,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "black-forest-labs",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "danielgatis/rembg",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "deepseek-ai",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "ggml-org/llama.cpp",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "huggingface/diffusers",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "huggingface/transformers",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "image-to-image",
         "ok": true,
         "count": 5,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "image-to-video",
         "ok": true,
         "count": 8,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "langflow-ai/langflow",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "langgenius/dify",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "lodestones/Kromoss",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "m-bain/whisperX",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "n8n-io/n8n",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "ollama/ollama",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:49+08:00"
+        "checkedAt": "2026-12-15T17:43:52+08:00"
       },
       {
         "name": "openai",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:54+08:00"
       },
       {
         "name": "tencent",
         "ok": true,
         "count": 4,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:54+08:00"
       },
       {
         "name": "tencent/Hy4-flash",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/Hy4-flash-FP8",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WeMM-Ecom-35B-A3B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WeMM-Embedding-Omni-5B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WeMM-Embedding-Omni-9B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-2B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-2B-GGUF",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-4B",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "tencent/WePocketModel1.0-4B-GGUF",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "text-generation",
         "ok": true,
         "count": 9,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "text-to-image",
         "ok": true,
         "count": 7,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "text-to-speech",
         "ok": true,
         "count": 6,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "topic:ai-tools stars:>1000 archived:false",
         "ok": true,
         "count": 12,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "topic:comfyui stars:>200 archived:false",
         "ok": true,
         "count": 12,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "topic:n8n-workflows stars:>30 archived:false",
         "ok": true,
         "count": 5,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "translation",
         "ok": true,
         "count": 5,
-        "checkedAt": "2026-12-15T17:32:51+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "video-text-to-text",
         "ok": true,
         "count": 5,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       },
       {
         "name": "vllm-project/vllm",
         "ok": true,
         "count": 1,
-        "checkedAt": "2026-12-15T17:32:50+08:00"
+        "checkedAt": "2026-12-15T17:43:53+08:00"
       }
     ],
     "huggingfaceDetails": {
@@ -326,1008 +326,1008 @@
       "total": 167,
       "sources": [
         {
-          "name": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:51+08:00"
-        },
-        {
           "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:51+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:51+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Embedding-Omni-9B-FP8",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:51+08:00"
-        },
-        {
-          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Embedding-Omni-9B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
-        },
-        {
-          "name": "tencent/LIVoice-Simul-4B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Embedding-Omni-9B-FP8",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Embedding-Omni-9B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/LIVoice-Simul-4B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Embedding-Omni-5B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Embedding-Omni-5B-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
-        },
-        {
-          "name": "tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-Embodied-Apexio-1.0-m-hy05",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "lodestones/Kromoss",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy4-flash-base",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-Embodied-Apexio-1.0-s-hy05",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy4-base",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B-MLX-4bit",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "Qwen/Qwen4-35B-A3B-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "Qwen/Qwen4-35B-A3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Video-35BA3B-NVFP4",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Embedding-Omni-3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Video-35BA3B-AWQ",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Video-35BA3B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Video-35BA3B-FP8",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Video-35BA3B-FP8",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Qwen-Audio-3.1-Jev",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Decision-27B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Decision-35B-A3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Decision-27B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Decision-9B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Decision-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
-        },
-        {
-          "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:52+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/Search-ASR",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "black-forest-labs/flung-8b",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
-        },
-        {
-          "name": "Pinkstack/LiliPixel-V1-190M",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "Pinkstack/LiliPixel-V1-190M",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-0.8B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
-        },
-        {
-          "name": "tencent/Hy-Embodied-Apexio-1.0-s-umt5",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Video-2B-NVFP4",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/Hy-Embodied-Apexio-1.0-s-umt5",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Video-2B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Video-2B-AWQ",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/WeMM-Video-2B-FP8",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/S3-S2ST-4B-Offline",
           "type": "model",
           "ok": false,
           "error": "HTTPError",
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-35B-A3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
-        },
-        {
-          "name": "tencent/WeMM-Video-2B-FP8",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "FunAudioLLM/S3-S2ST-4B-Streaming",
           "type": "model",
           "ok": false,
           "error": "HTTPError",
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/OmniEVIE-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
-        },
-        {
-          "name": "Lightricks/LTX-2.5-Diffusers",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-MT3-7B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "Lightricks/LTX-2.5-Diffusers",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-MT3-7B-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
-        },
-        {
-          "name": "tencent/Hy-MT3-30B-A3B-GGUF",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy-MT3-7B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "tencent/Hy-MT3-30B-A3B-GGUF",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5-Pre-Trained",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "Lightricks/LTX-2.3-22b-IC-LoRA-Deblur",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5-22b-IC-LoRA-Colorization",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
-        },
-        {
-          "name": "Lightricks/LTX-2.3-22b-IC-LoRA-Clean-Plate",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy4-flash-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Hy4-flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/Youtu-VL-4B-Instruct",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-4B-MLX",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B-MLX",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
+        },
+        {
+          "name": "Lightricks/LTX-2.3-22b-IC-LoRA-Clean-Plate",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/TiMiHOKGameTranslator",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:54+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B-GPTQ",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B-FP8",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:53+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-9B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-4B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-4B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WePocketModel1.0-2B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "tencent/WeMM-Ecom-2B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Qwen/Qwen2-VL-2B-Instruct",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Qwen/Qwen3.6-27B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Qwen/Qwen3.5-27B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Qwen/Qwen3.5-35B-A3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-schnell",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-schnell-onnx",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-dev",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
-        },
-        {
-          "name": "black-forest-labs/FLUX.1-Fill-dev",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Comfy-Org/Wan-2.2",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
+        },
+        {
+          "name": "black-forest-labs/FLUX.1-Fill-dev",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Lightricks/LTX-2-Marking",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "deepseek-ai/DeepSeek-V4.1-Flash",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
-        },
-        {
-          "name": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "FunAudioLLM/Fun-ASR-Nano-2512-vllm",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "deepseek-ai/DeepSeek-V4-Pro-0813",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Wan-AI/Wan2.2-Animate-2-14B-Diffusers",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Wan-AI/Wan2.2-Animate-2-14B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "FunAudioLLM/Fun-ASR-MLT-Nano-2512",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Wan-AI/Wan-Dancer-14B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "openai/privacy-filter",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "openai/gpt-oss-safeguard-20b",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "openai/circuit-sparsity",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "openai/gpt-oss-safeguard-120b",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:54+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Aratako/Irodori-TTS-v5-Small",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "CohereLabs/cohere-transcribe-2.0-nano",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "CohereLabs/cohere-transcribe-2.0",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "BobMcoy/MinimaxH3_Temporal_Upscaler4x",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "kentskooking/MiniMax-H3-AnimateDiff-LoRAs",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
-        },
-        {
-          "name": "herimor/voxtream3",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "voxnexusai/VoxNexus-MT-0.6B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
+        },
+        {
+          "name": "herimor/voxtream3",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "voxnexusai/VoxNexus-MT-0.6B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "cloud0day3/spero-1",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
-        },
-        {
-          "name": "CCP6/DopeRef",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "0ppxnhximxr/snapref-v3",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
+        },
+        {
+          "name": "CCP6/DopeRef",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "SperoAI/odesa-1-pro",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:55+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Nanbeige/Nanbeige4.3-3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "strata-engine/Qwen4-35B-A3B-Strata",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
-        },
-        {
-          "name": "GensPI/Vidu-S3",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
-        },
-        {
-          "name": "BILGEM-AI/Bilge-9B-base",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "BILGEM-AI/Bilge-gemma3-27b-translate",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:55+08:00"
+        },
+        {
+          "name": "GensPI/Vidu-S3",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:55+08:00"
+        },
+        {
+          "name": "BILGEM-AI/Bilge-9B-base",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:55+08:00"
         },
         {
           "name": "Abiray/Ideogram-4.6-dev-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "paxalabs/paxa-poopeyasr-50m",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
-        },
-        {
-          "name": "ideogram-ai/Ideogram-4.6-dev",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "ideogram-ai/Ideogram-4.6-dev-nf4",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
+        },
+        {
+          "name": "ideogram-ai/Ideogram-4.6-dev",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Nanbeige/Nanbeige4.3-3B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
-        },
-        {
-          "name": "0ppxnhximxr/SnapRef-Moss-PRE1",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
-        },
-        {
-          "name": "kyutai/mirage-Qwen3.5-9B",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "software-mansion/versorMT-EU10",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
+        },
+        {
+          "name": "0ppxnhximxr/SnapRef-Moss-PRE1",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:56+08:00"
+        },
+        {
+          "name": "kyutai/mirage-Qwen3.5-9B",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "AI71ai/Sirocco-ASR-v1",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:56+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "kyutai/mirage-LFM3-VL-2B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "tencent/WeMM-Video-35BA3B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "tencent/WeMM-Video-2B",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
-        },
-        {
-          "name": "Amazon-FMR/Ergo",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "kandinskylab/Kandinsky-ImageSR-2.0",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "tencent/Hy-MT3-1.8B-GGUF",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "MiniMaxAI/MiniMax-H3",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "black-forest-labs/flux-3-image-klein",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "black-forest-labs/flux-3-image-klein-comfy",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
-        },
-        {
-          "name": "nvidia/parakeet-tdt-0.6b-v3",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "fishaudio/drama-3",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:57+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
+        },
+        {
+          "name": "nvidia/parakeet-tdt-0.6b-v3",
+          "type": "model",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "ai4bharat/indic-parler-tts",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "hexgrad/Kokoro-82M",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "krea/Krea-2-Turbo",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "pyannote/speaker-diarization-community-1",
           "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
-        },
-        {
-          "name": "Qwen/Qwen3-TTS",
-          "type": "space",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Wan-AI/Wan2.2-S2V",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
+        },
+        {
+          "name": "Qwen/Qwen3-TTS",
+          "type": "space",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Qwen/Qwen-Image",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Qwen/Qwen-Image-Edit",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Qwen/Qwen3-Coder-WebDev",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-schnell",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "black-forest-labs/FLUX.1-Kontext-Dev",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
-        },
-        {
-          "name": "pyannote/speaker-diarization-3.1",
-          "type": "model",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:56+08:00"
         },
         {
           "name": "Lightricks/LTX-2.5",
           "type": "space",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:57+08:00"
         },
         {
-          "name": "Pinkstack/LiliPixel-V1-190M",
-          "type": "workflow-file",
+          "name": "pyannote/speaker-diarization-3.1",
+          "type": "model",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
-        },
-        {
-          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
-          "type": "workflow-file",
-          "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:57+08:00"
         },
         {
           "name": "lodestones/Kromoss",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:57+08:00"
+        },
+        {
+          "name": "Pinkstack/LiliPixel-V1-190M",
+          "type": "workflow-file",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:57+08:00"
         },
         {
           "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:57+08:00"
+        },
+        {
+          "name": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+          "type": "workflow-file",
+          "ok": true,
+          "checkedAt": "2026-12-15T17:43:57+08:00"
         },
         {
           "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:57+08:00"
         },
         {
           "name": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
           "type": "workflow-file",
           "ok": true,
-          "checkedAt": "2026-12-15T17:32:58+08:00"
+          "checkedAt": "2026-12-15T17:43:57+08:00"
         }
       ]
     },
@@ -1375,53 +1375,13 @@
     ],
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 91,
-      "pending": 2,
-      "total": 93,
+      "translated": 94,
+      "pending": 0,
+      "total": 94,
       "scope": "news-title-and-summary; developer-release-logs-excluded"
     }
   },
   "items": [
-    {
-      "id": "github-e411c5930cfbb1e941af483a",
-      "kind": "software",
-      "title": "Transformers · 模型加载与开发库",
-      "originalTitle": "huggingface/transformers",
-      "summary": "为多种模型提供统一的加载和推理接口，是本地模型开发常用的基础库。",
-      "originalSummary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "category": "数据与训练",
-      "platform": "GitHub",
-      "url": "https://github.com/huggingface/transformers",
-      "sources": [
-        {
-          "title": "huggingface/transformers · 项目主页",
-          "url": "https://github.com/huggingface/transformers"
-        }
-      ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-12-15T09:32:29Z",
-      "createdAt": "2018-10-29T13:56:00Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 169841,
-      "language": "Python",
-      "tags": [
-        "audio",
-        "deep-learning",
-        "deepseek",
-        "gemma",
-        "glm",
-        "hacktoberfest",
-        "llm",
-        "machine-learning"
-      ],
-      "mode": "resource",
-      "curated": true,
-      "assetType": "软件项目",
-      "fit": "想用代码调用、试验或微调模型的开发者。",
-      "start": "从文档中与你的任务相符的示例开始。",
-      "requirements": "不同模型的许可、依赖和硬件要求分别查看模型卡。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
-    },
     {
       "id": "github-7da69635176c3b46af22ec6e",
       "kind": "software",
@@ -1439,9 +1399,9 @@
         }
       ],
       "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-12-15T09:32:23Z",
+      "lastActivityAt": "2026-12-15T09:43:42Z",
       "createdAt": "2019-06-22T09:24:21Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 214196,
       "language": "TypeScript",
       "tags": [
@@ -1463,6 +1423,86 @@
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
+      "id": "github-0fac45359c2058b499648b5e",
+      "kind": "software",
+      "title": "Dify · AI 应用与知识库平台",
+      "originalTitle": "langgenius/dify",
+      "summary": "将提示词、知识库、模型调用和工作流组合成可以使用的 AI 应用。",
+      "originalSummary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "category": "自动化工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/langgenius/dify",
+      "sources": [
+        {
+          "title": "langgenius/dify · 项目主页",
+          "url": "https://github.com/langgenius/dify"
+        }
+      ],
+      "license": "自定义或未明确许可，查看原项目",
+      "lastActivityAt": "2026-12-15T09:38:28Z",
+      "createdAt": "2023-04-12T07:40:24Z",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
+      "stars": 163094,
+      "language": "Python",
+      "tags": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "deepseek"
+      ],
+      "mode": "resource",
+      "curated": true,
+      "assetType": "软件项目",
+      "fit": "需要搭建内部知识问答或多步骤 AI 应用的团队。",
+      "start": "按官方部署文档启动，先建立一个小型测试应用。",
+      "requirements": "需要配置模型；许可与商业使用条件需查看官方说明。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
+    },
+    {
+      "id": "github-e411c5930cfbb1e941af483a",
+      "kind": "software",
+      "title": "Transformers · 模型加载与开发库",
+      "originalTitle": "huggingface/transformers",
+      "summary": "为多种模型提供统一的加载和推理接口，是本地模型开发常用的基础库。",
+      "originalSummary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "category": "数据与训练",
+      "platform": "GitHub",
+      "url": "https://github.com/huggingface/transformers",
+      "sources": [
+        {
+          "title": "huggingface/transformers · 项目主页",
+          "url": "https://github.com/huggingface/transformers"
+        }
+      ],
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-12-15T09:32:29Z",
+      "createdAt": "2018-10-29T13:56:00Z",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
+      "stars": 169841,
+      "language": "Python",
+      "tags": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "llm",
+        "machine-learning"
+      ],
+      "mode": "resource",
+      "curated": true,
+      "assetType": "软件项目",
+      "fit": "想用代码调用、试验或微调模型的开发者。",
+      "start": "从文档中与你的任务相符的示例开始。",
+      "requirements": "不同模型的许可、依赖和硬件要求分别查看模型卡。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
+    },
+    {
       "id": "github-f67861791956f8ffb3253ace",
       "kind": "software",
       "title": "llama.cpp · 轻量模型推理引擎",
@@ -1481,8 +1521,8 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T09:31:02Z",
       "createdAt": "2023-03-10T18:58:00Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
-      "stars": 139236,
+      "checkedAt": "2026-12-15T17:43:52+08:00",
+      "stars": 139240,
       "language": "C++",
       "tags": [
         "ggml"
@@ -1514,8 +1554,8 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-12-15T09:24:44Z",
       "createdAt": "2023-02-09T11:23:20Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 98852,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 98854,
       "language": "Python",
       "tags": [
         "amd",
@@ -1533,46 +1573,6 @@
       "fit": "需要向多个应用或用户提供模型接口的开发者。",
       "start": "检查模型与硬件是否受支持，再部署测试服务。",
       "requirements": "面向开发部署，通常需要合适的加速硬件和运行环境。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
-    },
-    {
-      "id": "github-0fac45359c2058b499648b5e",
-      "kind": "software",
-      "title": "Dify · AI 应用与知识库平台",
-      "originalTitle": "langgenius/dify",
-      "summary": "将提示词、知识库、模型调用和工作流组合成可以使用的 AI 应用。",
-      "originalSummary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "category": "自动化工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/langgenius/dify",
-      "sources": [
-        {
-          "title": "langgenius/dify · 项目主页",
-          "url": "https://github.com/langgenius/dify"
-        }
-      ],
-      "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-12-15T09:22:52Z",
-      "createdAt": "2023-04-12T07:40:24Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
-      "stars": 163092,
-      "language": "Python",
-      "tags": [
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "automation",
-        "claude",
-        "deepseek"
-      ],
-      "mode": "resource",
-      "curated": true,
-      "assetType": "软件项目",
-      "fit": "需要搭建内部知识问答或多步骤 AI 应用的团队。",
-      "start": "按官方部署文档启动，先建立一个小型测试应用。",
-      "requirements": "需要配置模型；许可与商业使用条件需查看官方说明。",
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
     },
     {
@@ -1594,7 +1594,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-15T09:18:49.000Z",
       "createdAt": "2026-11-16T02:49:24.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 34685,
       "likes": 66,
       "pipeline": "image-to-video",
@@ -1632,10 +1632,6 @@
           "value": "google/gemma-4-12B-it"
         }
       ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:51+08:00",
-      "profileAttemptHash": "232e3d2fd4b106a3fd6e3bd9c67e38baa5b29875b4dd41f1e4b1d87262d8242b",
-      "profileAttemptTime": 1797327339.6686177,
       "profile": {
         "plain": "增强提示",
         "sample": "给视频生成模型提供更清晰的描述，得到更符合要求的视频内容",
@@ -1648,7 +1644,141 @@
         "cardHash": "232e3d2fd4b106a3fd6e3bd9c67e38baa5b29875b4dd41f1e4b1d87262d8242b",
         "engine": "Qwen3-4B / official-model-card",
         "generatedAt": "2026-12-15T17:36:49+08:00"
-      }
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-15T17:32:51+08:00"
+    },
+    {
+      "id": "hf-workflow-7952de8ea8e31f8e27e81990",
+      "kind": "workflow",
+      "resourceType": "workflow-file",
+      "title": "H3 提示词增强 · 首尾帧流程",
+      "originalTitle": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/minimax_h3_gemma4_pe_fl2va.json",
+      "summary": "作者提供的 ComfyUI 首尾帧提示增强流程，将用户指令和任务上下文组织为 H3 的音视频描述；提示增强模型本身不生成视频。",
+      "category": "ComfyUI 工作流",
+      "platform": "Hugging Face",
+      "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_fl2va.json",
+      "downloadURL": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/resolve/main/minimax_h3_gemma4_pe_fl2va.json",
+      "sources": [
+        {
+          "title": "工作流 JSON 原文件",
+          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_fl2va.json"
+        },
+        {
+          "title": "配套模型与作者说明",
+          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
+        }
+      ],
+      "license": "apache-2.0",
+      "lastActivityAt": "2026-12-15T09:18:49.000Z",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
+      "tags": [
+        "ComfyUI",
+        "工作流 JSON"
+      ],
+      "assetType": "可下载工作流 · JSON",
+      "fit": "已经使用 MiniMax-H3、希望把提示词增强步骤接进节点流程的创作者。",
+      "start": "下载 JSON 并导入 ComfyUI，选择与首尾帧任务对应的流程，按作者说明配置 PE 权重与配套模型。",
+      "requirements": "需要对应 Gemma4 PE 模型及工作流节点。标准与量化权重需匹配加载器；若后续生成视频，还需完整 H3 模型。",
+      "relatedModels": [
+        "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
+      ],
+      "nodeTypes": [
+        "BasicGuider",
+        "BasicScheduler",
+        "CLIPLoader",
+        "ComfyMathExpression",
+        "CreateVideo",
+        "KSamplerSelect",
+        "LoadImage",
+        "LoraLoaderModelOnly",
+        "MiniMaxH3ImageToVideo",
+        "MiniMaxH3SigmaShift",
+        "PreviewAny",
+        "PrimitiveInt",
+        "PrimitiveStringMultiline",
+        "RandomNoise",
+        "SamplerCustomAdvanced",
+        "SaveVideo",
+        "StringFormat",
+        "StringTrim",
+        "TextGenerateV2",
+        "UNETLoader",
+        "VAEDecode",
+        "VAEDecodeAudio",
+        "VAELoader"
+      ],
+      "nodeCount": 32,
+      "workflowFormat": "ComfyUI UI JSON",
+      "mode": "resource",
+      "curated": true,
+      "verification": "已读取 JSON 并核对节点图结构；尚未在本机安装模型运行。"
+    },
+    {
+      "id": "hf-workflow-a602ba799a96d3ba5bbec65e",
+      "kind": "workflow",
+      "resourceType": "workflow-file",
+      "title": "H3 提示词增强 · 多参考流程",
+      "originalTitle": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/minimax_h3_gemma4_pe_ref2va.json",
+      "summary": "作者提供的 ComfyUI 多参考提示增强流程，将用户指令和任务上下文组织为 H3 的音视频描述；提示增强模型本身不生成视频。",
+      "category": "ComfyUI 工作流",
+      "platform": "Hugging Face",
+      "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_ref2va.json",
+      "downloadURL": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/resolve/main/minimax_h3_gemma4_pe_ref2va.json",
+      "sources": [
+        {
+          "title": "工作流 JSON 原文件",
+          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_ref2va.json"
+        },
+        {
+          "title": "配套模型与作者说明",
+          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
+        }
+      ],
+      "license": "apache-2.0",
+      "lastActivityAt": "2026-12-15T09:18:49.000Z",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
+      "tags": [
+        "ComfyUI",
+        "工作流 JSON"
+      ],
+      "assetType": "可下载工作流 · JSON",
+      "fit": "已经使用 MiniMax-H3、希望把提示词增强步骤接进节点流程的创作者。",
+      "start": "下载 JSON 并导入 ComfyUI，选择与多参考任务对应的流程，按作者说明配置 PE 权重与配套模型。",
+      "requirements": "需要对应 Gemma4 PE 模型及工作流节点。标准与量化权重需匹配加载器；若后续生成视频，还需完整 H3 模型。",
+      "relatedModels": [
+        "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
+      ],
+      "nodeTypes": [
+        "BasicGuider",
+        "BasicScheduler",
+        "CLIPLoader",
+        "ComfyMathExpression",
+        "CreateVideo",
+        "KSamplerSelect",
+        "LoadImage",
+        "LoraLoaderModelOnly",
+        "MiniMaxH3ReferenceToVideo",
+        "MiniMaxH3SigmaShift",
+        "PreviewAny",
+        "PrimitiveInt",
+        "PrimitiveStringMultiline",
+        "RandomNoise",
+        "SamplerCustomAdvanced",
+        "SaveVideo",
+        "StringFormat",
+        "StringTrim",
+        "TextGenerateV2",
+        "UNETLoader",
+        "VAEDecode",
+        "VAEDecodeAudio",
+        "VAELoader"
+      ],
+      "nodeCount": 34,
+      "workflowFormat": "ComfyUI UI JSON",
+      "mode": "resource",
+      "curated": true,
+      "verification": "已读取 JSON 并核对节点图结构；尚未在本机安装模型运行。"
     },
     {
       "id": "github-2b67d6e6165529b4df2b71a8",
@@ -1669,7 +1799,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T08:59:39Z",
       "createdAt": "2022-12-03T02:52:46Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 26111,
       "language": "TypeScript",
       "tags": [
@@ -1709,7 +1839,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-15T08:43:53.000Z",
       "createdAt": "2026-12-14T11:42:36.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 0,
       "likes": 2,
       "pipeline": "audio-to-audio",
@@ -1756,7 +1886,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00"
     },
     {
       "id": "github-58e42d36257ec3f05d34f531",
@@ -1777,7 +1907,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T08:38:11Z",
       "createdAt": "2025-02-28T21:39:51Z",
-      "checkedAt": "2026-12-15T17:32:48+08:00",
+      "checkedAt": "2026-12-15T17:43:51+08:00",
       "stars": 1598,
       "language": "TypeScript",
       "tags": [],
@@ -1808,7 +1938,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-12-15T08:08:47Z",
       "createdAt": "2022-05-30T16:04:02Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 35107,
       "language": "Python",
       "tags": [
@@ -1848,8 +1978,8 @@
       "license": "GPL-3.0",
       "lastActivityAt": "2026-12-15T05:53:02Z",
       "createdAt": "2023-01-17T03:15:56Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 151391,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 151392,
       "language": "Python",
       "tags": [
         "ai",
@@ -1886,7 +2016,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T04:48:12.000Z",
       "createdAt": "2026-11-30T06:18:00.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 1465,
       "likes": 10,
       "pipeline": "text-ranking",
@@ -1932,10 +2062,6 @@
           "value": "qwen3"
         }
       ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:51+08:00",
-      "profileAttemptHash": "2041bdf60c2fed170baa94dfc8011fc6e6ba97786901b33acd5101af4d59e80d",
-      "profileAttemptTime": 1797327508.9862008,
       "profile": {
         "plain": "用于判断文档是否符合要求",
         "sample": "给定一个查询，判断文档是否回答了查询内容",
@@ -1948,7 +2074,9 @@
         "cardHash": "2041bdf60c2fed170baa94dfc8011fc6e6ba97786901b33acd5101af4d59e80d",
         "engine": "Qwen3-4B / official-model-card",
         "generatedAt": "2026-12-15T17:39:39+08:00"
-      }
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-15T17:32:51+08:00"
     },
     {
       "id": "hf-4805b7b789b5e74687a66499",
@@ -1969,7 +2097,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T04:38:47.000Z",
       "createdAt": "2026-11-30T06:18:18.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 1421,
       "likes": 7,
       "pipeline": "text-ranking",
@@ -2016,7 +2144,22 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:51+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00",
+      "profileAttemptHash": "427ff31edd01348e0bcc31051389afa0093df7e8b8718d19571a4197ceee5cb8",
+      "profileAttemptTime": 1797327970.6205175,
+      "profile": {
+        "plain": "用于判断文档是否符合要求",
+        "sample": "给定查询，判断文档是否回答了问题",
+        "purpose": "文档相关性判断",
+        "summary": "该模型用于对文档与查询的相关性进行排序。输入是查询和文档，输出是文档是否符合要求的判断。模型基于Qwen3架构，使用Safetensors格式，适配transformers框架，支持英文、中文和多语言。",
+        "difference": "本版本模型是通过结构化剪枝Qwen3模型得到的，保留了完整深度，使用Safetensors格式，适配transformers框架，支持多语言。",
+        "example": "例如：判断文档是否回答了查询中的问题。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "427ff31edd01348e0bcc31051389afa0093df7e8b8718d19571a4197ceee5cb8",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-15T17:48:12+08:00"
+      }
     },
     {
       "id": "github-658041d9da6acb1a573f6a1f",
@@ -2037,8 +2180,8 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T04:13:23Z",
       "createdAt": "2023-06-26T19:39:32Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
-      "stars": 190205,
+      "checkedAt": "2026-12-15T17:43:52+08:00",
+      "stars": 190209,
       "language": "Go",
       "tags": [
         "deepseek",
@@ -2077,7 +2220,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T03:27:59Z",
       "createdAt": "2023-02-08T22:28:03Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 157285,
       "language": "Python",
       "tags": [
@@ -2115,9 +2258,9 @@
       "license": "mit",
       "lastActivityAt": "2026-12-14T15:00:11.000Z",
       "createdAt": "2026-12-12T15:40:56.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
-      "likes": 2446,
+      "likes": 2452,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -2158,7 +2301,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00"
     },
     {
       "id": "hf-2416ce1fc1f90fdf0baa8b72",
@@ -2179,7 +2322,7 @@
       "license": "cc-by-nc-sa-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-14T08:33:15.000Z",
       "createdAt": "2026-12-07T13:00:28.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 139,
       "likes": 0,
       "pipeline": "unknown",
@@ -2218,7 +2361,22 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00",
+      "profileAttemptHash": "fc6a6e8d24c54bb1acdf8e9d8bf7608b7a93eda2c071b6beaa5f9f595e5db8f4",
+      "profileAttemptTime": 1797328180.9815414,
+      "profile": {
+        "plain": "评分录音质量",
+        "sample": "给一段电话通话录音打分，得到其质量等级",
+        "purpose": "评估语音通话质量",
+        "summary": "该模型可对录音进行评分，输出1-5分的评级。它基于训练数据优化，能准确判断录音质量。模型支持多种语言，适用于语音通话质量评估。",
+        "difference": "本版本模型在原有基础上添加了评分头，专门用于评估录音质量，支持GGUF和Safetensors格式。",
+        "example": "例如：评估一段电话通话录音的质量，输出1-5分的评级。",
+        "requirements": "需要Python 3.12环境，安装匹配的PyTorch和TorchAudio版本，以及一个WAV格式的录音文件。",
+        "start": "在Python 3.12环境中，安装匹配的PyTorch和TorchAudio版本，然后运行提供的shell命令。",
+        "cardHash": "fc6a6e8d24c54bb1acdf8e9d8bf7608b7a93eda2c071b6beaa5f9f595e5db8f4",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-15T17:51:19+08:00"
+      }
     },
     {
       "id": "hf-98c04c4eca67305d5518aa2b",
@@ -2239,7 +2397,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-14T08:30:51.000Z",
       "createdAt": "2026-12-07T10:42:40.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 3494,
       "likes": 2,
       "pipeline": "feature-extraction",
@@ -2318,7 +2476,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-14T08:30:50.000Z",
       "createdAt": "2026-12-07T10:41:38.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1911,
       "likes": 21,
       "pipeline": "feature-extraction",
@@ -2440,7 +2598,20 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00",
+      "profileAttemptHash": "d6fea86807db7312e11af1a43a49452c2a5e9079dc5dda271370e1f72c333fc7",
+      "profileAttemptTime": 1797328092.3309922,
+      "profile": {
+        "purpose": "多模态数据统一表示",
+        "summary": "WeMM-Embedding-Omni-5B-FP8 是一个用于多模态数据统一表示的模型，能够将文本、图像、视频、音频等不同模态的数据映射到共享的向量空间中。该模型支持对视频及其音轨的联合编码，并处理多模态输入。其特点在于使用FP8量化格式，适用于需要高效推理的场景。",
+        "difference": "本版本采用FP8量化格式，适用于需要高效推理的场景，且使用Safetensors权重格式，适配sentence-transformers框架。",
+        "example": "例如：将一段视频和其音轨输入模型，生成一个综合的向量表示用于相似性检索。",
+        "requirements": "需要安装CUDA兼容的PyTorch环境（包括TorchVision和TorchAudio），以及模型依赖。模型使用Transformers 5.11.0，Sentence Transformers适配器使用5.7.0。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "d6fea86807db7312e11af1a43a49452c2a5e9079dc5dda271370e1f72c333fc7",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-15T17:49:40+08:00"
+      }
     },
     {
       "id": "hf-d7e7404dc4f2fe73a99db379",
@@ -2461,7 +2632,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-14T08:30:48.000Z",
       "createdAt": "2026-12-07T10:41:24.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1315,
       "likes": 9,
       "pipeline": "feature-extraction",
@@ -2571,7 +2742,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00"
     },
     {
       "id": "hf-5d3b2e0cef0f05fc88fb920e",
@@ -2622,7 +2793,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00"
     },
     {
       "id": "hf-7eeb6d80d861080fe11eb661",
@@ -2678,7 +2849,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00"
     },
     {
       "id": "hf-b5da72c1579101836e15e683",
@@ -2733,7 +2904,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00"
     },
     {
       "id": "github-16ca0aba58ecaeda9ffed6fd",
@@ -2754,7 +2925,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-13T12:47:40Z",
       "createdAt": "2020-08-10T14:38:24Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 26188,
       "language": "Python",
       "tags": [
@@ -2789,7 +2960,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-12T05:41:19.000Z",
       "createdAt": "2026-10-19T01:34:35.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 48351,
       "likes": 468,
       "pipeline": "text-to-image",
@@ -2870,7 +3041,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-12T05:41:19.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -2904,138 +3075,6 @@
       "verification": "已读取 JSON 并核对节点图结构；尚未在本机安装模型运行。"
     },
     {
-      "id": "hf-workflow-7952de8ea8e31f8e27e81990",
-      "kind": "workflow",
-      "resourceType": "workflow-file",
-      "title": "H3 提示词增强 · 首尾帧流程",
-      "originalTitle": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/minimax_h3_gemma4_pe_fl2va.json",
-      "summary": "作者提供的 ComfyUI 首尾帧提示增强流程，将用户指令和任务上下文组织为 H3 的音视频描述；提示增强模型本身不生成视频。",
-      "category": "ComfyUI 工作流",
-      "platform": "Hugging Face",
-      "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_fl2va.json",
-      "downloadURL": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/resolve/main/minimax_h3_gemma4_pe_fl2va.json",
-      "sources": [
-        {
-          "title": "工作流 JSON 原文件",
-          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_fl2va.json"
-        },
-        {
-          "title": "配套模型与作者说明",
-          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
-        }
-      ],
-      "license": "apache-2.0",
-      "lastActivityAt": "2026-12-15T09:18:49.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
-      "tags": [
-        "ComfyUI",
-        "工作流 JSON"
-      ],
-      "assetType": "可下载工作流 · JSON",
-      "fit": "已经使用 MiniMax-H3、希望把提示词增强步骤接进节点流程的创作者。",
-      "start": "下载 JSON 并导入 ComfyUI，选择与首尾帧任务对应的流程，按作者说明配置 PE 权重与配套模型。",
-      "requirements": "需要对应 Gemma4 PE 模型及工作流节点。标准与量化权重需匹配加载器；若后续生成视频，还需完整 H3 模型。",
-      "relatedModels": [
-        "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
-      ],
-      "nodeTypes": [
-        "BasicGuider",
-        "BasicScheduler",
-        "CLIPLoader",
-        "ComfyMathExpression",
-        "CreateVideo",
-        "KSamplerSelect",
-        "LoadImage",
-        "LoraLoaderModelOnly",
-        "MiniMaxH3ImageToVideo",
-        "MiniMaxH3SigmaShift",
-        "PreviewAny",
-        "PrimitiveInt",
-        "PrimitiveStringMultiline",
-        "RandomNoise",
-        "SamplerCustomAdvanced",
-        "SaveVideo",
-        "StringFormat",
-        "StringTrim",
-        "TextGenerateV2",
-        "UNETLoader",
-        "VAEDecode",
-        "VAEDecodeAudio",
-        "VAELoader"
-      ],
-      "nodeCount": 32,
-      "workflowFormat": "ComfyUI UI JSON",
-      "mode": "resource",
-      "curated": true,
-      "verification": "已读取 JSON 并核对节点图结构；尚未在本机安装模型运行。"
-    },
-    {
-      "id": "hf-workflow-a602ba799a96d3ba5bbec65e",
-      "kind": "workflow",
-      "resourceType": "workflow-file",
-      "title": "H3 提示词增强 · 多参考流程",
-      "originalTitle": "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/minimax_h3_gemma4_pe_ref2va.json",
-      "summary": "作者提供的 ComfyUI 多参考提示增强流程，将用户指令和任务上下文组织为 H3 的音视频描述；提示增强模型本身不生成视频。",
-      "category": "ComfyUI 工作流",
-      "platform": "Hugging Face",
-      "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_ref2va.json",
-      "downloadURL": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/resolve/main/minimax_h3_gemma4_pe_ref2va.json",
-      "sources": [
-        {
-          "title": "工作流 JSON 原文件",
-          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend/blob/main/minimax_h3_gemma4_pe_ref2va.json"
-        },
-        {
-          "title": "配套模型与作者说明",
-          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
-        }
-      ],
-      "license": "apache-2.0",
-      "lastActivityAt": "2026-12-15T09:18:49.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
-      "tags": [
-        "ComfyUI",
-        "工作流 JSON"
-      ],
-      "assetType": "可下载工作流 · JSON",
-      "fit": "已经使用 MiniMax-H3、希望把提示词增强步骤接进节点流程的创作者。",
-      "start": "下载 JSON 并导入 ComfyUI，选择与多参考任务对应的流程，按作者说明配置 PE 权重与配套模型。",
-      "requirements": "需要对应 Gemma4 PE 模型及工作流节点。标准与量化权重需匹配加载器；若后续生成视频，还需完整 H3 模型。",
-      "relatedModels": [
-        "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend"
-      ],
-      "nodeTypes": [
-        "BasicGuider",
-        "BasicScheduler",
-        "CLIPLoader",
-        "ComfyMathExpression",
-        "CreateVideo",
-        "KSamplerSelect",
-        "LoadImage",
-        "LoraLoaderModelOnly",
-        "MiniMaxH3ReferenceToVideo",
-        "MiniMaxH3SigmaShift",
-        "PreviewAny",
-        "PrimitiveInt",
-        "PrimitiveStringMultiline",
-        "RandomNoise",
-        "SamplerCustomAdvanced",
-        "SaveVideo",
-        "StringFormat",
-        "StringTrim",
-        "TextGenerateV2",
-        "UNETLoader",
-        "VAEDecode",
-        "VAEDecodeAudio",
-        "VAELoader"
-      ],
-      "nodeCount": 34,
-      "workflowFormat": "ComfyUI UI JSON",
-      "mode": "resource",
-      "curated": true,
-      "verification": "已读取 JSON 并核对节点图结构；尚未在本机安装模型运行。"
-    },
-    {
       "id": "github-4162de57a7d897ac296912d0",
       "kind": "software",
       "title": "CosyVoice · 语音生成项目",
@@ -3054,8 +3093,8 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-12-11T07:28:19Z",
       "createdAt": "2024-07-03T02:59:22Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 24758,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 24757,
       "language": "Python",
       "tags": [
         "audio-generation",
@@ -3291,7 +3330,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:52+08:00",
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00",
       "profileAttemptHash": "b7160928dadeb62b13621e26e9fb9ecc57465a1b0553e3faeb7cf40608a05f0b",
       "profileAttemptTime": 1796890791.9754117,
       "profile": {
@@ -3406,7 +3445,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-08T06:26:25.000Z",
       "createdAt": "2026-12-03T02:46:44.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 207607,
       "likes": 1062,
       "pipeline": "image-text-to-text",
@@ -3483,9 +3522,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-08T06:25:25.000Z",
       "createdAt": "2026-12-03T02:45:46.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 313071,
-      "likes": 9721,
+      "likes": 9725,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -3876,7 +3915,7 @@
       "license": "cc-by-nc-sa-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-07T14:49:40.000Z",
       "createdAt": "2026-11-30T14:04:55.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 3113,
       "likes": 36,
       "pipeline": "audio-classification",
@@ -3951,7 +3990,7 @@
       "license": "cc-by-nc-sa-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-07T13:58:24.000Z",
       "createdAt": "2026-11-30T13:58:53.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 1671,
       "likes": 130,
       "pipeline": "audio-classification",
@@ -4026,7 +4065,7 @@
       "license": "cc-by-nc-sa-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-07T12:18:54.000Z",
       "createdAt": "2026-12-06T23:37:19.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 0,
       "likes": 0,
       "pipeline": "unknown",
@@ -4718,7 +4757,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-04T21:08:58.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -4780,7 +4819,7 @@
       ],
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-04T21:08:58.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -4837,7 +4876,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-04T21:08:58.000Z",
       "createdAt": "2026-11-19T08:45:40.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 26083,
       "likes": 89,
       "pipeline": "text-to-image",
@@ -4873,10 +4912,6 @@
           "value": "OpenMOSS-Team/MOSS-Image-SFT"
         }
       ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:53+08:00",
-      "profileAttemptHash": "d713dbcb857eb69fc2444135ef89ef6bd7cc621c9dd9b9515fc9efadcf51f1d9",
-      "profileAttemptTime": 1797327409.0547278,
       "profile": {
         "plain": "生成图像",
         "sample": "给它一个描述，比如‘一个海边的日落’，得到一张符合描述的图片。",
@@ -4889,7 +4924,9 @@
         "cardHash": "d713dbcb857eb69fc2444135ef89ef6bd7cc621c9dd9b9515fc9efadcf51f1d9",
         "engine": "Qwen3-4B / official-model-card",
         "generatedAt": "2026-12-15T17:38:28+08:00"
-      }
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-15T17:32:53+08:00"
     },
     {
       "id": "hf-11c0a69440e88b2339bd9719",
@@ -4910,7 +4947,7 @@
       "license": "cc-by-nc-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-04T10:24:28.000Z",
       "createdAt": "2026-12-04T09:17:50.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 6858,
       "likes": 643,
       "pipeline": "text-generation",
@@ -4989,7 +5026,7 @@
       "license": "openmdw-1.1 · 使用前核对条款",
       "lastActivityAt": "2026-12-03T11:21:18.000Z",
       "createdAt": "2026-11-19T16:48:00.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1550,
       "likes": 77,
       "pipeline": "text-to-image",
@@ -5068,7 +5105,7 @@
       ],
       "license": "openmdw-1.1 · 使用前核对条款",
       "lastActivityAt": "2026-12-03T11:21:18.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "tags": [
         "ComfyUI",
         "工作流 JSON"
@@ -5159,7 +5196,7 @@
         "generatedAt": "2026-12-12T17:31:31+08:00"
       },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:53+08:00",
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00",
       "profileAttemptHash": "e693829cfbe311d63b528be80218d5e4c58c9cbe60b9cac8c8d3398efe231c34",
       "profileAttemptTime": 1797067828.9012976
     },
@@ -5217,7 +5254,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:53+08:00",
+      "cardCheckedAt": "2026-12-15T17:43:54+08:00",
       "profileAttemptHash": "e40fce91abe44236d78760e47247051069498f28835abbbd0133fc919d8752bc",
       "profileAttemptTime": 1797125724.890279,
       "profile": {
@@ -5656,7 +5693,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-01T09:39:01.000Z",
       "createdAt": "2026-11-18T09:54:14.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 21378,
       "likes": 27,
       "pipeline": "image-text-to-text",
@@ -5974,7 +6011,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-30T14:23:50.000Z",
       "createdAt": "2026-07-26T06:42:34.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 50508,
       "likes": 188,
       "pipeline": "text-to-video",
@@ -6329,7 +6366,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:27.000Z",
       "createdAt": "2026-08-10T11:03:11.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 239,
       "likes": 45,
       "pipeline": "image-to-video",
@@ -6400,7 +6437,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:26.000Z",
       "createdAt": "2026-06-17T11:19:45.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 2110,
       "likes": 73,
       "pipeline": "video-to-video",
@@ -6475,7 +6512,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:58:25.000Z",
       "createdAt": "2026-09-10T08:57:31.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 158425,
       "likes": 26,
       "pipeline": "video-to-video",
@@ -6625,7 +6662,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T07:45:13.000Z",
       "createdAt": "2026-11-17T03:45:14.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 5044,
       "likes": 28,
       "pipeline": "image-text-to-text",
@@ -6700,7 +6737,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T07:45:12.000Z",
       "createdAt": "2026-11-17T03:44:46.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 29866,
       "likes": 615,
       "pipeline": "image-text-to-text",
@@ -7009,7 +7046,7 @@
       "license": "GPL-3.0",
       "lastActivityAt": "2026-11-24T19:13:40Z",
       "createdAt": "2023-09-23T23:57:29Z",
-      "checkedAt": "2026-12-15T17:32:48+08:00",
+      "checkedAt": "2026-12-15T17:43:51+08:00",
       "stars": 1962,
       "language": "Python",
       "tags": [],
@@ -7472,7 +7509,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:54+08:00",
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00",
       "profileAttemptHash": "4862f5b62e835d954ac7148932899c5b3547527b8187f1166bba92de96a6ab63",
       "profileAttemptTime": 1797125816.3671691,
       "profile": {
@@ -7506,7 +7543,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:23:11.000Z",
       "createdAt": "2026-11-17T06:40:59.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 16349,
       "likes": 9,
       "pipeline": "image-text-to-text",
@@ -7578,7 +7615,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:23:08.000Z",
       "createdAt": "2026-11-17T06:22:47.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 4587,
       "likes": 16,
       "pipeline": "image-text-to-text",
@@ -7650,7 +7687,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:22:34.000Z",
       "createdAt": "2026-11-17T06:40:45.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 11710,
       "likes": 5,
       "pipeline": "unknown",
@@ -7726,7 +7763,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-23T11:22:30.000Z",
       "createdAt": "2026-11-16T11:50:56.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 3949,
       "likes": 5,
       "pipeline": "unknown",
@@ -7887,7 +7924,7 @@
       "license": "BSD-2-Clause",
       "lastActivityAt": "2026-11-21T12:32:21Z",
       "createdAt": "2022-12-09T02:34:23Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 26828,
       "language": "Python",
       "tags": [
@@ -7924,7 +7961,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T06:46:42.000Z",
       "createdAt": "2024-08-28T09:02:15.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 919162,
       "likes": 529,
       "pipeline": "image-text-to-text",
@@ -8008,7 +8045,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-20T06:46:39.000Z",
       "createdAt": "2026-04-21T07:50:43.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1546576,
       "likes": 2348,
       "pipeline": "image-text-to-text",
@@ -8240,7 +8277,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-19T14:49:47.000Z",
       "createdAt": "2024-07-31T19:58:05.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 285718,
       "likes": 7109,
       "pipeline": "text-to-image",
@@ -8316,7 +8353,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-19T14:49:41.000Z",
       "createdAt": "2025-01-28T00:14:17.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 58,
       "pipeline": "text-to-image",
@@ -8376,9 +8413,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-19T14:41:01.000Z",
       "createdAt": "2024-07-31T21:13:44.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 285771,
-      "likes": 16260,
+      "likes": 16262,
       "pipeline": "text-to-image",
       "tags": [
         "diffusers",
@@ -8531,7 +8568,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-18T22:00:05.000Z",
       "createdAt": "2025-07-27T06:56:12.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 14465991,
       "likes": 1098,
       "pipeline": "image-to-video",
@@ -8598,7 +8635,7 @@
       ],
       "license": "mit（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-11-18T18:53:48.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 1689,
       "tags": [
         "HF Spaces",
@@ -8637,7 +8674,7 @@
       ],
       "license": "mit（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-11-18T17:17:49.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 5184,
       "tags": [
         "HF Spaces",
@@ -8676,7 +8713,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-17T07:02:59Z",
       "createdAt": "2023-08-17T10:05:38Z",
-      "checkedAt": "2026-12-15T17:32:49+08:00",
+      "checkedAt": "2026-12-15T17:43:52+08:00",
       "stars": 4323,
       "language": "Python",
       "tags": [],
@@ -8707,7 +8744,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-13T10:58:15Z",
       "createdAt": "2024-08-09T11:19:52Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 19638,
       "language": "Python",
       "tags": [
@@ -8744,7 +8781,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-11-13T01:07:15Z",
       "createdAt": "2025-02-25T18:03:11Z",
-      "checkedAt": "2026-12-15T17:32:48+08:00",
+      "checkedAt": "2026-12-15T17:43:51+08:00",
       "stars": 6856,
       "language": "Python",
       "tags": [],
@@ -8775,7 +8812,7 @@
       "license": "mit",
       "lastActivityAt": "2026-11-10T02:22:56.000Z",
       "createdAt": "2026-10-17T02:40:38.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 489595,
       "likes": 5963,
       "pipeline": "image-text-to-text",
@@ -8996,9 +9033,9 @@
       "license": "mit",
       "lastActivityAt": "2026-10-16T09:27:28.000Z",
       "createdAt": "2026-09-10T02:17:58.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 455631,
-      "likes": 5031,
+      "likes": 5033,
       "pipeline": "image-text-to-text",
       "tags": [
         "transformers",
@@ -9072,7 +9109,7 @@
       ],
       "license": "自定义或未明确许可，查看原项目（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-10-11T11:32:46.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "likes": 124,
       "tags": [
         "HF Spaces",
@@ -9190,7 +9227,7 @@
       "license": "mit",
       "lastActivityAt": "2026-09-01T09:22:10.000Z",
       "createdAt": "2026-08-31T06:16:18.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 28893,
       "likes": 907,
       "pipeline": "image-text-to-text",
@@ -9430,7 +9467,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-13T02:20:09.000Z",
       "createdAt": "2026-08-06T06:09:59.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 31381,
       "likes": 20,
       "pipeline": "unknown",
@@ -9507,7 +9544,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-13T02:19:44.000Z",
       "createdAt": "2026-08-06T06:12:58.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 17003,
       "likes": 16,
       "pipeline": "unknown",
@@ -9656,7 +9693,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-08-09T04:09:19.000Z",
       "createdAt": "2026-07-14T09:16:12.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 0,
       "likes": 412,
       "pipeline": "unknown",
@@ -9785,7 +9822,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-07-17T09:01:53.000Z",
       "createdAt": "2026-07-10T08:41:49.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 4755,
       "likes": 192,
       "pipeline": "image-to-video",
@@ -9861,7 +9898,7 @@
       ],
       "license": "apache-2.0（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-06-09T06:13:30.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 2483,
       "tags": [
         "HF Spaces",
@@ -9901,7 +9938,7 @@
       ],
       "license": "自定义或未明确许可，查看原项目（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-06-05T06:37:46.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 934,
       "tags": [
         "HF Spaces",
@@ -9940,7 +9977,7 @@
       ],
       "license": "自定义或未明确许可，查看原项目（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2026-06-05T06:37:33.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 877,
       "tags": [
         "HF Spaces",
@@ -9981,7 +10018,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-04-22T16:50:17.000Z",
       "createdAt": "2026-04-17T21:38:35.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 158187,
       "likes": 1854,
       "pipeline": "token-classification",
@@ -10057,7 +10094,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-01-14T18:38:05.000Z",
       "createdAt": "2025-09-18T18:51:08.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 57604,
       "likes": 285,
       "pipeline": "text-generation",
@@ -10137,7 +10174,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2025-12-12T07:36:26.000Z",
       "createdAt": "2025-12-11T22:39:34.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 3020,
       "likes": 208,
       "pipeline": "text-generation",
@@ -10210,7 +10247,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2025-10-29T11:13:59.000Z",
       "createdAt": "2025-09-18T18:50:45.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:54+08:00",
       "downloads": 24632,
       "likes": 120,
       "pipeline": "text-generation",
@@ -10290,7 +10327,7 @@
       ],
       "license": "apache-2.0（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2025-09-01T07:36:07.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 461,
       "tags": [
         "HF Spaces",
@@ -10328,7 +10365,7 @@
       ],
       "license": "apache-2.0（Space 代码，模型许可另看模型卡）",
       "lastActivityAt": "2025-07-30T09:42:56.000Z",
-      "checkedAt": "2026-12-15T17:32:58+08:00",
+      "checkedAt": "2026-12-15T17:43:56+08:00",
       "likes": 1220,
       "tags": [
         "HF Spaces",
@@ -10358,7 +10395,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10402,7 +10439,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10447,7 +10484,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10492,7 +10529,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10534,7 +10571,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10577,7 +10614,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10621,7 +10658,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10687,7 +10724,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10738,7 +10775,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10790,7 +10827,7 @@
       "platform": "GitHub",
       "mode": "resource",
       "curated": true,
-      "checkedAt": "2026-12-15T17:32:59+08:00",
+      "checkedAt": "2026-12-15T17:43:57+08:00",
       "sources": [
         {
           "title": "查看原文件",
@@ -10821,6 +10858,106 @@
       "verification": "已核对流程文件的结构，未逐个运行。"
     },
     {
+      "id": "github-799d7bb421e17080c5f98371",
+      "kind": "workflow",
+      "title": "paipiange/gongzuotai",
+      "originalTitle": "paipiange/gongzuotai",
+      "summary": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
+      "originalSummary": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
+      "category": "ComfyUI 工作流",
+      "platform": "GitHub",
+      "url": "https://github.com/paipiange/gongzuotai",
+      "sources": [
+        {
+          "title": "paipiange/gongzuotai · 项目主页",
+          "url": "https://github.com/paipiange/gongzuotai"
+        }
+      ],
+      "license": "MIT",
+      "lastActivityAt": "2026-12-15T09:43:34Z",
+      "createdAt": "2026-11-15T03:15:43Z",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 243,
+      "language": "TypeScript",
+      "tags": [
+        "ai-content",
+        "ai-workbench",
+        "comfyui",
+        "content-creation",
+        "deepseek-harness",
+        "plugin",
+        "remotion",
+        "wechat"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "社区流程 / 组件",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "paipiange/gongzuotai · 项目介绍",
+        "summary": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
+        "sourceHash": "426ba3b8bc05a954755ebf31f4c526a0e7afb2c631f8afbd32738e751ad84a1e",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-15T17:34:59+08:00",
+        "style": "natural-zh",
+        "simple": "AI内容创作工作台支持多平台发布。"
+      }
+    },
+    {
+      "id": "github-ef019c07dc2234a1eb23f353",
+      "kind": "software",
+      "title": "JetBrains/thinkrail",
+      "originalTitle": "JetBrains/thinkrail",
+      "summary": "ThinkRail is the agentic IDE that gets better every time you use it",
+      "originalSummary": "ThinkRail is the agentic IDE that gets better every time you use it",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "sources": [
+        {
+          "title": "JetBrains/thinkrail · 项目主页",
+          "url": "https://github.com/JetBrains/thinkrail"
+        }
+      ],
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-12-15T09:43:24Z",
+      "createdAt": "2026-07-08T07:40:43Z",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 8596,
+      "language": "TypeScript",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-coding",
+        "ai-tools",
+        "pi-agent",
+        "pi-agent-extension"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "JetBrains/thinkrail · 项目介绍",
+        "summary": "一款不断改进的AI智能体IDE",
+        "sourceHash": "c1a7c01d6fefa58a300d76984ef05ab366bcc24518520f9abe0fc8fecdcc812b",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:42:40+08:00",
+        "style": "natural-zh",
+        "simple": "AI智能体工具不断优化"
+      }
+    },
+    {
       "id": "github-b874636b4422c25061a91e4d",
       "kind": "software",
       "title": "nocobase/nocobase",
@@ -10837,9 +10974,9 @@
         }
       ],
       "license": "自定义或未明确许可，查看原项目",
-      "lastActivityAt": "2026-12-15T09:31:51Z",
+      "lastActivityAt": "2026-12-15T09:43:03Z",
       "createdAt": "2020-10-24T07:27:48Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 25280,
       "language": "TypeScript",
       "tags": [
@@ -10871,6 +11008,53 @@
       }
     },
     {
+      "id": "github-cdd649ed7d0d116a51839b3c",
+      "kind": "software",
+      "title": "ashhart/TensorFold",
+      "originalTitle": "ashhart/TensorFold",
+      "summary": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "originalSummary": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "category": "GitHub 软件",
+      "platform": "GitHub",
+      "url": "https://github.com/ashhart/TensorFold",
+      "sources": [
+        {
+          "title": "ashhart/TensorFold · 项目主页",
+          "url": "https://github.com/ashhart/TensorFold"
+        }
+      ],
+      "license": "Apache-2.0",
+      "lastActivityAt": "2026-12-15T09:42:17Z",
+      "createdAt": "2026-06-19T20:27:39Z",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 2756,
+      "language": "Zig",
+      "tags": [
+        "ai",
+        "ai-tools",
+        "llm",
+        "llm-inference",
+        "llm-tools"
+      ],
+      "mode": "resource",
+      "curated": false,
+      "assetType": "软件项目",
+      "fit": "按仓库说明判断是否适合你的任务。",
+      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
+      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "TensorFold 项目",
+        "summary": "LLM 推理引擎支持金属、CUDA 和 Vulkan。",
+        "sourceHash": "8e368ef03e8e8635b4175456becb312f96d987f6a52a1728c24d1297fb5199c4",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-11-23T15:40:18+08:00",
+        "style": "natural-zh",
+        "simple": "TensorFold 是一个支持多种图形API的LLM推理引擎。"
+      }
+    },
+    {
       "id": "github-4e0f88cc765227cf817a9385",
       "kind": "software",
       "title": "lexmount/moli",
@@ -10887,9 +11071,9 @@
         }
       ],
       "license": "Apache-2.0",
-      "lastActivityAt": "2026-12-15T09:27:11Z",
+      "lastActivityAt": "2026-12-15T09:41:22Z",
       "createdAt": "2026-08-10T13:20:30Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 25120,
       "language": "Rust",
       "tags": [
@@ -10939,8 +11123,8 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T09:25:49Z",
       "createdAt": "2020-01-18T13:39:04Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 37720,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 37721,
       "language": "TypeScript",
       "tags": [
         "ai-coding",
@@ -10971,53 +11155,6 @@
       }
     },
     {
-      "id": "github-cdd649ed7d0d116a51839b3c",
-      "kind": "software",
-      "title": "ashhart/TensorFold",
-      "originalTitle": "ashhart/TensorFold",
-      "summary": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "originalSummary": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "category": "GitHub 软件",
-      "platform": "GitHub",
-      "url": "https://github.com/ashhart/TensorFold",
-      "sources": [
-        {
-          "title": "ashhart/TensorFold · 项目主页",
-          "url": "https://github.com/ashhart/TensorFold"
-        }
-      ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-12-15T09:25:19Z",
-      "createdAt": "2026-06-19T20:27:39Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 2756,
-      "language": "Zig",
-      "tags": [
-        "ai",
-        "ai-tools",
-        "llm",
-        "llm-inference",
-        "llm-tools"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "软件项目",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "TensorFold 项目",
-        "summary": "LLM 推理引擎支持金属、CUDA 和 Vulkan。",
-        "sourceHash": "8e368ef03e8e8635b4175456becb312f96d987f6a52a1728c24d1297fb5199c4",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:40:18+08:00",
-        "style": "natural-zh",
-        "simple": "TensorFold 是一个支持多种图形API的LLM推理引擎。"
-      }
-    },
-    {
       "id": "github-609ec4dc1edfe3f008087fdf",
       "kind": "software",
       "title": "Javis603/token-monitor",
@@ -11036,8 +11173,8 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T09:23:43Z",
       "createdAt": "2026-05-19T09:33:54Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 4373,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 4374,
       "language": "JavaScript",
       "tags": [
         "ai",
@@ -11086,7 +11223,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T09:20:50Z",
       "createdAt": "2026-04-21T06:04:19Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 2656,
       "language": "JavaScript",
       "tags": [
@@ -11134,7 +11271,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T09:15:39Z",
       "createdAt": "2026-06-03T13:00:34Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 6701,
       "language": "Python",
       "tags": [
@@ -11184,8 +11321,8 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T09:10:12Z",
       "createdAt": "2026-03-02T15:01:51Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 122015,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 122018,
       "language": "TypeScript",
       "tags": [
         "acpx",
@@ -11234,8 +11371,8 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-12-15T09:08:34Z",
       "createdAt": "2026-04-06T13:47:15Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 2936,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 2937,
       "language": "Go",
       "tags": [
         "ai-tools",
@@ -11284,7 +11421,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T09:07:50Z",
       "createdAt": "2026-06-03T21:57:36Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 285,
       "language": "多语言 / 未标注",
       "tags": [
@@ -11313,36 +11450,36 @@
       }
     },
     {
-      "id": "github-ef019c07dc2234a1eb23f353",
+      "id": "github-0ec8639931a870c978678b98",
       "kind": "software",
-      "title": "JetBrains/thinkrail",
-      "originalTitle": "JetBrains/thinkrail",
-      "summary": "ThinkRail is the agentic IDE that gets better every time you use it",
-      "originalSummary": "ThinkRail is the agentic IDE that gets better every time you use it",
+      "title": "yusufkaraaslan/Skill_Seekers",
+      "originalTitle": "yusufkaraaslan/Skill_Seekers",
+      "summary": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+      "originalSummary": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
       "category": "GitHub 软件",
       "platform": "GitHub",
-      "url": "https://github.com/JetBrains/thinkrail",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
       "sources": [
         {
-          "title": "JetBrains/thinkrail · 项目主页",
-          "url": "https://github.com/JetBrains/thinkrail"
+          "title": "yusufkaraaslan/Skill_Seekers · 项目主页",
+          "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
         }
       ],
-      "license": "Apache-2.0",
-      "lastActivityAt": "2026-12-15T08:57:26Z",
-      "createdAt": "2026-07-08T07:40:43Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 8595,
-      "language": "TypeScript",
+      "license": "MIT",
+      "lastActivityAt": "2026-12-15T09:05:43Z",
+      "createdAt": "2025-10-17T14:43:48Z",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "stars": 15509,
+      "language": "Python",
       "tags": [
-        "agent",
-        "agent-skills",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-coding",
         "ai-tools",
-        "pi-agent",
-        "pi-agent-extension"
+        "ast-parser",
+        "automation",
+        "claude-ai",
+        "claude-skills",
+        "code-analysis",
+        "conflict-detection",
+        "documentation"
       ],
       "mode": "resource",
       "curated": false,
@@ -11352,14 +11489,14 @@
       "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
       "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
       "translation": {
-        "title": "JetBrains/thinkrail · 项目介绍",
-        "summary": "一款不断改进的AI智能体IDE",
-        "sourceHash": "c1a7c01d6fefa58a300d76984ef05ab366bcc24518520f9abe0fc8fecdcc812b",
+        "title": "yusufkaraaslan/Skill_Seekers · 项目介绍",
+        "summary": "将文档网站、GitHub仓库和PDF转换为Claude AI技能，并自动检测冲突",
+        "sourceHash": "49da8b6e95addada2c5da907b8e2df38f27a8e7fc4c98afe07af00fc80e2826a",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:42:40+08:00",
+        "translatedAt": "2026-12-15T17:46:04+08:00",
         "style": "natural-zh",
-        "simple": "AI智能体工具不断优化"
+        "simple": "将文档网站、GitHub仓库和PDF转换为Claude AI技能，并自动检测冲突"
       }
     },
     {
@@ -11381,7 +11518,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T08:40:52Z",
       "createdAt": "2026-03-31T08:03:09Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 2944,
       "language": "TypeScript",
       "tags": [
@@ -11476,7 +11613,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T08:21:57Z",
       "createdAt": "2026-07-01T21:28:51Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 405,
       "language": "Python",
       "tags": [
@@ -11619,7 +11756,7 @@
       "license": "Apache-2.0",
       "lastActivityAt": "2026-12-15T07:02:53Z",
       "createdAt": "2026-03-25T18:15:24Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 6773,
       "language": "Python",
       "tags": [
@@ -11769,7 +11906,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T06:13:53Z",
       "createdAt": "2026-05-27T12:26:15Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 489,
       "language": "TypeScript",
       "tags": [
@@ -11801,56 +11938,6 @@
       }
     },
     {
-      "id": "github-799d7bb421e17080c5f98371",
-      "kind": "workflow",
-      "title": "paipiange/gongzuotai",
-      "originalTitle": "paipiange/gongzuotai",
-      "summary": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
-      "originalSummary": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
-      "category": "ComfyUI 工作流",
-      "platform": "GitHub",
-      "url": "https://github.com/paipiange/gongzuotai",
-      "sources": [
-        {
-          "title": "paipiange/gongzuotai · 项目主页",
-          "url": "https://github.com/paipiange/gongzuotai"
-        }
-      ],
-      "license": "MIT",
-      "lastActivityAt": "2026-12-15T06:12:20Z",
-      "createdAt": "2026-11-15T03:15:43Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "stars": 243,
-      "language": "TypeScript",
-      "tags": [
-        "ai-content",
-        "ai-workbench",
-        "comfyui",
-        "content-creation",
-        "deepseek-harness",
-        "plugin",
-        "remotion",
-        "wechat"
-      ],
-      "mode": "resource",
-      "curated": false,
-      "assetType": "社区流程 / 组件",
-      "fit": "按仓库说明判断是否适合你的任务。",
-      "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
-      "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
-      "translation": {
-        "title": "paipiange/gongzuotai · 项目介绍",
-        "summary": "面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号/小红书/知乎/头条多平台文案、配图、视频与 Q 版情侣漫画，一键选题到发布。",
-        "sourceHash": "426ba3b8bc05a954755ebf31f4c526a0e7afb2c631f8afbd32738e751ad84a1e",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-15T17:34:59+08:00",
-        "style": "natural-zh",
-        "simple": "AI内容创作工作台支持多平台发布。"
-      }
-    },
-    {
       "id": "github-708063aefc464821666eddd7",
       "kind": "workflow",
       "title": "WASasquatch/was-node-suite-comfyui",
@@ -11869,7 +11956,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T06:05:31Z",
       "createdAt": "2023-03-24T03:36:16Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 1921,
       "language": "Python",
       "tags": [
@@ -11919,7 +12006,7 @@
       "license": "GPL-3.0",
       "lastActivityAt": "2026-12-15T06:05:11Z",
       "createdAt": "2024-04-14T01:08:32Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 1083,
       "language": "Python",
       "tags": [
@@ -11965,7 +12052,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T05:49:25Z",
       "createdAt": "2023-08-14T00:25:25Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 3758,
       "language": "JavaScript",
       "tags": [
@@ -12010,7 +12097,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-12-15T05:17:03Z",
       "createdAt": "2026-06-02T03:14:24Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 281,
       "language": "JavaScript",
       "tags": [
@@ -12060,7 +12147,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-15T04:18:15Z",
       "createdAt": "2023-03-17T07:27:25Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 1715,
       "language": "Dockerfile",
       "tags": [
@@ -12155,7 +12242,7 @@
       "license": "mit",
       "lastActivityAt": "2026-12-15T03:38:16.000Z",
       "createdAt": "2026-12-07T14:17:43.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 317,
       "pipeline": "text-to-speech",
@@ -12196,7 +12283,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-b379fd710ce2c9eb67231652",
@@ -12558,7 +12645,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-14T21:06:48Z",
       "createdAt": "2025-11-12T11:44:04Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 2560,
       "language": "多语言 / 未标注",
       "tags": [
@@ -12757,7 +12844,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-14T16:53:17.000Z",
       "createdAt": "2026-12-04T16:26:26.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 22559,
       "likes": 572,
       "pipeline": "automatic-speech-recognition",
@@ -12804,7 +12891,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-eeeb339ca6f2148fec86c9de",
@@ -12825,7 +12912,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-14T16:53:16.000Z",
       "createdAt": "2026-12-04T16:26:20.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 29947,
       "likes": 1047,
       "pipeline": "automatic-speech-recognition",
@@ -12872,7 +12959,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-a78fd09ce73eacdd0c651bc7",
@@ -13043,7 +13130,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-14T09:56:22.000Z",
       "createdAt": "2026-11-24T18:03:27.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 274,
       "pipeline": "image-to-video",
@@ -13082,7 +13169,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-439d4a2a7e6f9d436585de30",
@@ -13103,7 +13190,7 @@
       "license": "cc-by-nc-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-14T07:40:06.000Z",
       "createdAt": "2026-12-08T21:06:28.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 40,
       "pipeline": "image-to-video",
@@ -13142,7 +13229,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-33ac0ce4eb41f8f59202fda9",
@@ -13163,7 +13250,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-14T07:01:24.000Z",
       "createdAt": "2026-12-08T09:53:44.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 77815,
       "likes": 231,
       "pipeline": "text-generation",
@@ -13202,7 +13289,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-cdb233d13d02d30bc3c59c96",
@@ -13570,7 +13657,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-14T04:10:36.000Z",
       "createdAt": "2026-11-25T06:11:16.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 310,
       "likes": 113,
       "pipeline": "translation",
@@ -13621,7 +13708,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-43dbc87b5d2a5578276bd188",
@@ -13642,7 +13729,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-14T04:10:34.000Z",
       "createdAt": "2026-11-25T06:14:56.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 398,
       "likes": 20,
       "pipeline": "translation",
@@ -13681,7 +13768,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-a76be59cfb287f1404d6a838",
@@ -13889,7 +13976,7 @@
       "license": "mit",
       "lastActivityAt": "2026-12-13T22:48:29.000Z",
       "createdAt": "2026-11-22T23:29:24.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 2364,
       "likes": 37,
       "pipeline": "image-to-video",
@@ -13924,7 +14011,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-9542d7fa52487c4afbe402b3",
@@ -14539,7 +14626,7 @@
       "license": "cc-by-nc-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-12T22:02:25.000Z",
       "createdAt": "2026-12-06T21:35:58.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 19022,
       "likes": 60,
       "pipeline": "text-to-speech",
@@ -14582,7 +14669,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-7f1e2fb3fc4b84204b5d0eea",
@@ -14796,7 +14883,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-fdca012e9d2cb7c7f1454246",
@@ -14817,9 +14904,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-12T17:23:38.000Z",
       "createdAt": "2026-12-10T07:48:52.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 14758,
-      "likes": 52,
+      "likes": 53,
       "pipeline": "image-to-video",
       "tags": [
         "minimax-h3",
@@ -14852,7 +14939,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-71d7d11ebcac056e3ab7093b",
@@ -14873,7 +14960,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-12T15:02:58.000Z",
       "createdAt": "2026-12-12T10:11:44.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 5088,
       "likes": 58,
       "pipeline": "text-to-image",
@@ -14912,7 +14999,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-797aa08675976495ff59f0f7",
@@ -15176,7 +15263,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-330ba99d58eb6a2d8093891f",
@@ -15247,7 +15334,7 @@
       "license": "cc-by-nc-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-11T14:26:43.000Z",
       "createdAt": "2026-12-09T19:39:49.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 332,
       "likes": 30,
       "pipeline": "automatic-speech-recognition",
@@ -15294,7 +15381,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:55+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-4b1b353f61fb31b8021a4958",
@@ -15463,7 +15550,7 @@
       "license": "gemma · 使用前核对条款",
       "lastActivityAt": "2026-12-11T07:32:36.000Z",
       "createdAt": "2026-07-07T11:08:02.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1104,
       "likes": 80,
       "pipeline": "image-text-to-text",
@@ -15514,7 +15601,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-8aca5a69c1b22e2cbcf1a132",
@@ -15535,7 +15622,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-11T07:30:51.000Z",
       "createdAt": "2026-07-17T13:46:01.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 4685,
       "likes": 490,
       "pipeline": "text-generation",
@@ -15582,7 +15669,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-dc38707063aa12136aec4a66",
@@ -15603,7 +15690,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-11T05:36:43.000Z",
       "createdAt": "2026-12-08T01:40:01.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 12974,
       "likes": 1526,
       "pipeline": "text-generation",
@@ -15654,7 +15741,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "github-d4101855d876634e93554b1b",
@@ -15821,7 +15908,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-10T12:51:39.000Z",
       "createdAt": "2026-12-02T06:08:10.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 714,
       "pipeline": "image-to-video",
@@ -15856,7 +15943,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:55+08:00"
     },
     {
       "id": "hf-721b32bda3e528393a127e68",
@@ -15877,7 +15964,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-10T09:05:17.000Z",
       "createdAt": "2026-12-04T05:44:10.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1922010,
       "likes": 1073,
       "pipeline": "text-generation",
@@ -15987,7 +16074,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "github-e537b3927e12ec0f14e8b6de",
@@ -16157,7 +16244,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-09T21:30:36.000Z",
       "createdAt": "2026-12-09T18:38:49.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 17674,
       "likes": 62,
       "pipeline": "text-to-image",
@@ -16196,7 +16283,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-27cb15115a0fdf53babca038",
@@ -16217,7 +16304,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-09T18:25:58.000Z",
       "createdAt": "2026-12-02T20:47:32.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 2241,
       "likes": 69,
       "pipeline": "image-to-image",
@@ -16256,7 +16343,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-70a245344b79a24f6fb2d468",
@@ -16277,9 +16364,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-09T18:25:56.000Z",
       "createdAt": "2026-12-01T19:10:20.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 7358,
-      "likes": 1130,
+      "likes": 1131,
       "pipeline": "image-to-image",
       "tags": [
         "diffusers",
@@ -16316,7 +16403,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-3ab4e7b28fd9581610de1144",
@@ -16337,7 +16424,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-09T18:20:53.000Z",
       "createdAt": "2026-12-07T17:02:52.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 352488,
       "likes": 953,
       "pipeline": "image-to-image",
@@ -16502,7 +16589,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-09T08:27:21.000Z",
       "createdAt": "2026-12-08T01:37:23.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 133026,
       "likes": 328,
       "pipeline": "text-generation",
@@ -16541,7 +16628,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-7a9cdb94018e4a54fd3106b6",
@@ -16562,9 +16649,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-09T05:04:08.000Z",
       "createdAt": "2026-12-04T05:56:38.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 447540,
-      "likes": 1665,
+      "likes": 1666,
       "pipeline": "text-generation",
       "tags": [
         "gguf",
@@ -16873,7 +16960,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-721ea8db82308cd11c01bf9e",
@@ -16894,7 +16981,7 @@
       "license": "cc-by-nc-sa-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-12-08T14:33:33.000Z",
       "createdAt": "2026-11-30T17:44:16.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 3,
       "pipeline": "video-text-to-text",
@@ -16935,7 +17022,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-1ff33a4752178ad88a0d0698",
@@ -16956,7 +17043,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-08T14:09:35.000Z",
       "createdAt": "2026-11-25T10:10:37.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 976,
       "likes": 38,
       "pipeline": "translation",
@@ -16995,7 +17082,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-d3eef0c1fbd4df0de82a1fe6",
@@ -17063,7 +17150,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:56+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-f597cd3eff4c379dc3617510",
@@ -17084,7 +17171,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-08T11:14:01.000Z",
       "createdAt": "2026-11-30T17:48:44.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 0,
       "likes": 3,
       "pipeline": "video-text-to-text",
@@ -17125,7 +17212,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-4386381a2c22ea9a71a6cf20",
@@ -17146,7 +17233,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-08T04:32:40.000Z",
       "createdAt": "2026-11-17T08:53:50.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 4500,
       "likes": 51,
       "pipeline": "video-text-to-text",
@@ -17193,7 +17280,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-9fc48243fc3d7a14fef92250",
@@ -17214,7 +17301,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-12-08T04:32:19.000Z",
       "createdAt": "2026-11-17T08:58:14.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 4349,
       "likes": 29,
       "pipeline": "video-text-to-text",
@@ -17261,7 +17348,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "github-d7401d544aee1e974f482e21",
@@ -17381,7 +17468,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-05T15:13:57.000Z",
       "createdAt": "2026-12-05T06:58:02.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 101865,
       "likes": 339,
       "pipeline": "text-generation",
@@ -17428,7 +17515,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-22ba0f95a3a980ca13206cbd",
@@ -17449,7 +17536,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-12-04T03:30:35.000Z",
       "createdAt": "2026-11-23T19:59:25.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 54345,
       "likes": 3177,
       "pipeline": "text-generation",
@@ -17500,7 +17587,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-078df93e402ededd1206827b",
@@ -17521,7 +17608,7 @@
       "license": "mit",
       "lastActivityAt": "2026-12-02T12:21:01.000Z",
       "createdAt": "2026-11-24T08:51:19.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 14246,
       "likes": 1484,
       "pipeline": "image-to-image",
@@ -17559,7 +17646,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-4158b290b4f4658fa7f67e20",
@@ -17580,7 +17667,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-27T09:50:10.000Z",
       "createdAt": "2026-11-17T02:09:48.000Z",
-      "checkedAt": "2026-12-15T17:32:51+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 150565,
       "likes": 79,
       "pipeline": "translation",
@@ -17612,7 +17699,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-fafdd2a02775a643308471cf",
@@ -17633,9 +17720,9 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-26T10:57:37.000Z",
       "createdAt": "2026-07-23T07:55:24.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 3258686,
-      "likes": 15661,
+      "likes": 15662,
       "pipeline": "image-to-video",
       "tags": [
         "diffusion-single-file",
@@ -17672,7 +17759,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-20bbf1b1852e28a21c6b746a",
@@ -17693,7 +17780,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-24T04:56:04.000Z",
       "createdAt": "2026-07-28T10:45:18.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 6092772,
       "likes": 7303,
       "pipeline": "image-text-to-video",
@@ -17769,7 +17856,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-19T14:15:56.000Z",
       "createdAt": "2026-10-13T10:58:40.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 126756,
       "likes": 1316,
       "pipeline": "image-to-image",
@@ -17812,7 +17899,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-931794f139c493ebfc3ee782",
@@ -17833,7 +17920,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-11-19T14:15:46.000Z",
       "createdAt": "2026-10-14T12:00:13.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 917044,
       "likes": 4978,
       "pipeline": "image-to-image",
@@ -17876,7 +17963,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-21cc0e041a70d2dd21d353cd",
@@ -17897,7 +17984,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-11-12T02:53:46.000Z",
       "createdAt": "2025-02-08T19:18:45.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 193842,
       "likes": 348,
       "pipeline": "image-text-to-text",
@@ -17948,7 +18035,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-03c1b9df47efcbdd6c2a2f01",
@@ -17969,7 +18056,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-10-29T06:46:37.000Z",
       "createdAt": "2026-10-01T04:34:57.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 141775,
       "likes": 1395,
       "pipeline": "text-to-speech",
@@ -18012,7 +18099,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:57+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "github-dfc81ced2e305adfaa6ac70f",
@@ -18033,7 +18120,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-10-24T05:51:26Z",
       "createdAt": "2026-03-12T23:34:21Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 129,
       "language": "Astro",
       "tags": [
@@ -18083,7 +18170,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-10-06T08:46:50.000Z",
       "createdAt": "2024-10-28T08:29:09.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 225829,
       "likes": 793,
       "pipeline": "text-to-speech",
@@ -18130,7 +18217,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:58+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "github-f198de6ca744235b27c1c206",
@@ -18151,7 +18238,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-09-07T17:16:09Z",
       "createdAt": "2025-08-04T04:55:26Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 57,
       "language": "Python",
       "tags": [
@@ -18201,7 +18288,7 @@
       "license": "cc-by-4.0 · 使用前核对条款",
       "lastActivityAt": "2026-08-05T21:46:17.000Z",
       "createdAt": "2025-08-04T13:34:09.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 548785,
       "likes": 1343,
       "pipeline": "automatic-speech-recognition",
@@ -18281,7 +18368,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2026-07-24T15:50:26.000Z",
       "createdAt": "2026-06-18T04:50:10.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 86329,
       "likes": 2282,
       "pipeline": "text-to-image",
@@ -18325,7 +18412,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:58+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "github-36cbbf72f0d4171bfaaa8bef",
@@ -18346,7 +18433,7 @@
       "license": "MIT",
       "lastActivityAt": "2026-04-12T15:24:53Z",
       "createdAt": "2025-12-01T18:42:53Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 102,
       "language": "TypeScript",
       "tags": [
@@ -18365,7 +18452,17 @@
       "fit": "按仓库说明判断是否适合你的任务。",
       "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
       "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "harshit-exe/FlowKit · 项目介绍",
+        "summary": "免费的n8n工作流模板。复制、粘贴、自动化。",
+        "sourceHash": "ff892bd93345e3c876e36c543fddb4013bfd436c997f3f58f49ef7e4d7627886",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-15T17:46:04+08:00",
+        "style": "natural-zh",
+        "simple": "免费的n8n工作流模板。复制、粘贴、自动化。"
+      }
     },
     {
       "id": "hf-cab4cd022eb921ab5d51a9ff",
@@ -18386,7 +18483,7 @@
       "license": "apache-2.0",
       "lastActivityAt": "2026-01-29T08:00:54.000Z",
       "createdAt": "2026-01-21T08:56:49.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 1287073,
       "likes": 2321,
       "pipeline": "text-to-speech",
@@ -18421,7 +18518,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:58+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "github-620a090e9b8db54b2ac84a04",
@@ -18442,7 +18539,7 @@
       "license": "自定义或未明确许可，查看原项目",
       "lastActivityAt": "2025-12-05T03:43:14Z",
       "createdAt": "2025-12-05T02:46:16Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "stars": 32,
       "language": "Makefile",
       "tags": [
@@ -18461,7 +18558,17 @@
       "fit": "按仓库说明判断是否适合你的任务。",
       "start": "先看项目 README、最近提交和 Issues，再决定是否安装。",
       "requirements": "需要的模型、账号、硬件和许可条件以原项目说明为准。",
-      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。"
+      "verification": "根据项目公开说明与 API 整理，未逐项安装或实测。",
+      "translation": {
+        "title": "Lead-Orchestra/awesome-b2b-leads · 项目介绍",
+        "summary": "一个经过精心挑选且生产就绪的工具、框架、API、代理和n8n工作流集合，用于B2B网络爬虫、线索增强、数据验证和CRM自动化。由Lead Orchestra维护。",
+        "sourceHash": "a62115b32e750a1fecd23e1d7c381e79bc449438e46e5c1f518b3c58f7436fcd",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-15T17:46:04+08:00",
+        "style": "natural-zh",
+        "simple": "一个经过精心挑选且生产就绪的工具、框架、API、代理和n8n工作流集合，用于B2B网络爬虫、线索增强、数据验证和CRM自动化。由LeadOr"
+      }
     },
     {
       "id": "hf-50850eb2740230f71c88884b",
@@ -18482,9 +18589,9 @@
       "license": "cc-by-4.0 · 使用前核对条款",
       "lastActivityAt": "2025-09-29T08:43:24.000Z",
       "createdAt": "2025-04-15T21:31:35.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
-      "downloads": 4849767,
-      "likes": 5836,
+      "checkedAt": "2026-12-15T17:43:53+08:00",
+      "downloads": 4903581,
+      "likes": 5837,
       "pipeline": "automatic-speech-recognition",
       "tags": [
         "pyannote-audio",
@@ -18517,7 +18624,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:58+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:56+08:00"
     },
     {
       "id": "hf-e809e205beea63fe6160bb5a",
@@ -18538,9 +18645,9 @@
       "license": "apache-2.0",
       "lastActivityAt": "2025-04-10T18:12:48.000Z",
       "createdAt": "2024-12-26T00:20:08.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 13986562,
-      "likes": 7514,
+      "likes": 7515,
       "pipeline": "text-to-speech",
       "tags": [
         "text-to-speech",
@@ -18601,7 +18708,7 @@
       "license": "mit",
       "lastActivityAt": "2024-05-10T19:43:23.000Z",
       "createdAt": "2023-11-16T08:19:01.000Z",
-      "checkedAt": "2026-12-15T17:32:50+08:00",
+      "checkedAt": "2026-12-15T17:43:53+08:00",
       "downloads": 5695183,
       "likes": 6069,
       "pipeline": "automatic-speech-recognition",
@@ -18632,7 +18739,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-15T17:32:58+08:00"
+      "cardCheckedAt": "2026-12-15T17:43:57+08:00"
     }
   ]
 }
