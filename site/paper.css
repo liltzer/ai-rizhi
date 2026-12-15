@@ -1158,11 +1158,22 @@ main {
   top: 6%;
 }
 .starlit .verse {
-  bottom: 7%;
-  max-width: 44%;
+  bottom: 6%;
+  max-width: 29%;
 }
 .starlit .verse-info {
-  row-gap: 7px;
+  row-gap: 6px;
+}
+@media (min-width: 861px) {
+  .starlit #quote-by {
+    width: 100%;
+    font-size: clamp(12px, 1.1vw, 13px);
+  }
+  .starlit #quote-text {
+    font-size: clamp(17px, 1.52vw, 24px);
+    line-height: 1.45;
+    letter-spacing: 0.04em;
+  }
 }
 .cover :is(button, select):focus-visible {
   outline: 2px solid white;
@@ -1170,7 +1181,7 @@ main {
 }
 .star-preview {
   position: absolute;
-  top: 36%;
+  top: 32%;
   left: 3.2%;
   width: 28%;
   text-shadow: 0 2px 8px #120e2a;
@@ -1379,11 +1390,9 @@ main {
     height: 52px;
     width: 74px;
   }
-  .starlit .verse {
-    max-width: 52%;
-  }
+
   .starlit #quote-text {
-    font-size: 19px;
+    font-size: 17px;
   }
   .cover #explore-copy {
     font-size: 14px;

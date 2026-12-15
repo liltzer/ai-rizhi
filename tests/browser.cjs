@@ -204,6 +204,28 @@ fs.mkdirSync(out, { recursive: true });
         assert.equal((await state()).wall.likes[0], pinned.wall.id);
       }
       console.log(width, 'PASS categories, plain models, history, pin, apply, likes, dates');
+      if (width === 1440) {
+        await top();
+        await page.evaluate(() => {
+          const lines = Object.values(window.RizhiReading.quotes).flat();
+          document.querySelector('#quote-text').textContent = lines.sort(
+            (a, b) => b[0].length - a[0].length,
+          )[0][0];
+          document.querySelector('#quote-by').textContent = '李白《宣州谢朓楼饯别校书叔云》 · 已固定';
+        });
+        for (const testWidth of [861, 940, 1081, 1190, 1440, 1600]) {
+          await page.setViewportSize({ width: testWidth, height: 900 });
+          await page.waitForTimeout(100);
+          const separate = await page.evaluate(() => {
+            const rect = (s) => document.querySelector(s).getBoundingClientRect();
+            return (
+              rect('.verse').right < rect('.signal-art').left &&
+              rect('.verse').top > rect('.star-preview').bottom
+            );
+          });
+          assert.ok(separate, 'independent hit areas for long quotes and constellations at ' + testWidth);
+        }
+      }
       await page.close();
     }
     assert.deepEqual(errors, []);
