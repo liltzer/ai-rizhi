@@ -1,8 +1,481 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-16T15:59:41+08:00",
+  "exportedAt": "2026-12-17T02:52:45+08:00",
   "articles": [
+    {
+      "id": "rss-3120f5216081c77d392a26b3",
+      "title": "b13385",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T02:52:31+08:00",
+      "summary": "server : skip the enc-dec GGUF probe when the model path is empty ( #34879 ) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the probe becomes gguf_init_from_file(\"\") and logs a benign error on every server startup: E gguf_init_from_file: failed to open GGUF file '' (No such file or directory) Only run the probe when a local model path is given and add a TODO for the -hf case, where an enc-dec model from the hub is only caught after loading, in server_context_impl::load_model(). Assisted-by: dsh:l",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13385"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-d95962e1238212fc1ffa5a06",
+      "title": "b13382",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T02:09:04+08:00",
+      "summary": "qwen4 : Qwen4-35B-A3B - fix Dflash2 support ( #33695 ) qwen4 : convert the RadixArk DFlash2 source checkpoint Use the Qwen4 tokenizer during draft export and capture the mixed attention inputs expected by the Qwen4-35B-A3B drafter. Document conversion from the published Safetensors checkpoint with the in-tree converter. The capture follows winjw7/llama.cpp@ eba0494 . Assisted-by: Codex convert : load generic fast tokenizer with Transformers 4 The Qwen4 compatibility tokenizer declares TokenizersBackend, which Transformers 4.57.6 cannot resolve. Use PreTrainedTokenizerFast for this class when the installed Transformers lacks it and the checkpo",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13382"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-1f3ef87b0abd6cb09ae46603",
+      "title": "b13386: llama: no_realloc for all decision models (#34579)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T01:24:09+08:00",
+      "summary": "llama: no_realloc for all decision models also test audio mention test in skill llama: only pin mixed embd to CPU if GET_ROWS runs there, fix python lint fix type check in server-test-decision.py",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13386"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-62cdd330af17428fd818cbf6",
+      "title": "b13378",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:43:56+08:00",
+      "summary": "tests: read the disk cache log as UTF-8 and order the files ( #34907 ) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the oldest one depends on the directory order and the wrong file is evicted. Give the first file an older time. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82347865 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13378"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-844a025c67c5aa631ffdf8cb",
+      "title": "b13377",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:28:45+08:00",
+      "summary": "server : fix stringop-overflow warning in d1_number_groups ( #34908 ) toks holds exactly one token at this point, so build the group from it instead of copying the vector. GCC 13 and 14 also analyze the multi-element copy path and report a false overflow. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82339326 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13377"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-4cebee8e00bfdb0d777c3d23",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "category": "模型进展",
+      "company": "Google DeepMind",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:35+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:39+08:00",
+      "checkedAt": "2026-12-17T02:52:39+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:40+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "Google DeepMind：用 Gemini Titanium 推进前沿网络防御",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "0a60e00aa723445735b2018f5618f2d58cfb5c9de54ce072de14e8513ba26646",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-17T02:54:37+08:00",
+        "style": "natural-zh",
+        "simple": ""
+      }
+    },
+    {
+      "id": "rss-a2b26572e9548974e8582c84",
+      "title": "b13383: moe-cache : bind the cached experts of each device separately (#34911)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T23:07:55+08:00",
+      "summary": "The bindings mapped each host expert tensor to one cached view. The loop passes of inkling2_loop read the expert tensors of the physical layers, and with a layer split a loop pass can be on another device than its physical layer. Each device then caches the same tensors in its own group, and the second binding replaced the first: the physical layer read the bank of the other device with the slot map of its own, so it computed with the wrong experts. Keep one binding per device. get_experts, get_scales and set_matmul_backend take the layer and pick the binding of its device, build_lora_mm_id passes the layer down from build_moe_ffn, and copy_e",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13383"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-5f110d7b3d714616b8379302",
+      "title": "b13381: load_tensors: disable mmap prefetch on oversized models (#34074)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T22:20:17+08:00",
+      "summary": "model : skip mmap prefetch for offloaded models larger than host RAM Assisted-by: Codex fixup! model : skip mmap prefetch for offloaded models larger than host RAM Assisted-by: Codex model : compare the non-lazy bytes against host RAM for mmap prefetch Lazy tensors are never prefetched, so subtract their size instead of skipping the check when the model has some. A model whose non-lazy part exceeds host RAM now skips the prefetch too. Co-authored-by: Pascal admin@serveurperso.com",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13381"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-cbca5d2391bad93b40523cd4",
+      "title": "b13380",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T22:16:08+08:00",
+      "summary": "CUDA: keep the Inkling 2 depth mix fusion independent of the tensor l…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13380"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-b251b5e5a4e4bdc663a54c32",
+      "title": "b13379: moe-cache : compute the CPU share within the graph (#34267)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T22:10:04+08:00",
+      "summary": "moe-cache : compute the CPU share within the graph ggml_internal_cache_assign (CUDA) takes the CPU share and a carry tensor, and returns one more plane with the misses left to the host, by the same rule as the host lookup internal ops ggml_internal_host_call and ggml_internal_host_add (CUDA): a side stream copies the arguments to pinned host memory and calls a host function, the add op waits for it and adds the rows the function left in host memory; the function is run by the thread that computes the graph with --moe-cache-cpu-share, ubatches of up to 8 tokens stay in one graph: the CPU computes its experts while the device computes the other",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13379"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-b274f631b75044d1dbb70e34",
+      "title": "Hugging Face Memo Series",
+      "category": "产品动态",
+      "company": "Hugging Face",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T20:20:44+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Hugging Face · 原文",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:39+08:00",
+      "checkedAt": "2026-12-17T02:52:39+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "author"
+      },
+      "translation": {
+        "title": "Hugging Face 记忆系列",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "2dd0976e61e397359e3a57978f6e9e9209b003a8c14cb3514e5e859abb2fe163",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-17T02:54:37+08:00",
+        "style": "natural-zh",
+        "simple": ""
+      }
+    },
+    {
+      "id": "rss-b45e142bd3b860c83f7f6b94",
+      "title": "v1.2.0",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T18:53:20+08:00",
+      "summary": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target, adds llama-server service mode with a .sock control endpoint and llama service , adds --no-chat-input-special and /models/unload?wait=1 , moves multi-modal image decoding to Wuffs with new Reverb, Phonon and Fish Audio TTS models, reworks Llama Chat (MCP as a built-in extension, sidebar and sett",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:41+08:00",
+      "checkedAt": "2026-12-17T02:52:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-abad2c9a071be5b45464e937",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T18:43:47+08:00",
+      "summary": "用上了5年前的芯片",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517567.html"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:41+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-e6ceaa857ad50f87e7d634fd",
+      "title": "n8n@2.50.14",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T17:40:17+08:00",
+      "summary": "2.50.14 (2026-12-16)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.14"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-480127c4f13b077f5d8e5e51",
+      "title": "n8n@3.6.5",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T16:46:17+08:00",
+      "summary": "3.6.5 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47626 ) ( 3962fb5 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-e4f10b13bb7d94c1d3cb4a8e",
+      "title": "n8n@1.123.110",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T16:41:58+08:00",
+      "summary": "1.123.110 (2026-12-16)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.110"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a6ac85b7a2ad8db52574b50a",
+      "title": "n8n@2.50.13",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T16:36:22+08:00",
+      "summary": "2.50.13 (2026-12-16) Bug Fixes core: Keep a waiting sub-workflow's binary data readable ( #47711 ) ( 36c7f53 ) core: Restore OS package detection in the standard Alpine image ( #47764 ) ( 23e6b19 ) core: Stop parsing request input at the first type error ( #47733 ) ( d8a4974 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.13"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-eff6b5f90ce7c6c5f66bef3c",
+      "title": "n8n@3.7.1",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T16:25:57+08:00",
+      "summary": "3.7.1 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47625 ) ( fb416c8 ) editor: Tidy Agent Builder chat toggle, header layout, and switch alignment ( #47631 ) ( f3367c8 ) Features core: Add workflow.afterActivate and workflow.afterDeactivate external hooks ( #47638 ) ( ebdafab ) editor: Show the open item count next to Inbox ( #47689 ) ( 853fd03 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.1"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-2af6d9bc912c725739893b49",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T15:17:20+08:00",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517527.html"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:42+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "rss-9c7bb4d79a1a639c1ac1dcfb",
       "title": "v0.40.23",
@@ -117,6 +590,144 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-c7656f70e51f32ae4d1ecfb2",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:30:35+08:00",
+      "summary": "重塑算力分配",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517503.html"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:40+08:00",
+      "checkedAt": "2026-12-17T02:52:40+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:44+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-b9e09e746230010f2793a560",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "category": "编程与 Agent",
+      "company": "OpenAI",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00+08:00",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "OpenAI · 原文",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:39+08:00",
+      "checkedAt": "2026-12-17T02:52:39+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "德意志电信如何将对话转化为连接",
+        "summary": "德意志电信利用 OpenAI 模型和 Codex 构建实时 AI 翻译，应用于电话通话中，打破语言障碍，加速创新。",
+        "sourceHash": "3130c53751f5c606da2edd4fc7e5551ff56740cf666ee474dd5e33fc87110066",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-17T02:54:37+08:00",
+        "style": "natural-zh",
+        "simple": "德意志电信用 AI 翻译打破语言障碍，促进创新。"
+      }
+    },
+    {
+      "id": "rss-620dd4cd8a62a45fc0100628",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "category": "产品动态",
+      "company": "OpenAI",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00+08:00",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "OpenAI · 原文",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:39+08:00",
+      "checkedAt": "2026-12-17T02:52:39+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "Brex 测试 Daybreak 加速安全审查",
+        "summary": "Brex 正在测试 Daybreak 用于应用安全。其安全负责人分享了工程师在早期审查中如何优先处理警报的见解。",
+        "sourceHash": "ecc1b1b2c6b7aaa07385e6e72cc42f0958667ea0a8ed7c84e8846eb700d54eca",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-17T02:54:37+08:00",
+        "style": "natural-zh",
+        "simple": "Brex 用 Daybreak 提高安全审查效率。"
+      }
+    },
+    {
+      "id": "rss-21f8014500f758da61894386",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "category": "产品动态",
+      "company": "Hugging Face",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Hugging Face · 原文",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release"
+        }
+      ],
+      "collectedAt": "2026-12-17T02:52:39+08:00",
+      "checkedAt": "2026-12-17T02:52:39+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "tokenizers v1.0.0：更快、更准确、无处不在",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "a9a9f830e45a99c72b0d55523fdfb42421e2e9b4ff089a9a364acd79a4ecc501",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-17T02:55:13+08:00",
+        "style": "natural-zh",
+        "simple": ""
+      }
     },
     {
       "id": "rss-7ddb10f81801ee61e9880ca8",
@@ -511,40 +1122,40 @@
       }
     },
     {
-      "id": "rss-c6f69cb6981c8bfd8f3562b8",
+      "id": "rss-a97f5886210b87424268ae4c",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "category": "模型进展",
-      "company": "Google DeepMind",
+      "company": "Google AI",
       "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:53:30+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "publishedAt": "2026-12-16T01:30:00+08:00",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "mode": "source",
       "sources": [
         {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ],
-      "collectedAt": "2026-12-16T15:59:36+08:00",
-      "checkedAt": "2026-12-16T15:59:36+08:00",
+      "collectedAt": "2026-12-17T02:52:39+08:00",
+      "checkedAt": "2026-12-17T02:52:39+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-16T15:59:36+08:00",
+        "checkedAt": "2026-12-17T02:52:39+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
       "translation": {
         "title": "Gemini 4助力科学家加速研究",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
+        "summary": "Gemini 4与Google Antigravity正在加速量子物理、蛋白质生物学和科学模拟领域的发现。",
+        "sourceHash": "6660a3123b39d3734293299cf3a46bfda236dbac54284c93c33ec41b6700e57f",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-16T16:01:06+08:00",
+        "translatedAt": "2026-12-17T02:55:13+08:00",
         "style": "natural-zh",
-        "simple": ""
+        "simple": "Gemini 4帮助科学家更快进行科研发现。"
       }
     },
     {
@@ -33350,320 +33961,6 @@
         "style": "natural-zh",
         "simple": "帮助老年人安全学习使用AI"
       }
-    },
-    {
-      "id": "rss-6ac27c68838b29eeea8939f0",
-      "title": "Reimagining advertising with AI",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T21:00:00+08:00",
-      "summary": "Explore new AI-powered advertising experiences from OpenAI, including Sponsored Agents, tools for marketers, and integrations with HubSpot and Shopify.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/reimagining-advertising-with-ai"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "用AI重新定义广告",
-        "summary": "OpenAI推出AI广告体验，包括Sponsored Agents工具和与HubSpot、Shopify的整合。",
-        "sourceHash": "94de6661bb4d6f77eb523a7dfde0d8bf5aafec26e6793baf4d15f3574bb597f3",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:22+08:00",
-        "style": "natural-zh",
-        "simple": "AI让广告更智能"
-      }
-    },
-    {
-      "id": "rss-4410122683c569258d5a0a36",
-      "title": "How to connect AI usage to business value",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T20:00:00+08:00",
-      "summary": "Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "如何将AI使用与商业价值连接",
-        "summary": "ChatGPT Work和Codex帮助团队理解AI使用情况，识别培训需求，将AI采用与商业成果联系起来。",
-        "sourceHash": "bdc3e360af99ccb3de10242eaeeb0cc1b1901ab6aed589f5f80dbb7077cd959e",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:22+08:00",
-        "style": "natural-zh",
-        "simple": "AI使用带来商业价值"
-      }
-    },
-    {
-      "id": "rss-27cd99b1dbe3442031772f3a",
-      "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T20:00:00+08:00",
-      "summary": "GPT-6 Astra helps Hex’s data agents turn answers into interactive visualizations that employees are proud to share.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/hex-gpt-6-astra"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Hex用GPT-6 Astra简化复杂分析",
-        "summary": "GPT-6 Astra帮助Hex的数据代理将分析结果转化为互动可视化报告，员工感到自豪。",
-        "sourceHash": "68f2576438de6b0e23ad4fa50b8ad94681b7c64fd5206594ef2e0af884530eab",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:22+08:00",
-        "style": "natural-zh",
-        "simple": "AI让数据分析更直观"
-      }
-    },
-    {
-      "id": "rss-7d2872733a614740ea67cf0d",
-      "title": "How workers are unlocking new ways of working",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T17:00:00+08:00",
-      "summary": "New OpenAI Economic Research shows how workers use AI beyond traditional roles and which new activities become recurring parts of their work.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/unlocking-new-ways-of-working"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "员工如何解锁新的工作方式",
-        "summary": "OpenAI 经济研究新发现，员工如何利用 AI 超出传统角色，以及哪些新活动成为工作中的常规部分。",
-        "sourceHash": "feab835ed2f853c4b546ed5264ccfe7e6289a6d059eb57d475a131216bb707fe",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:28+08:00",
-        "style": "natural-zh",
-        "simple": "员工通过 AI 改变了传统工作方式。"
-      }
-    },
-    {
-      "id": "rss-6aae488b1bb65e59bc913efd",
-      "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-      "category": "模型进展",
-      "company": "Google DeepMind",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T01:05:57+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "推出 Gemini 3.8 Live 和 3.8 Live 延伸思考",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "e3afcdd806a27431588338a4028a8bf10a59da8558c38d3b1674e93a9d5bccd8",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:28+08:00",
-        "style": "natural-zh",
-        "simple": ""
-      }
-    },
-    {
-      "id": "rss-a1d018f16fad79f97456f75b",
-      "title": "Your Agent Aced the Task. Will It Do It Again?",
-      "category": "编程与 Agent",
-      "company": "Hugging Face",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T00:00:44+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Hugging Face · 原文",
-          "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "你的 AI 智能体完成了任务。它还会再次完成吗？",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "85ac097b6d4695ee68f99cb04035c0f96edc2cdae6c66bfa47d62985cee23901",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:28+08:00",
-        "style": "natural-zh",
-        "simple": ""
-      }
-    },
-    {
-      "id": "rss-dfe2f7f06070ffbc61225b84",
-      "title": "AI for Societal Impact",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T00:00:00+08:00",
-      "summary": "Explore this collection to see how experts and local leaders are using AI breakthroughs to ensure everyone can share the opportunity of AI.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "AI 用于社会影响",
-        "summary": "探索这一系列，了解专家和地方领袖如何利用 AI 突破，确保每个人都能分享 AI 的机会。",
-        "sourceHash": "20e2afff7d4d3dd25259309a81af9d79a0482e8d63e33338ed0d47b7cd9961b9",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:28+08:00",
-        "style": "natural-zh",
-        "simple": "AI 被用于促进社会公平和机会共享。"
-      }
-    },
-    {
-      "id": "rss-7a00acf92df0c96e97506b3b",
-      "title": "AI for everyone in every language",
-      "category": "模型进展",
-      "company": "Google AI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T00:00:00+08:00",
-      "summary": "We’re moving beyond traditional text translation to build models that understand the world’s rich, living languages exactly as they are expressed.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-for-every-language/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "AI让每个人都能使用每种语言",
-        "summary": "我们正在超越传统文本翻译，构建能够理解世界丰富、活生生语言的模型。",
-        "sourceHash": "7a238b56a747e4a956db6b25fade8c2837c04b6a85616f2bb730bdf1ce3873b9",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:33+08:00",
-        "style": "natural-zh",
-        "simple": "Google AI正在开发能理解各种语言的AI模型。"
-      }
-    },
-    {
-      "id": "rss-419a0d7bd8653188b6f438f2",
-      "title": "Building AI to accelerate science and improve lives",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-09-16",
-      "publishedAt": "2026-09-16T00:00:00+08:00",
-      "summary": "The true measure of AI is who it helps. Here’s how it’s impacting lives today. We're focused on key areas where advanced technology can help make extraordinary progress …",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Google AI：构建AI加速科学改善生活",
-        "summary": "AI的真正价值在于它能帮助谁。今天它正在如何影响人们的生活。我们专注于几个关键领域，利用先进技术实现非凡进展……",
-        "sourceHash": "be40bbe6d19ce32368b6f6447d864e5f3c3dc59fee55a81808cce898f7a38127",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:33+08:00",
-        "style": "natural-zh",
-        "simple": "Google AI通过AI技术加速科学进步，改善人们的生活。"
-      }
-    },
-    {
-      "id": "20260916-claude-unified-conversations",
-      "title": "Claude 开始把普通聊天与 Cowork 合并到同一对话",
-      "category": "产品动态",
-      "company": "Anthropic",
-      "eventDate": "2026-09-16",
-      "summary": "9月16日发布日志宣布 Cowork 能力进入日常对话。用户可在同一对话中提问，或交付报告、表格和演示等较大任务。最初面向 Pro、Max 用户，在网页、桌面和移动端逐步推出。",
-      "impact": "先问项目背景，再在同一对话交付报告初稿，检查引用是否延续上文。",
-      "simple": "首批个人用户开始在同一对话使用 Cowork 能力。",
-      "analogy": "像同一位助理既能口头解释，也能接着把事情做成文档。",
-      "example": "示例用法（非实测）：先问项目背景，再在同一对话交付报告初稿，检查引用是否延续上文。",
-      "changes": [
-        {
-          "before": "聊天和交付文件任务曾需要在不同工作模式间切换。",
-          "after": "首批个人用户开始在同一对话使用 Cowork 能力。"
-        }
-      ],
-      "steps": [
-        "先打开文末官方来源，核对当前入口、版本和账号资格。",
-        "先问项目背景，再在同一对话交付报告初稿，检查引用是否延续上文。",
-        "用小样本完成验证：核对成稿与原始材料；再决定是否纳入正式工作。"
-      ],
-      "limits": "需要本地文件或应用的任务仍受桌面程序在线状态限制；云端任务与本地任务不能混淆。",
-      "availability": "历史首批为 Pro、Max 分阶段开放；这与10月23日企业版开放属于不同阶段。",
-      "sources": [
-        {
-          "title": "Claude Cowork and chat are one Claude",
-          "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"
-        },
-        {
-          "title": "Claude 发布日志：2026年9月16日",
-          "url": "https://support.claude.com/en/articles/12138966-release-notes"
-        }
-      ],
-      "diagram": [
-        {
-          "label": "准备",
-          "detail": "背景讨论与交付要求"
-        },
-        {
-          "label": "处理变化",
-          "detail": "首批个人用户开始在同一对话使用 Cowork 能力。"
-        },
-        {
-          "label": "验收",
-          "detail": "核对成稿与原始材料"
-        }
-      ],
-      "featured": false,
-      "mode": "explained",
-      "collectedAt": "2026-10-31T14:51:14+08:00",
-      "checkedAt": "2026-10-31T14:51:14+08:00"
     }
   ],
   "status": {
@@ -33671,21 +33968,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-16T15:59:36+08:00",
-      "finishedAt": "2026-12-16T15:59:41+08:00",
-      "added": 2,
+      "startedAt": "2026-12-17T02:52:39+08:00",
+      "finishedAt": "2026-12-17T02:52:45+08:00",
+      "added": 25,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 2 条。"
+      "message": "检查完成，新增 25 条。"
     },
-    "lastCheckedAt": "2026-12-16T15:59:41+08:00",
-    "lastSuccessfulAt": "2026-12-16T15:59:41+08:00",
-    "latestArticleDate": "2026-12-16",
-    "articles": 1300,
+    "lastCheckedAt": "2026-12-17T02:52:45+08:00",
+    "lastSuccessfulAt": "2026-12-17T02:52:45+08:00",
+    "latestArticleDate": "2026-12-17",
+    "articles": 1313,
     "sources": [
       {
         "name": "AI 超元域",
@@ -33693,7 +33990,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:39+08:00"
+        "checkedAt": "2026-12-17T02:52:42+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -33701,7 +33998,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:38+08:00"
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -33709,7 +34006,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:36+08:00"
+        "checkedAt": "2026-12-17T02:52:40+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -33717,7 +34014,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:38+08:00"
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "Dify 更新",
@@ -33725,7 +34022,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:40+08:00"
+        "checkedAt": "2026-12-17T02:52:43+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -33733,15 +34030,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:38+08:00"
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
-        "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-16T15:59:36+08:00"
+        "count": 9,
+        "added": 2,
+        "checkedAt": "2026-12-17T02:52:39+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -33749,31 +34046,31 @@
         "ok": true,
         "count": 5,
         "added": 1,
-        "checkedAt": "2026-12-16T15:59:36+08:00"
+        "checkedAt": "2026-12-17T02:52:40+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
-        "count": 16,
-        "added": 0,
-        "checkedAt": "2026-12-16T15:59:36+08:00"
+        "count": 11,
+        "added": 2,
+        "checkedAt": "2026-12-17T02:52:39+08:00"
       },
       {
         "name": "Ollama 更新",
         "url": "https://github.com/ollama/ollama/releases.atom",
         "ok": true,
         "count": 4,
-        "added": 1,
-        "checkedAt": "2026-12-16T15:59:37+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-17T02:52:40+08:00"
       },
       {
         "name": "OpenAI",
         "url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "count": 14,
-        "added": 0,
-        "checkedAt": "2026-12-16T15:59:36+08:00"
+        "count": 13,
+        "added": 2,
+        "checkedAt": "2026-12-17T02:52:40+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -33781,7 +34078,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:38+08:00"
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -33789,66 +34086,65 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-16T15:59:38+08:00"
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-16T15:59:37+08:00"
+        "added": 10,
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 0,
-        "checkedAt": "2026-12-16T15:59:38+08:00"
+        "added": 5,
+        "checkedAt": "2026-12-17T02:52:41+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 7,
-        "added": 0,
-        "checkedAt": "2026-12-16T15:59:41+08:00"
+        "count": 10,
+        "added": 3,
+        "checkedAt": "2026-12-17T02:52:45+08:00"
       }
     ],
-    "lastContentAt": "2026-12-16T15:59:41+08:00",
+    "lastContentAt": "2026-12-17T02:52:45+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
-      "Hugging Face": {
-        "examined": 82,
-        "kept": 16,
-        "reasons": {
-          "reused": 16,
-          "date": 66
-        }
-      },
       "Google AI": {
         "examined": 20,
-        "kept": 10,
+        "kept": 9,
         "reasons": {
-          "reused": 10,
-          "date": 10
+          "reused": 7,
+          "date": 11
+        }
+      },
+      "Hugging Face": {
+        "examined": 82,
+        "kept": 11,
+        "reasons": {
+          "reused": 9,
+          "date": 71
         }
       },
       "OpenAI": {
-        "examined": 243,
-        "kept": 14,
+        "examined": 241,
+        "kept": 13,
         "reasons": {
-          "reused": 14,
-          "date": 219,
+          "reused": 11,
+          "date": 221,
           "redated": 5,
           "body_mismatch": 1,
-          "title_mismatch": 2,
-          "page_date": 2
+          "title_mismatch": 1
         }
       },
       "Google DeepMind": {
@@ -33878,24 +34174,25 @@
         }
       },
       "量子位": {
-        "examined": 14,
-        "kept": 7,
+        "examined": 17,
+        "kept": 10,
         "reasons": {
-          "reused": 7,
           "unconfirmed_or_promo": 1,
-          "no_attribution": 6
+          "reused": 7,
+          "no_attribution": 5,
+          "too_large": 1
         }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 435,
+      "translated": 431,
       "pending": 1,
-      "total": 436,
+      "total": 432,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 1,
+      "doneThisRun": 9,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-16T16:01:07+08:00",
+      "checkedAt": "2026-12-17T02:55:30+08:00",
       "state": "partial"
     }
   }
