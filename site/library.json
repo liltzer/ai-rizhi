@@ -1,8 +1,31 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-16T14:05:11+08:00",
+  "exportedAt": "2026-12-16T15:59:41+08:00",
   "articles": [
+    {
+      "id": "rss-9c7bb4d79a1a639c1ac1dcfb",
+      "title": "v0.40.23",
+      "category": "本地部署",
+      "company": "Ollama 更新",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T14:47:07+08:00",
+      "summary": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next sparse",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Ollama 更新 · 原文",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2"
+        }
+      ],
+      "collectedAt": "2026-12-16T15:59:37+08:00",
+      "checkedAt": "2026-12-16T15:59:37+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-4dc660a9a705df8c6e189879",
       "title": "b13362",
@@ -488,40 +511,40 @@
       }
     },
     {
-      "id": "rss-a97f5886210b87424268ae4c",
+      "id": "rss-c6f69cb6981c8bfd8f3562b8",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "category": "模型进展",
-      "company": "Google AI",
+      "company": "Google DeepMind",
       "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:30:00+08:00",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "publishedAt": "2026-12-16T01:53:30+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
       "mode": "source",
       "sources": [
         {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
         }
       ],
-      "collectedAt": "2026-12-16T14:05:05+08:00",
-      "checkedAt": "2026-12-16T14:05:05+08:00",
+      "collectedAt": "2026-12-16T15:59:36+08:00",
+      "checkedAt": "2026-12-16T15:59:36+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-16T14:05:05+08:00",
+        "checkedAt": "2026-12-16T15:59:36+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
       "translation": {
         "title": "Gemini 4助力科学家加速研究",
-        "summary": "Gemini 4与Google Antigravity助力科学家在量子物理、蛋白质生物学和科学模拟领域加速发现。",
-        "sourceHash": "6660a3123b39d3734293299cf3a46bfda236dbac54284c93c33ec41b6700e57f",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-16T14:06:50+08:00",
+        "translatedAt": "2026-12-16T16:01:06+08:00",
         "style": "natural-zh",
-        "simple": "Gemini 4帮助科学家更快进行科研发现。"
+        "simple": ""
       }
     },
     {
@@ -33648,8 +33671,8 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-16T14:05:05+08:00",
-      "finishedAt": "2026-12-16T14:05:11+08:00",
+      "startedAt": "2026-12-16T15:59:36+08:00",
+      "finishedAt": "2026-12-16T15:59:41+08:00",
       "added": 2,
       "sourcesOk": 16,
       "sourcesTotal": 16,
@@ -33659,10 +33682,10 @@
       },
       "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2026-12-16T14:05:11+08:00",
-    "lastSuccessfulAt": "2026-12-16T14:05:11+08:00",
+    "lastCheckedAt": "2026-12-16T15:59:41+08:00",
+    "lastSuccessfulAt": "2026-12-16T15:59:41+08:00",
     "latestArticleDate": "2026-12-16",
-    "articles": 1299,
+    "articles": 1300,
     "sources": [
       {
         "name": "AI 超元域",
@@ -33670,7 +33693,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:08+08:00"
+        "checkedAt": "2026-12-16T15:59:39+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -33678,7 +33701,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:07+08:00"
+        "checkedAt": "2026-12-16T15:59:38+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -33686,7 +33709,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:06+08:00"
+        "checkedAt": "2026-12-16T15:59:36+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -33694,7 +33717,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:07+08:00"
+        "checkedAt": "2026-12-16T15:59:38+08:00"
       },
       {
         "name": "Dify 更新",
@@ -33702,7 +33725,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:10+08:00"
+        "checkedAt": "2026-12-16T15:59:40+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -33710,23 +33733,23 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:07+08:00"
+        "checkedAt": "2026-12-16T15:59:38+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "count": 10,
-        "added": 1,
-        "checkedAt": "2026-12-16T14:05:05+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-16T15:59:36+08:00"
       },
       {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "count": 5,
-        "added": 0,
-        "checkedAt": "2026-12-16T14:05:06+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-16T15:59:36+08:00"
       },
       {
         "name": "Hugging Face",
@@ -33734,15 +33757,15 @@
         "ok": true,
         "count": 16,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:05+08:00"
+        "checkedAt": "2026-12-16T15:59:36+08:00"
       },
       {
         "name": "Ollama 更新",
         "url": "https://github.com/ollama/ollama/releases.atom",
         "ok": true,
         "count": 4,
-        "added": 0,
-        "checkedAt": "2026-12-16T14:05:06+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-16T15:59:37+08:00"
       },
       {
         "name": "OpenAI",
@@ -33750,7 +33773,7 @@
         "ok": true,
         "count": 14,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:05+08:00"
+        "checkedAt": "2026-12-16T15:59:36+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -33758,7 +33781,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:07+08:00"
+        "checkedAt": "2026-12-16T15:59:38+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -33766,15 +33789,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:08+08:00"
+        "checkedAt": "2026-12-16T15:59:38+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 1,
-        "checkedAt": "2026-12-16T14:05:06+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-16T15:59:37+08:00"
       },
       {
         "name": "n8n 更新",
@@ -33782,7 +33805,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:07+08:00"
+        "checkedAt": "2026-12-16T15:59:38+08:00"
       },
       {
         "name": "量子位",
@@ -33790,10 +33813,10 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-16T14:05:11+08:00"
+        "checkedAt": "2026-12-16T15:59:41+08:00"
       }
     ],
-    "lastContentAt": "2026-12-16T14:05:11+08:00",
+    "lastContentAt": "2026-12-16T15:59:41+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -33812,7 +33835,7 @@
         "examined": 20,
         "kept": 10,
         "reasons": {
-          "reused": 9,
+          "reused": 10,
           "date": 10
         }
       },
@@ -33832,7 +33855,7 @@
         "examined": 38,
         "kept": 5,
         "reasons": {
-          "reused": 5,
+          "reused": 4,
           "date": 32,
           "date_mismatch": 1
         }
@@ -33872,7 +33895,7 @@
       "scope": "news-title-and-summary; developer-release-logs-excluded",
       "doneThisRun": 1,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-16T14:06:51+08:00",
+      "checkedAt": "2026-12-16T16:01:07+08:00",
       "state": "partial"
     }
   }
