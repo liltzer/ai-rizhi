@@ -11,7 +11,7 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const matchMediaSmall = matchMedia('(max-width:805px)');
   const TAU = 2 * Math.PI;
-  const { sin, cos, abs, hypot, min, max, exp } = Math;
+  const { sin, cos, min, exp } = Math;
   let seed = 3738;
   const rand = () => (seed = (Math.imul(1664525, seed) + 1013904223) >>> 0) / 4294967296;
   const normal = () => (rand() + rand() + rand() + rand() - 2) * 1.72;
@@ -66,6 +66,7 @@
       r,
       a,
       z,
+      intensity: disc ? 0.85 * (1 - r * r * r) : 0.8,
       u: rand(),
       v: rand(),
       phase: rand() * TAU,
@@ -75,6 +76,13 @@
       dy: 0,
     };
   });
+  // These additive halos are independent of the orbit and pointer.
+  const core = layer(640);
+  const halo = core.getContext('2d');
+  halo.globalCompositeOperation = 'lighter';
+  light(halo, 320, 320, 320, '250,141,63', 0.46);
+  light(halo, 320, 320, (320 * 0.14) / 0.29, '255,191,125', 0.74);
+  light(halo, 320, 320, (320 * 0.046) / 0.29, '255,247,220', 1);
   const sky = layer(1800, 850);
   const space = sky.getContext('2d');
   space.fillStyle = '#030813';
@@ -139,7 +147,8 @@
   let tx = 0,
     ty = 0,
     turn = 0,
-    target = 0,
+    originX = 0,
+    originY = 0,
     paused = false,
     lastInput = 0;
   const on = () => cover.classList.contains('starlit') && visible && !document.hidden;
@@ -147,8 +156,15 @@
   const request = () => {
     if (!raf && on()) raf = requestAnimationFrame(paint);
   };
+  function cacheOrigin() {
+    if (!on()) return;
+    const rect = canvas.getBoundingClientRect();
+    originX = rect.left + window.scrollX;
+    originY = rect.top + window.scrollY;
+  }
   function resize() {
     if (!on()) return;
+    cacheOrigin();
     width = cover.clientWidth;
     height = cover.clientHeight;
     if (!width || !height) return;
@@ -165,8 +181,8 @@
     if (!on() || !width || !height) return;
     const moving = !still(),
       soft = document.documentElement.dataset.motion === 'soft';
-    const urgent = (active && now - lastInput < 360) || abs(turn - target) > 0.002;
-    if (moving && last && now - last < (urgent ? 14 : soft ? 62 : 31)) {
+    const urgent = now - lastInput < 180;
+    if (moving && last && !urgent && now - last < (soft ? 62 : 31)) {
       request();
       return;
     }
@@ -178,7 +194,6 @@
     force += ((active ? 1 : 0) - force) * pull;
     tx += ((active ? aimX : 0) - tx) * pull;
     ty += ((active ? aimY : 0) - ty) * pull;
-    turn += (target - turn) * ease;
     const power = soft ? 0.46 : 1;
     const mx = tx * power,
       my = ty * power;
@@ -201,9 +216,8 @@
     ctx.drawImage(gas, -radius, -radius, radius * 2, radius * 2);
     ctx.restore();
     ctx.scale(1, 0.54);
-    light(ctx, 0, 0, radius * 0.29, '250,141,63', 0.46);
-    light(ctx, 0, 0, radius * 0.14, '255,191,125', 0.74);
-    light(ctx, 0, 0, radius * 0.046, '255,247,220', 1);
+    const glow = radius * 0.29;
+    ctx.drawImage(core, -glow, -glow, 2 * glow, 2 * glow);
     ctx.restore();
     const reach = min(140, width * 0.22);
     if (force > 0.01) light(ctx, px, py, reach * 1.28, '57,132,246', force * 0.34 * power, true);
@@ -230,14 +244,14 @@
       if (x < -35 || y < -35 || x > width + 35 || y > height + 35) continue;
       const dx = x - px,
         dy = y - py;
-      const dist = force > 0.01 ? hypot(dx, dy) : reach;
-      const close = max(0, 1 - dist / reach) * force * power;
+      const d2 = dx * dx + dy * dy;
+      const close = force > 0.01 && d2 < reach * reach ? (1 - Math.sqrt(d2) / reach) * force * power : 0;
       const drift = close * close * (1 + z * 0.46) * 1.96;
       p.dx += ((dx - dy * 0.89) * drift - p.dx) * ease;
       p.dy += ((dy + dx * 0.89) * drift - p.dy) * ease;
       const blurred = z > 0.83;
       const shine = 0.62 + 0.29 * sin(clock * (0.74 + p.u) + p.phase);
-      const alpha = shine * (p.disc ? 0.85 * (1 - p.r ** 3) : 0.8);
+      const alpha = shine * p.intensity;
       ctx.globalAlpha = min(1, (alpha + close * 1.38) * (blurred ? 0.46 : 1));
       const size =
         (2.25 + p.size * 2.7) * (1 + close * 0.93) * (blurred ? 1.45 + 3 * (z - 0.83) : 1 + z * 0.28);
@@ -252,12 +266,14 @@
     ctx.globalAlpha = 1;
     if (moving) request();
   }
+  // Use document coordinates so ordinary scrolling requires no layout reads.
+  cover.addEventListener('pointerenter', cacheOrigin);
+  cover.addEventListener('pointerdown', cacheOrigin, { capture: true, passive: true });
   cover.addEventListener('pointermove', (e) => {
     if (!on() || still() || !width || e.isPrimary === false) return;
     lastInput = performance.now();
-    const rect = canvas.getBoundingClientRect();
-    px = e.clientX - rect.left;
-    py = e.clientY - rect.top;
+    px = e.pageX - originX;
+    py = e.pageY - originY;
     active = px >= 0 && px <= width && py >= 0 && py <= height;
     aimX = (px * 2) / width - 1;
     aimY = (py * 2) / height - 1;
@@ -265,7 +281,11 @@
   for (const event of ['pointerleave', 'pointercancel', 'lostpointercapture'])
     cover.addEventListener(event, () => (active = false));
   cover.addEventListener('sky:turn', (e) => {
-    target = e.detail;
+    // The rail already interpolates the release. A second easing pass here
+    // would make the arms trail the labels during a drag.
+    turn = e.detail;
+    if (still()) return;
+    lastInput = performance.now();
   });
   cover.addEventListener('sky:mode', () => {
     active = false;

@@ -193,6 +193,94 @@
       "fit": "需要向多个应用或用户提供模型接口的开发者。",
       "start": "检查模型与硬件是否受支持，再部署测试服务。",
       "requirements": "面向开发部署，通常需要合适的加速硬件和运行环境。"
+    },
+    {
+      "repo": "OpenTTD/OpenTTD",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "OpenTTD · 运输经营游戏",
+      "summary": "在电脑上经营一家运输公司，铺设铁路、安排车辆，连接城镇与工厂。",
+      "fit": "喜欢规划路线、调整班次和经营交通网络的玩家。",
+      "start": "从项目主页下载稳定版，先修一条连接两个城镇的客运线路。",
+      "requirements": "支持 Windows、macOS 和 Linux。初次运行按提示准备基础图形包，可用 OpenGFX。",
+      "assetType": "电脑游戏"
+    },
+    {
+      "repo": "pioneerspacesim/pioneer",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Pioneer · 太空探索游戏",
+      "summary": "在开放的银河系里驾驶飞船，探索陌生星系，也可以在不同星港之间做贸易。",
+      "fit": "想在电脑上体验自由飞行、航线规划和星际贸易的玩家。",
+      "start": "从项目主页进入下载页，选择适合电脑的版本，先熟悉飞行和停靠操作。",
+      "requirements": "按发布页核对系统与显卡要求，下载完整游戏包。",
+      "assetType": "电脑游戏"
+    },
+    {
+      "repo": "godotengine/godot",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Godot · 2D 与 3D 游戏引擎",
+      "summary": "在同一个编辑器里组织游戏场景、编写交互逻辑和调试动画，可以导出电脑游戏。",
+      "fit": "想从一个小关卡开始做游戏的个人或团队。",
+      "start": "从项目主页下载编辑器，跟随官方入门教程创建第一个 2D 项目。",
+      "requirements": "教程和示例需对应编辑器版本，导出游戏时另装匹配的导出模板。",
+      "assetType": "游戏引擎"
+    },
+    {
+      "repo": "mapeditor/tiled",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Tiled · 游戏地图编辑器",
+      "summary": "把地块拼成关卡地图，分层摆放地形、装饰和交互物件，供游戏引擎读取。",
+      "fit": "制作俯视角地图、横版关卡或等距场景的开发者。",
+      "start": "新建一张小地图，导入自己的图块集，先画地面再添加物件层。",
+      "requirements": "先确认所用引擎支持的地图格式，导出时一起保存依赖的图片。",
+      "assetType": "关卡编辑工具"
+    },
+    {
+      "repo": "localsend/localsend",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "LocalSend · 局域网文件互传",
+      "summary": "在同一局域网内直接发送文件或文字，无需先上传到网盘。",
+      "fit": "经常在不同电脑之间传照片、文档和视频的人。",
+      "start": "在两台设备打开 LocalSend，选择一个小文件和目标设备，确认接收。",
+      "requirements": "两端需要能在局域网内相互访问。",
+      "assetType": "文件传输工具"
+    },
+    {
+      "repo": "obsproject/obs-studio",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "OBS Studio · 录屏与直播",
+      "summary": "把窗口、摄像头和麦克风组合成场景，录制教程或进行直播。",
+      "fit": "需要录制屏幕演示、课程或游戏画面的人。",
+      "start": "添加一个窗口采集来源，先录一小段，回放检查画面和声音。",
+      "requirements": "支持 Windows、macOS 和 Linux。使用时按需授予屏幕录制和麦克风权限。",
+      "assetType": "桌面录屏工具"
+    },
+    {
+      "repo": "node-red/node-red",
+      "kind": "software",
+      "category": "自动化工作流",
+      "name": "Node-RED · 事件自动化",
+      "summary": "用浏览器里的节点连接设备和服务，让定时任务或收到的消息触发处理步骤。",
+      "fit": "想把重复的数据转发和处理步骤自动化的人。",
+      "start": "按官方第一个流程教程连接 Inject 与 Debug 节点，部署后点一下触发按钮，查看输出。",
+      "requirements": "本地运行需要兼容的 Node.js 环境，具体要求见项目文档。",
+      "assetType": "流程编辑器"
+    },
+    {
+      "repo": "n8n-io/self-hosted-ai-starter-kit",
+      "kind": "workflow",
+      "category": "自动化工作流",
+      "name": "n8n · 本地部署 AI 工作流示例",
+      "summary": "用 Docker Compose 一起启动 n8n、Ollama 和 Qdrant，在本机搭建可复用的 AI 流程。",
+      "fit": "希望把本地模型和向量检索接入自动化任务的人。",
+      "start": "按仓库说明配置环境变量，选择与电脑硬件匹配的启动方式，再打开示例工作流。",
+      "requirements": "需要 Docker Compose 以及下载模型的空间。示例环境用于试验，正式上线前需另行配置。",
+      "assetType": "部署模板与示例流程"
     }
   ],
   "githubSearch": [
@@ -343,6 +431,23 @@
       "start": "先看主项目的输入素材准备、模型版本和推理配置，再选择对应格式。",
       "requirements": "主项目示例面向多卡 GPU 环境；各变体所需硬件和依赖要逐一核对，不能当作普通电脑的一键工具。",
       "reference": "https://github.com/Wan-Video/Wan-Animate-2"
+    },
+    "gokaygokay/Flux-2D-Game-Assets-LoRA": {
+      "category": "游戏与开发",
+      "purpose": "绘制 2D 游戏道具",
+      "summary": "配合 FLUX.1-dev 使用的 LoRA，可根据文字生成白底道具图，适合试做游戏背包里的图标。",
+      "fit": "为电脑游戏原型设计道具和图标的美术人员。",
+      "start": "按模型卡加载基础模型和 LoRA，使用作者给出的 GRPZA 提示词，试画一个小药瓶。",
+      "requirements": "需要 FLUX.1-dev 和兼容的推理工具。使用前分别查看基础模型与 LoRA 的许可。",
+      "assetType": "游戏素材 LoRA"
+    },
+    "ibm-granite/granite-docling-v2-500m": {
+      "category": "实用工具",
+      "purpose": "文档识别与转换",
+      "summary": "从文档页面图片中提取文字、表格和公式，保留阅读顺序。配套工具可把结果转成 Markdown、HTML 或 JSON。",
+      "fit": "整理扫描件、报告或包含复杂表格的资料。",
+      "start": "按模型卡示例处理一页文档，对照原图核对文字和表格的行列。",
+      "requirements": "需要配套推理环境。导出 Markdown 等格式可使用 docling-core。"
     }
   },
   "hfDetails": true,
@@ -523,6 +628,14 @@
     },
     {
       "repo": "tencent/WeMM-Embedding-Omni-9B",
+      "curated": true
+    },
+    {
+      "repo": "gokaygokay/Flux-2D-Game-Assets-LoRA",
+      "curated": true
+    },
+    {
+      "repo": "ibm-granite/granite-docling-v2-500m",
       "curated": true
     }
   ],

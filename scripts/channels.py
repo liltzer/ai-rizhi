@@ -9,6 +9,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
+from review import Gate, deduplicate, is_recent, keep_prior, references
 from core import FeedFetcher, TZ, canonical, clean, now, safe_url, stamp
 
 TARGET = Path(__file__).resolve().parents[1] / 'site/channels.json'
@@ -130,20 +131,31 @@ def collect_source(source,fetcher):
     if not result:raise ValueError('No current entries')
     return list(result.values())
 
-def update(previous, sources=SOURCES, fetcher=None):
+def update(previous, sources=SOURCES, fetcher=None, gate=None):
+    if gate is None and fetcher is None:
+        gate=Gate(previous.get('articles',[]),references())
     fetcher=fetcher or FeedFetcher()
     existing=previous.get('articles',[])
+    def reviewed(source):
+        rows=collect_source(source,fetcher)
+        _,name,url,kind=source
+        if gate and kind in ('ps','rss','film','pc'):
+            return gate.select(rows,name,url,kind=='ps')
+        return rows
     health=[]
     results={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        tasks=[(s,pool.submit(collect_source,s,fetcher)) for s in sources]
+        tasks=[(s,pool.submit(reviewed,s)) for s in sources]
         for (category,name,_,kind),task in tasks:
             old=[a for a in existing if a['company']==name and a['eventDate']>=(now().date()-dt.timedelta(days=90)).isoformat()]
+            review_news=gate and kind in ('ps','rss','film','pc')
+            if review_news:old=[a for a in old if keep_prior(a)]
             info={'name':name,'checkedAt':stamp(),'ok':False,'count':0}
             try:
                 fresh=task.result()
                 info.update(ok=True,count=len(fresh))
                 if kind in ('hot','soon'):old=[]
+                if review_news:old=[a for a in old if not is_recent(a)]
             except Exception as e:
                 fresh=[]
                 info['error']=type(e).__name__
@@ -154,10 +166,11 @@ def update(previous, sources=SOURCES, fetcher=None):
                 if kind in ('pc','ps') and not game_allowed(a['title']+' '+a['summary'],True):continue
                 if a['id'] in results and not info['ok']:continue
                 results[a['id']]=a
-    return {'generatedAt':stamp(),'sources':health,'articles':list(results.values())}
+    return {'generatedAt':stamp(),'sources':health,'articles':list(deduplicate(results.values())),'review':gate.stats if gate else {}}
 
 if __name__=='__main__':
-    result=update(json.loads(TARGET.read_text()) if TARGET.exists() else {})
+    previous=json.loads(TARGET.read_text()) if TARGET.exists() else {}
+    result=update(previous)
     tmp=TARGET.with_suffix('.tmp')
     tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2))
     tmp.replace(TARGET)

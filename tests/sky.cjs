@@ -22,10 +22,17 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         const actual = await page.evaluate(() => [
           document.querySelector('.tabs .active').dataset.view,
           document.querySelector('[aria-current="true"][data-channel]').dataset.channel,
+          document.querySelector('[aria-pressed="true"][data-sky-jump]').dataset.skyJump,
           document.getElementById('articles').dataset.view,
         ]);
-        assert.deepEqual(actual, [key, key, key]);
+        assert.deepEqual(actual, [key, key, key, key]);
       };
+      const ticks = page.locator('[data-sky-jump]');
+      const views = await page
+        .locator('.tabs [data-view]')
+        .evaluateAll((nodes) => nodes.map((n) => n.dataset.view));
+      assert.deepEqual(await ticks.evaluateAll((nodes) => nodes.map((n) => n.dataset.skyJump)), views);
+      assert.equal(views.length, 10);
       if (touch) {
         const client = await page.context().newCDPSession(page);
         const swipe = async (dx, dy, y = 0.36, cancel = false) => {
@@ -46,6 +53,12 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         await swipe(-105, 6, 0.36, true);
         await channel('ai');
         await swipe(108, 2, 0.57);
+        await channel('all');
+        await swipe(-184, 6);
+        await channel('world');
+        await page.tap('[data-sky-jump=saved]');
+        await channel('saved');
+        await page.tap('[data-sky-jump=all]');
         await channel('all');
         assert.equal(await page.evaluate(() => scrollY), 0);
         await swipe(2, -122);
@@ -82,6 +95,43 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         await page.waitForTimeout(250);
         assert.deepEqual(paused, await frame(), 'pause stops the scene');
         await page.click('#sky-pause');
+        // During a long drag the label under the finger follows every reversal,
+        // but a single reader update is dispatched only after release.
+        await page.evaluate(() => {
+          window.viewChanges = [];
+          document.addEventListener('rizhi:view', (e) => window.viewChanges.push(e.detail));
+        });
+        const strip = await page.locator('#sky-channels').boundingBox();
+        const pitch = strip.width / 5;
+        const x = cover.x + cover.width * 0.68;
+        const y = cover.y + cover.height * 0.36;
+        await page.mouse.move(x, y);
+        await page.mouse.down();
+        await page.mouse.move(x - pitch * 4, y, { steps: 10 });
+        await page.waitForSelector('.selected[data-sky-jump=films]');
+        await channel('all');
+        await page.mouse.move(x + pitch, y, { steps: 8 });
+        await page.waitForSelector('.selected[data-sky-jump=saved]');
+        await page.mouse.move(x - pitch * 3.2, y, { steps: 8 });
+        await page.waitForSelector('.selected[data-sky-jump=games]');
+        const target = await page.locator('#sky-channels [data-channel=games]').boundingBox();
+        assert.ok(Math.abs(target.x + target.width / 2 - (strip.x + strip.width / 2 - pitch * 0.2)) < 2);
+        assert.deepEqual(await page.evaluate(() => window.viewChanges), []);
+        await page.mouse.up();
+        await channel('games');
+        assert.deepEqual(await page.evaluate(() => window.viewChanges), ['games']);
+        await page.mouse.down();
+        await page.mouse.move(x - pitch * 3.2 - 36, y);
+        await page.mouse.up();
+        await channel('films');
+        await page.click('[data-sky-jump=archive]');
+        await channel('archive');
+        await page.keyboard.press('Home');
+        await channel('all');
+        assert.equal(await page.evaluate(() => scrollY), 0);
+        console.log(
+          'PASS live multi-channel drag, reversal, wraparound, one commit, flick and direct selection',
+        );
         await page.emulateMedia({ reducedMotion: 'reduce' });
         await page.waitForTimeout(230);
         const still = await frame();

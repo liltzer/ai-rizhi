@@ -3,6 +3,18 @@
 // Match specific add-ons before the broader task published by the Hub.
 (() => {
   const special = [
+    [
+      /^gokaygokay\/Flux-2D-Game-Assets-LoRA/i,
+      '给游戏画道具图标',
+      '描述一把黄铜钥匙或一瓶蓝色药水，试着生成一组风格接近的背包图标。',
+      '需搭配 FLUX.1-dev。使用前先核对两者的授权。',
+    ],
+    [
+      /^ibm-granite\/granite-docling-v2-500m/i,
+      '提取文档里的表格和文字',
+      '把扫描文档中的一页转成能编辑的文字和表格，再和原图对照。',
+      '复杂排版和数字需要手动校对。',
+    ],
     [/^tencent\/LIVoice-Simul/i, '边听边翻译对话', '对着它说一段话，试试在说话的同时听到另一种语言的译音。'],
     [
       /^tencent\/Tencent-Yuanbao-Reranker/i,

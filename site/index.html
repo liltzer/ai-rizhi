@@ -32,27 +32,29 @@
           document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261216-r13" />
-    <script src="./studio.js?v=20261216-r13" defer></script>
-    <script src="./content.js?v=20261216-r13" defer></script>
-    <script src="./catalog.js?v=20261216-r13" defer></script>
-    <link rel="stylesheet" href="./paper.css?v=20261216-r13" />
-    <script src="./plain.js?v=20261216-r13" defer></script>
-    <script src="./reading.js?v=20261216-r13" defer></script>
-    <script src="./landscape.js?v=20261216-r13" defer></script>
-    <link rel="stylesheet" href="./journal.css?v=20261216-r13" />
-    <link rel="stylesheet" href="./album.css?v=20261216-r13" />
-    <link rel="stylesheet" href="./sky.css?v=20261216-r13" />
-    <script src="./photo-schema.js?v=20261216-r13" defer></script>
-    <script src="./commons-feed.js?v=20261216-r13" defer></script>
-    <script src="./live.js?v=20261216-r13" defer></script>
-    <script src="./gallery.js?v=20261216-r13" defer></script>
-    <script src="./day.js?v=20261216-r13" defer></script>
-    <script src="./app.js?v=20261216-r13" defer></script>
-    <script src="./explore.js?v=20261216-r13" defer></script>
-    <script src="./galaxy.js?v=20261216-r13" defer></script>
-    <script src="./scroll.js?v=20261216-r13" defer></script>
-    <script src="./album.js?v=20261216-r13" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=20261216-r14" />
+    <script src="./studio.js?v=20261216-r14" defer></script>
+    <script src="./content.js?v=20261216-r14" defer></script>
+    <script src="./catalog.js?v=20261216-r14" defer></script>
+    <link rel="stylesheet" href="./paper.css?v=20261216-r14" />
+    <script src="./topics.js?v=20261216-r14" defer></script>
+    <script src="./plain.js?v=20261216-r14" defer></script>
+    <script src="./reading.js?v=20261216-r14" defer></script>
+    <script src="./landscape.js?v=20261216-r14" defer></script>
+    <link rel="stylesheet" href="./journal.css?v=20261216-r14" />
+    <link rel="stylesheet" href="./album.css?v=20261216-r14" />
+    <link rel="stylesheet" href="./browse.css?v=20261216-r14" />
+    <link rel="stylesheet" href="./sky.css?v=20261216-r14" />
+    <script src="./photo-schema.js?v=20261216-r14" defer></script>
+    <script src="./commons-feed.js?v=20261216-r14" defer></script>
+    <script src="./live.js?v=20261216-r14" defer></script>
+    <script src="./gallery.js?v=20261216-r14" defer></script>
+    <script src="./day.js?v=20261216-r14" defer></script>
+    <script src="./app.js?v=20261216-r14" defer></script>
+    <script src="./explore.js?v=20261216-r14" defer></script>
+    <script src="./galaxy.js?v=20261216-r14" defer></script>
+    <script src="./scroll.js?v=20261216-r14" defer></script>
+    <script src="./album.js?v=20261216-r14" defer></script>
   </head>
   <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
@@ -127,7 +129,7 @@
             ><label class="trail-control"
               ><input id="trail-enabled" type="checkbox" checked /> 鼠标细线拖尾</label
             ><small class="motion-tip"
-              >在星河上左右拖动切换栏目，点栏目名开始阅读。关闭动效后依然可以切换。</small
+              >在星河上轻扫、长拖或点刻度切换栏目，点下方栏目名阅读。关闭动效后依然可以切换。</small
             >
           </div>
         </div>
@@ -140,7 +142,7 @@
         <div id="wall-photo"></div>
         <canvas id="galaxy" aria-hidden="true"></canvas>
         <div class="sky-rail" role="group" aria-label="星河栏目导航" aria-describedby="sky-help">
-          <div class="sky-scale" aria-hidden="true"><i></i></div>
+          <div class="sky-scale" role="group" aria-label="快速切换栏目"></div>
           <div class="sky-row">
             <button id="sky-prev" aria-label="上一栏目">
               <svg class="journal-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -153,7 +155,7 @@
             </button>
           </div>
           <div class="sky-caption">
-            <span id="sky-index"></span><span id="sky-help">左右拖动切换栏目 · 点击阅读</span>
+            <span id="sky-index"></span><span id="sky-help">轻扫或点刻度切换 · 点栏目名阅读</span>
           </div>
         </div>
         <div class="calendar-date">
@@ -295,22 +297,32 @@
               </div>
             </details>
             <section id="resource-toolbar" class="resource-toolbar" hidden>
-              <div class="hf-entry-links" aria-label="Hugging Face 专区">
-                <b>Hugging Face</b
-                ><button data-hf-entry="weights">模型 <span id="hf-models-count">0</span></button
-                ><button data-hf-entry="space">在线体验 <span id="hf-spaces-count">0</span></button
-                ><button data-hf-entry="workflow-file">
-                  工作流 JSON <span id="hf-workflows-count">0</span>
-                </button>
+              <div class="shelf-tools">
+                <div id="platforms" role="group" aria-label="按平台查看">
+                  <button data-platform="all" aria-pressed="true">全部平台</button>
+                  <button data-platform="GitHub" aria-pressed="false">GitHub</button>
+                  <button data-platform="Hugging Face" aria-pressed="false">Hugging Face</button>
+                </div>
+                <button id="clear-resource" hidden>清除筛选</button>
               </div>
-              <div class="resource-kinds">
-                <button data-kind="all" class="active" aria-pressed="true">全部</button
-                ><button data-kind="model" aria-pressed="false">模型</button
-                ><button data-kind="software" aria-pressed="false">软件</button
-                ><button data-kind="workflow" aria-pressed="false">工作流与体验</button>
-              </div>
+              <div id="purpose" role="group" aria-label="按用途分类"></div>
               <details id="resource-extra">
-                <summary>来源与排序</summary>
+                <summary>更多筛选</summary>
+                <div class="hf-entry-links" aria-label="Hugging Face 专区">
+                  <b>Hugging Face</b
+                  ><button data-hf-entry="weights">模型 <span id="hf-models-count">0</span></button
+                  ><button data-hf-entry="space">在线体验 <span id="hf-spaces-count">0</span></button
+                  ><button data-hf-entry="workflow-file">
+                    工作流 JSON <span id="hf-workflows-count">0</span>
+                  </button>
+                </div>
+                <div class="resource-kinds">
+                  <button data-kind="all" class="active" aria-pressed="true">全部</button
+                  ><button data-kind="model" aria-pressed="false">模型</button
+                  ><button data-kind="software" aria-pressed="false">软件</button
+                  ><button data-kind="workflow" aria-pressed="false">工作流与体验</button>
+                </div>
+
                 <div class="resource-options">
                   <label
                     >来源<select id="resource-origin">

@@ -1,7 +1,7 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-16T12:45:56+08:00",
+  "exportedAt": "2026-12-16T13:26:28+08:00",
   "articles": [
     {
       "id": "rss-5b42a8b2a43004a3f9311c0f",
@@ -285,6 +285,12 @@
         "translatedAt": "2026-12-16T11:06:51+08:00",
         "style": "natural-zh",
         "simple": "AI 工具加速科学发现。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:59+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "publisher"
       }
     },
     {
@@ -316,37 +322,12 @@
         "translatedAt": "2026-12-16T11:06:13+08:00",
         "style": "natural-zh",
         "simple": "Google Flow 智能体可将简要指令转化为多镜头视频。"
-      }
-    },
-    {
-      "id": "rss-c6f69cb6981c8bfd8f3562b8",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "category": "模型进展",
-      "company": "Google DeepMind",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:53:30+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-        }
-      ],
-      "collectedAt": "2026-12-16T11:04:14+08:00",
-      "checkedAt": "2026-12-16T11:04:14+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "Gemini 4 如何帮助科学家加速研究",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-16T11:06:51+08:00",
-        "style": "natural-zh",
-        "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:59+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "publisher"
       }
     },
     {
@@ -378,6 +359,12 @@
         "translatedAt": "2026-12-16T11:06:13+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:59+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "publisher"
       }
     },
     {
@@ -409,6 +396,12 @@
         "translatedAt": "2026-12-16T11:06:13+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:58+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "author"
       }
     },
     {
@@ -440,6 +433,12 @@
         "translatedAt": "2026-12-16T11:06:13+08:00",
         "style": "natural-zh",
         "simple": "OpenAI 用动态奇怪机器编程评估 NGINX HTTP/2 漏洞。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:59+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -471,6 +470,12 @@
         "translatedAt": "2026-12-16T11:06:51+08:00",
         "style": "natural-zh",
         "simple": "AI 虽强，但人类判断仍不可替代。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -515,7 +520,13 @@
       "checkedAt": "2026-12-16T11:04:15+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:03+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-6685671f76e6e0fb9ca92681",
@@ -536,49 +547,13 @@
       "checkedAt": "2026-12-16T11:04:15+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-d5a662685b1399d8875b4ad5",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:05:05+08:00",
-      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517395.html"
-        }
-      ],
-      "collectedAt": "2026-12-16T11:04:15+08:00",
-      "checkedAt": "2026-12-16T11:04:15+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-3c95f633be4c82c2fabba879",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:06:02+08:00",
-      "summary": "商汤SenseNova 6.9 Flash",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517454.html"
-        }
-      ],
-      "collectedAt": "2026-12-16T11:04:15+08:00",
-      "checkedAt": "2026-12-16T11:04:15+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-6b05fc76e990de8afd879c0a",
@@ -602,37 +577,6 @@
       "tags": [
         "开源更新"
       ]
-    },
-    {
-      "id": "rss-33f75fa8623c51b024d4cc1c",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "category": "模型进展",
-      "company": "Google DeepMind",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:55:26+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-        }
-      ],
-      "collectedAt": "2026-12-16T11:04:14+08:00",
-      "checkedAt": "2026-12-16T11:04:14+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "Gemini 决策 2：前沿决策模型",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "bc1797e3ebce3fb42e037fe3efc870746cc7bc45db0a7adc908cbb25d52e63f0",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-16T11:06:51+08:00",
-        "style": "natural-zh",
-        "simple": ""
-      }
     },
     {
       "id": "rss-1e8315f87ebad291c6264fd0",
@@ -663,6 +607,12 @@
         "translatedAt": "2026-12-16T12:48:23+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -694,28 +644,13 @@
         "translatedAt": "2026-12-16T11:41:41+08:00",
         "style": "natural-zh",
         "simple": "Meesho 利用 AI 自动处理低风险代码变更。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:03+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
-    },
-    {
-      "id": "rss-8c03ee4f40611c6b02877be6",
-      "title": "OpenAI Skydive 实测：在 Mac 上边说边操作，从画猫改稿到驾驶 3D 飞碟",
-      "category": "音频与语音",
-      "company": "AI 超元域",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:14:58+08:00",
-      "summary": "我在 Mac 上实测 OpenAI Skydive：画猫画到一半用语音改稿，识别屏幕里的手势，再让它用英文操作 Claude Duet、开着飞碟探索 Godot 游戏。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "AI 超元域 · 原文",
-          "url": "https://www.aivi.fyi/aiagents/openai-skydive-mac-computer-use-review"
-        }
-      ],
-      "collectedAt": "2026-12-15T16:31:22+08:00",
-      "checkedAt": "2026-12-15T16:31:22+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
     },
     {
       "id": "rss-03dee3397296f3d877f440a3",
@@ -746,6 +681,12 @@
         "translatedAt": "2026-12-15T16:35:41+08:00",
         "style": "natural-zh",
         "simple": "Ideogram 4.6 现在可以在 ComfyUI 中使用。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:19+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -1030,6 +971,12 @@
         "translatedAt": "2026-12-15T07:25:57+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:02+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "author"
       }
     },
     {
@@ -1061,6 +1008,12 @@
         "translatedAt": "2026-12-15T07:26:10+08:00",
         "style": "natural-zh",
         "simple": "OpenAI 与 NORAD 通过节日活动增添节日氛围。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:07+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
       }
     },
     {
@@ -1088,37 +1041,12 @@
         "lastAttemptAt": "2026-12-16T12:48:32+08:00",
         "retryAfter": "2026-12-17T12:48:32+08:00",
         "reason": "中文稿未通过自动检查，保留原文。"
-      }
-    },
-    {
-      "id": "rss-07658956d3a447949aaa42a8",
-      "title": "Is insurance the answer?",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T02:00:00+08:00",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/is-insurance-the-answer"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:08+08:00",
-      "checkedAt": "2026-12-15T07:24:08+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "保险是答案吗？",
-        "summary": "Dean Ball探讨保险公司如何利用独立评估来定价实验室中失控的前沿AI智能体的风险。",
-        "sourceHash": "1c062ddf7867b5ef96e9002e6fc0766a48fad3e9b09c57b8b71a27b9e706f418",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-15T07:26:20+08:00",
-        "style": "natural-zh",
-        "simple": "保险公司能否通过独立评估来管理AI失控风险？"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:07+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
       }
     },
     {
@@ -1375,69 +1303,6 @@
       ]
     },
     {
-      "id": "rss-a0cfdadf2edb36158776c4de",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:49:21+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517350.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T17:32:43+08:00",
-      "checkedAt": "2026-12-15T17:32:43+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-024cf6265e72f00bc9dc7bd3",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:30:13+08:00",
-      "summary": "真机闭环决策迈入亚秒级",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517336.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T17:32:43+08:00",
-      "checkedAt": "2026-12-15T17:32:43+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-59dbfea343caa8a3c2a1b6a0",
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "category": "行业观察",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:36:40+08:00",
-      "summary": "刚官宣超亿元融资就交卷",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517316.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T17:32:43+08:00",
-      "checkedAt": "2026-12-15T17:32:43+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
       "id": "rss-4f4689a617c3a40467a5679b",
       "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
       "category": "产品动态",
@@ -1456,49 +1321,13 @@
       "checkedAt": "2026-12-15T17:32:43+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-fcf3e63993eb9c99d2775f71",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T12:17:01+08:00",
-      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517293.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T17:32:43+08:00",
-      "checkedAt": "2026-12-15T17:32:43+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-200e237cc99b30abb4914d1e",
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "category": "视频与动画",
-      "company": "量子位",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T09:58:15+08:00",
-      "summary": "AI动作戏迈入专业影视级",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517263.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T17:32:43+08:00",
-      "checkedAt": "2026-12-15T17:32:43+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-297804c941d40c1c012f72d7",
@@ -1529,6 +1358,12 @@
         "translatedAt": "2026-12-16T01:03:39+08:00",
         "style": "natural-zh",
         "simple": "AI使用加速，企业间差距也在扩大。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -1560,6 +1395,12 @@
         "translatedAt": "2026-12-16T01:02:26+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:57+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "author"
       }
     },
     {
@@ -1591,6 +1432,12 @@
         "translatedAt": "2026-12-16T01:02:33+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "author"
       }
     },
     {
@@ -1622,6 +1469,12 @@
         "translatedAt": "2026-12-16T01:03:39+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:02+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -1653,6 +1506,12 @@
         "translatedAt": "2026-12-16T01:02:44+08:00",
         "style": "natural-zh",
         "simple": "科学家通过AI提升研究效率，解答新问题。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:01+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -1684,6 +1543,12 @@
         "translatedAt": "2026-12-16T01:02:56+08:00",
         "style": "natural-zh",
         "simple": "AI已影响大量职业，但大部分对话发生在非工作场景。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:01+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "publisher"
       }
     },
     {
@@ -1922,6 +1787,12 @@
         "translatedAt": "2026-12-15T16:35:43+08:00",
         "style": "natural-zh",
         "simple": "Ollive AI 用技术手段控制 AI 智能体的使用范围。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:14+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
       }
     },
     {
@@ -1953,6 +1824,12 @@
         "translatedAt": "2026-12-15T16:35:45+08:00",
         "style": "natural-zh",
         "simple": "MIXI团队用Codex快速开发软件工具。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:14+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
       }
     },
     {
@@ -2191,6 +2068,12 @@
         "translatedAt": "2026-12-15T07:27:17+08:00",
         "style": "natural-zh",
         "simple": "OpenAI 讨论如何在超级智能时代保持人类对AI研究的控制。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:11+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
       }
     },
     {
@@ -2222,6 +2105,12 @@
         "translatedAt": "2026-12-15T07:27:17+08:00",
         "style": "natural-zh",
         "simple": "设计师用Codex将设计直接转化为软件。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:17+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
       }
     },
     {
@@ -2450,49 +2339,13 @@
       "checkedAt": "2026-12-15T07:24:10+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-e044cb858227c9d198e671e7",
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T15:38:20+08:00",
-      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517224.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:10+08:00",
-      "checkedAt": "2026-12-15T07:24:10+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-d42826bf21307ef48df6dfeb",
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T15:28:29+08:00",
-      "summary": "“智效比”是模型落地的关键",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517194.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:10+08:00",
-      "checkedAt": "2026-12-15T07:24:10+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:12+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-f8023007628903f88834b777",
@@ -2513,28 +2366,13 @@
       "checkedAt": "2026-12-15T07:24:10+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-662ef4042c17a829baaeff96",
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T15:20:58+08:00",
-      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517161.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:10+08:00",
-      "checkedAt": "2026-12-15T07:24:10+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:17+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-3f3997856a76ca9fa7995a70",
@@ -2555,7 +2393,13 @@
       "checkedAt": "2026-12-15T07:24:10+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:20+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-1c429eabdac3b5dea762715d",
@@ -2576,70 +2420,13 @@
       "checkedAt": "2026-12-15T07:24:10+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-7199d5bee27d643acf50edc8",
-      "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T14:10:51+08:00",
-      "summary": "新车国内直接挂“尊界”标",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517059.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:10+08:00",
-      "checkedAt": "2026-12-15T07:24:10+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-c807f897bb6ebdb8a2c3b108",
-      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-      "category": "音频与语音",
-      "company": "量子位",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T12:51:49+08:00",
-      "summary": "让Agent主动适应人的习惯",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517036.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:10+08:00",
-      "checkedAt": "2026-12-15T07:24:10+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-c7d36dbe6965eb0018068dbc",
-      "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T12:36:32+08:00",
-      "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/517024.html"
-        }
-      ],
-      "collectedAt": "2026-12-15T07:24:10+08:00",
-      "checkedAt": "2026-12-15T07:24:10+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:20+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-469b2d5007c68d2f98cc0b4a",
@@ -2660,154 +2447,13 @@
       "checkedAt": "2026-12-15T16:31:22+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-2db018a17c1dd27700319ad2",
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "category": "视频与动画",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T11:52:06+08:00",
-      "summary": "奥特曼：OpenAI彻底回来了",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516739.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-24a237b6b24fed38847fd383",
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "category": "论文与研究",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T11:54:26+08:00",
-      "summary": "数学家已验证",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516751.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-a0ae0c828385a61391c7580a",
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T12:00:17+08:00",
-      "summary": "“AI时代的奈飞正在冉冉升起”",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516815.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-233c1b38e9057316124ea77e",
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T14:30:06+08:00",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516837.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-95814cb4e4df5fd16ba75195",
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T14:52:53+08:00",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516849.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-865e280c07e3c320bc9d20a6",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T22:35:32+08:00",
-      "summary": "量子计算将以“双指数规律”增长",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516805.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-62fb78ed55607c0d1b29ef25",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-13",
-      "publishedAt": "2026-12-13T22:40:54+08:00",
-      "summary": "如何组织智能成为关键命题",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516918.html"
-        }
-      ],
-      "collectedAt": "2026-12-14T13:36:35+08:00",
-      "checkedAt": "2026-12-14T13:36:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:21+08:00",
+        "pageDate": "2026-12-13",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-16c7fd1a4f79129e8aa6dee0",
@@ -2851,121 +2497,12 @@
       "checkedAt": "2026-12-15T16:31:22+08:00",
       "sourceType": "media",
       "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-d4f1d55304ffa98fc7ac8b05",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-12",
-      "publishedAt": "2026-12-12T10:40:24+08:00",
-      "summary": "把自家生态整闭环了…",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516677.html"
-        }
-      ],
-      "collectedAt": "2026-12-13T09:31:02+08:00",
-      "checkedAt": "2026-12-13T09:31:02+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-5f9d92ab930bbbfbecb61aa1",
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-12",
-      "publishedAt": "2026-12-12T10:52:20+08:00",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516705.html"
-        }
-      ],
-      "collectedAt": "2026-12-13T09:31:02+08:00",
-      "checkedAt": "2026-12-13T09:31:02+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-468b1eb0ee4ecfdd6fe12ae9",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-12",
-      "publishedAt": "2026-12-12T12:21:43+08:00",
-      "summary": "机器人必须及时应对变化",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516713.html"
-        }
-      ],
-      "collectedAt": "2026-12-13T09:31:02+08:00",
-      "checkedAt": "2026-12-13T09:31:02+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-61e4e3afd8d3c2f05645b24f",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "category": "视频与动画",
-      "company": "量子位",
-      "eventDate": "2026-12-12",
-      "publishedAt": "2026-12-12T14:51:10+08:00",
-      "summary": "纯代码Coding出有声视频",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516721.html"
-        }
-      ],
-      "collectedAt": "2026-12-13T09:31:02+08:00",
-      "checkedAt": "2026-12-13T09:31:02+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-c530ccf1893932c2fbedac9b",
-      "title": "Introducing GPT‑6.3 Astra",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-12-12",
-      "publishedAt": "2026-12-12T03:00:00+08:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-        }
-      ],
-      "collectedAt": "2026-12-12T17:25:33+08:00",
-      "checkedAt": "2026-12-12T17:25:33+08:00",
-      "sourceType": "official",
-      "channel": "news",
       "tags": [],
-      "translation": {
-        "title": "推出 GPT‑6.3 Astra，新旗舰模型",
-        "summary": "我们推出 GPT‑6.3 Astra，这是我们的新旗舰模型，专为处理最复杂的任务而设计。",
-        "sourceHash": "4d8dd9fb9402bc98448ee1a868e033e372c8bae70df417ce0f745f238dc09e08",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-12T17:27:18+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI 推出新旗舰模型 GPT‑6.3 Astra，专为复杂任务设计。"
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:23+08:00",
+        "pageDate": "2026-12-12",
+        "basis": "attributed"
       }
     },
     {
@@ -3013,222 +2550,6 @@
       "tags": [
         "开源更新"
       ]
-    },
-    {
-      "id": "rss-5dbeb48785ea1a6da3cb658b",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T09:35:42+08:00",
-      "summary": "通用智能正在从屏幕走向物理世界",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516452.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-f8c9b23d8cefc87d627120b1",
-      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T09:44:17+08:00",
-      "summary": "全系标配3颗激光雷达+英伟达Thor",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516470.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-9844160b93c815355120261d",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T10:35:21+08:00",
-      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516501.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-67f42c734a7c3a0bf3f9a289",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T10:50:22+08:00",
-      "summary": "接入1.5万插件",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516515.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-d240c990a199159bafb015d1",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T13:29:48+08:00",
-      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516523.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-aea5c43edad2b03c1c8cf46e",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T16:31:46+08:00",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516549.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-0df5e837f4b11f8eebef4799",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T16:36:54+08:00",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516554.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-19bf654a4d1d0367258eee9a",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T18:59:39+08:00",
-      "summary": "“部分前沿研究能力超出预期”",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516558.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-81c896ac2607d2ed8cf3308c",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "category": "视频与动画",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T21:53:48+08:00",
-      "summary": "SenseNova Realita",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516571.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": [],
-      "translationReview": {
-        "sourceHash": "93852f70f6f52d4a000c0b893b44a7c8d3909ec2008a6f70ab43db2ef60099b8",
-        "lastAttemptAt": "2026-12-15T16:35:46+08:00",
-        "retryAfter": "2026-12-16T16:35:46+08:00",
-        "reason": "中文稿未通过自动检查，保留原文。"
-      }
-    },
-    {
-      "id": "rss-414b313db61f578a1edb3e7d",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "category": "音频与语音",
-      "company": "量子位",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T22:12:47+08:00",
-      "summary": "两款语音模型，一并放送",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516661.html"
-        }
-      ],
-      "collectedAt": "2026-12-12T01:59:57+08:00",
-      "checkedAt": "2026-12-12T01:59:57+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
     },
     {
       "id": "rss-c15bef7450e2c4bc4043ee24",
@@ -3466,6 +2787,12 @@
         "translatedAt": "2026-12-12T02:01:08+08:00",
         "style": "natural-zh",
         "simple": "Google DeepMind 开发工具帮助电网快速缓解拥堵。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:01+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3497,6 +2824,12 @@
         "translatedAt": "2026-12-12T02:01:21+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3528,6 +2861,12 @@
         "translatedAt": "2026-12-12T02:01:26+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3559,6 +2898,12 @@
         "translatedAt": "2026-12-12T02:01:54+08:00",
         "style": "natural-zh",
         "simple": "Mozilla 用 GPT-6 Cyber 找到 146 个 Firefox 缺陷。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:21+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3590,6 +2935,12 @@
         "translatedAt": "2026-12-11T09:58:56+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:05+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3621,6 +2972,12 @@
         "translatedAt": "2026-12-11T09:58:56+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:06+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "author"
       }
     },
     {
@@ -3652,6 +3009,12 @@
         "translatedAt": "2026-12-11T09:59:34+08:00",
         "style": "natural-zh",
         "simple": "谷歌更新了 SynthID Detector 并推出 Verify AI API。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3683,6 +3046,12 @@
         "translatedAt": "2026-12-11T09:58:56+08:00",
         "style": "natural-zh",
         "simple": "Google Playground 支持更多国家和语言的浏览器游戏"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3714,6 +3083,12 @@
         "translatedAt": "2026-12-11T09:58:56+08:00",
         "style": "natural-zh",
         "simple": "Google Search Live 支持语音对话的视觉响应"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:06+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -3745,6 +3120,12 @@
         "translatedAt": "2026-12-11T09:59:34+08:00",
         "style": "natural-zh",
         "simple": "谷歌与农场局合作支持乡村农民和初创企业。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:06+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
       }
     },
     {
@@ -4144,6 +3525,12 @@
         "translatedAt": "2026-12-10T16:15:29+08:00",
         "style": "natural-zh",
         "simple": "Google AI 超级计划可用于特定编码智能体。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4175,68 +3562,12 @@
         "translatedAt": "2026-12-10T16:15:29+08:00",
         "style": "natural-zh",
         "simple": ""
-      }
-    },
-    {
-      "id": "rss-9aaa3714ce73d7126d38cbb6",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T02:00:00+08:00",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-        }
-      ],
-      "collectedAt": "2026-12-10T16:14:04+08:00",
-      "checkedAt": "2026-12-10T16:14:04+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "OpenAI 与 Moonshot 合作推出早期干预以帮助防止暴力相关伤害",
-        "summary": "了解 OpenAI 和 Moonshot 如何通过聊天中的警告和临时账户暂停来加强 ChatGPT 的安全措施，以帮助防止暴力相关伤害。",
-        "sourceHash": "d6a1b1ba6b1b57ac4d1c03da307674a58328908cbbe2197418918b83be570ada",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-10T16:15:29+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI 与 Moonshot 合作防止暴力伤害。"
-      }
-    },
-    {
-      "id": "rss-8e6b1c07d0ac437b58100fde",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T00:00:00+08:00",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-        }
-      ],
-      "collectedAt": "2026-12-10T02:51:01+08:00",
-      "checkedAt": "2026-12-10T02:51:01+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "Mazda与OpenAI用Astra重新思考汽车设计",
-        "summary": "Mazda和OpenAI探索AI智能体用于汽车设计，利用模拟测试碰撞部件、提升空气动力学并指导未来研究。",
-        "sourceHash": "0aa9e72c428e213c7b57cc5f6a639de6668472b3ba8ec9877f994396a83dfb1f",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-10T02:52:12+08:00",
-        "style": "natural-zh",
-        "simple": "Mazda和OpenAI用AI智能体改进汽车设计，测试碰撞部件和空气动力学。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:12+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "author"
       }
     },
     {
@@ -4268,6 +3599,12 @@
         "translatedAt": "2026-12-10T02:52:12+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:12+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "author"
       }
     },
     {
@@ -4299,6 +3636,12 @@
         "translatedAt": "2026-12-10T02:52:12+08:00",
         "style": "natural-zh",
         "simple": "Google与政策制定者合作开发AI助手，帮助南非测试政策草案。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4376,6 +3719,12 @@
         "translatedAt": "2026-12-11T10:00:12+08:00",
         "style": "natural-zh",
         "simple": "AlphaFold Kinome通过三维结构揭示细胞信号传递机制。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:05+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4407,6 +3756,12 @@
         "translatedAt": "2026-12-11T09:59:34+08:00",
         "style": "natural-zh",
         "simple": "OpenAI 向旧金山住房项目提供 1亿美元贷款以助动工。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:21+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4438,37 +3793,12 @@
         "translatedAt": "2026-12-11T10:00:12+08:00",
         "style": "natural-zh",
         "simple": "OpenAI为使用AI的人权捍卫者提供支持和资源。"
-      }
-    },
-    {
-      "id": "rss-262bf506e3e1dae9622e476f",
-      "title": "Additional privacy information for Australian users",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T20:00:00+08:00",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/policies/au-privacy-information"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:20+08:00",
-      "checkedAt": "2026-12-11T09:57:20+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "澳大利亚用户隐私信息补充",
-        "summary": "了解OpenAI的计算机程序可能如何使用个人信息来管理账户和个性化服务，适用于澳大利亚用户。",
-        "sourceHash": "26043c11fe81f13ad153a4f217fec371002c4906e7a37cb7b529e909ddca3e6c",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-11T10:00:12+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI向澳大利亚用户解释个人信息如何被用于账户管理和服务定制。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:25+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4500,6 +3830,12 @@
         "translatedAt": "2026-12-11T10:00:48+08:00",
         "style": "natural-zh",
         "simple": "AI帮助重建分子结构，部分任务表现媲美专家。"
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:28+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4531,6 +3867,12 @@
         "translatedAt": "2026-12-11T09:59:34+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:06+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "author"
       }
     },
     {
@@ -4562,6 +3904,12 @@
         "translatedAt": "2026-12-11T10:00:12+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "author"
       }
     },
     {
@@ -4593,6 +3941,12 @@
         "translatedAt": "2026-12-11T10:00:48+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4624,6 +3978,12 @@
         "translatedAt": "2026-12-11T10:00:48+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:10+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4655,6 +4015,12 @@
         "translatedAt": "2026-12-11T10:00:48+08:00",
         "style": "natural-zh",
         "simple": ""
+      },
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:10+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
       }
     },
     {
@@ -4863,174 +4229,6 @@
       "tags": [
         "开源更新"
       ]
-    },
-    {
-      "id": "rss-110c5865bcabf2852e595537",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T18:39:10+08:00",
-      "summary": "激辩Agent时代",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516410.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-f4c309d4b99578a68c59337a",
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T17:09:23+08:00",
-      "summary": "奖金和新股票也暂停了",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516403.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-756199f9b6431095115e0587",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "category": "模型进展",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T16:54:39+08:00",
-      "summary": "触觉训练数据暴涨近10倍",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516393.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-25b5758f72f034a568e76ba7",
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T15:23:45+08:00",
-      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516330.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-56186020d9f46488a30ff8b9",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T15:10:13+08:00",
-      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516326.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-a20f76b865e13ff4d1b468aa",
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T14:13:21+08:00",
-      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516318.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-5683cdb97e67ea90aac5e7e0",
-      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-      "category": "音频与语音",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T14:07:23+08:00",
-      "summary": "一句话，说给全世界听。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516312.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
-    },
-    {
-      "id": "rss-c9e1fcbb1039bf75506d294c",
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "category": "编程与 Agent",
-      "company": "量子位",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T11:56:41+08:00",
-      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/516244.html"
-        }
-      ],
-      "collectedAt": "2026-12-11T09:57:21+08:00",
-      "checkedAt": "2026-12-11T09:57:21+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": []
     },
     {
       "id": "rss-4573f71738a656cac706fd77",
@@ -34427,37 +33625,37 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-16T12:45:52+08:00",
-      "finishedAt": "2026-12-16T12:45:56+08:00",
-      "added": 2,
+      "startedAt": "2026-12-16T13:25:54+08:00",
+      "finishedAt": "2026-12-16T13:26:28+08:00",
+      "added": 55,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 2 条。"
+      "message": "检查完成，新增 55 条。"
     },
-    "lastCheckedAt": "2026-12-16T12:45:56+08:00",
-    "lastSuccessfulAt": "2026-12-16T12:45:56+08:00",
+    "lastCheckedAt": "2026-12-16T13:26:28+08:00",
+    "lastSuccessfulAt": "2026-12-16T13:26:28+08:00",
     "latestArticleDate": "2026-12-16",
-    "articles": 1348,
+    "articles": 1298,
     "sources": [
       {
         "name": "AI 超元域",
         "url": "https://www.aivi.fyi/feed.xml",
         "ok": true,
-        "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:54+08:00"
+        "count": 2,
+        "added": 2,
+        "checkedAt": "2026-12-16T13:26:23+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
         "url": "https://blog.comfy.org/feed",
         "ok": true,
-        "count": 20,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:54+08:00"
+        "count": 1,
+        "added": 1,
+        "checkedAt": "2026-12-16T13:26:19+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -34465,7 +33663,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:53+08:00"
+        "checkedAt": "2026-12-16T13:26:07+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -34473,7 +33671,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:54+08:00"
+        "checkedAt": "2026-12-16T13:26:15+08:00"
       },
       {
         "name": "Dify 更新",
@@ -34481,7 +33679,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:56+08:00"
+        "checkedAt": "2026-12-16T13:26:24+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -34489,31 +33687,31 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:54+08:00"
+        "checkedAt": "2026-12-16T13:26:15+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
-        "count": 20,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:52+08:00"
+        "count": 10,
+        "added": 10,
+        "checkedAt": "2026-12-16T13:26:08+08:00"
       },
       {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
-        "count": 38,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:52+08:00"
+        "count": 5,
+        "added": 5,
+        "checkedAt": "2026-12-16T13:26:05+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
-        "count": 79,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:52+08:00"
+        "count": 16,
+        "added": 16,
+        "checkedAt": "2026-12-16T13:26:12+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -34521,15 +33719,15 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:53+08:00"
+        "checkedAt": "2026-12-16T13:26:09+08:00"
       },
       {
         "name": "OpenAI",
         "url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "count": 243,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:52+08:00"
+        "count": 14,
+        "added": 14,
+        "checkedAt": "2026-12-16T13:26:28+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -34537,7 +33735,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:53+08:00"
+        "checkedAt": "2026-12-16T13:26:13+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -34545,15 +33743,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:54+08:00"
+        "checkedAt": "2026-12-16T13:26:17+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 2,
-        "checkedAt": "2026-12-16T12:45:53+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-16T13:26:11+08:00"
       },
       {
         "name": "n8n 更新",
@@ -34561,28 +33759,88 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-16T12:45:54+08:00"
+        "checkedAt": "2026-12-16T13:26:14+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-16T12:45:53+08:00"
+        "count": 7,
+        "added": 7,
+        "checkedAt": "2026-12-16T13:26:23+08:00"
       }
     ],
-    "lastContentAt": "2026-12-16T12:45:56+08:00",
+    "lastContentAt": "2026-12-16T13:26:28+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
+    "review": {
+      "Google DeepMind": {
+        "examined": 38,
+        "kept": 5,
+        "reasons": {
+          "date": 32,
+          "date_mismatch": 1
+        }
+      },
+      "Google AI": {
+        "examined": 20,
+        "kept": 10,
+        "reasons": {
+          "date": 10
+        }
+      },
+      "Hugging Face": {
+        "examined": 82,
+        "kept": 16,
+        "reasons": {
+          "date": 66
+        }
+      },
+      "ComfyUI 官方博客": {
+        "examined": 20,
+        "kept": 1,
+        "reasons": {
+          "date": 19
+        }
+      },
+      "AI 超元域": {
+        "examined": 10,
+        "kept": 2,
+        "reasons": {
+          "date": 7,
+          "no_attribution": 1
+        }
+      },
+      "量子位": {
+        "examined": 49,
+        "kept": 7,
+        "reasons": {
+          "unconfirmed_or_promo": 4,
+          "limit": 28,
+          "no_attribution": 10
+        }
+      },
+      "OpenAI": {
+        "examined": 243,
+        "kept": 14,
+        "reasons": {
+          "limit": 1,
+          "date": 219,
+          "redated": 5,
+          "body_mismatch": 1,
+          "title_mismatch": 2,
+          "page_date": 1
+        }
+      }
+    },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 442,
-      "pending": 2,
-      "total": 444,
+      "translated": 435,
+      "pending": 1,
+      "total": 436,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
       "doneThisRun": 2,
       "failedThisRun": 1,

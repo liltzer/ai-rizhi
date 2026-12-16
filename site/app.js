@@ -11,11 +11,13 @@ const STORE = 'rizhi-independent-v2',
 const rizhiContent = window.RizhiContent;
 let channels = [],
   channelHealth = [],
+  channelReview = {},
   sectionFilter = '全部',
   library = [],
   resources = [],
   discoveryStatus = {},
   resourceKind = 'all',
+  resourceTopic = 'all',
   localArticles = [],
   status = {},
   today = '',
@@ -61,13 +63,35 @@ function notice(message) {
   $('#toast').hidden = false;
   toastTimer = setTimeout(() => ($('#toast').hidden = true), 4500);
 }
+// A swipe changes the view, not the underlying library. Sort once per data snapshot.
+let cachedRows;
 function all() {
-  const m = new Map(localArticles.map((a) => [a.id, a]));
+  if (
+    cachedRows &&
+    cachedRows.library === library &&
+    cachedRows.resources === resources &&
+    cachedRows.channels === channels &&
+    cachedRows.date === today &&
+    cachedRows.local === localArticles &&
+    cachedRows.length === localArticles.length
+  )
+    return cachedRows.rows;
+  const m = new Map(localArticles.map((a) => [a.id, { ...a, privateOnly: true, review: undefined }]));
   for (const a of [...library, ...resources, ...channels, ...storyList()]) m.set(a.id, a);
-  return [...m.values()].sort(
+  const rows = [...m.values()].sort(
     (a, b) =>
       b.eventDate.localeCompare(a.eventDate) || (b.publishedAt || '').localeCompare(a.publishedAt || ''),
   );
+  cachedRows = {
+    library,
+    resources,
+    channels,
+    local: localArticles,
+    length: localArticles.length,
+    date: today,
+    rows,
+  };
+  return rows;
 }
 function persist() {
   try {
@@ -98,7 +122,7 @@ function hasTranslation(a) {
 }
 function display(a, choice = language) {
   if (choice === 'zh' && a.kind === 'model') {
-    const plain = window.RizhiPlain.explain(a);
+    const plain = modelSummary(a);
     return { title: plain.job, summary: plain.example };
   }
   if (choice === 'original' && a.isResource && a.originalTitle)
@@ -109,7 +133,178 @@ function isForeign(a) {
   if (a.channel === 'section' || a.channel === 'story') return false;
   return needsChinese(a.title) || needsChinese(a.summary);
 }
+const uses = window.RizhiTopics.list;
+const byUse = new Map(uses.map(({ id, label }) => [id, label]));
+const topicCache = new WeakMap();
+const explanationCache = new WeakMap();
+function purposeOf(a) {
+  if (!topicCache.has(a)) topicCache.set(a, window.RizhiTopics.classify(a));
+  return topicCache.get(a);
+}
+function modelSummary(a) {
+  if (!explanationCache.has(a)) explanationCache.set(a, window.RizhiPlain.explain(a));
+  return explanationCache.get(a);
+}
+function resetResources(origin = 'all') {
+  resourceTopic = 'all';
+  $('#resource-origin').value = origin;
+  $('#resource-format').value = 'all';
+  $('#resource-sort').value = 'curated';
+  $('#search').value = '';
+  setResourceKind('all', false);
+}
+// Small, single-stroke wayfinding icons. Labels remain visible in narrow layouts.
+const symbols = {
+  all: 'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+  tools: 'M8 7V5q0-2 2-2h4q2 0 2 2v2M4 7h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2z M2 12h20 M9 11v3m6-3v3',
+  games: 'M8 6h8q4 0 5 6l1 5q0 4-4 1l-3-3H9l-3 3q-4 3-4-1l1-5q1-6 5-6z M6 11h4 M8 9v4 M15 11h.3 M17 9h.3',
+  workflows: 'M3 3h6v6H3z M15 15h6v6h-6z M12 6h4q2 0 2 2v4m-3-3 3 3 3-3 M12 18H8q-2 0-2-2v-4m-3 3 3-3 3 3',
+  image: 'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2z M3 17l5-5 3 3 5-6 5 6 M8 7a1 1 0 1 0 .01 0',
+  video: 'M5 5h9q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V7q0-2 2-2z M16 10l5-3v10l-5-3',
+  audio: 'M3 10v4 M7.5 6v12 M12 3v18 M16.5 7v10 M21 10v4',
+  chat: 'M7 18l-4 3V7q0-3 3-3h12q3 0 3 3v8q0 3-3 3z M8 9h8M8 13h5',
+  coding: 'M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16',
+  deploy: 'M3 4h18v13H3z M12 17v4m-4 0h8 M8 9l2 2-2 2m5 0h3',
+  data: 'M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6 M4 12a8 3 0 0 0 16 0',
+  robotics: 'M12 3v4 M9 3h3 M7 7h10q3 0 3 3v7q0 3-3 3H7q-3 0-3-3v-7q0-3 3-3z M9 12v3m6-3v3 M2 12v3m20-3v3',
+};
+for (const { id, label } of [{ id: 'all', label: '全部用途' }, ...uses]) {
+  const b = el('button');
+  b.dataset.purpose = id;
+  const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  const path = document.createElementNS(icon.namespaceURI, 'path');
+  path.setAttribute('d', symbols[id]);
+  icon.setAttribute('viewBox', '0 0 24 24');
+  icon.setAttribute('aria-hidden', 'true');
+  icon.append(path);
+  b.append(icon, el('span', label), el('small', ''));
+  b.onclick = () => selectUse(id);
+  $('#purpose').append(b);
+}
+function selectUse(id) {
+  resourceTopic = id;
+  shown = PAGE_SIZE;
+  render();
+}
+$('#platforms').onclick = (e) => {
+  const b = e.target.closest('[data-platform]');
+  if (!b) return;
+  selectPlatform(b.dataset.platform);
+};
+function selectPlatform(origin) {
+  $('#resource-origin').value = origin;
+  const format = $('#resource-format').value;
+  if (
+    (origin === 'GitHub' && (resourceKind === 'model' || ['weights', 'space'].includes(format))) ||
+    (origin === 'Hugging Face' && (resourceKind === 'software' || format === 'nodes'))
+  ) {
+    $('#resource-format').value = 'all';
+    setResourceKind('all', false);
+  }
+  shown = PAGE_SIZE;
+  render();
+}
+$('#clear-resource').onclick = () => {
+  resetResources();
+  render();
+};
+function filterShelf(rows, q) {
+  const origin = $('#resource-origin').value;
+  const counts = new Map([['all', rows.length]]);
+  // Work on model families so a quantized variant doesn't inflate the count.
+  for (const a of rows) {
+    const tags = a.variants ? [...new Set(a.variants.flatMap(purposeOf))] : purposeOf(a);
+    for (const tag of tags) counts.set(tag, (counts.get(tag) || 0) + 1);
+  }
+  for (const b of $('#purpose').children) {
+    const id = b.dataset.purpose,
+      count = counts.get(id) || 0;
+    b.setAttribute('aria-pressed', String(id === resourceTopic));
+    b.querySelector('small').textContent = count;
+    b.disabled = !count && id !== 'all' && id !== resourceTopic;
+  }
+  for (const b of $('#platforms').children)
+    b.setAttribute('aria-pressed', String(b.dataset.platform === origin));
+  $('#clear-resource').hidden = !(
+    q ||
+    resourceTopic !== 'all' ||
+    origin !== 'all' ||
+    cat !== '全部' ||
+    resourceKind !== 'all' ||
+    $('#resource-sort').value !== 'curated' ||
+    $('#resource-format').value !== 'all'
+  );
+  return resourceTopic === 'all'
+    ? rows
+    : rows.filter((a) => (a.variants || [a]).some((item) => purposeOf(item).includes(resourceTopic)));
+}
+function shelves(rows, headers) {
+  const result = [];
+  for (const { id, label } of uses) {
+    const group = rows.filter((a) => purposeOf(a)[0] === id);
+    if (!group.length) continue;
+    const heading = el('div', undefined, 'shelf-heading');
+    const b = el('button', '查看全部 →', 'text-button');
+    b.setAttribute('aria-label', '查看全部' + label);
+    b.onclick = () => {
+      selectUse(id);
+      $('#purpose').querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+      $('#resource-toolbar').scrollIntoView({ block: 'start' });
+    };
+    heading.append(el('h3', label), b);
+    // Put an immediately usable project beside a related model where both are available.
+    const first = group.find((a) => a.curated && a.platform === 'GitHub') || group[0];
+    const another = group.find((a) => a.platform !== first.platform) || group.find((a) => a !== first);
+    headers.set(first, heading);
+    result.push(first);
+    if (another) result.push(another);
+  }
+  return result;
+}
+
+const reviewLabels = {
+  film_material: '片方物料报道',
+  publisher: '发布方原文',
+  author: '作者原文',
+  coverage: '另有报道',
+  attributed: '报道引用了消息来源',
+};
+function checked(a) {
+  return !a.privateOnly && a.review?.version === 1 && Object.hasOwn(reviewLabels, a.review.basis);
+}
+function reviewNote(a, root) {
+  if (!checked(a)) {
+    if (a.privateOnly) root.append(el('p', '本机保存的内容，未经过本次新闻核对。', 'translation-note'));
+    else if (!a.releaseDate && a.category !== '小说')
+      root.append(el('p', '历史存档，未经过新版原文核对。', 'translation-note'));
+    return;
+  }
+  const r = a.review,
+    box = el('section', undefined, 'review-note');
+  const source = {
+    film_material: '报道涉及电影的定档、海报或预告等公开物料，具体场次请以影院为准。',
+    publisher: '原发布方公开了这篇文章。产品表现和宣传数据未作独立实测。',
+    author: '这是作者在社区发布的内容，观点归作者所有。',
+    coverage: '另一个网站也报道了这件事。两篇报道可能引用同一信源。',
+    attributed: '原文提到消息来源或公开表态。本站尚未找到第二篇符合条件的报道。',
+  };
+  box.append(
+    el('b', reviewLabels[r.basis]),
+    el('p', source[r.basis]),
+    el('small', '原文日期 ' + r.pageDate + ' · 标题和日期核对时间 ' + time(r.checkedAt)),
+  );
+  if (r.reference && safeURL(r.reference.url)) {
+    const link = el('a', '对照阅读 · ' + r.reference.title + ' ↗', 'source-link');
+    link.href = safeURL(r.reference.url);
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    box.append(link);
+  }
+  root.append(box);
+}
+
 function label(a) {
+  if (a.privateOnly) return '本机保存';
   if (a.channel === 'section')
     return a.releaseDate ? '院线片单' : a.category === '小说' ? '原站阅读' : '来源报道';
   if (a.channel === 'story') return '日知原创';
@@ -141,10 +336,9 @@ function time(t) {
     : '尚无记录';
 }
 function updateStats() {
-  const week = new Date(today + 'T00:00:00Z');
-  week.setUTCDate(week.getUTCDate() - 6);
+  const start = recentStart();
   $('#stat-news').textContent = library.filter(
-    (a) => !rizhiContent.isToolUpdate(a) && a.eventDate >= week.toISOString().slice(0, 10),
+    (a) => !rizhiContent.isToolUpdate(a) && currentNews(a, start),
   ).length;
   const news = library.filter((a) => !rizhiContent.isToolUpdate(a)),
     readable = news.filter((a) => !isForeign(a) || hasTranslation(a)).length;
@@ -199,10 +393,10 @@ async function loadResources() {
       ['hf-spaces-count', 'space'],
       ['hf-workflows-count', 'workflow-file'],
     ])
-      $('#' + id).textContent = resources.filter(
-        (a) => a.platform === 'Hugging Face' && window.RizhiCatalog.type(a) === type,
+      $('#' + id).textContent = window.RizhiCatalog.group(
+        resources.filter((a) => a.platform === 'Hugging Face' && window.RizhiCatalog.type(a) === type),
       ).length;
-    $('#resource-count').textContent = resources.length;
+    $('#resource-count').textContent = window.RizhiCatalog.group(resources).length;
   } catch (error) {
     discoveryStatus.error = error.message;
     $('#resource-status').textContent = '资源目录暂时无法读取，稍后点击读取最新重试。';
@@ -241,6 +435,7 @@ async function loadChannels() {
     if (!Array.isArray(v.articles) || !Array.isArray(v.sources)) throw Error();
     channels = v.articles.filter((a) => validArticle(a) && a.channel === 'section');
     channelHealth = v.sources;
+    channelReview = v.review || {};
   } catch {
     channelHealth = [{ name: '要闻、电影、游戏与小说', ok: false }];
   }
@@ -343,13 +538,24 @@ function toggleSave(a, button) {
   notice(was ? '已取消收藏' : '已收藏，稍后在「我的收藏」里继续读');
   if (view === 'saved') render();
 }
+function recentStart() {
+  return new Date(Date.parse(today + 'T00:00:00Z') - 6 * 86400000).toISOString().slice(0, 10);
+}
+function currentNews(a, start) {
+  return a.eventDate >= start && a.eventDate <= today && checked(a);
+}
 function render() {
   if (!today) return;
   subnav();
   let start = ago(months),
-    pool = all(),
+    pool = view === 'saved' || view === 'archive' ? all() : all().filter((a) => !a.privateOnly),
     pending = 0;
   const q = $('#search').value.trim().toLowerCase();
+  const shelfHeaders = new Map();
+  const weekStart = recentStart();
+  if (['all', 'ai', 'games', 'world', 'films'].includes(view)) {
+    pool = pool.filter((a) => a.releaseDate || a.category === '小说' || currentNews(a, weekStart));
+  }
   if (view === 'discover') pool = pool.filter((a) => a.isResource);
   else if (view === 'saved') pool = pool.filter((a) => saved.has(a.id));
   else if (sections[view]) {
@@ -379,9 +585,7 @@ function render() {
     pool = pool.filter((a) => !a.isResource && a.channel !== 'story' && !a.releaseDate);
     if (view === 'all' || view === 'ai') {
       pool = pool.filter((a) => !rizhiContent.isToolUpdate(a) && (view === 'all' || a.channel !== 'section'));
-      const week = new Date(today + 'T00:00:00Z');
-      week.setUTCDate(week.getUTCDate() - 6);
-      start = week.toISOString().slice(0, 10);
+      start = weekStart;
     }
     if (view === 'tools') pool = pool.filter(rizhiContent.isToolUpdate);
     if (view === 'archive' && !$('#archive-tools').checked)
@@ -446,16 +650,16 @@ function render() {
       (cat === '全部' || a.category === cat) &&
       (!q ||
         JSON.stringify(a).toLowerCase().includes(q) ||
-        (a.kind === 'model' && JSON.stringify(window.RizhiPlain.explain(a)).toLowerCase().includes(q))),
+        (a.kind === 'model' && JSON.stringify(modelSummary(a)).toLowerCase().includes(q))),
   );
   if (view === 'discover') {
-    pool = window.RizhiCatalog.group(pool);
+    pool = filterShelf(window.RizhiCatalog.group(pool), q);
     if ($('#resource-sort').value === 'curated') {
       const seen = new Set(),
         first = [],
         other = [];
       for (const a of pool) {
-        const p = a.kind === 'model' ? window.RizhiPlain.explain(a) : null;
+        const p = a.kind === 'model' ? modelSummary(a) : null;
         const key = p?.job || a.title;
         if (seen.has(key) || (p && !p.known) || (!p && !a.curated && !hasTranslation(a) && isForeign(a)))
           other.push(a);
@@ -465,9 +669,11 @@ function render() {
         }
       }
       const priority = (a) =>
-        a.kind === 'model'
-          ? Number(window.RizhiPlain.explain(a).specific)
-          : Number(a.resourceType === 'workflow-file' || a.resourceType === 'space');
+        a.curated && a.platform === 'GitHub'
+          ? 2
+          : a.kind === 'model'
+            ? Number(modelSummary(a).specific)
+            : Number(a.resourceType === 'workflow-file' || a.resourceType === 'space');
       first.sort((a, b) => priority(b) - priority(a));
       pool = [...first, ...other];
     }
@@ -488,45 +694,73 @@ function render() {
     tools: '工具更新',
     saved: '我的收藏',
     archive: selected ? selected + ' 的消息' : '往期回看',
-    discover: {
-      all: '发现好用的工具',
-      model: '这些模型能帮你做什么？',
-      software: '好用的软件',
-      workflow: '工作流与在线体验',
-    }[resourceKind],
+    discover:
+      byUse.get(resourceTopic) ||
+      {
+        all: '按用途发现项目',
+        model: '这些模型能帮你做什么？',
+        software: '好用的软件',
+        workflow: '工作流与在线体验',
+      }[resourceKind],
   };
   $('#list-title').textContent = headings[view];
   $('#archive').hidden = view !== 'archive';
   $('#resource-toolbar').hidden = view !== 'discover';
-  const customFilters = ['origin', 'format', 'sort']
+  const customFilters = ['format', 'sort']
     .map((k) => $('#resource-' + k))
     .filter((s) => !['all', 'curated'].includes(s.value))
     .map((s) => s.options[s.selectedIndex].textContent);
   $('#resource-extra summary').textContent =
     (discoveryStatus.error ? '资源更新异常 · ' : '') +
-    (customFilters.length ? customFilters.join(' · ') : '来源、排序与更新时间');
+    (customFilters.length || resourceKind !== 'all'
+      ? [
+          '更多筛选',
+          resourceKind === 'all'
+            ? ''
+            : document.querySelector('[data-kind="' + resourceKind + '"]').textContent,
+          ...customFilters,
+        ]
+          .filter(Boolean)
+          .join(' · ')
+      : '模型、软件、在线体验和排序');
   const ds = discoveryStatus.status || {};
   $('#resource-status').textContent =
     discoveryStatus.error ||
     '已收录 ' +
-      resources.length +
-      ' 项资源 · 最近检查 ' +
+      $('#resource-count').textContent +
+      ' 个项目（同一模型的不同格式合并显示） · 最近检查 ' +
       time(discoveryStatus.generatedAt) +
       (ds.state === 'failed'
         ? ' · 来源更新失败，显示保留的资源'
         : ds.state === 'partial'
           ? ' · 部分来源暂不可用'
           : '');
-  $('#articles').replaceChildren();
+  const list = document.createDocumentFragment();
+  const showcase =
+    view === 'discover' &&
+    !q &&
+    cat === '全部' &&
+    resourceTopic === 'all' &&
+    resourceKind === 'all' &&
+    $('#resource-format').value === 'all' &&
+    $('#resource-sort').value === 'curated';
+  const visible = showcase ? shelves(pool, shelfHeaders) : pool.slice(0, shown);
+  $('#articles').classList.toggle('showcase', showcase);
   if (!pool.length) {
     const box = el('div', undefined, 'empty');
     box.append(
       el('h3', view === 'saved' ? '把感兴趣的内容，留在这里' : '暂时没有符合条件的内容'),
       el('p', view === 'saved' ? '点击星标，即可保存新闻或资源。' : '试试更换分类、来源、日期或搜索词。'),
     );
-    $('#articles').append(box);
+    if (view === 'discover' && $('#resource-origin').value !== 'all') {
+      const button = el('button', '在全部平台查找', 'text-button');
+      button.onclick = () => selectPlatform('all');
+      box.append(button);
+    }
+    list.append(box);
   }
-  pool.slice(0, shown).forEach((a, i) => {
+  visible.forEach((a, i) => {
+    if (shelfHeaders.has(a)) list.append(shelfHeaders.get(a));
     const text = rizhiContent.isToolUpdate(a) && language === 'zh' ? rizhiContent.toolText(a) : display(a),
       card = el('article', undefined, 'news-card' + (a.isResource ? ' resource-card' : ''));
     if (a.kind === 'model' && language === 'zh') card.dataset.model = 'true';
@@ -540,7 +774,8 @@ function render() {
     save.setAttribute('aria-label', (saved.has(a.id) ? '取消收藏：' : '收藏：') + text.title);
     save.setAttribute('aria-pressed', String(saved.has(a.id)));
     save.onclick = () => toggleSave(a, save);
-    top.append(el('span', a.category, 'category'), save);
+    const badge = a.isResource ? byUse.get(resourceTopic) || byUse.get(purposeOf(a)[0]) : a.category;
+    top.append(el('span', badge || a.category, 'category'), save);
     const meta = el('div', undefined, 'meta');
     meta.append(
       el('span', a.company, 'company'),
@@ -558,7 +793,7 @@ function render() {
     if (a.releaseDate) meta.lastChild.textContent = a.releaseDate + ' 上映';
     if (a.channel === 'story') meta.lastChild.textContent = a.eventDate === today ? '今日故事' : '故事集';
     if (a.kind === 'model' && language === 'zh') {
-      meta.lastChild.textContent = window.RizhiPlain.explain(a).name;
+      meta.lastChild.textContent = modelSummary(a).name;
       meta.lastChild.title = a.originalTitle;
     }
     const title = el('button', text.title, 'article-title');
@@ -578,6 +813,10 @@ function render() {
       );
     read.onclick = () => openArticle(a);
     top.insertBefore(meta, save);
+    if (checked(a)) {
+      mode.textContent = reviewLabels[a.review.basis];
+      if (hasTranslation(a) && language === 'zh') mode.textContent += ' · AI 中文整理';
+    }
     bottom.append(mode, read);
     card.append(top, title);
     const takeaway = !a.isResource && language === 'zh' && (a.translation?.simple || a.simple);
@@ -593,9 +832,10 @@ function render() {
       if (!event.target.closest('button,a,input,select') && !window.getSelection()?.toString())
         openArticle(a);
     });
-    $('#articles').append(card);
+    list.append(card);
   });
-  $('#load-more').hidden = pool.length <= shown;
+  $('#articles').replaceChildren(list);
+  $('#load-more').hidden = showcase || pool.length <= shown;
   $('#load-more').textContent = '再看 ' + Math.min(PAGE_SIZE, Math.max(0, pool.length - shown)) + ' 项内容';
   const cal = $('#calendar');
   cal.replaceChildren();
@@ -723,6 +963,7 @@ function openArticle(a, choice = language) {
       el('h2', a.title),
     );
     if (a.summary) r.append(el('p', a.summary, 'lead'));
+    reviewNote(a, r);
     r.append(link);
     if (!d.open) d.showModal();
     d.scrollTop = 0;
@@ -846,6 +1087,7 @@ function openArticle(a, choice = language) {
         '。要确认完整功能、使用条件和开放范围，可以打开文末来源继续阅读。',
     );
   addGlossary(root);
+  reviewNote(a, root);
   const sources = el('section', undefined, 'detail-section');
   sources.append(el('h3', '原始来源'));
   for (const s of a.sources) {
@@ -961,7 +1203,7 @@ function openTool(a, choice = language) {
 }
 
 function openResource(a, choice = language, keepAdvanced = false) {
-  const plain = a.kind === 'model' ? window.RizhiPlain.explain(a) : null;
+  const plain = a.kind === 'model' ? modelSummary(a) : null;
   const advanced = el('details', undefined, 'technical-details');
   advanced.open = keepAdvanced;
   advanced.append(el('summary', '查看参数、版本区别与安装说明'));
@@ -1143,6 +1385,7 @@ function setActive(nodes, current) {
   });
 }
 function chooseView(value) {
+  resourceTopic = 'all';
   sectionFilter = '全部';
   if (value !== view) $('#search').value = '';
   view = value;
@@ -1153,17 +1396,13 @@ function chooseView(value) {
   $('#date').value = '';
   setActive(document.querySelectorAll('.tabs button'), document.querySelector('[data-view="' + value + '"]'));
   setActive($('#categories').querySelectorAll('button'), $('#categories').querySelector('button'));
-  render();
   document.dispatchEvent(new CustomEvent('rizhi:view', { detail: value }));
+  render();
 }
 $('.tabs').onclick = (ev) => {
   const b = ev.target.closest('[data-view]');
   if (!b) return;
-  if (b.dataset.view === 'discover') {
-    $('#resource-format').value = 'all';
-    $('#resource-origin').value = 'all';
-    setResourceKind('all');
-  }
+  if (b.dataset.view === 'discover') resetResources();
   chooseView(b.dataset.view);
 };
 document.addEventListener('rizhi:stories', () => {
@@ -1202,8 +1441,8 @@ $('.discovery').onclick = (ev) => {
     $('#search').value = '';
     $('#resource-origin').value = 'all';
     $('#resource-format').value = 'all';
+    setResourceKind(b.dataset.resourceKind, false);
     chooseView('discover');
-    setResourceKind(b.dataset.resourceKind);
     $('#reading').scrollIntoView({
       behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
     });
@@ -1240,7 +1479,7 @@ $('#archive-tools').onchange = () => {
   shown = PAGE_SIZE;
   render();
 };
-$('#resource-extra').open = matchMedia('(min-width: 980px)').matches;
+
 $('#language').value = language;
 $('#language').onchange = (ev) => {
   language = ev.target.value;
@@ -1297,13 +1536,54 @@ $('#show-status').onclick = () => {
     el('p', '最近一次成功读取来源：' + time(status.lastSuccessfulAt)),
     el('p', '库内最新消息日期：' + (status.latestArticleDate || '暂无')),
   );
+  section(
+    body,
+    '新闻怎么筛选',
+    '新闻栏目保留最近七个自然日的报道。后台会打开原文，核对发布网站、标题和日期，过滤传闻、推广、重复消息和缺少出处的报道。高风险消息还需要找到另一家网站的相关报道。自动核对无法证明每项说法属实。片单、小说、软件版本和本机导入分开处理。',
+  );
+  const reasons = {
+    date: '日期超出范围或缺失',
+    redated: '同一链接更改日期',
+    domain: '非原站链接',
+    short: '标题信息不足',
+    duplicate: '标题重复',
+    low_priority: '不属重点要闻',
+    limit: '超过本轮限额',
+    unconfirmed_or_promo: '传闻或营销',
+    no_second_report: '缺少第二篇报道',
+    no_attribution: '出处不足',
+    title_mismatch: '标题不同',
+    body_mismatch: '正文与标题关联不足',
+    page_date: '原文日期不可用',
+    figure_mismatch: '摘要数字缺乏支持',
+    date_mismatch: '日期冲突',
+    no_body: '正文不足',
+    fetch_failed: '原文读取失败',
+    http_error: '原站不可用',
+    reused: '沿用近期核对',
+    cached_offline: '暂用上次核对',
+  };
   for (const s of [...(status.sources || []), ...channelHealth]) {
+    const outcome = status.review?.[s.name] || channelReview[s.name];
     const box = el('div', undefined, 'source-status');
     box.append(
       el('strong', (s.ok ? '✓ ' : '! ') + s.name),
-      el('p', s.ok ? '读取 ' + s.count + ' 条。' : s.error || '未能更新'),
+      el(
+        'p',
+        s.ok
+          ? outcome
+            ? '候选 ' + outcome.examined + ' 条 · 保留 ' + outcome.kept + ' 条'
+            : '读取 ' + s.count + ' 条。'
+          : s.error || '未能更新',
+      ),
       el('small', time(s.checkedAt)),
     );
+    if (outcome) {
+      const stats = Object.entries(outcome.reasons || {}).map(
+        ([k, n]) => (reasons[k] || '原文核对未通过') + ' ' + n,
+      );
+      if (stats.length) box.append(el('p', stats.join(' · '), 'screen-report'));
+    }
     body.append(box);
   }
   const foreign = library.filter((a) => !rizhiContent.isToolUpdate(a) && isForeign(a)),
@@ -1470,13 +1750,13 @@ for (const value of CATEGORIES) {
   b.setAttribute('aria-pressed', String(value === '全部'));
   $('#categories').append(b);
 }
-function setResourceKind(value) {
+function setResourceKind(value, refresh = true) {
   resourceKind = value;
   cat = '全部';
   shown = PAGE_SIZE;
   setActive(document.querySelectorAll('[data-kind]'), document.querySelector('[data-kind="' + value + '"]'));
   setActive($('#categories').querySelectorAll('button'), $('#categories').querySelector('button'));
-  render();
+  if (refresh) render();
 }
 $('.resource-kinds').onclick = (event) => {
   const b = event.target.closest('[data-kind]');
@@ -1493,12 +1773,13 @@ $('.resource-kinds').onclick = (event) => {
 };
 $('#resource-format').onchange = (ev) => {
   const value = ev.target.value;
+  if (value === 'nodes' && $('#resource-origin').value === 'Hugging Face')
+    $('#resource-origin').value = 'GitHub';
+  if ((value === 'weights' || value === 'space') && $('#resource-origin').value === 'GitHub')
+    $('#resource-origin').value = 'Hugging Face';
   setResourceKind(value === 'all' ? 'all' : value === 'weights' ? 'model' : 'workflow');
 };
-$('#resource-origin').onchange = () => {
-  shown = PAGE_SIZE;
-  render();
-};
+$('#resource-origin').onchange = (ev) => selectPlatform(ev.target.value);
 $('#resource-sort').onchange = () => {
   shown = PAGE_SIZE;
   render();
@@ -1527,14 +1808,24 @@ setInterval(() => {
 
 // The map and the regular tabs share one directory and one set of filters.
 function mapItems(id) {
-  const allItems = all();
+  if (!today) return [];
+  const start = recentStart();
+  const allItems = all().filter(
+    (a) =>
+      !a.privateOnly &&
+      (a.isResource ||
+        a.category === '小说' ||
+        a.releaseDate ||
+        a.channel === 'story' ||
+        currentNews(a, start)),
+  );
   if (id === 'space') return allItems.filter((a) => a.resourceType === 'space');
   if (['model', 'workflow', 'software'].includes(id)) {
     return allItems.filter(
       (a) =>
         a.kind === id &&
         (id !== 'workflow' || a.resourceType === 'workflow-file') &&
-        (id !== 'model' || window.RizhiPlain.explain(a).known) &&
+        (id !== 'model' || modelSummary(a).known) &&
         (a.curated || !isForeign(a) || hasTranslation(a)),
     );
   }
@@ -1581,8 +1872,8 @@ document.addEventListener('rizhi:explore', (event) => {
   $('#resource-origin').value = 'all';
   $('#resource-format').value = 'all';
   if (['model', 'software', 'workflow'].includes(kind)) {
+    setResourceKind(kind, false);
     chooseView('discover');
-    setResourceKind(kind);
   } else if (kind === 'space') document.querySelector('[data-hf-entry=space]').click();
   else if (['story', 'novel'].includes(kind)) {
     chooseView('books');
@@ -1606,7 +1897,7 @@ document.querySelectorAll('[data-hf-entry]').forEach((b) =>
     $('#search').value = '';
     $('#resource-origin').value = 'Hugging Face';
     $('#resource-format').value = b.dataset.hfEntry;
+    setResourceKind(b.dataset.hfEntry === 'weights' ? 'model' : 'workflow', false);
     chooseView('discover');
-    setResourceKind(b.dataset.hfEntry === 'weights' ? 'model' : 'workflow');
   }),
 );

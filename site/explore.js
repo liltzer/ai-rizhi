@@ -13,13 +13,16 @@
   const angle = (value) => cover.dispatchEvent(new CustomEvent('sky:turn', { detail: value }));
   let index = current(),
     position = index,
+    frame = 0,
+    preview = -1,
     gesture = null;
+  const still = () => reduced.matches || document.documentElement.dataset.motion === 'off';
   function read() {
     const title = $('list-title');
     title.setAttribute('tabindex', '-1');
     title.focus({ preventScroll: true });
     $('reading').scrollIntoView({
-      behavior: reduced.matches || document.documentElement.dataset.motion === 'off' ? 'instant' : 'smooth',
+      behavior: still() ? 'instant' : 'smooth',
     });
   }
   function choose(i) {
@@ -37,60 +40,106 @@
     rail.append(b);
     return b;
   });
-  function layout(offset = 0) {
-    const half = narrow.matches ? 1 : 2;
-    for (const [i, b] of buttons.entries()) {
-      const slot = wrap(i - index + total / 2) - total / 2;
-      const extended = Math.abs(slot) > half + 1;
-      b.style.setProperty('--slot', slot);
-      b.style.setProperty('--strength', Math.min(1, Math.abs(slot + offset)));
-      b.hidden = extended;
-      b.inert = Math.abs(slot) > half;
-      b.setAttribute('aria-current', String(i === index));
-      b.tabIndex = i === index ? 0 : -1;
-    }
-    rail.style.setProperty('--slide', offset);
-    $('sky-index').textContent = two(wrap(Math.round(index - offset)) + 1) + ' / ' + two(total);
+  // The fixed scale gives every section a single tap target, even on a phone.
+  const scale = cover.querySelector('.sky-scale');
+  const short = { all: '今日', ai: 'AI', games: '游戏', books: '小说', discover: '开源', tools: '工具' };
+  const jumps = buttons.map((button, i) => {
+    const b = document.createElement('button');
+    b.dataset.skyJump = button.dataset.channel;
+    b.textContent = short[button.dataset.channel] || button.textContent;
+    b.title = button.textContent;
+    b.setAttribute('aria-label', '切换至' + b.title);
+    b.onclick = () => choose(i);
+    scale.append(b);
+    return b;
+  });
+  const counter = $('sky-index');
+  const distance = (dx) => wrap(dx + total / 2) - total / 2;
+  function mark() {
+    buttons.forEach((button, i) => {
+      button.setAttribute('aria-current', String(i === index));
+      jumps[i].setAttribute('aria-pressed', String(i === index));
+      jumps[i].tabIndex = button.tabIndex = i === index ? 0 : -1;
+    });
   }
-  layout();
-  narrow.addEventListener?.('change', () => layout());
+  function layout(at) {
+    position = at;
+    const half = narrow.matches ? 1 : 2;
+    const nearest = wrap(Math.round(at));
+    if (preview !== nearest) {
+      jumps[preview]?.classList.remove('selected');
+      jumps[nearest].classList.add('selected');
+      preview = nearest;
+      counter.textContent = two(nearest + 1) + ' / ' + two(total);
+    }
+    // Wrap only out of sight. Each name follows the pointer at its true slot
+    // width, including when a single drag crosses the last/first boundary.
+    buttons.forEach((b, i) => {
+      const slot = distance(i - at);
+      const outside = Math.abs(slot) > half + 1;
+      b.toggleAttribute('inert', outside);
+      if (outside) return;
+      const weight = Math.min(1, Math.abs(slot));
+      b.style.transform = `translate3d(${(slot - 0.5) * 100}%,0,0) scale(${1 - 0.29 * weight})`;
+      b.style.opacity = 1 - 0.28 * weight;
+    });
+  }
+  function settle() {
+    cancelAnimationFrame(frame);
+    const from = position;
+    const delta = distance(index - from);
+    const start = performance.now();
+    const instant = still() || Math.abs(delta) > 1.5 || Math.abs(delta) < 0.01;
+    const duration = Math.min(150, 75 + 65 * Math.abs(delta));
+    function step(now) {
+      const t = instant ? 1 : Math.max(0, Math.min(1, (now - start) / duration));
+      layout(from + delta * (1 - (1 - t) ** 3));
+      angle(position);
+      frame = t < 1 ? requestAnimationFrame(step) : 0;
+    }
+    if (instant) step(start);
+    else frame = requestAnimationFrame(step);
+  }
+  mark();
+  layout(position);
+  narrow.addEventListener?.('change', () => layout(position));
   document.addEventListener('rizhi:view', () => {
     const next = current();
     if (next === index) return;
-    position += wrap(next - index + total / 2) - total / 2;
     index = next;
-    layout();
-    angle(position);
+    mark();
+    settle();
     if (cover.classList.contains('starlit'))
       $('interaction-hint').textContent = '已切换至' + buttons[index].textContent;
   });
   $('sky-prev').onclick = () => choose(wrap(index - 1));
   $('sky-next').onclick = () => choose(wrap(index + 1));
-  rail.closest('.sky-row').onkeydown = (e) => {
+  rail.closest('.sky-rail').onkeydown = (e) => {
     if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(e.key)) return;
     e.preventDefault();
     const dest =
       e.key === 'Home' ? 0 : e.key === 'End' ? total - 1 : wrap(index + (e.key === 'ArrowRight' ? 1 : -1));
     choose(dest);
-    buttons[index].focus({ preventScroll: true });
+    (scale.contains(e.target) ? jumps : buttons)[index].focus({ preventScroll: true });
   };
 
-  // Capture only once the gesture is horizontal. Taps on names and native vertical
-  // scrolling must work without triggering a second navigation on pointerup.
-  const fraction = (dx) => Math.sign(dx) * Math.min(1.12, Math.abs(dx) / gesture.pitch);
+  // Only horizontal movement takes capture. Vertical scrolling stays native.
+  // Preview at display cadence and render the reader just once on release.
   const skip = '.cover-tools,.verse-controls,#sky-prev,#sky-next';
-  function finish(commit, dx = 0) {
+  function finish(commit, dx = 0, time = 0) {
     const g = gesture;
     gesture = null;
     if (!g || !g.horizontal) return;
     cover.classList.remove('sky-dragging');
     if (cover.hasPointerCapture?.(g.id)) cover.releasePointerCapture(g.id);
-    const step = commit && Math.abs(dx) >= g.pitch / 2 ? -Math.sign(dx) : 0;
-    if (step) choose(wrap(index + step));
-    else {
-      layout();
-      angle(position);
+    if (commit) {
+      if (frame) layout(g.at);
+      const flick = Math.abs(dx) >= 20 && Math.abs(dx) / Math.max(1, time - g.time) >= 0.2;
+      const count = Math.round(Math.abs(dx) / g.pitch) || Number(flick);
+      const dest = wrap(index - Math.sign(dx) * count);
+      if (dest !== index) return choose(dest);
     }
+    settle();
   }
   cover.addEventListener('pointerdown', (e) => {
     if (gesture) {
@@ -108,29 +157,42 @@
       id: e.pointerId,
       x: e.clientX,
       y: e.clientY,
-      pitch: Math.max(66, Math.min(108, rail.clientWidth / (narrow.matches ? 3 : 5))),
+      time: e.timeStamp,
+      pitch: Math.max(76, rail.getBoundingClientRect().width / (narrow.matches ? 3 : 5)),
     };
   });
-  cover.addEventListener('pointermove', (e) => {
-    const g = gesture;
-    if (!g || e.pointerId !== g.id) return;
-    const dx = e.clientX - g.x,
-      dy = e.clientY - g.y;
-    if (!g.horizontal) {
-      if (Math.max(Math.abs(dx), Math.abs(dy)) < 8) return;
-      if (Math.abs(dx) < Math.abs(dy) * 1.2) {
-        gesture = null;
-        return;
+  cover.addEventListener(
+    'pointermove',
+    (e) => {
+      const g = gesture;
+      if (!g || e.pointerId !== g.id) return;
+      const dx = e.clientX - g.x,
+        dy = e.clientY - g.y;
+      if (!g.horizontal) {
+        if (Math.max(Math.abs(dx), Math.abs(dy)) < (e.pointerType === 'touch' ? 7 : 4)) return;
+        if (Math.abs(dx) < Math.abs(dy) * 1.15) {
+          gesture = null;
+          return;
+        }
+        g.horizontal = true;
+        cover.setPointerCapture?.(g.id);
+        cover.classList.add('sky-dragging');
+        cancelAnimationFrame(frame);
+        frame = 0;
+        g.start = position + distance(index - position);
       }
-      g.horizontal = true;
-      cover.setPointerCapture?.(g.id);
-      cover.classList.add('sky-dragging');
-    }
-    layout(fraction(dx));
-    angle(position - fraction(dx));
-  });
+      g.at = g.start - dx / g.pitch;
+      angle(g.at);
+      if (!frame)
+        frame = requestAnimationFrame(() => {
+          frame = 0;
+          layout(g.at);
+        });
+    },
+    { passive: true },
+  );
   window.addEventListener('pointerup', (e) => {
-    if (gesture?.id === e.pointerId) finish(true, e.clientX - gesture.x);
+    if (gesture?.id === e.pointerId) finish(true, e.clientX - gesture.x, e.timeStamp);
   });
   for (const type of ['pointercancel', 'lostpointercapture'])
     cover.addEventListener(type, (e) => {

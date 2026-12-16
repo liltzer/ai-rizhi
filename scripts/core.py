@@ -172,7 +172,9 @@ class Updater:
                 try:
                     articles=future.result();new=0
                     for a in articles:
-                        if canonical(a['sources'][0]['url']) not in existing:
+                        if a.get('review') and canonical(a['sources'][0]['url']) in existing:
+                            self.store.upsert(a)
+                        elif canonical(a['sources'][0]['url']) not in existing:
                             if self.store.upsert(a):added+=1;new+=1;pool.append(a);existing.add(canonical(a['sources'][0]['url']))
                     details.append({'name':source['name'],'url':source['url'],'ok':True,'count':len(articles),'added':new,'checkedAt':stamp()})
                 except Exception as e:

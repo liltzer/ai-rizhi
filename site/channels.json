@@ -1,56 +1,144 @@
 {
-  "generatedAt": "2026-12-16T12:46:02+08:00",
+  "generatedAt": "2026-12-16T13:26:29+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-16T12:45:56+08:00",
+      "checkedAt": "2026-12-16T13:25:52+08:00",
       "ok": true,
-      "count": 30
+      "count": 11
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-16T12:45:57+08:00",
-      "ok": true,
-      "count": 30
-    },
-    {
-      "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-16T12:45:57+08:00",
-      "ok": true,
-      "count": 10
-    },
-    {
-      "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-16T12:45:57+08:00",
+      "checkedAt": "2026-12-16T13:26:15+08:00",
       "ok": true,
       "count": 14
     },
     {
-      "name": "1905 电影网",
-      "checkedAt": "2026-12-16T12:46:02+08:00",
+      "name": "PlayStation 官方博客",
+      "checkedAt": "2026-12-16T13:26:15+08:00",
       "ok": true,
-      "count": 9
+      "count": 4
+    },
+    {
+      "name": "3DM 单机新闻",
+      "checkedAt": "2026-12-16T13:26:15+08:00",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "1905 电影网",
+      "checkedAt": "2026-12-16T13:26:29+08:00",
+      "ok": true,
+      "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-16T12:46:02+08:00",
+      "checkedAt": "2026-12-16T13:26:29+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-16T12:46:02+08:00",
+      "checkedAt": "2026-12-16T13:26:29+08:00",
       "ok": true,
       "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-16T12:46:02+08:00",
+      "checkedAt": "2026-12-16T13:26:29+08:00",
       "ok": true,
       "count": 34
     }
   ],
   "articles": [
+    {
+      "id": "section-de941e18c5f02cd3152c446f",
+      "title": "国台办推荐台胞来大陆体验冰雪活动",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，大陆各地陆续进入冰雪旅游旺季，非常多台湾年轻人、台湾学生来大陆第一次看到初雪非常激动，请问近期大陆有哪些面向台湾青年的冰雪体验及冬季交流活动？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T13:17:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749611.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:56+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-f14bc060a3d67f4bc582f1de",
+      "title": "国台办回应郑丽文涉“九合一”选举谈话",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T13:16:43+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749610.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:56+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-829f59dc1fd50a8e9df05bd0",
+      "title": "国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，据报道，台湾安全人士称，今年大陆对台“认知作战”与“介选”规模创高。请问对此有何回应？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T13:12:15+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:58+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ad502debbe78387ed9b8a886",
+      "title": "国台办：从六个方面支持台商台企在大陆发展",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月16日电 (记者 黄欣欣 张杨彬)就国台办如何贯彻落实中央经济工作会议部署，国务院台办发言人陈斌华16日表示，将从六个方面支持台商台企在大陆发展，深化两岸经济交流合作、融合发展。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T12:58:12+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749575.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-297ab78a51868f2a08616392",
       "title": "多拉尔宣言（摘译）",
@@ -65,7 +153,13 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749572.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-b0c5eb387248598ae3e69b79",
@@ -81,7 +175,13 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749570.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:02+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-7bb8b418d31d612ef7b1d310",
@@ -97,71 +197,17 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749567.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-6e8490a656e2057db7b741c0",
-      "title": "我国成功发射中国移动03星、泰景六号卫星",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "北京时间2026年12月16日11时21分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭，成功将中国移动03星、泰景六号卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:47:05+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749563.shtml"
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:02+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261216/44d97d60311f4fb3820c914806ce7844/c.html"
         }
-      ]
-    },
-    {
-      "id": "section-8fe46bde50e4d51014c40245",
-      "title": "台湾科技文旅交流团访湘 探寻科技赋能民生实践",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网长沙12月16日电(付敬懿)“湖南企业秉持‘技术为人服务’的理念，立足使用者需求，为台湾科技疗愈和高龄照护产业升级提供了参考。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:43:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749558.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-293b022e0530271b8d6f22cc",
-      "title": "虎门大桥开始首次全封闭作业",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网广州12月16日电 (记者 蔡敏婕)16日10时，G9411莞佛高速公路太平互通立交至坦尾互通立交段(含虎门大桥主线及匝道)开始首次全封闭作业，过江车辆分流至南沙大桥、深中通道、珠江黄埔大桥通行。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:32:22+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749539.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-16edf7abe40c50fce7cd5e03",
-      "title": "我国生物制造产业总规模突破1.25万亿元",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "记者今天从工业和信息化部了解到，我国生物制造发展环境不断优化，产业规模持续壮大，截至目前，全国生物制造产业总规模突破1.25万亿元，我国生物制造产业不断取得新成就。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:25:57+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749554.shtml"
-        }
-      ]
+      }
     },
     {
       "id": "section-4c81f262847d76d060f7a964",
@@ -177,551 +223,13 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749541.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-036227ec4f0636edd2949a55",
-      "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "14日至15日，学习贯彻党的二十届五中全会精神中央宣讲团在香港特别行政区为中央驻港机构和中资企业代表、香港特区管治团队和社会各界人士进行了两场宣讲，并现场交流互动。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:05:06+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749467.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-7df1dab7611af8bdc514eea1",
-      "title": "吉林省委常委、统战部部长邱江被查",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月16日电 据中央纪委国家监委网站消息，吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:02:54+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749537.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-969312b114157939312b805d",
-      "title": "新思想引领新征程·南疆新貌丨破局启新势 南疆日日新",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "昆仑横亘，塔河奔涌。南疆，这片占新疆面积三分之二的广袤大地，是建设社会主义现代化新疆的重要区域。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:02:34+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749465.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-99ca3136b70dfbc219d01c1b",
-      "title": "国台办“点赞”南非标注“中国台湾”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:56:00+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749536.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ac2376da6d47392cb84065d8",
-      "title": "“未来建立在信任、互补与共同利益之上”——访法国丝路商学院院长阿祖莱",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "“二十国集团是国际经济合作主要平台，对全球经济发展具有重要影响。各成员需秉持初心，超越政治制度和经济模式差异，推动二十国集团加强协商对话、寻求共同解决方案。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:54:58+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749534.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-f4a4dabe04838a6ef744e650",
-      "title": "在迈阿密，感受中国分量（记者手记）",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月的迈阿密，暖风拂面。当地时间12月14日上午，二十国集团(G20)领导人第二十一次峰会在这里拉开帷幕。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:52:44+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749475.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-103c3ae5210eace448f491c6",
-      "title": "台当局扬言处置参加文代会台湾艺人 国台办回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:52:20+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749529.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e8746ebaec268faa292f660d",
-      "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社北京12月15日电#8195;题：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:47:53+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749468.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-359bf89fc05627b671bba095",
-      "title": "台湾民众质疑教召加码冲击产业发展 国台办回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:47:09+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749524.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c7ba866804e9e145f165cbea",
-      "title": "“通”字当选为2026年海峡两岸年度汉字 国台办：抒发了两岸同胞的共同心声",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:46:13+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749519.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-85f171ec1f281e836406249f",
-      "title": "国台办回应台当局称没有“台独”问题",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:40:17+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749517.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c86b9e36b5f29a85a4b83451",
-      "title": "国台办介绍2026两岸企业家峰会年会成果：助力台企把握“十五五”机遇 融入新发展格局",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。在会上，有记者问，近日，2026两岸企业家峰会年会在厦门举办。请介绍年会取得哪些成果，下一步如何进一步发挥峰会作用，深化两岸交流合作，促进共同发展？",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:40:13+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749512.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-033de1613b311e43ce305e71",
-      "title": "台积电创始人张忠谋称台积电赴海外设厂因台湾缺电 国台办回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:39:23+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749515.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c7684d753de177093c6e3aeb",
-      "title": "国台办：“台独”胆敢铤而走险 必遭迎头痛击",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:36:37+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749509.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-37ef01936ebc855a7ea525d8",
-      "title": "国台办回应台陆委会涉两岸关系言论：有关说法偷换概念、混淆是非、自欺欺人",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台办举行例行新闻发布会，有记者问，台陆委会主委邱垂正近日受访称，民进党当局的两岸政策以“维持现状”为主，现阶段根本没有“台独”的问题。请问对此有何评论？",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:35:05+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749511.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e6fa9d7ea33c5d7875bba4e4",
-      "title": "中经评论：不只“各自成网”，还要“六网协同”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "近日，中央经济工作会议召开。会议两次提到“六张网”。一是在货币政策方面，提出“引导金融机构加大对科技创新、‘六张网’建设、民营和中小微企业、服务消费等领域的支持力度”；二是在扩大内需方面，提出“加快推进‘十五五’规划10…",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:34:29+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749510.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-a8bb7ab69c0faaa4cec24a3e",
-      "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。在会上，有记者问，据报道，厦门翔安机场计划于2027年1月21日零时起投入运营，届时厦门高崎机场将同步关闭。请问对此有何评论？",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:30:58+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749503.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-547dd87797b143526b3a6513",
-      "title": "赖清德叫嚣强化防务力量 国台办回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台办举行例行新闻发布会。有记者问，近日，赖清德参加活动时称，“台湾要靠实力得到和平，避免战争”“台湾要强化国防力量，要和民主阵营合作，才能确保台湾及印太区域的和平稳定，让中国不敢做出错误判断”。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:25:32+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749502.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ea1885f8fc63542eaf9dadca",
-      "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台湾事务办公室在北京举行例行新闻发布会，发言人陈斌华就近期两岸热点问题回答记者提问。中新社记者 杨可佳 摄 中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:25:14+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749499.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-d0aff8353744ba590ecff7dd",
-      "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网锦州12月16日电(姜月恒)14至15日，两岸青年媒体人辽宁冰雪行参访团走进锦州。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:21:12+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-153cf7e2e829ea8701c85697",
-      "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台办举行例行新闻发布会，有记者问：据报道，厦门翔安机场计划于2027年1月21日零时起投入运营，届时厦门高崎机场将同步关闭。请问对此有何评论？这对加强厦门与金门交流往来、促进共同发展将如何发挥作用？",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:20:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749496.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-092659f9d8791fd40f96eb75",
-      "title": "封关一年企业算三笔海南自贸港“红利账”：省钱、提速、拓市场",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网海南澄迈12月16日电 (陈英清)“政策让我们省了多少？快了多少？又给我们打开了多大的市场？",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:20:08+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749491.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-94a764442b7bd05b45d4523a",
-      "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月16日，国务院台办举行例行新闻发布会。有记者问：中央经济工作会议12月9日至10日在北京举行，岛内舆论、台湾各界高度关注。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:12:41+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749485.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-6bf3a7cbd195a70032760206",
-      "title": "习言道｜G20峰会上，习近平强调全球经济“肌体”的健康",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月16日电 题：G20峰会上，习近平强调全球经济“肌体”的健康",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T09:23:09+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749446.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-986c7289ccdd3ce0ac94b3ee",
-      "title": "习近平：坚持人民至上 建设高效、普惠、可负担、有韧性的国际能源供给体系",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T09:03:00+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749433.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-3a191c2fb7695fa3826ca633",
-      "title": "习近平：持续加强全球能源合作 共创清洁美丽的世界",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T09:00:16+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749432.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-40257d7a77902fb7c9733fc1",
-      "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日晚，习近平出席美国总统特朗普夫妇在海湖庄园为与会各代表团团长举行的欢迎晚宴。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T08:57:43+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749431.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-790b96d1ca546acd3814b8b1",
-      "title": "新华图讯丨习近平同美国总统特朗普举行会晤",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T08:54:19+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749441.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-364621de4191ea928343c30d",
-      "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "近日，《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等300余处设施。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T08:43:47+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749440.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-d32b494149fadd31df89c2ad",
-      "title": "习言道｜人工智能不能成为“富国和富人的游戏”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月15日，国家主席习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话中指出——",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T08:02:12+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749417.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e2b288def75deccfe45eb587",
-      "title": "习近平会见巴西总统卢拉",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社美国迈阿密12月15日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月15日下午，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T07:51:28+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749427.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ba707b1d7ff93723ddafc13f",
-      "title": "习近平同美国总统特朗普举行会晤",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社美国迈阿密12月15日电 当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T07:46:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749424.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-4ff877578b09db2189bdafe1",
-      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社美国迈阿密12月15日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月15日，中国国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T07:32:35+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749410.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-4bf83c1b0d89bb9f337a8616",
-      "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社台北12月15日电(记者周文其、李寒芳)上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:04:50+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:05+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-ec5d23999719d24ab323f943",
@@ -737,23 +245,13 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-dd1ad9cb74accfd84289a48f",
-      "title": "第五届赣商大会的变与不变",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网南昌12月15日电 题：第五届赣商大会的变与不变",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T22:11:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749355.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:09+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-117ac6eb64e95e0ca8c2e4fe",
@@ -769,103 +267,13 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749317.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-64e8ec1b97c439b0b7b49216",
-      "title": "促进民营经济发展，中央经济工作会议释放有力信号",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "民营经济，推进中国式现代化的生力军，实现高质量发展的重要基础。推动经济持续向新向优向好发展，如何更好激发民营企业的信心活力？",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:31:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-40f17bce83e51bcf11618eef",
-      "title": "一“鱼”当先促同心共富 浙江三地民建探山海协作新路",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网台州12月15日电(蓝伊旎)12月15日至16日，建德、莲都、椒江三地民建中共二十届五中全会精神专题学习会暨山海同心促共富活动在浙江台州椒江举办，三地民建共同探索山海协作新路。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:19:19+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749313.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-3e187d4eedd60f0de339a792",
-      "title": "万亿“新”产业？云南算力金属胜“算”有多少",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网昆明12月15日电 (刘丽慧)铟，这个很多人陌生的金属，正在经历一场价值重估。2020年每吨不到100万元，2026年一度涨到每吨450万元左右，六年暴涨350%。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:17:47+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749307.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-24c932973bacff0678cf7d37",
-      "title": "对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "【中国那些事儿】对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:13:13+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-53c18daaab670ff7ec199422",
-      "title": "我国加速推进人工智能赋能科学研究",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "央视网消息(新闻联播)：当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:03:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749311.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-0889406cddb7854a3b032264",
-      "title": "警车分批转移 宁夏西吉寒夜紧急安置356名受灾群众",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "甘肃会宁5.8级地震造成宁夏固原市西吉县震湖乡、田坪乡等多个乡镇不同程度受损，群众受灾。西吉县迅速启动应急响应，连夜开展受灾群众转移安置工作。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:59:18+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:09+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-743e32784c184a7d82e2a3b4",
@@ -881,1111 +289,13 @@
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749289.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-a895fdc55baf58b5e1e1cfe3",
-      "title": "台防务部门“教召”改“一年一召” 被质疑扰民且不公",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社台北12月15日电 台防务部门近日宣布，2027年起，“教召”将由现行每两年一次调整为每年召训一次。新制发布后争议不断，舆论质疑其影响民众生计与生活，更直指所谓“防务负担”分配不公。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:55:32+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749275.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-805ddfcc55bebcc851ccd49e",
-      "title": "搭建青年对话平台 国际青年创新大会举行",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 以“科创无界·智领全球”为主题的第四届国际青年创新大会(YSS)日前在北京举行。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:53:50+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749286.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-feba787d5c05e4015cab1f41",
-      "title": "“技术惠民、科技向善”，标注创新大国的民生温度",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "日前召开的中央经济工作会议在部署加强民生保障和促进共同富裕时，提出一个值得关注的表述：“坚持技术惠民、科技向善，维护社会公平，提高劳动报酬和居民收入‘两个比重’。”",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:50:41+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749279.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-0c7fdf42b05f8cd1e1abccde",
-      "title": "甘肃会宁震区仍可能发生余震 冬季地震避险应对指南请收好",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，造成重大人员伤亡。当晚，甘肃省举行的新闻发布会上介绍，结合区域构造、历史地震活动、地震序列类型等特征，综合分析认为，震区近几日仍存在发生4至5级地震的可能。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:47:13+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749274.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-aa8c3dce86838256bb262377",
-      "title": "帐篷搭好火炉生起 地震受灾群众安置工作有序推进",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "2026年12月14日5时13分，甘肃白银市会宁县发生5.8级地震。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:44:37+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749273.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-3dbf633e238c6c9eba8ee134",
-      "title": "牢记嘱托，勇担使命 为推进中国式现代化凝心聚力——第一届民主党派、无党派人士“四新”、“三好”评选表彰活动倡议书",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社北京12月15日电",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:43:29+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749269.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-1feff47fd80684e9ab17fa56",
-      "title": "（近观中国）为世界经济谋增长，习近平这12个字意味深长",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社美国迈阿密12月15日电 题：为世界经济谋增长，习近平这12个字意味深长",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:34:35+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749264.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-7e8b0a5e859fe11e12d3377a",
-      "title": "受权发布丨关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社北京12月15日电",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:32:22+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749267.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-f6ac9a1411d15df1ead5a6a8",
-      "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社香港12月15日电(朱涵、奚天麒)14日至15日，学习贯彻党的二十届五中全会精神中央宣讲团在香港特区为中央驻港机构和中资企业代表、香港特区管治团队和社会各界人士进行了两场宣讲，并赴深水埗东社区客厅调研及交流。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:30:14+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749265.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-111550966ff65057a7651aa9",
-      "title": "拾光纪·“贸易畅通对全球经济‘肌体’健康至关重要”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日，习近平主席在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话中指出，保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济“肌体”健康至关重要。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:29:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749248.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-5f93ab9392ac4f4a3f48c82e",
-      "title": "赵乐际对阿尔及利亚进行正式友好访问",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月15日电 应阿尔及利亚国民议会议长布费德什邀请，全国人大常委会委员长赵乐际12日至14日对阿尔及利亚进行正式友好访问，在阿尔及尔会见阿尔及利亚总统特本，同民族院议长纳斯里、国民议会议长布费德什分别举行会谈…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:28:58+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749224.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-f9d6b0036852d159a7369543",
-      "title": "学习手记｜“各国共同发展才是真发展”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "二十国集团(G20)是国际经济合作的重要平台，对全球经济治理发挥着重要作用。应美国总统特朗普邀请，国家主席习近平于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:28:18+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749245.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-1760eb8a8b8011a76de64d57",
-      "title": "一见·从G20看完善全球经济治理的中国方案",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "“二十国集团发挥着世界经济稳定器、国际合作催化器的重要作用。”",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:27:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749244.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-1ee920207e86ba831a45ced1",
-      "title": "天津滨海新区法院善意执行 3万余平方米历史遗留地块完成腾退交还",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网天津12月15日电 (记者 江莹)一块3万余平方米的土地曾因历史纠纷长期被多方占用，资源闲置多年。近日，天津市滨海新区人民法院妥善执结这起土地腾退案件，沉睡已久的地块完成腾空交接，为土地后续开发利用扫清障碍。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:05:19+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749258.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-1655012b2c75211cbe0402dd",
-      "title": "京川专家齐聚四川井研 “九乐合作”优质医疗资源下沉惠民生",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网成都12月15日电 (岳依桐 张丹)为深入推进“九乐合作”走深走实，12月15日，九三学社四川省委会医卫专委会邀请北京大学第三医院、北京清华长庚医院、四川省人民医院等医疗机构专家赴乐山市井研县开展学术讲座暨义诊活动…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:04:33+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749257.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-48775482ad8421f0f9ae67a8",
-      "title": "弘扬两岸孝亲文化 2026旺旺孝亲公益音乐会在福建石狮唱响",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网福建石狮12月15日电 (记者 孙虹)以“感恩生孝心、旺气自然来”为主题，2026旺旺孝亲公益音乐会15日在位于福建石狮的泉州海洋职业学院国际交流中心举行。逾千名大小观众齐聚现场，共赴一场暖意融融的孝亲文化之约。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:02:53+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749255.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-272ebc8fa285f87297ab09fd",
-      "title": "台湾垦丁野外梅花鹿逾3600只 人鹿冲突引关注",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社台北12月15日电 据台湾《联合报》15日报道，曾在野外绝迹的台湾梅花鹿，经复育，如今在南部屏东垦丁及周边地区的野外种群数量逾3600只，部分区域鹿群密度超过适宜承载量，人鹿冲突凸显。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:44:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749239.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-179bd80a91379a5c130acc90",
-      "title": "2027年度全国会计专业技术资格考试时间公布",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 赵建华)全国会计专业技术资格考试领导小组办公室近日发出通知，公布2027年度会计资格考试考务日程安排及有关事项。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:42:30+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749234.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-550527d622f3c462ae367941",
-      "title": "新疆兵团：“天更蓝”“水更清”“地更绿”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网乌鲁木齐12月15日电 (史玉江)新疆生产建设兵团(下称“兵团”)新闻办15日召开“加快经济社会发展全面绿色转型 建设美丽兵团”——开局起步“十五五”系列主题新闻发布会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:42:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749236.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ede34de833f17fca15f533ac",
-      "title": "江西临川：统战牵线引乡友返乡 特色种养铺就振兴路",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网抚州12月15日电 (付丽玲 何泽嘉 李毅恒)冬日时节，江西省抚州市临川区罗针镇昌抚·态何源田园综合体智能温室大棚内，香蕉一串串垂下，木瓜把茎干压弯，红美人柑橘泛着橙红的光泽，不远处的水产养殖棚里，鲈鱼、翘嘴鲌等在…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:40:51+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749114.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ed1725004c96ecf750b60a3a",
-      "title": "政协委员一线“问诊”潼南柠檬产业 智慧果园里开出增产方",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网重庆12月15日电 题：政协委员一线“问诊”潼南柠檬产业 智慧果园里开出增产方",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:38:27+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749110.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e09ddd47bf2d5ada02afecb2",
-      "title": "4份关于地下矿藏的文件印发 破解了哪些矿业权难题？",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "自然资源部《关于规范矿业权管理有关事项的通知》今天(15日)起施行，整合优化了我国矿业权出让、登记、许可等方面政策管理相关内容。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:26:02+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749047.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-0eb26391fe343ed4eafb0630",
-      "title": "受权发布丨中华人民共和国国务院令 第853号",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社北京12月15日电",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:17:08+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749132.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-859e62e76268ea3c18b1924b",
-      "title": "李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社北京12月15日电 国务院总理李强日前签署国务院令，公布《生产安全事故隐患排查治理条例》(以下简称《条例》)，自2027年1月1日起施行。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:10:47+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749124.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-04639cde09c2768ca9910be4",
-      "title": "中国大陆科学家首次斩获IEEE电子器件学会最高荣誉伊贝尔斯奖",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网上海12月15日(记者陈静)复旦大学15日披露，北京时间12月15日，中国科学院院士、复旦大学集成电路与微纳电子创新学院院长刘明获得电气电子工程师学会(IEEE)电子器件学会最高荣誉伊贝尔斯奖(J.J. Ebers…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:05:01+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749095.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-7f54b21dc5235355a8b5f685",
-      "title": "湖南海外知识产权风险排查覆盖近5000家涉外主体",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网长沙12月15日电 (张雪盈)截至目前，湖南已完成两轮海外知识产权风险排查，覆盖近5000家涉外主体，助力省内多家企业化解海外知识产权纠纷。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:02:17+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749061.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-afc618af510ec9d209e67960",
-      "title": "“全国老年普法教育万里行”活动在泰安收官",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 李京泽)记者15日获悉，由最高人民法院、最高人民检察院、公安部、司法部指导，民政部、全国老龄办、中国老龄协会主办的“全国老年普法教育万里行”活动于14日在山东省泰安市收官。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:58:09+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749042.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-376298ec8066c71d79d02e11",
-      "title": "合作进行时｜从深圳到迈阿密 中国持续凝聚合作共识",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:58:01+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748976.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-41437656a0219adabd93dc78",
-      "title": "四川部署自然资源领域“十五五”重点任务 耕地面积将保持在7542.57万亩以上",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网成都12月15日电 (轩瑾婉)四川省人民政府新闻办公室15日举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，围绕四川省自然资源领域“十五五”规划，介绍四川在耕地保护、国土空间规划和地质灾害防治等方面的…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:57:57+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749087.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-7fda4b97d61bafc2c7fb2305",
-      "title": "共话绿色发展 第十三期环境新闻茶座举办",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 阮煜琳)以“回顾2026，展望2027”为主题的第十三期环境新闻茶座暨第四届第五次常务理事会日前在北京举办。本期茶座由中国环境新闻工作者协会(以下简称“中国环境记协”)主办。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:54:01+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749045.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-df5cfa5f0ef2c3c660b139ca",
-      "title": "“海牛Ⅲ号”创深海地质钻探作业水深世界纪录",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社湖南湘潭12月15日电 (傅煜 唐亚慧)湖南科技大学15日对外透露，世界首套全海深海底取芯钻机系统“海牛Ⅲ号”近日圆满完成海上试验任务，实现了超深水钻探重大突破，将世界深海地质钻探最大作业水深推进至7742.5米。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:50:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749038.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-a7867a4454b9333bfe08eed0",
-      "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月15日电 (记者 李纯)国防部新闻发言人蒋斌15日就近期涉军问题发布消息。他指出，台湾的前途命运系于祖国统一和中华民族伟大复兴，强大的祖国和人民军队才是台湾最坚实的靠山。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:46:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749037.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c7dffbcb349c570c75385aa3",
-      "title": "中国国防部：日本右翼势力不择手段推进“新型军国主义”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月15日电 (记者 李纯)中国国防部新闻发言人蒋斌15日就近期涉军问题发布消息。他指出，日本右翼势力不择手段推进“新型军国主义”。日方若一意孤行，必将再次遭到正义的审判和历史的清算。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:41:12+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749036.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-537c8fb21302a18514c3d06e",
-      "title": "（近观中国）从深圳到迈阿密，习近平论全球经济突出一个“通”字",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月15日电 题：从深圳到迈阿密，习近平论全球经济突出一个“通”字",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:36:12+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749057.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-4cd64b172ea9e2c52a38881b",
-      "title": "中国脑机接口科研成果加速走向临床应用",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社天津12月14日电 题：中国脑机接口科研成果加速走向临床应用",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:30:49+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749068.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-9f85e1e51b991bb58ddbdb39",
-      "title": "黑龙江省双鸭山市政府原副市长李世芳被查",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据黑龙江省纪委监委消息：黑龙江省双鸭山市政府原党组成员、副市长李世芳涉嫌严重违纪违法，目前正接受黑龙江省纪委监委纪律审查和监察调查。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:29:55+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749058.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-2ed21d97c60ff430e887392d",
-      "title": "天津市西青区政府原党组成员、副区长王玉毅被“双开”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据天津市纪委监委消息：日前，经中共天津市委批准，天津市纪委监委对天津市西青区政府原党组成员、副区长王玉毅严重违纪违法问题进行了立案审查调查。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:28:11+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749056.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-85be5946da22187556adb174",
-      "title": "河南省广播电视局原党组成员、副局长曹珺被“双开”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据河南省纪委监委消息：经中共河南省委批准，河南省纪委监委对河南省广播电视局原党组成员、副局长曹珺严重违纪违法问题进行了立案审查调查。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:27:43+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749053.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c0917cc96c36e4667fe733cb",
-      "title": "国际社会高度关注中国在推动世界经济增长方面的重要作用 中方回应",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 曾玥)中国外交部发言人郭嘉昆15日主持例行记者会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:03:44+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748993.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-3a104e9617e04a985fe8a374",
-      "title": "习近平：扎扎实实建设现代化产业体系",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "扎扎实实建设现代化产业体系※",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:36:56+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748963.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-967984f020f9854519b396bb",
-      "title": "外交部：中英加强互利合作符合两国和世界利益",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 曾玥)中国外交部发言人郭嘉昆15日主持例行记者会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:30:30+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748966.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-507c7850b4da9d22ef8c6667",
-      "title": "外交部：关于中美元首互动会适时发布消息",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 曾玥)中国外交部发言人郭嘉昆15日在例行记者会上答问时表示，关于中美元首互动，“我们会适时发布消息，请你保持关注”。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:25:40+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748962.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-769e75394b15841f6168195b",
-      "title": "外交部：大熊猫幼崽按时回国，是中韩双方依据合作协议作出的正常安排",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 (记者 曾玥)中国外交部发言人郭嘉昆15日主持例行记者会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:19:21+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748960.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-a46f56f8f850f9c01194a00e",
-      "title": "习近平会见英国首相伯纳姆",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:10:45+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748929.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-723f9a559b6761320ba4d5e3",
-      "title": "国防部：日本右翼势力不择手段狂热推进“新型军国主义”",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据“国防部发布”微信公众号消息，12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:09:01+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748946.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-847b048f4f3941aca8808b43",
-      "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社北京12月15日电#8195;12月16日出版的第24期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:07:27+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748939.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-16346a1f8301521558b29b86",
-      "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据“国防部发布”微信公众号消息，12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:05:49+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748940.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-8ebee62dbaecdc3edb77f856",
-      "title": "习近平会见法国总统马克龙",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:00:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748928.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-bbe96264638222bc43279be3",
-      "title": "时政镜距离｜共同发展才是真发展",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "作为二十国集团(G20)重要成员和最大发展中国家，中国一以贯之推动二十国集团加强团结、聚焦发展。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:51:50+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748916.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-01f942017e2da11ead7f6f34",
-      "title": "学习·知行丨感受中国经济新动能",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "2026年12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:48:46+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748921.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-872f35d60356bb68e5a64778",
-      "title": "从深圳到迈阿密",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中美之间哪对城市有相似性？中国网友提及两座：中国深圳、美国迈阿密。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:18:54+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748920.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-453d2047bf1bb7f566890fd5",
-      "title": "新华图讯丨习近平出席二十国集团领导人峰会欢迎晚宴",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日晚，国家主席习近平出席美国总统特朗普夫妇在海湖庄园为二十国集团领导人第二十一次峰会各代表团团长举行的欢迎晚宴。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T13:48:20+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748913.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-4eae0f2e296a2e0237b90c87",
-      "title": "《大道之行：我们的“十五五”》第四集｜一家孵化器，何以长出“产业森林”？",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "开栏语：探寻“十五五”开局鲜活实践，解码“十五五”规划宏伟蓝图。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T13:21:31+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748840.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-3fff62f563c6e17585629917",
-      "title": "北京公共交通控股（集团）有限公司原副总经理高明一审获刑十一年",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据“京法网事”微信公众号消息，2026年12月15日，北京市第二中级人民法院依法公开宣判北京公共交通控股(集团)有限公司原副总经理高明受贿一案，对被告人高明以受贿罪判处有期徒刑十一年，并处罚金人民币…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T13:13:51+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748897.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-7146019d07c0da9e570b6637",
-      "title": "G20晚宴，为何选在这里？",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日晚，美国总统特朗普夫妇在海湖庄园为G20峰会各代表团团长举行欢迎晚宴。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T13:07:56+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748890.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-b21fd75617d36978197e6c0f",
-      "title": "珠江委部署超强厄尔尼诺防范应对工作",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网广州12月15日电 (记者 王坚)据水利部珠江水利委员会(下称“珠江委”)15日消息，2026年，珠江流域丰枯急转、洪旱交织，极端降雨、编号洪水多发频发，防御形势严峻复杂；受超强厄尔尼诺事件影响，2027年珠江流域…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:46:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748871.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-62fc3c7f4225dc70cf414d34",
-      "title": "河南省高级人民法院审判委员会原委员曲海滨被开除党籍",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据河南省纪委监委消息：经中共河南省委批准，河南省纪委监委对河南省高级人民法院审判委员会原委员曲海滨严重违纪违法问题进行了立案审查调查。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:35:03+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748858.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-bf466eca543403e08d2e3437",
-      "title": "贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据黔东南州纪委监委消息：经黔东南州委批准，黔东南州纪委监委对贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥严重违纪违法问题进行了立案审查调查。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:34:21+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748862.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-498592bba501a3dfd315cf37",
-      "title": "续写中美友好的青春故事",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "原标题：续写中美友好的青春故事——“5年10万”倡议落地观察",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:08:28+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748811.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-6b28e93096675cfcd057d0d2",
-      "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "记者从湖南科技大学获悉，在国家重点研发计划“深海和极地关键技术与装备”重点专项支持下，由湖南科技大学牵头，联合中天科技海缆股份有限公司和中国船舶集团有限公司第七〇四研究所研发的世界首套全海深海底取芯钻机系统——“海牛Ⅲ号…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:07:08+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748838.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-1e0113f632a75fd15a1ec9bd",
-      "title": "人民子弟兵投入甘肃、宁夏抗震救灾",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社兰州12月14日电(刘言明、邵博康)12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。人民子弟兵第一时间投入甘肃、宁夏两省抗震救灾。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:03:45+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748800.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ddec93893793fa6137821f82",
-      "title": "于逆风中坚守 在开放中共赢——中国为维护多边贸易体制、推动构建开放型世界经济发挥引领作用",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "世界经济向何处去，多边贸易体制朝何方发展，成为当前各国的共同关切。作为国际经济合作主要论坛，二十国集团领导人第二十一次峰会被国际社会寄予引领世界经济沿着正确轨道前行的厚望。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:57:13+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748801.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-6af737cff5970061cbc9562d",
-      "title": "“推动构建开放型世界经济的重要力量”——访沙特利雅得政治和战略研究中心研究员沙巴尼",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "“在国际形势变乱交织、世界经济增长动能不足的当下，多边主义与国际合作的重要性更为凸显。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:52:39+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748824.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-5f680b2c77dee0a3d313ae5d",
-      "title": "走好大国正确相处之路",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "应美国总统特朗普邀请，习近平主席于12月13日至16日赴美国迈阿密出席二十国集团(G20)领导人第二十一次峰会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:51:21+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748785.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-d840a5c202acc87d55114160",
-      "title": "习近平会见法国总统马克龙",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社美国迈阿密12月14日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月14日下午，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:39:14+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748794.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-457d69439dc8623027c8a953",
-      "title": "深圳前海移民事务服务中心启用 近百事项“一站式”办理",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网深圳12月15日电 (记者 索有为)由深圳市公安局、市前海管理局、市科技创新局(市外国专家局)共建的深圳前海移民事务服务中心12月14日正式启用。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:38:20+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748807.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ef5ea64bc086f48127bc0181",
-      "title": "习近平会见英国首相伯纳姆",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社美国迈阿密12月14日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月14日下午，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:36:28+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748796.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-34730a943d8d74a232d5cb3f",
-      "title": "习近平：扩大互利合作，推动贸易向上平衡、向优发展",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话。他指出——",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T09:58:30+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748754.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-5d3fabfc8e4e9e3ad4804063",
-      "title": "拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "日本政府计划于年内修订《国家安全保障战略》《国家防卫战略》《防卫力量整备计划》(简称“安保三文件”)。近日，媒体披露了草案修订新动向，包括提出所谓“四大支柱”、推动发展多款先进武器，筹谋军民两用领域布局等。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:30:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:13+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-19bedf487902f7991adccf3b",
@@ -2001,103 +311,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749477.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-5e8515389f306b3990acd5bd",
-      "title": "跨越山海续写“熊猫情缘”——一位美国兽医与大熊猫的二十五年",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "【中国那些事儿】跨越山海续写“熊猫情缘”——一位美国兽医与大熊猫的二十五年",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:27:15+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749555.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-156dfeabcb2cddbfcad2905e",
-      "title": "日本民间组织发表联合声明 反对为“无核三原则”设置例外规定",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "当地时间15日，日本长崎包括核爆受害者团体在内的71个民间组织发表联合声明，反对日本政府为“无核三原则”设置例外规定，同时反对日本拥有核动力潜艇。这一联合声明已被邮寄给首相官邸和防卫省等单位。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:24:33+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749552.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e39906815cb0a4e939ebea05",
-      "title": "走进731部队旧址，日本老人泪洒展厅",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "“他们该有多么痛恨毒气、痛恨战争。”12月13日，南京大屠杀死难者国家公祭日，78岁的日本老人山内静代步入位于哈尔滨的侵华日军第七三一部队(简称731部队)罪证陈列馆，站在复原人体毒气实验的展厅里，她哽咽落泪。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:22:01+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749549.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-f6ca33c3510f1de63d3c9595",
-      "title": "“错误不能重演” 日本和平人士走进七三一部队遗址",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "近日，四名来自日本的和平人士走进哈尔滨侵华日军第七三一部队罪证陈列馆，参加第十三个南京大屠杀死难者国家公祭日悼念活动，并参观罪证陈列馆和七三一部队遗址。他们表示，日本政府要正视和承认侵华历史，不能让错误重演。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:16:49+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749542.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-226e6557b36378e679c93c2f",
-      "title": "印度东部煤矿爆炸已致7人死亡",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月16日电 据印度亚洲国际新闻社16日报道，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，已造成7名矿工死亡。地方官员表示，遇难者家属已接到通知。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:03:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-5060befe7b3187aa246313df",
-      "title": "哥伦比亚学者：中国提出的倡议有助于凝聚国际共识",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "哥伦比亚走读大学教授塔蒂亚娜·赫尔韦斯近日在接受新华社记者采访时表示，中国提出的倡议有助于凝聚国际共识。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:01:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749525.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:56+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-954bb2673be4622dedcc4954",
@@ -2113,23 +333,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-d76b3c9ae12f26cee62f8daf",
-      "title": "法国卫生部门预警年末假期期间病毒感染叠加风险",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网巴黎12月16日电 (李洋 龚梦婷)据法国媒体报道，法国卫生部门当地时间14日发出预警称，随着年末假期临近，流感病毒、新冠病毒和引发毛细支气管炎的呼吸道病毒或将同期流行，加剧医院系统的运行压力。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T10:20:00+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749486.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-79de8d838f4a452c17c0be01",
@@ -2145,23 +355,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749474.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-316ed2f9c9238619d71b373f",
-      "title": "这个南美国家，一口气和两国断交",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "这个南美国家，一口气和两国断交｜国际早察",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T09:54:00+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749472.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-afcf951b1b7119fdbf26f40c",
@@ -2177,7 +377,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:02+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-211a79e0aefbd91fa2f9d484",
@@ -2193,7 +399,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749402.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:02+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-9eb3a025f0e6b297a269c4d7",
@@ -2209,7 +421,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749399.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-dbf80bb3af2dfba0400458fa",
@@ -2225,23 +443,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-f812ee222ce1d4846d0119cf",
-      "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T04:44:02+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-2b42d5a21ccf2cfaf39b6474",
@@ -2257,55 +465,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-3e4d3e8b0ed4dfbc2b601598",
-      "title": "菲律宾中部发现130只死亡海龟 死因仍待查明",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网马尼拉12月15日电 菲律宾媒体15日报道，菲律宾中部朗布隆省近期接连发现死亡海龟，数量已增至130只，包括极度濒危的玳瑁和绿海龟。有关部门正调查海龟死亡原因，目前尚无明确结论。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T22:35:03+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749378.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-baa7ca122e9718f8bc979e97",
-      "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T22:33:35+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-b3a59b60c41e76d46b1794c4",
-      "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "12月11日，日本防卫省正式将“25式高速滑翔弹”部署在北海道的上富良野基地。这是日本国内第二处部署该型远程高超音速导弹的地点。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:10:59+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:06+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-4eb40e91b1cabe2b5e4e0c7e",
@@ -2321,39 +487,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-2fa35612d2bafaba99242f41",
-      "title": "韩国首尔多车连环碰撞致1死2伤",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网首尔12月15日电(记者 金旭)当地时间15日，韩国首尔市永登浦区发生一起多车连环碰撞事故，造成1人死亡、2人受伤。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:09:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-5ce11df4f0404571564d09ff",
-      "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "历史事实不会因时间流逝而改变，经国际司法程序确认的历史结论更不应在公共叙事中被任意淡化。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:08:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:07+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-334c4c4dbc92835c510336c7",
@@ -2369,119 +509,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749300.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-5a487d63441e6bfb3a5a75be",
-      "title": "首届中国对话大会在德国柏林举行",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社柏林12月15日电(记者 马秀秀)由Quadriga柏林应用科学大学主办的首届中国对话大会(China Dialog 2026)14日至15日在德国柏林举行。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:17:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749261.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-758e2f9017413f089bab7de0",
-      "title": "“都江堰的治水智慧与中国传统医学”讲座在巴黎举办",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网巴黎12月15日电 巴黎中国文化中心当地时间近日举办“都江堰的治水智慧与中国传统医学——从水利工程到人体生命的平衡之道”专题讲座。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:43:46+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749214.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-fa8bf3a1770ba67a1835e6cc",
-      "title": "旅韩双胞胎大熊猫启程回国 民众依依惜别送祝福",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网首尔12月15日(记者 金旭)当地时间15日，在韩国出生的双胞胎中国大熊猫“睿宝”和“辉宝”启程回国，位于京畿道龙仁市的爱宝乐园当天为它们举行欢送仪式。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:43:14+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749210.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c78717e2f5723f8145165689",
-      "title": "沙特推进美制F-35战机采购 或成中东第二个引进国",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网北京12月15日电 综合消息：据沙特阿拉伯《欧卡兹报》当地时间15日报道，沙特已同美国就采购至多48架F-35战斗机达成一致，军售金额或达243亿美元。若交易完成，沙特将成为继以色列之后中东地区第二个引进国。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T18:44:39+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-46d7b32ed3e7659b8655ba62",
-      "title": "在柬埔寨，中国专家为一尾虾寻找本土“口粮”",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社金边12月15日电 题：在柬埔寨，中国专家为一尾虾寻找本土“口粮”",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T18:43:59+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749102.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-4703900bcff6eb53d481240a",
-      "title": "马斯克纠正外界对中国的错误认知",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 综合报道，当地时间14日，美国企业家马斯克在社交媒体平台上发文，指出外界对中国当前的电力结构存在错误认知。他表示，许多人仍误以为中国主要依靠煤炭增加电力供应，而实际上，新增电力主要来自太阳能。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T18:37:52+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749191.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-57604cc96ef3e0cb4f7b6be0",
-      "title": "跨越84年的共鸣 美国前飞行员追寻中美友谊的历史足迹",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "坐在84年前美国飞行员查尔斯·奥祖克曾坐过的竹椅上，感受他当年所看到的景象、闻到的气息，前美国空军飞行员马修·科尔曼对一段熟读多年的历史有了更身临其境的感受。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:56:25+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749062.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-a33b2abce5f207ffba5eff53",
@@ -2497,23 +531,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749043.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-45dcae00acab5d5cabb1a4c2",
-      "title": "面对涉修订“安保三文件”质询 日本防卫省一问三不知",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "14日，日本多个民间团体及部分民众在位于东京的参议院议员会馆，就修订“安保三文件”等与防卫省展开交涉。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:14:06+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749032.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:09+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-72159261e225f1c526109f75",
@@ -2529,7 +553,17 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748955.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:10+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261215/f798e31138e24614af6df747929a5f7a/c.html"
+        }
+      }
     },
     {
       "id": "section-94495d2b9086c7abba97b769",
@@ -2545,7 +579,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748949.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:11+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-5684e455b85001700b25eb61",
@@ -2561,423 +601,13 @@
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-4a33bfe612296763a2f313b5",
-      "title": "如何“产得够、吃得好”？粮农组织前总干事：中国巴西经验很“香”",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "联合国粮农组织前总干事若泽#8226;格拉济阿诺#8226;达席尔瓦12月14日在《中国日报》撰文称，粮食安全不仅是“产得够”，更是“买得起、吃得好”。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:51:07+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748990.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-9acb51b6185a8fda601a6d84",
-      "title": "世行前副行长：中国为全球能源安全作出切实贡献",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "全球洞察│世行前副行长：中国为全球能源安全作出切实贡献",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:43:23+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748984.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-46f4230107fd754225319cd8",
-      "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 综合报道，当地时间12月14日，即将卸任的联合国秘书长古特雷斯在联合国大会发表告别演说，对当前国际局势深表忧虑，并称“怀着沉重的心情”离开联合国。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T13:24:45+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-d52b955c7bde160b23d8c15b",
-      "title": "全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框架",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "尼日利亚主流媒体《蓝图报》(Blueprint)网站12月13日刊发印度学者维贾伊·普拉沙德(Vijay Prashad)的文章《G20会议对全球南方意味着什么？》。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T11:06:40+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748809.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-b4830a90cd5df74331a771c1",
-      "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据路透社报道，当地时间14日，哥伦比亚总统德拉埃斯普列亚发表电视讲话，宣布哥伦比亚正式与古巴和尼加拉瓜断绝外交关系，并要求两国驻哥伦比亚外交人员在24小时内离境。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:51:23+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748823.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-1befcd4ad4f209af2f5810f4",
-      "title": "挑战国际秩序 危及地区安全 日本政府推动年内修订“安保三文件”",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "日本政府加紧推进年内，也就是拟于本月内修订“安保三文件”。日本媒体于14日披露了一些草案相关内容和新的动向。日本政府近一段时间以来，屡屡试探核政策红线，不断推动增设例外条款。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:51:19+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748822.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-f213f67aa51bd1c0e1e68575",
-      "title": "日本近期持续推进长射程导弹部署 引发多方反对",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "当地时间14日，有日本方面消息显示，“安保三文件”之一的《防卫力整备计划》草案中列入了约8.5万亿日元预算，用于加强长射程导弹等“防区外防卫能力”。事实上，近期，日本一直在推进部署长射程导弹，相关举动也引发多方反对。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:49:37+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748820.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ae6535e37eba221681a2eee5",
-      "title": "中方代表：必须正视侵略和殖民历史 防止军国主义卷土重来",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日，中国常驻联合国副代表孙磊在联大纪念“反对一切形式和表现的殖民主义国际日”非正式全体会议上指出，摒弃殖民主义思维，必须正视侵略和殖民历史，当今歪曲和淡化侵略及殖民历史的倾向仍值得高度警惕，以防止军国主…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:46:31+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748817.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-d2d9eb11f23b10c3ea6b457b",
-      "title": "美学者：中国发展经验对全球南方具有重要启示",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "全球洞察 | 美学者：中国发展经验对全球南方具有重要启示",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:43:58+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748815.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-2d2b384ced699e4224c4b20a",
-      "title": "中国同联合国贸发会议联合发布报告回顾展望G20贸易投资",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "当地时间12月14日，中国商务部同联合国贸易和发展会议在美国迈阿密举办专场发布活动，发布《2016年〈G20全球投资指导原则〉：十年投资政策制定回顾》和《2016年以来G20贸易投资成果：核心趋势分析》两份报告。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:41:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748798.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e340d01d1fb72fd52720a48c",
-      "title": "加拿大发布首份《国防关键矿产框架》",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社北京12月15日电 渥太华消息：加拿大国防部当地时间14日发布该国首份《国防关键矿产框架》，18种矿产被列为国防关键矿产。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T10:40:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748797.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-6c01c708b55a7732b8db7701",
-      "title": "1164天后，内塔尼亚胡最怕的事还是来了",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "1164天后，内塔尼亚胡最怕的事还是来了 | 国际早察",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T09:48:53+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748764.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-b1b9395e4aa1456d72aa829b",
-      "title": "巴黎公共交通纸质车票走入历史",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社巴黎12月15日电 (记者 李洋)巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T08:22:29+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748732.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-c48bb0a862b42c072ae8a421",
-      "title": "菲律宾北部发生火灾致6死4伤",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社马尼拉12月15日电 (记者 周璟)据菲律宾媒体报道，该国北部新怡诗夏省圣罗莎镇14日发生火灾，造成6人死亡、4人受伤，约20栋房屋及商业设施被烧毁，其中包括民宅。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T08:21:55+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748707.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-fd5edb021325209f89dd651c",
-      "title": "耶路撒冷市中心一高层建筑发生火灾，恐有多人被困",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据《以色列时报》报道，当地时间14日晚些时候，位于耶路撒冷市中心的一高层建筑发生火灾，恐有多人被困。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T07:53:17+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748720.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-45e1d1dadaeb38e1b30b9329",
-      "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 据美国广播公司(ABC)报道，美国总统特朗普当地时间14日在二十国集团(G20)领导人第二十一次峰会上表示，他当天刚刚与俄罗斯总统普京通话，俄乌同意圣诞节期间短暂停火。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T06:51:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748703.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-6fd9e4dea97b00a5b0aab670",
-      "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "美东时间12月14日，美国总统特朗普表示，他于13日与俄罗斯总统普京通话。他希望看到俄乌永久停火，结束俄乌冲突需要双方共同努力。(央视记者 曹健）",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T06:27:25+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748701.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-a114c22dca5109e80f15d553",
-      "title": "法国勒科尔尼政府一天内挺过议会四项不信任动议",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社巴黎12月14日电 (记者 李洋)法国国民议会(议会下院)当地时间14日接连否决四项针对勒科尔尼政府的不信任动议。勒科尔尼政府继续履职，推动2027年预算法案在议会的立法程序。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T05:00:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748697.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-a9ac44ec44ce15e380b3c919",
-      "title": "尼泊尔西部一客车坠落致5死32伤",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网加德满都12月15日电 (记者 崔楠)尼泊尔西部达纳洪县14日发生一起客车坠落事故，造成5人死亡、32人受伤。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T02:40:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748693.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-fe47f720db33d3a4910a724e",
-      "title": "英国投6亿英镑升级核潜艇反应堆生产设施",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社伦敦12月14日电 (记者 欧阳开宇)英国国防部14日披露一项金额达6亿英镑的国防工业投资，用于升级扩建德比地区核潜艇反应堆生产设施，扩大本国军用核反应堆堆芯制造规模。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T02:10:09+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748691.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-fd2a792051f25fd513916c3c",
-      "title": "泰国提出经济发展新规划",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社曼谷12月14日电 (梁峻祥 李映民)泰国政府14日宣布，批准以“Reinvent Thailand”(重塑泰国)为核心的经济发展方案，计划推动经济增长率超过3%，将投资占国内生产总值(GDP)的比例提高至30%…",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T00:28:57+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748682.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-daa5f8e2195a7b365d2420bb",
-      "title": "美媒：多国领导人陆续抵达G20峰会主会场",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月14日电 据美国有线电视新闻网(CNN)及美联社报道，当地时间14日，多国领导人陆续抵达位于美国佛罗里达州迈阿密的特朗普多拉尔高尔夫俱乐部，参加G20峰会。",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T23:08:02+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748676.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-e823cda0cc419f3e1c27c88c",
-      "title": "菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网马尼拉12月14日电 菲律宾海关局14日表示，执法部门近日在马尼拉国际集装箱港查获约1.12吨被当地人称作“沙雾”的冰毒，估值约76亿比索(约合1.2亿美元)，创该局历史上毒品查获数量新高。",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T21:59:43+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-ac6d714b53e86a3e3106d333",
-      "title": "节日期间实施3次停火 俄罗斯国防部公布停火安排",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火线上停火3次，每次持续2天。",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T21:50:42+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-3bea99e4d870568425f705f0",
-      "title": "克宫证实普京将线上参加G20峰会：“莫斯科时间18时后发表讲话”",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月14日电 据俄罗斯卫星通讯社及俄新社报道，当地时间14日，俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京将以视频连线方式参加G20峰会。",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T21:35:49+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748649.shtml"
-        }
-      ]
-    },
-    {
-      "id": "section-d3abd19c3c5350100c47001c",
-      "title": "日拟修订“安保三文件”草案内容曝光 引发日本各界反对",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "总台记者观察丨日拟修订“安保三文件”草案内容曝光 引发日本各界反对",
-      "eventDate": "2026-12-14",
-      "publishedAt": "2026-12-14T21:35:45+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748648.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:13+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-73bb59c835c565058d28b0a3",
@@ -2993,7 +623,13 @@
           "title": "PlayStation 官方博客",
           "url": "https://blog.zh-hant.playstation.com/2026/12/14/20261214-gt/"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:57+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
+      }
     },
     {
       "id": "section-c636da29062bf8e40633b200",
@@ -3009,23 +645,13 @@
           "title": "PlayStation 官方博客",
           "url": "https://blog.zh-hant.playstation.com/2026/12/14/20261214-ud/"
         }
-      ]
-    },
-    {
-      "id": "section-c424f4a67deb919fd4c4ab1a",
-      "title": "《God of War Laufey》全新劇情預告片中，菲展現強大的魔法。",
-      "company": "PlayStation 官方博客",
-      "category": "主机游戏",
-      "channel": "section",
-      "summary": "《God of War Laufey》劇情預告片在The Game Awards首度發表，呈現菲在眾神死後世界 […]",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T12:43:05+08:00",
-      "sources": [
-        {
-          "title": "PlayStation 官方博客",
-          "url": "https://blog.zh-hant.playstation.com/2026/12/11/20261211-laufey/"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:56+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "publisher"
+      }
     },
     {
       "id": "section-a6ab3d03ceca150a4b1ab42e",
@@ -3041,7 +667,13 @@
           "title": "PlayStation 官方博客",
           "url": "https://blog.zh-hant.playstation.com/2026/12/11/20261211-top/"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:59+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "publisher"
+      }
     },
     {
       "id": "section-2d7ec87fa280fa8ce9e08620",
@@ -3057,7 +689,13 @@
           "title": "PlayStation 官方博客",
           "url": "https://blog.zh-hant.playstation.com/2026/12/10/20261210-psplus/"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "publisher"
+      }
     },
     {
       "id": "section-40b6611592a1abe056b1f417",
@@ -3153,7 +791,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963417.html"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:25:59+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-c73c47eff57f4e7efefc22ee",
@@ -3169,39 +813,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963416.html"
         }
-      ]
-    },
-    {
-      "id": "section-b57033be4cded843d0f26024",
-      "title": "卡普空宣布《识质存在》全球销量破300万份",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "卡普空宣布，科幻黑客题材动作冒险游戏《识质存在》的全球总销量已突破300万份。游戏发售后两天内售出100万份，16天内达到200万份。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:35:51+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963414.html"
-        }
-      ]
-    },
-    {
-      "id": "section-46aeadf4594d34ae290537ce",
-      "title": "被冠以叛徒之名，遭王室追捕",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "独立游戏开发工作室 Revolution Industry 与发行商 Light Up Games 今日正式公布《飞空艇时代2：王国烽火》。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:06:01+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963413.html"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:00+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-0515b8fc7d5e55ef1ff1f1fc",
@@ -3217,7 +835,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963410.html"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:06+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-3cba1524a9b6435c3a53e23a",
@@ -3233,7 +857,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963406.html"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:09+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-8743ac264b5e07f8d7dd1c95",
@@ -3249,23 +879,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963405.html"
         }
-      ]
-    },
-    {
-      "id": "section-32fdd05ef6e2b3e0f4ccd30e",
-      "title": "《暗黑破坏神4》3.3.1全平台上线，修复赛季任务奖励和战役卡关",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "暴雪娱乐于12月15日在所有平台推出了《暗黑破坏神4》3.3.1补丁。这次更新修复了赛季任务奖励发放异常、狼人形态下词缀未按预期提供移速，以及部分战役任务可能卡住进度的问题。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T08:41:33+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963403.html"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:09+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-d42bf8d9ad6ee713cfcba67c",
@@ -3281,135 +901,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963402.html"
         }
-      ]
-    },
-    {
-      "id": "section-5e56dec833b7b8b93655a20d",
-      "title": "Steam 2026年度回顾已上线 查看后可免费领取个人资料徽章",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Valve推出了Steam 2026年度回顾（Steam Replay 2026）。玩家可以查看自己这一年在游戏里花了多少时间，看完还能免费领取一枚Steam个人资料徽章。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T08:25:26+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963401.html"
-        }
-      ]
-    },
-    {
-      "id": "section-c8d3dcc3f5956bb4ec1f96f6",
-      "title": "分析师预计微软或于2027年筹划拆分Xbox 最早2028年实施",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Alinea Analytics分析师Rhys Elliott在2026年12月15日发帖预测，微软可能在2027年着手筹划拆分Xbox，让它成为一家独立运营的公司，但实际拆分至少要等到2028年。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T07:55:04+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963399.html"
-        }
-      ]
-    },
-    {
-      "id": "section-0cf8fd7f6bc7ac47c9102452",
-      "title": "《污痕圣杯: A King Foretold》公布 2027年春季发售",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "发行商Awaken Realms和开发商Questline 宣布推出《污痕圣杯: A King Foretold》，这是《污痕圣杯》第一人称动作RPG系列的独立冒险故事。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T07:15:17+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963398.html"
-        }
-      ]
-    },
-    {
-      "id": "section-a3b41fd947562af2e74b37d5",
-      "title": "《星球大战：旧共和国武士 重制版》没用生成式AI 只有人才能开发这个游戏",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "《星球大战：旧共和国武士 重制版》在2026年游戏大奖（The Game Awards）上亮相后，Saber Interactive的首席开发者Ivan Zorkić 在接受Kotaku采访时确认，游戏开发没有使用任何生…",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T06:59:47+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963397.html"
-        }
-      ]
-    },
-    {
-      "id": "section-ae1922746930228e2330bd58",
-      "title": "《异形：火力精英2》Switch 2版2027年3月9日发售 实体版同步上市",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "发行商Daybreak Game Company与开发商Cold Iron Studios宣布，合作第三人称射击游戏《异形：火力精英2》Switch 2版将于2027年3月9日正式发售。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T06:59:23+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963396.html"
-        }
-      ]
-    },
-    {
-      "id": "section-89957b5bce1bddeaa24ab3bf",
-      "title": "Lady Gaga称自己玩过《巫师》游戏 也看过网飞真人剧集",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "2026年TGA颁奖典礼结束后，最受关注的话题之一，便是Lady Gaga将出演《巫师4》中的重要角色。这位知名歌手兼演员将饰演奥蕾莉亚·范德胡夫（Aurelia Vanderhoof）。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T06:50:48+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963395.html"
-        }
-      ]
-    },
-    {
-      "id": "section-4ecaf5878029f62ad1a649bc",
-      "title": "《彩虹六号：围攻》全平台上线Y11S4.1 PC启动耗时最多缩短35%",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "育碧于12月15日在全平台上线《彩虹六号：围攻》Y11S4.1更新。更新后，PC端从启动游戏到进入主菜单的耗时最多缩短35%。平衡调整方面，Talon-8护盾由2面增至3面。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T06:17:40+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963393.html"
-        }
-      ]
-    },
-    {
-      "id": "section-1477202b1e377e7910652624",
-      "title": "VGC推荐八款年底值得补玩的游戏 《仁王3》《识质存在》等",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "2026年游戏大奖（TGA）结束后，VGC刊登了一篇赞助推荐文章，作者选出八款值得年底补玩的游戏，《仁王3》和《识质存在》均在其中。 《女王魔域》是Freshly Baked Games LLC推出的首款付费游戏。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T06:11:10+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963391.html"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:13+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-079d54a241736e19a220feb4",
@@ -3425,23 +923,13 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963364.html"
         }
-      ]
-    },
-    {
-      "id": "section-0d2171027f5169e6255aae16",
-      "title": "和风动作RPG《胧村正怪奇谭》百姬传6分钟实机",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "和风动作RPG《胧村正怪奇谭》百姬传6分钟实机演示公开，完整呈现了活用多种奥义的爽快动作演出，以及进一步进化的游戏系统，带领玩家深入了解本作的魅力。鸣神藩的公主「百姬」，某夜遭恶灵附身，被迫离开城堡。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T19:52:33+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963361.html"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:16+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-69aed1e39776f7744aa0408f",
@@ -3457,247 +945,35 @@
           "title": "3DM 单机新闻",
           "url": "https://www.3dmgame.com/news/202612/3963360.html"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:19+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
     },
     {
-      "id": "section-c3bf12acd7ed08b6cb804450",
-      "title": "亚洲PS Plus目录至少6款游戏将于2027年1月离库 包括《生化危机8》等6款游戏",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
+      "id": "section-286e8e239413d6f202029285",
+      "title": "电影《明天，会更好》定档 周迅王骁演绎中年夫妻",
+      "company": "1905 电影网",
+      "category": "电影新闻",
       "channel": "section",
-      "summary": "《生化危机8：村庄》和《如龙8》将在2027年1月退出PlayStation Plus Extra和Premium游戏目录，两款游戏届时已在索尼的订阅服务中提供约一年。",
+      "summary": "",
       "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:46:51+08:00",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
       "sources": [
         {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963356.html"
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261215/1769355.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-1fcef57ad7cb6923ee9220bc",
-      "title": "《摸鼠公司》是什么游戏？变成猫了也得上班",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "《摸鼠公司》（英文名 Meowsweeper）是一款猫咪题材的推理肉鸽卡牌游戏，由独立工作室 Paper Meow 开发，即将登陆 Steam。一句话说：你一觉醒来变成了一只橘猫，但班还得照上。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T17:10:55+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963353.html"
-        }
-      ]
-    },
-    {
-      "id": "section-ece8975f194c907ffdd9b639",
-      "title": "《酒鬼女神的酒诡》Metacritic获82分 媒体对可重复游玩度评价不一",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "《呕吐女神：烈酒诡计》于2026年12月8日在PC（Steam）发售。玩家要和一个爱自己爱到想杀了自己的恶魔拼酒，赌注是自己的灵魂。这款生存游戏将拼酒与俄罗斯轮盘结合，主打喝得越多、醉得越深，醉酒后还能打破规则的玩法。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:47:16+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963351.html"
-        }
-      ]
-    },
-    {
-      "id": "section-ee9a34c3ab67923571e290e9",
-      "title": "《最终幻想7：启示》设前作存档奖励 无存档也可通关主线解锁",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "《最终幻想7：启示》将为持有《最终幻想7：重制版Intergrade》或《最终幻想7：重生》存档的玩家提供特别奖励。没有前作存档的玩家通关本作主线后，也能解锁同一批奖励。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:38:16+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963298.html"
-        }
-      ]
-    },
-    {
-      "id": "section-234cf827c2a8029e947e9b00",
-      "title": "《尼罗河勇士2》登陆Xbox Series X|S和微软PC商店 首发八折、存档互通",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "快节奏Roguelite战棋游戏《尼罗河勇士2》现已登陆Xbox Series X|S和微软PC商城，首发八折。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:21:38+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963349.html"
-        }
-      ]
-    },
-    {
-      "id": "section-5c1a76fc22101d9b1676826f",
-      "title": "像素风模拟审判游戏《地狱不空》发布全新预告，试玩版追加多语言支持！",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "由独立游戏团队 HellWorkerStudio 开发的像素风模拟审判叙事游戏《地狱不空》，今日发布了全新的宣传视频。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:13:46+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963348.html"
-        }
-      ]
-    },
-    {
-      "id": "section-67f937b75b876d651eab1f13",
-      "title": "爽刷魔物、炼魔药、赚大钱！《砰砰魔药铺》Steam上线，即刻开玩",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "融合地牢冒险、炸弹战斗与模拟经营玩法的爽游《砰砰魔药铺》于12 月 15 日Steam商店页面正式上线，并同步开启Playtest试玩测试。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T16:11:26+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963347.html"
-        }
-      ]
-    },
-    {
-      "id": "section-d79679938b7d645a0dee8980",
-      "title": "《空洞骑士：丝之歌》PC版推出补丁 修复海底区域和首领战异常",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "澳大利亚开发商Team Cherry上周为《空洞骑士：丝之歌》推出了免费内容更新《悲恸之海》，并于2026年12月15日在PC版发布1.1.33404补丁。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:40:07+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963344.html"
-        }
-      ]
-    },
-    {
-      "id": "section-5232110206a9875d9cad2445",
-      "title": "库存游戏堆积如山 玩家畅想Steam防冲动购买提示",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "最近有玩家为Steam设计了一个结账弹窗。Shazoo.ru介绍了这个点子：买游戏前，弹窗会告诉你库里还有多少款游戏一次都没打开过，再客气地问你，是不是真的还需要买一款。配图下方的文字说，V社“应该加上这个功能”。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:30:00+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963294.html"
-        }
-      ]
-    },
-    {
-      "id": "section-d5562300a58a5dff450cd8e8",
-      "title": "《超级弹丸论破2×2》公布亲密事件详情！本篇漏看的剧情通关后可补看",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Spike Chunsoft于2026年12月15日公开了《超级弹丸论破2×2》的亲密事件和通关后解锁的岛屿模式。岛屿模式包含为期50天的生存生活，还能补看本篇里错过的亲密事件。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:10:30+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963340.html"
-        }
-      ]
-    },
-    {
-      "id": "section-73af00efb3ab8c15c1128d4a",
-      "title": "《仁王3完全版》拟明年1月28日登陆Xbox Series X|S 含本体与两部DLC",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Koei Tecmo Games将于2027年1月28日推出《仁王3完全版》。该版本收录《仁王3》本体和两款追加内容，并将让Xbox Series X|S玩家也能玩到这款动作游戏。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T15:03:43+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963342.html"
-        }
-      ]
-    },
-    {
-      "id": "section-b852af63e796610f395963f3",
-      "title": "《冰汽时代2》最后一部大型DLC\"激流\"上线 可用暴风雪发电",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "2026年12月15日，波兰开发商11 bit studios推出了城市建设生存模拟游戏《冰汽时代2》的第三款大型DLC《激流》，并同步公开发售预告片。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:34:12+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963337.html"
-        }
-      ]
-    },
-    {
-      "id": "section-b977b6ab407e32ce1a03215e",
-      "title": "《战神：劳菲》将迎回雅典娜和波塞冬 劳菲将与波塞冬交战",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Reddit用户GodTouch99发帖爆料，称Santa Monica工作室即将推出的独立动作游戏《战神：劳菲》将扩大半开放世界的探索范围。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:32:30+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963335.html"
-        }
-      ]
-    },
-    {
-      "id": "section-3c484f02db0eb65ae9f782ae",
-      "title": "《小龙斯派罗：天外国度》公开实机后 粉丝看法不一",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Toys for Bob上周在The Game Awards展示了《小龙斯派罗：天外国度》实机画面，并公布游戏将于4月2日发售。玩家反应不一。Push Square作者梳理讨论后认为，分歧似乎主要在于这次玩法改动的方向。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:30:20+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963291.html"
-        }
-      ]
-    },
-    {
-      "id": "section-1a469076ba152361f8728c43",
-      "title": "《世界大战：西伯利亚》开启试玩 河岸木屋防守战开放至1月31日",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "莫斯科时间12月14日11点，俄罗斯工作室МГЛА开发的剧情动作游戏《世界大战：西伯利亚》在Steam开启公开测试。PlayGround.ru的原文显示，测试将持续到2027年1月31日。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T14:10:32+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963290.html"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:05+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "film_material"
+      }
     },
     {
       "id": "section-b386f3b5eb3ce8b18147161b",
@@ -3713,7 +989,13 @@
           "title": "1905 电影网",
           "url": "https://www.1905.com/news/20261214/1769324.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:05+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "film_material"
+      }
     },
     {
       "id": "section-285f1e7eede40484bf10c8c4",
@@ -3729,7 +1011,13 @@
           "title": "1905 电影网",
           "url": "https://www.1905.com/news/20261214/1769315.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:07+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "film_material"
+      }
     },
     {
       "id": "section-e005e3cf0fa8e2d9e2419a00",
@@ -3745,23 +1033,13 @@
           "title": "1905 电影网",
           "url": "https://www.1905.com/news/20261214/1769327.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-e89e04e00217e5ab748e94f9",
-      "title": "全球首家双制式影厅启幕 首放王俊凯演唱会电影",
-      "company": "1905 电影网",
-      "category": "电影新闻",
-      "channel": "section",
-      "summary": "",
-      "eventDate": "2026-12-11",
-      "publishedAt": "2026-12-11T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261211/1769262.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:07+08:00",
+        "pageDate": "2026-12-14",
+        "basis": "film_material"
+      }
     },
     {
       "id": "section-c1ac49f186df890567fd2c2f",
@@ -3777,7 +1055,13 @@
           "title": "1905 电影网",
           "url": "https://www.1905.com/news/20261211/1769238.shtml"
         }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:08+08:00",
+        "pageDate": "2026-12-11",
+        "basis": "film_material"
+      }
     },
     {
       "id": "section-1f38b8f6c0ad27da279a58ab",
@@ -3793,23 +1077,13 @@
           "title": "1905 电影网",
           "url": "https://www.1905.com/news/20261210/1769168.shtml"
         }
-      ]
-    },
-    {
-      "id": "section-d56538b6df5e9171cafb92b9",
-      "title": "电影《王俊凯“当・潮汐漫溢”演唱会》发布海报",
-      "company": "1905 电影网",
-      "category": "电影新闻",
-      "channel": "section",
-      "summary": "",
-      "eventDate": "2026-12-10",
-      "publishedAt": "2026-12-10T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261210/1769201.shtml"
-        }
-      ]
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:26:10+08:00",
+        "pageDate": "2026-12-10",
+        "basis": "film_material"
+      }
     },
     {
       "id": "section-3d13a6a3e3f1dd93fbd8a053",
@@ -4556,6 +1830,23 @@
       "releaseDate": "2026-12-31"
     },
     {
+      "id": "section-31c8dfc3806a62a23d49181a",
+      "title": "愤怒的小鸟3",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2258893/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
       "id": "section-fa781f85dec6973bf4ab467e",
       "title": "见春天",
       "company": "1905 电影网 · 片单",
@@ -4619,23 +1910,6 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259434/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-31c8dfc3806a62a23d49181a",
-      "title": "愤怒的小鸟3",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258893/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -5367,5 +2641,54 @@
         }
       ]
     }
-  ]
+  ],
+  "review": {
+    "PlayStation 官方博客": {
+      "examined": 10,
+      "kept": 4,
+      "reasons": {
+        "date": 5,
+        "no_second_report": 1
+      }
+    },
+    "1905 电影网": {
+      "examined": 10,
+      "kept": 6,
+      "reasons": {
+        "date": 2,
+        "no_attribution": 2
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 63,
+      "kept": 14,
+      "reasons": {
+        "low_priority": 31,
+        "unconfirmed_or_promo": 2,
+        "limit": 13,
+        "no_attribution": 3
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 125,
+      "kept": 11,
+      "reasons": {
+        "duplicate": 5,
+        "low_priority": 44,
+        "limit": 58,
+        "no_second_report": 3,
+        "no_attribution": 4
+      }
+    },
+    "3DM 单机新闻": {
+      "examined": 35,
+      "kept": 8,
+      "reasons": {
+        "unconfirmed_or_promo": 2,
+        "limit": 15,
+        "no_attribution": 9,
+        "fetch_failed": 1
+      }
+    }
+  }
 }

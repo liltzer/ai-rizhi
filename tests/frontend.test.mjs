@@ -43,15 +43,18 @@ win.fetch = async (url) => {
       summary: '原文搜索校验',
       translation: { title: '测试消息', summary: '原文搜索校验' },
       eventDate: today,
+      review: { version: 1, basis: 'publisher', pageDate: today },
       company: 'Test newsroom',
       category: '产品动态',
       sources: [{ url: 'https://example.org/test' }],
     });
+    data.articles.push({ ...data.articles.at(-1), id: 'unverified', review: undefined });
     data.articles.push({
       id: 'fixture-pending',
       title: 'Fresh news awaiting Chinese',
       summary: 'A public announcement waiting for a readable summary.',
       eventDate: today,
+      review: { version: 1, basis: 'publisher', pageDate: today },
       company: 'Test newsroom',
       category: '产品动态',
       sources: [{ url: 'https://example.org/pending' }],
@@ -66,7 +69,9 @@ cover.releasePointerCapture = () => {};
 win.eval(read('site/studio.js'));
 win.eval(read('site/content.js'));
 win.eval(read('site/catalog.js'));
-for (const module of ['plain', 'reading', 'landscape', 'day', 'app']) win.eval(read('site/' + module + '.js'));
+win.eval(read('site/topics.js'));
+for (const module of ['plain', 'reading', 'landscape', 'day', 'app'])
+  win.eval(read('site/' + module + '.js'));
 win.eval(read('site/explore.js'));
 win.eval(read('site/galaxy.js'));
 assert.ok(cover.classList.contains('starlit'), 'first visit opens the galaxy without canvas support');
@@ -255,7 +260,11 @@ for (const [node, type] of [
   Object.defineProperty(event, 'clientX', { value: 0 });
   node.dispatchEvent(event);
 }
-assert.equal(doc.querySelector('.interest-chip').dataset.topic, current[2].dataset.topic, 'mouse drag reorder');
+assert.equal(
+  doc.querySelector('.interest-chip').dataset.topic,
+  current[2].dataset.topic,
+  'mouse drag reorder',
+);
 click('[data-view="discover"]');
 assert.equal(doc.querySelector('#resource-toolbar').hidden, false);
 assert.ok(doc.querySelectorAll('.resource-card').length > 0);
@@ -310,7 +319,9 @@ modelSearch.value = '';
 modelSearch.dispatchEvent(new win.Event('input', { bubbles: true }));
 change('#resource-format', 'weights');
 change('#resource-origin', 'GitHub');
-assert.equal(doc.querySelectorAll('.news-card').length, 0, 'filters compose');
+assert.equal(doc.querySelector('#resource-format').value, 'all', 'incompatible HF filter cleared');
+assert.ok(doc.querySelectorAll('.news-card').length > 0);
+assert.ok([...doc.querySelectorAll('.news-card .company')].every((b) => b.textContent === 'GitHub'));
 click('[data-kind="software"]');
 assert.ok(doc.querySelector('.resource-card'));
 click('.resource-card .article-title');
@@ -318,11 +329,46 @@ assert.equal(doc.querySelector('#detail').open, true);
 assert.match(doc.querySelector('.resource-launch').href, /^https:\/\/github.com\//);
 click('#close-detail');
 change('#resource-origin', 'all');
+click('.tabs [data-view="discover"]');
+change('#resource-format', 'workflow-file');
+const totalFiles = parseInt(doc.querySelector('#count').textContent);
+let fileCount = 0;
+for (const name of ['GitHub', 'Hugging Face']) {
+  click('[data-platform="' + name + '"]');
+  assert.equal(doc.querySelector('#resource-format').value, 'workflow-file');
+  assert.ok(doc.querySelector('.resource-card'));
+  fileCount += parseInt(doc.querySelector('#count').textContent);
+}
+assert.equal(fileCount, totalFiles);
+click('#clear-resource');
+assert.equal(doc.querySelectorAll('#purpose button').length, 12);
+assert.ok(doc.querySelectorAll('.shelf-heading').length >= 5);
+click('.shelf-heading button');
+assert.equal(doc.querySelector('#purpose [aria-pressed="true"]').dataset.purpose, 'tools');
+click('#clear-resource');
+for (const purpose of ['games', 'workflows', 'tools']) {
+  click('[data-purpose="' + purpose + '"]');
+  for (const origin of ['Hugging Face', 'GitHub', 'all']) {
+    click('[data-platform="' + origin + '"]');
+    assert.equal(doc.querySelector('#purpose [aria-pressed="true"]').dataset.purpose, purpose);
+    const count = Number(doc.querySelector('[data-purpose="' + purpose + '"] small').textContent);
+    assert.equal(parseInt(doc.querySelector('#count').textContent), count);
+    for (const c of doc.querySelectorAll('.resource-card')) {
+      if (origin !== 'all') assert.equal(c.querySelector('.company').textContent, origin);
+      assert.equal(c.querySelector('.category').textContent, doc.querySelector('#list-title').textContent);
+    }
+  }
+}
+click('#clear-resource');
+assert.equal(doc.querySelector('#purpose [aria-pressed="true"]').dataset.purpose, 'all');
 click('[data-view="all"]');
 const search = doc.querySelector('#search');
 search.value = 'Sumitomo regression fixture';
 search.dispatchEvent(new win.Event('input', { bubbles: true }));
 assert.equal(doc.querySelectorAll('.news-card').length, 1, 'original text remains searchable');
+click('.news-card .article-title');
+assert.match(doc.querySelector('.review-note').textContent, /发布方原文/);
+click('#close-detail');
 click('.news-card .save');
 assert.equal(doc.querySelector('#save-count').textContent, '1');
 click('[data-view="saved"]');

@@ -47,6 +47,7 @@ jobs:
         run: |
           node tests/commons-feed.test.mjs
           node tests/photo-schema.test.mjs
+          node tests/topics.test.mjs
       - name: 验证备份结构与安全边界
         run: python -m unittest discover -s tests -v
       - name: 同步开放图源并保留上次可用结果
