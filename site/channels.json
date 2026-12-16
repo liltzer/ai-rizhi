@@ -1,56 +1,536 @@
 {
-  "generatedAt": "2026-12-16T01:00:38+08:00",
+  "generatedAt": "2026-12-16T11:04:20+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-16T01:00:37+08:00",
+      "checkedAt": "2026-12-16T11:04:17+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-16T01:00:37+08:00",
+      "checkedAt": "2026-12-16T11:04:18+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-16T01:00:37+08:00",
+      "checkedAt": "2026-12-16T11:04:18+08:00",
       "ok": true,
       "count": 10
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-16T01:00:37+08:00",
+      "checkedAt": "2026-12-16T11:04:18+08:00",
       "ok": true,
-      "count": 10
+      "count": 13
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-16T01:00:38+08:00",
+      "checkedAt": "2026-12-16T11:04:20+08:00",
       "ok": true,
       "count": 9
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-16T01:00:38+08:00",
+      "checkedAt": "2026-12-16T11:04:20+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-16T01:00:38+08:00",
+      "checkedAt": "2026-12-16T11:04:20+08:00",
       "ok": true,
-      "count": 17
+      "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-16T01:00:38+08:00",
+      "checkedAt": "2026-12-16T11:04:20+08:00",
       "ok": true,
       "count": 34
     }
   ],
   "articles": [
+    {
+      "id": "section-99ca3136b70dfbc219d01c1b",
+      "title": "国台办“点赞”南非标注“中国台湾”",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:56:00+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749536.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-ac2376da6d47392cb84065d8",
+      "title": "“未来建立在信任、互补与共同利益之上”——访法国丝路商学院院长阿祖莱",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "“二十国集团是国际经济合作主要平台，对全球经济发展具有重要影响。各成员需秉持初心，超越政治制度和经济模式差异，推动二十国集团加强协商对话、寻求共同解决方案。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:54:58+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749534.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-f4a4dabe04838a6ef744e650",
+      "title": "在迈阿密，感受中国分量（记者手记）",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月的迈阿密，暖风拂面。当地时间12月14日上午，二十国集团(G20)领导人第二十一次峰会在这里拉开帷幕。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:52:44+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749475.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-103c3ae5210eace448f491c6",
+      "title": "台当局扬言处置参加文代会台湾艺人 国台办回应",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:52:20+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749529.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-e8746ebaec268faa292f660d",
+      "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月15日电#8195;题：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:47:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749468.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-359bf89fc05627b671bba095",
+      "title": "台湾民众质疑教召加码冲击产业发展 国台办回应",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，近日，台防务部门称，将后备军人教育召集制度由过去的“2年1召”改为“1年1召”，每次14天，每人最多可被召4次，累计天数从28天翻倍至56天。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:47:09+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749524.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-c7ba866804e9e145f165cbea",
+      "title": "“通”字当选为2026年海峡两岸年度汉字 国台办：抒发了两岸同胞的共同心声",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，近日，2026海峡两岸年度汉字在台北揭晓，“通”字当选为2026年海峡两岸年度汉字。本次活动海内外网友踊跃参与，总投票数超1977万人次。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:46:13+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749519.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-85f171ec1f281e836406249f",
+      "title": "国台办回应台当局称没有“台独”问题",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，陆委会主委邱垂正近日受访称，民进党当局的两岸政策以“维持现状”为主，现阶段根本没有“台独”的问题，只有“被中共并吞”的问题。请问对此有何评论？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:40:17+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749517.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-c86b9e36b5f29a85a4b83451",
+      "title": "国台办介绍2026两岸企业家峰会年会成果：助力台企把握“十五五”机遇 融入新发展格局",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。在会上，有记者问，近日，2026两岸企业家峰会年会在厦门举办。请介绍年会取得哪些成果，下一步如何进一步发挥峰会作用，深化两岸交流合作，促进共同发展？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:40:13+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749512.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-033de1613b311e43ce305e71",
+      "title": "台积电创始人张忠谋称台积电赴海外设厂因台湾缺电 国台办回应",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，台积电创始人张忠谋近日接受采访时称，台积电赴海外设厂的原因之一是台湾缺电，这再度引发岛内舆论和民众对能源问题的担忧，呼吁台当局检视能源政策。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:39:23+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749515.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-c7684d753de177093c6e3aeb",
+      "title": "国台办：“台独”胆敢铤而走险 必遭迎头痛击",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:36:37+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749509.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-37ef01936ebc855a7ea525d8",
+      "title": "国台办回应台陆委会涉两岸关系言论：有关说法偷换概念、混淆是非、自欺欺人",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月16日，国务院台办举行例行新闻发布会，有记者问，台陆委会主委邱垂正近日受访称，民进党当局的两岸政策以“维持现状”为主，现阶段根本没有“台独”的问题。请问对此有何评论？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:35:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749511.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-e6fa9d7ea33c5d7875bba4e4",
+      "title": "中经评论：不只“各自成网”，还要“六网协同”",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "近日，中央经济工作会议召开。会议两次提到“六张网”。一是在货币政策方面，提出“引导金融机构加大对科技创新、‘六张网’建设、民营和中小微企业、服务消费等领域的支持力度”；二是在扩大内需方面，提出“加快推进‘十五五’规划10…",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:34:29+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749510.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-a8bb7ab69c0faaa4cec24a3e",
+      "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。在会上，有记者问，据报道，厦门翔安机场计划于2027年1月21日零时起投入运营，届时厦门高崎机场将同步关闭。请问对此有何评论？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:30:58+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749503.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-547dd87797b143526b3a6513",
+      "title": "赖清德叫嚣强化防务力量 国台办回应",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月16日，国务院台办举行例行新闻发布会。有记者问，近日，赖清德参加活动时称，“台湾要靠实力得到和平，避免战争”“台湾要强化国防力量，要和民主阵营合作，才能确保台湾及印太区域的和平稳定，让中国不敢做出错误判断”。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:25:32+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749502.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-ea1885f8fc63542eaf9dadca",
+      "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者问，中央经济工作会议12月9日至10日在北京举行，岛内舆论、台商台胞对此高度关注。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:25:14+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749499.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-d0aff8353744ba590ecff7dd",
+      "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网锦州12月16日电(姜月恒)14至15日，两岸青年媒体人辽宁冰雪行参访团走进锦州。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:21:12+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-153cf7e2e829ea8701c85697",
+      "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月16日，国务院台办举行例行新闻发布会，有记者问：据报道，厦门翔安机场计划于2027年1月21日零时起投入运营，届时厦门高崎机场将同步关闭。请问对此有何评论？这对加强厦门与金门交流往来、促进共同发展将如何发挥作用？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:20:26+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749496.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-092659f9d8791fd40f96eb75",
+      "title": "封关一年企业算三笔海南自贸港“红利账”：省钱、提速、拓市场",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网海南澄迈12月16日电 (陈英清)“政策让我们省了多少？快了多少？又给我们打开了多大的市场？",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:20:08+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749491.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-94a764442b7bd05b45d4523a",
+      "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月16日，国务院台办举行例行新闻发布会。有记者问：中央经济工作会议12月9日至10日在北京举行，岛内舆论、台湾各界高度关注。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:12:41+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749485.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-6bf3a7cbd195a70032760206",
+      "title": "习言道｜G20峰会上，习近平强调全球经济“肌体”的健康",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 题：G20峰会上，习近平强调全球经济“肌体”的健康",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:23:09+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749446.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-986c7289ccdd3ce0ac94b3ee",
+      "title": "习近平：坚持人民至上 建设高效、普惠、可负担、有韧性的国际能源供给体系",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:03:00+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749433.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-3a191c2fb7695fa3826ca633",
+      "title": "习近平：持续加强全球能源合作 共创清洁美丽的世界",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:00:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749432.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-40257d7a77902fb7c9733fc1",
+      "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月14日晚，习近平出席美国总统特朗普夫妇在海湖庄园为与会各代表团团长举行的欢迎晚宴。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:57:43+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749431.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-790b96d1ca546acd3814b8b1",
+      "title": "新华图讯丨习近平同美国总统特朗普举行会晤",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:54:19+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749441.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-364621de4191ea928343c30d",
+      "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "近日，《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等300余处设施。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:43:47+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749440.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-d32b494149fadd31df89c2ad",
+      "title": "习言道｜人工智能不能成为“富国和富人的游戏”",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月15日，国家主席习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话中指出——",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:02:12+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749417.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-e2b288def75deccfe45eb587",
+      "title": "习近平会见巴西总统卢拉",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社美国迈阿密12月15日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月15日下午，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T07:51:28+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749427.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-ba707b1d7ff93723ddafc13f",
+      "title": "习近平同美国总统特朗普举行会晤",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社美国迈阿密12月15日电 当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T07:46:26+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749424.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-4ff877578b09db2189bdafe1",
+      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社美国迈阿密12月15日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月15日，中国国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T07:32:35+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749410.shtml"
+        }
+      ]
+    },
     {
       "id": "section-4bf83c1b0d89bb9f337a8616",
       "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
@@ -1316,6 +1796,150 @@
       ]
     },
     {
+      "id": "section-954bb2673be4622dedcc4954",
+      "title": "毛宁发布多条帖文，介绍习近平会见欧盟及德英法三国领导人情况",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 北京时间12月14日至15日，中国外交部发言人毛宁在社交媒体平台上发布多条帖文，介绍中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会期间，会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩…",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:30:18+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-d76b3c9ae12f26cee62f8daf",
+      "title": "法国卫生部门预警年末假期期间病毒感染叠加风险",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网巴黎12月16日电 (李洋 龚梦婷)据法国媒体报道，法国卫生部门当地时间14日发出预警称，随着年末假期临近，流感病毒、新冠病毒和引发毛细支气管炎的呼吸道病毒或将同期流行，加剧医院系统的运行压力。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:20:00+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749486.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-79de8d838f4a452c17c0be01",
+      "title": "日本在野党痛批高市：“肆意扩军，是一条亡国之路”",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 近日，日本首相高市早苗宣布，拟将2027财年起5年的防卫预算总额定为约66.3万亿日元。日本共产党书记局长小池晃14日对此表示强烈批评，称“这是未明确财源的肆意扩军，是一条亡国之路”。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:54:45+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749474.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-316ed2f9c9238619d71b373f",
+      "title": "这个南美国家，一口气和两国断交",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "这个南美国家，一口气和两国断交｜国际早察",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:54:00+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749472.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-afcf951b1b7119fdbf26f40c",
+      "title": "南非11月通胀率升至5.4% 创近三年新高",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社约翰内斯堡12月15日电 南非统计局15日公布的数据显示，11月消费者价格指数(CPI)同比上涨5.4%，高于10月的5.2%，创2024年2月以来新高，进一步偏离南非央行设定的3%通胀目标。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-211a79e0aefbd91fa2f9d484",
+      "title": "欧盟在西非萨赫勒地区发起安全与防务倡议",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社布鲁塞尔12月15日电 (记者 德永健)欧盟15日宣布在西非萨赫勒地区发起安全与防务倡议，向毛里塔尼亚、乍得等国提供安全与防务援助。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T07:59:26+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749402.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-9eb3a025f0e6b297a269c4d7",
+      "title": "“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "当地时间12月15日，古巴外交部发表声明，强烈谴责哥伦比亚总统宣布与古巴断绝外交关系。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:08:34+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749399.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-dbf80bb3af2dfba0400458fa",
+      "title": "巴西前11个月农牧业产品出口达1646亿美元",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社圣保罗12月15日电 (记者 林春茵)巴西农业部15日公布，今年1月至11月，巴西农牧业产品出口额达1646亿美元，同比增长6%，实现贸易顺差约1457亿美元。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T04:45:32+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-f812ee222ce1d4846d0119cf",
+      "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T04:44:02+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml"
+        }
+      ]
+    },
+    {
       "id": "section-2b42d5a21ccf2cfaf39b6474",
       "title": "泰国加快推进汽车减排 应对PM2.5污染",
       "company": "中国新闻网 · 国际",
@@ -2212,6 +2836,214 @@
       ]
     },
     {
+      "id": "section-0515b8fc7d5e55ef1ff1f1fc",
+      "title": "《酒鬼女神的酒诡》首周销量突破250万份",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "由Alliance Arts与WHO YOU（林風肖）共同开发的《酒鬼女神的酒诡》在Steam发售还不到一周，Roblox上就出现了多款玩法相似的游戏。Dexerto率先报道了这一情况。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T10:31:39+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963410.html"
+        }
+      ]
+    },
+    {
+      "id": "section-3cba1524a9b6435c3a53e23a",
+      "title": "《女神异闻录4：复兴版》发布首支换装预告 展示首批队员替换服装",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "ATLUS发布了《女神异闻录4：复兴版》的新预告片，介绍队伍成员可更换的首批服装。预告片展示了自称特别搜查队成员换上不同衣装后的战斗画面，服装会改变角色在战斗中的整体氛围，但不会影响技能或数值。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:30:34+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963406.html"
+        }
+      ]
+    },
+    {
+      "id": "section-8743ac264b5e07f8d7dd1c95",
+      "title": "《巫师4》开发商回应Switch 2版：现在谈能否推出还为时尚早",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《巫师4》在The Game Awards 2026上亮相后，赛博朋克2077的粉丝很快发现，展示内容中没有出现代表这款RPG将登陆任天堂现役主机的Switch 2标志。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T09:15:13+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963405.html"
+        }
+      ]
+    },
+    {
+      "id": "section-32fdd05ef6e2b3e0f4ccd30e",
+      "title": "《暗黑破坏神4》3.3.1全平台上线，修复赛季任务奖励和战役卡关",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "暴雪娱乐于12月15日在所有平台推出了《暗黑破坏神4》3.3.1补丁。这次更新修复了赛季任务奖励发放异常、狼人形态下词缀未按预期提供移速，以及部分战役任务可能卡住进度的问题。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:41:33+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963403.html"
+        }
+      ]
+    },
+    {
+      "id": "section-d42bf8d9ad6ee713cfcba67c",
+      "title": "《大迁离》Steam愿望单破100万 试玩下载超65万",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "科幻RPG《大迁离》的开发团队在社交平台上宣布，游戏在Steam上的愿望单数已超过100万，试玩版下载量也超过了65万次。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:37:33+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963402.html"
+        }
+      ]
+    },
+    {
+      "id": "section-5e56dec833b7b8b93655a20d",
+      "title": "Steam 2026年度回顾已上线 查看后可免费领取个人资料徽章",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Valve推出了Steam 2026年度回顾（Steam Replay 2026）。玩家可以查看自己这一年在游戏里花了多少时间，看完还能免费领取一枚Steam个人资料徽章。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T08:25:26+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963401.html"
+        }
+      ]
+    },
+    {
+      "id": "section-c8d3dcc3f5956bb4ec1f96f6",
+      "title": "分析师预计微软或于2027年筹划拆分Xbox 最早2028年实施",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Alinea Analytics分析师Rhys Elliott在2026年12月15日发帖预测，微软可能在2027年着手筹划拆分Xbox，让它成为一家独立运营的公司，但实际拆分至少要等到2028年。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T07:55:04+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963399.html"
+        }
+      ]
+    },
+    {
+      "id": "section-0cf8fd7f6bc7ac47c9102452",
+      "title": "《污痕圣杯: A King Foretold》公布 2027年春季发售",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "发行商Awaken Realms和开发商Questline 宣布推出《污痕圣杯: A King Foretold》，这是《污痕圣杯》第一人称动作RPG系列的独立冒险故事。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T07:15:17+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963398.html"
+        }
+      ]
+    },
+    {
+      "id": "section-a3b41fd947562af2e74b37d5",
+      "title": "《星球大战：旧共和国武士 重制版》没用生成式AI 只有人才能开发这个游戏",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《星球大战：旧共和国武士 重制版》在2026年游戏大奖（The Game Awards）上亮相后，Saber Interactive的首席开发者Ivan Zorkić 在接受Kotaku采访时确认，游戏开发没有使用任何生…",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:59:47+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963397.html"
+        }
+      ]
+    },
+    {
+      "id": "section-ae1922746930228e2330bd58",
+      "title": "《异形：火力精英2》Switch 2版2027年3月9日发售 实体版同步上市",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "发行商Daybreak Game Company与开发商Cold Iron Studios宣布，合作第三人称射击游戏《异形：火力精英2》Switch 2版将于2027年3月9日正式发售。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:59:23+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963396.html"
+        }
+      ]
+    },
+    {
+      "id": "section-89957b5bce1bddeaa24ab3bf",
+      "title": "Lady Gaga称自己玩过《巫师》游戏 也看过网飞真人剧集",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "2026年TGA颁奖典礼结束后，最受关注的话题之一，便是Lady Gaga将出演《巫师4》中的重要角色。这位知名歌手兼演员将饰演奥蕾莉亚·范德胡夫（Aurelia Vanderhoof）。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:50:48+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963395.html"
+        }
+      ]
+    },
+    {
+      "id": "section-4ecaf5878029f62ad1a649bc",
+      "title": "《彩虹六号：围攻》全平台上线Y11S4.1 PC启动耗时最多缩短35%",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "育碧于12月15日在全平台上线《彩虹六号：围攻》Y11S4.1更新。更新后，PC端从启动游戏到进入主菜单的耗时最多缩短35%。平衡调整方面，Talon-8护盾由2面增至3面。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:17:40+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963393.html"
+        }
+      ]
+    },
+    {
+      "id": "section-1477202b1e377e7910652624",
+      "title": "VGC推荐八款年底值得补玩的游戏 《仁王3》《识质存在》等",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "2026年游戏大奖（TGA）结束后，VGC刊登了一篇赞助推荐文章，作者选出八款值得年底补玩的游戏，《仁王3》和《识质存在》均在其中。 《女王魔域》是Freshly Baked Games LLC推出的首款付费游戏。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:11:10+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963391.html"
+        }
+      ]
+    },
+    {
       "id": "section-079d54a241736e19a220feb4",
       "title": "高速3D动作游戏《墨斩》公开 实机预告展示写字出招",
       "company": "3DM 单机新闻",
@@ -2516,6 +3348,38 @@
       ]
     },
     {
+      "id": "section-285f1e7eede40484bf10c8c4",
+      "title": "燃爆跨年！电影《林冲：风雪山神庙》定档12.31",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261214/1769315.shtml"
+        }
+      ]
+    },
+    {
+      "id": "section-e005e3cf0fa8e2d9e2419a00",
+      "title": "《王俊凯“当·潮汐漫溢”演唱会》上映 看点揭晓",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261214/1769327.shtml"
+        }
+      ]
+    },
+    {
       "id": "section-e89e04e00217e5ab748e94f9",
       "title": "全球首家双制式影厅启幕 首放王俊凯演唱会电影",
       "company": "1905 电影网",
@@ -2644,176 +3508,6 @@
       ]
     },
     {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-599f36a8bed6950593130961",
-      "title": "泥面人",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 詹姆斯·瓦特金斯 · 主演： 汤姆·里斯·哈里斯 娜奥米·阿基 麦克思·明格拉",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259138/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-d54dcdc7d4293f86cd946bf3",
-      "title": "循环街区",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259411/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-70d03bd4ac8169593777abd5",
-      "title": "指尖谋杀",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259414/"
-        }
-      ],
-      "releaseDate": "2026-11-28"
-    },
-    {
-      "id": "section-4a02c2d0a6f366d7169f3f48",
-      "title": "试探",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 侯逍遥 · 主演： 冯绍峰 陈雨锶 李梦 郭月",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2255408/"
-        }
-      ],
-      "releaseDate": "2026-11-21"
-    },
-    {
-      "id": "section-d6557b46e0019d974385d803",
-      "title": "饥饿游戏：收获日出",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗朗西斯·劳伦斯 · 主演： 约瑟夫·扎达 杰西·普莱蒙 拉尔夫·费因斯 格伦·克洛斯",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259389/"
-        }
-      ],
-      "releaseDate": "2026-11-20"
-    },
-    {
       "id": "section-6b1aa7d4b00911c6b986c7e7",
       "title": "悲伤逆流成河",
       "company": "1905 电影网 · 热映",
@@ -2848,6 +3542,23 @@
       "releaseDate": "2026-11-27"
     },
     {
+      "id": "section-4a02c2d0a6f366d7169f3f48",
+      "title": "试探",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 侯逍遥 · 主演： 冯绍峰 陈雨锶 李梦 郭月",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2255408/"
+        }
+      ],
+      "releaseDate": "2026-11-21"
+    },
+    {
       "id": "section-741eef8e59e821e32f3b07cd",
       "title": "沙丘2",
       "company": "1905 电影网 · 热映",
@@ -2863,6 +3574,23 @@
         }
       ],
       "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
     },
     {
       "id": "section-9e24c43dedf2fade51332786",
@@ -2931,6 +3659,23 @@
         }
       ],
       "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-599f36a8bed6950593130961",
+      "title": "泥面人",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 詹姆斯·瓦特金斯 · 主演： 汤姆·里斯·哈里斯 娜奥米·阿基 麦克思·明格拉",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259138/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
     },
     {
       "id": "section-2790f1d13cac1a42e27de5d5",
@@ -3016,6 +3761,23 @@
         }
       ],
       "releaseDate": "2026-12-11"
+    },
+    {
+      "id": "section-d6557b46e0019d974385d803",
+      "title": "饥饿游戏：收获日出",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗朗西斯·劳伦斯 · 主演： 约瑟夫·扎达 杰西·普莱蒙 拉尔夫·费因斯 格伦·克洛斯",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259389/"
+        }
+      ],
+      "releaseDate": "2026-11-20"
     },
     {
       "id": "section-30f3606ba3bcc9e8e52bb665",
@@ -3120,6 +3882,57 @@
       "releaseDate": "2026-11-27"
     },
     {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-d54dcdc7d4293f86cd946bf3",
+      "title": "循环街区",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259411/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -3135,6 +3948,40 @@
         }
       ],
       "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-70d03bd4ac8169593777abd5",
+      "title": "指尖谋杀",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259414/"
+        }
+      ],
+      "releaseDate": "2026-11-28"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -3205,6 +4052,23 @@
       "releaseDate": "2026-11-28"
     },
     {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
       "id": "section-58a578dcf9d3ae333dfa0015",
       "title": "沧海琴声",
       "company": "1905 电影网 · 热映",
@@ -3237,6 +4101,23 @@
         }
       ],
       "releaseDate": "2026-12-18"
+    },
+    {
+      "id": "section-9b2410ebd9d0a4c1cb73c71b",
+      "title": "园长妈妈",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 米子、米承华。《园长妈妈》从“孤儿与事实无人抚养儿童”这一特殊而脆弱的困境儿童群体切入，记录湘西州慈爱园如何从生活照料、教育保障、心理辅导、素质拓…",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259450/"
+        }
+      ],
+      "releaseDate": "2026-12-25"
     },
     {
       "id": "section-4e99af5a41a993693bc4fce0",
@@ -3324,40 +4205,6 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-5aaee4320ca13e3b88d1d5ae",
-      "title": "五月天5525大电影：昨日重现",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259432/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-3eb6b96c9ebdf87c36eb2937",
-      "title": "骗我一辈子",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259434/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-fa781f85dec6973bf4ab467e",
       "title": "见春天",
       "company": "1905 电影网 · 片单",
@@ -3387,6 +4234,40 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259197/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-5aaee4320ca13e3b88d1d5ae",
+      "title": "五月天5525大电影：昨日重现",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259432/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-3eb6b96c9ebdf87c36eb2937",
+      "title": "骗我一辈子",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259434/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -3509,6 +4390,70 @@
         }
       ],
       "releaseDate": "2027-04-17"
+    },
+    {
+      "id": "section-f57c22088029061caf6d8642",
+      "title": "风雅人物（小说二题）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "在中国作家网阅读小说。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1211/c404017-40849695.html"
+        }
+      ]
+    },
+    {
+      "id": "section-002343591fdb9df43525d7dd",
+      "title": "戴艺贝：拴云（选读）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《上海文学》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1203/c418962-40845202.html"
+        }
+      ]
+    },
+    {
+      "id": "section-e815123f6b9589faeff8f55d",
+      "title": "郭文德：路",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《胶东文学》2026年第11期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c448973-40845932.html"
+        }
+      ]
+    },
+    {
+      "id": "section-a9644fcd27a6f7e7c6604cc4",
+      "title": "孟祥鹏：小孔成像（节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《人民文学》2026年第10期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c418925-40845909.html"
+        }
+      ]
     },
     {
       "id": "section-9775be200f5c2f0eff7ca3e4",
