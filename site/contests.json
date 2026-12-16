@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T13:58:44+08:00",
+  "items": [
+    {
+      "id": "codegeist-2026",
+      "title": "Codegeist · 给团队做一个协作插件",
+      "category": "应用开发",
+      "organizer": "Atlassian",
+      "summary": "用 Forge 给 Jira 等团队工具加功能。想结合 AI，可以试做能接收任务、汇总进展的助手。",
+      "deliverable": "给评委安装链接和测试步骤，上传不足 5 分钟的公开 YouTube 演示，并说明参赛组别。",
+      "url": "https://codegeist2026.devpost.com/",
+      "deadline": "2026-12-23T04:00:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "cloud9-2026",
+      "title": "Cloud9 × JetBrains · 电竞分析和现场小游戏",
+      "category": "应用开发",
+      "organizer": "Cloud9",
+      "summary": "用 JetBrains 工具做教练分析工具或活动现场能玩的小游戏。另设 AI 工作流程加分奖，需随主项目参加。",
+      "deliverable": "交公开代码库、开源许可、运行说明和演示。想争取加分，再用短文或视频展示 AI 如何帮忙开发。",
+      "url": "https://cloud9.devpost.com/",
+      "deadline": "2027-01-13T03:00:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "k12-literacy-2027",
+      "title": "从朗读录音里找出影响阅读表现的线索",
+      "category": "算法与数据",
+      "organizer": "DrivenData · K-12",
+      "summary": "用入学时的测评和录音预测学年末的阅读表现。报名和第一阶段提交同日截止，第二阶段才交分析报告。",
+      "deliverable": "先交预测结果，再解释录音中哪些声音特征比答对几题更有参考价值。仅限按规则使用比赛数据。",
+      "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+      "deadline": "2027-01-20T07:59:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "mdc-speaking-2027",
+      "title": "把英语说慢，听起来还像本人",
+      "category": "算法与数据",
+      "organizer": "Mozilla Data Collective",
+      "summary": "让英语学习者能跟上正常语速的录音。难点在于放慢之后，声音、停顿和重音仍然自然。",
+      "deliverable": "把指定语音处理到原时长的约 1.7 倍，交变慢后的音频。最终评审会实际试听入围结果。",
+      "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "deadline": "2027-01-20T07:59:00+08:00",
+      "deadlineLabel": "投稿截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "twilio-voice-2027",
+      "title": "Twilio · 会接电话的 AI 助手",
+      "category": "应用开发",
+      "organizer": "Twilio",
+      "summary": "用 Twilio 做一个能实时通话的助手。可以做预约热线，也可以让虚构角色接听来电。",
+      "deliverable": "交可用的语音助手、文字说明、标明开源许可的公开代码库，以及不足 3 分钟的公开 YouTube 演示。",
+      "url": "https://twilio.devpost.com/",
+      "deadline": "2027-01-26T09:00:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "hkaiiff-2027",
+      "title": "香港 AI 国际电影节 · 电影与互动作品",
+      "category": "影视与动画",
+      "organizer": "HKAIIFF",
+      "summary": "每部报名费 99 美元。限 2026 年 8 月 1 日起完成的作品，仅用 AI 做字幕或降噪不够。",
+      "deliverable": "提交可供评审的作品、英文字幕或文字稿，并用制作记录说明 AI 怎样参与了画面、表演或叙事。",
+      "url": "https://www.hkaiiff.org/zh-hans/festival/2027/documents/entry-guide",
+      "deadline": "2027-03-01T23:59:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "eu-china-2027",
+      "title": "中国—欧盟电影节 · AI 影像与未来叙事",
+      "category": "影视与动画",
+      "organizer": "中国—欧盟电影节",
+      "summary": "可投电影、短片、微短剧或数字艺术。2024 年起完成的作品均可考虑，已展映也能投，免报名费。",
+      "deliverable": "交完整片链接、剧照和 AI 创作说明。中文对白要加英文字幕，中国地区还要准备中英文作品和主创简介。",
+      "url": "https://www.eucnff.com/ai-cinema/call-for-entries/",
+      "deadline": "2027-03-16T06:59:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "runway-design-2027",
+      "title": "Runway AI Festival · 平面与产品设计",
+      "category": "图像与设计",
+      "organizer": "Runway",
+      "summary": "海报、产品、工业或概念设计都能投。挑一件作品，用初稿和成稿对照，讲清楚 AI 帮你做了哪一步。",
+      "deliverable": "交案例视频或作品展示页链接，另写项目简介、AI 用法各一段，每段不超过 200 词。",
+      "url": "https://aif.runwayml.com/submit/design",
+      "deadline": "2027-04-05T23:59:59+08:00",
+      "deadlineLabel": "投稿截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "runway-film-2027",
+      "title": "Runway AI Festival · 叙事短片",
+      "category": "影视与动画",
+      "organizer": "Runway",
+      "summary": "用 3 到 10 分钟讲完一个故事，片中要有 AI 生成的视频。适合把已有的分镜实验剪成一部完整短片。",
+      "deliverable": "按规则上传到 Runway，交观看链接、剧情简介和 AI 用法。两段文字各不超过 200 词，提交后不能修改。",
+      "url": "https://aif.runwayml.com/submit/film",
+      "deadline": "2027-04-05T23:59:59+08:00",
+      "deadlineLabel": "投稿截止",
+      "status": "ongoing",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    },
+    {
+      "id": "ncda-2027",
+      "title": "未来设计师 · 高校 AIGC 生成设计",
+      "category": "图像与设计",
+      "organizer": "NCDA",
+      "summary": "面向高校学生和教师，须由院系统一报名。第一单元收视觉、影像、音乐、产品和空间作品，先问院系校内截止日。",
+      "deliverable": "选图片类要交至少 5 张系列图，选视频类要交 1 到 3 分钟高清 MP4。另附创作过程 PDF 和竖版 A3 海报。",
+      "url": "https://ncda.org.cn/dsjs/dsnr/fmtsd/",
+      "deadline": "2027-05-05T23:59:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "verify",
+      "checkedAt": "2026-12-16T13:53:59+08:00"
+    },
+    {
+      "id": "jciaff-2027",
+      "title": "中日国际动画 AI 电影节 · 不足一分钟也能投",
+      "category": "影视与动画",
+      "organizer": "JCIAFF",
+      "summary": "动画横竖屏都收，可用 AI。官网写明 2027 年 2 月 28 日 23:59 截止，未注明时区，请在报名前确认。",
+      "deliverable": "按成片时长选组，不足 1 分钟、1 至不足 10 分钟、10 至不足 60 分钟、60 分钟及以上。点官网的「报名方法」提交。",
+      "url": "https://www.jciaff.net/cn/",
+      "deadline": null,
+      "deadlineLabel": "报名截止",
+      "status": "verify",
+      "checkedAt": "2026-12-16T13:58:44+08:00"
+    }
+  ],
+  "sources": [
+    {
+      "name": "中国—欧盟电影节 · AI 影像与未来叙事",
+      "url": "https://www.eucnff.com/ai-cinema/call-for-entries/",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "香港 AI 国际电影节 · 电影与互动作品",
+      "url": "https://www.hkaiiff.org/zh-hans/festival/2027/documents/entry-guide",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "中日国际动画 AI 电影节 · 不足一分钟也能投",
+      "url": "https://www.jciaff.net/cn/",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "Runway AI Festival · 叙事短片",
+      "url": "https://aif.runwayml.com/submit/film",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "Runway AI Festival · 平面与产品设计",
+      "url": "https://aif.runwayml.com/submit/design",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "未来设计师 · 高校 AIGC 生成设计",
+      "url": "https://ncda.org.cn/dsjs/dsnr/fmtsd/",
+      "ok": false,
+      "checkedAt": "2026-12-16T13:53:59+08:00",
+      "count": 0
+    },
+    {
+      "name": "把英语说慢，听起来还像本人",
+      "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "从朗读录音里找出影响阅读表现的线索",
+      "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 1
+    },
+    {
+      "name": "Devpost · 线上 AI 赛",
+      "url": "https://devpost.com/api/hackathons?status%5B%5D=open&themes%5B%5D=Machine%20Learning%2FAI&per_page=40",
+      "ok": true,
+      "checkedAt": "2026-12-16T13:58:44+08:00",
+      "count": 3
+    }
+  ]
+}

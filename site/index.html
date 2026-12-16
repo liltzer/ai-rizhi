@@ -6,7 +6,11 @@
     <meta name="theme-color" content="#f3f6fc" />
     <meta
       name="description"
-      content="AI 日知，读懂 AI 工具、国内外要闻、游戏和电影。每日摄影与电影静帧，一首诗，一个小故事。"
+      content="AI 日知，读懂 AI 工具、变现路径与比赛，关注国内外要闻、游戏和电影。每日摄影与电影静帧，一首诗，一个小故事。"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23116c68'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-size='26' fill='white'%3E知%3C/text%3E%3C/svg%3E"
     />
     <title>AI 日知 · 今天读点什么</title>
     <script>
@@ -32,29 +36,33 @@
           document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261216-r14" />
-    <script src="./studio.js?v=20261216-r14" defer></script>
-    <script src="./content.js?v=20261216-r14" defer></script>
-    <script src="./catalog.js?v=20261216-r14" defer></script>
-    <link rel="stylesheet" href="./paper.css?v=20261216-r14" />
-    <script src="./topics.js?v=20261216-r14" defer></script>
-    <script src="./plain.js?v=20261216-r14" defer></script>
-    <script src="./reading.js?v=20261216-r14" defer></script>
-    <script src="./landscape.js?v=20261216-r14" defer></script>
-    <link rel="stylesheet" href="./journal.css?v=20261216-r14" />
-    <link rel="stylesheet" href="./album.css?v=20261216-r14" />
-    <link rel="stylesheet" href="./browse.css?v=20261216-r14" />
-    <link rel="stylesheet" href="./sky.css?v=20261216-r14" />
-    <script src="./photo-schema.js?v=20261216-r14" defer></script>
-    <script src="./commons-feed.js?v=20261216-r14" defer></script>
-    <script src="./live.js?v=20261216-r14" defer></script>
-    <script src="./gallery.js?v=20261216-r14" defer></script>
-    <script src="./day.js?v=20261216-r14" defer></script>
-    <script src="./app.js?v=20261216-r14" defer></script>
-    <script src="./explore.js?v=20261216-r14" defer></script>
-    <script src="./galaxy.js?v=20261216-r14" defer></script>
-    <script src="./scroll.js?v=20261216-r14" defer></script>
-    <script src="./album.js?v=20261216-r14" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=20261216-r15" />
+    <script src="./studio.js?v=20261216-r15" defer></script>
+    <script src="./content.js?v=20261216-r15" defer></script>
+    <script src="./catalog.js?v=20261216-r15" defer></script>
+    <link rel="stylesheet" href="./paper.css?v=20261216-r15" />
+    <script src="./topics.js?v=20261216-r15" defer></script>
+    <script src="./plain.js?v=20261216-r15" defer></script>
+    <script src="./reading.js?v=20261216-r15" defer></script>
+    <script src="./landscape.js?v=20261216-r15" defer></script>
+    <link rel="stylesheet" href="./journal.css?v=20261216-r15" />
+    <link rel="stylesheet" href="./album.css?v=20261216-r15" />
+    <link rel="stylesheet" href="./browse.css?v=20261216-r15" />
+    <link rel="stylesheet" href="./sky.css?v=20261216-r15" />
+    <script src="./photo-schema.js?v=20261216-r15" defer></script>
+    <script src="./commons-feed.js?v=20261216-r15" defer></script>
+    <script src="./live.js?v=20261216-r15" defer></script>
+    <script src="./gallery.js?v=20261216-r15" defer></script>
+    <script src="./day.js?v=20261216-r15" defer></script>
+    <link rel="stylesheet" href="./guide.css?v=20261216-r15" />
+    <script src="./guide.js?v=20261216-r15" defer></script>
+    <script src="./app.js?v=20261216-r15" defer></script>
+    <script src="./explore.js?v=20261216-r15" defer></script>
+    <script src="./nebula.js?v=20261216-r15" defer></script>
+    <script src="./galaxy-cpu.js?v=20261216-r15" defer></script>
+    <script src="./galaxy.js?v=20261216-r15" defer></script>
+    <script src="./scroll.js?v=20261216-r15" defer></script>
+    <script src="./album.js?v=20261216-r15" defer></script>
   </head>
   <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
@@ -256,6 +264,8 @@
             ><button data-view="discover" aria-pressed="false">
               开源发现 <span id="resource-count">0</span></button
             ><button data-view="tools" aria-pressed="false">工具更新 <span id="tool-count">0</span></button
+            ><button data-view="income" aria-pressed="false">AI 变现</button
+            ><button data-view="contests" aria-pressed="false">AI 比赛</button
             ><button data-view="archive" aria-pressed="false">往期</button
             ><button data-view="saved" aria-pressed="false">收藏 <span id="save-count">0</span></button>
           </div>
@@ -350,6 +360,7 @@
                 <small>项目更新日期可能晚于发布日期。下载和商用前请看使用条件。</small>
               </details>
             </section>
+            <section id="guide-tools" hidden></section>
             <div class="list-label">
               <div>
                 <div class="eyebrow">日 知 / DAILY</div>

@@ -29,11 +29,13 @@ win.requestAnimationFrame = () => 0;
 win.cancelAnimationFrame = () => {};
 win.setInterval = () => 0;
 win.fetch = async (url) => {
-  const p = String(url).includes('channels.json')
-    ? 'site/channels.json'
-    : String(url).includes('discovery.json')
-      ? 'site/discovery.json'
-      : 'site/library.json';
+  const p = String(url).includes('contests.json')
+    ? 'site/contests.json'
+    : String(url).includes('channels.json')
+      ? 'site/channels.json'
+      : String(url).includes('discovery.json')
+        ? 'site/discovery.json'
+        : 'site/library.json';
   const data = JSON.parse(read(p));
   if (p.includes('library')) {
     const today = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
@@ -70,7 +72,7 @@ win.eval(read('site/studio.js'));
 win.eval(read('site/content.js'));
 win.eval(read('site/catalog.js'));
 win.eval(read('site/topics.js'));
-for (const module of ['plain', 'reading', 'landscape', 'day', 'app'])
+for (const module of ['plain', 'reading', 'landscape', 'day', 'guide', 'app'])
   win.eval(read('site/' + module + '.js'));
 win.eval(read('site/explore.js'));
 win.eval(read('site/galaxy.js'));
@@ -214,7 +216,7 @@ const explore = (kind) => {
   if (menu.getAttribute('aria-expanded') !== 'true') menu.click();
   assert.equal(menu.getAttribute('aria-expanded'), 'true');
   assert.equal(doc.querySelector('#sky-links').hidden, false);
-  assert.equal(doc.querySelectorAll('#sky-links [data-explore]').length, 10);
+  assert.equal(doc.querySelectorAll('#sky-links [data-explore]').length, 12);
   click('#sky-links [data-explore="' + kind + '"]');
 };
 explore('workflow');
@@ -376,6 +378,29 @@ assert.equal(doc.querySelectorAll('.news-card').length, 1);
 click('.news-card .save');
 assert.equal(doc.querySelectorAll('.news-card').length, 0);
 assert.ok(doc.querySelector('.empty'));
+click('.tabs [data-view="income"]');
+assertView('income');
+assert.equal(doc.querySelectorAll('[data-guide=income]').length, 10);
+click('.guide-filter button:nth-child(2)');
+assert.equal(doc.querySelectorAll('[data-guide=income]').length, 2);
+click('[data-guide=income] .article-title');
+assert.match(doc.querySelector('.guide-pitch p').textContent, /时间点/);
+click('.guide-actions button');
+assertView('discover');
+assert.equal(doc.querySelector('#purpose [aria-pressed=true]').dataset.purpose, 'video');
+click('.tabs [data-view="contests"]');
+assertView('contests');
+if (win.RizhiGuide.items.some((x) => x.guide === 'contests')) {
+  click('[data-guide=contests] .save');
+  click('[data-guide=contests] .article-title');
+  assert.match(doc.querySelector('.guide-actions a').href, /^https:/);
+  click('#close-detail');
+  click('.tabs [data-view=saved]');
+  assert.ok(doc.querySelector('[data-guide=contests]'));
+  click('[data-guide=contests] .save');
+}
+click('.tabs [data-view=archive]');
+assert.equal(doc.querySelector('[data-guide]'), null);
 for (const tab of ['world', 'games', 'films', 'books']) {
   click('[data-view="' + tab + '"]');
   assert.ok(doc.querySelector('.news-card'), tab);

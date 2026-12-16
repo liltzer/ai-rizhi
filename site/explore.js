@@ -42,7 +42,16 @@
   });
   // The fixed scale gives every section a single tap target, even on a phone.
   const scale = cover.querySelector('.sky-scale');
-  const short = { all: '今日', ai: 'AI', games: '游戏', books: '小说', discover: '开源', tools: '工具' };
+  const short = {
+    all: '今日',
+    ai: 'AI',
+    games: '游戏',
+    books: '小说',
+    discover: '开源',
+    tools: '工具',
+    income: '变现',
+    contests: '比赛',
+  };
   const jumps = buttons.map((button, i) => {
     const b = document.createElement('button');
     b.dataset.skyJump = button.dataset.channel;
@@ -216,6 +225,8 @@
     games: '主机与 PC',
     films: '电影',
     story: '每日故事',
+    income: 'AI 变现',
+    contests: 'AI 比赛',
     novel: '小说',
   })) {
     const b = document.createElement('button');

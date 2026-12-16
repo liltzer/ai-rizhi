@@ -440,3 +440,16 @@
     letter-spacing: -0.025em;
   }
 }
+@media (max-width: 440px) {
+  .sky-rail {
+    top: 43%;
+  }
+  .sky-rail .sky-scale {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .sky-rail .sky-scale button {
+    height: 32px;
+    padding-bottom: 5px;
+  }
+}

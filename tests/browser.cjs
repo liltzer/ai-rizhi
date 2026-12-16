@@ -73,7 +73,7 @@ fs.mkdirSync(out, { recursive: true });
       const drag = async (dx) => {
         const cover = await $('.cover').boundingBox();
         const x = cover.x + cover.width * (dx < 0 ? 0.7 : 0.3);
-        const y = cover.y + cover.height * 0.45;
+        const y = cover.y + cover.height * 0.34;
         assert.ok(
           await page.evaluate(([x, y]) => !document.elementFromPoint(x, y).closest('button, select'), [x, y]),
           'drag starts on the cover at ' + width,
@@ -111,6 +111,8 @@ fs.mkdirSync(out, { recursive: true });
       const targets = {
         ai: 'ai',
         space: 'discover',
+        income: 'income',
+        contests: 'contests',
         novel: 'books',
         story: 'books',
         world: 'world',
@@ -126,7 +128,7 @@ fs.mkdirSync(out, { recursive: true });
         await top();
         await click('#sky-directory');
         assert.equal(await $('#sky-directory').getAttribute('aria-expanded'), 'true');
-        assert.equal(await entries.count(), 10);
+        assert.equal(await entries.count(), 12);
         await checkWidth();
         if (width < 500) await $(sel).tap();
         else await click(sel);
@@ -145,7 +147,7 @@ fs.mkdirSync(out, { recursive: true });
       await shot('model');
       console.log(
         width,
-        'PASS cover drag, arrows, native scrolling, current channel, random reading and ten destinations',
+        'PASS cover drag, arrows, native scrolling, current channel, random reading and twelve destinations',
       );
       if (width === 320) {
         await page.close();

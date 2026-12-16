@@ -2,11 +2,114 @@
 const { chromium } = require('../work/domqa/node_modules/playwright-core');
 const assert = require('node:assert/strict');
 const url = process.argv[2] || 'http://127.0.0.1:8786/';
+
+// Read WebGL in the same task that draws it. Requesting preserveDrawingBuffer in
+// the test would hide the browser's real behaviour when paused or restored.
+function observeGalaxy(forceCPU) {
+  const probe = (window.galaxyProbe = { batches: 0, maxStars: 0, images: 0, surfaces: 0 });
+  const get = HTMLCanvasElement.prototype.getContext;
+  const installed = new WeakSet();
+  HTMLCanvasElement.prototype.getContext = function (kind, ...options) {
+    if (forceCPU && kind.includes('webgl')) return null;
+    const ctx = get.call(this, kind, ...options);
+    if (!ctx || this.id !== 'galaxy' || installed.has(ctx)) return ctx;
+    installed.add(ctx);
+    if (kind === '2d') {
+      const original = ctx.drawImage.bind(ctx);
+      ctx.drawImage = (...args) => {
+        probe.images++;
+        return original(...args);
+      };
+    } else if (kind.includes('webgl')) {
+      const create = ctx.createTexture.bind(ctx);
+      ctx.createTexture = () => {
+        probe.images++;
+        return create();
+      };
+      const draw = ctx.drawArrays.bind(ctx);
+      ctx.drawArrays = (mode, first, count) => {
+        draw(mode, first, count);
+        if (mode === ctx.TRIANGLES) probe.surfaces++;
+        if (mode !== ctx.POINTS || !count) return;
+        probe.maxStars = Math.max(probe.maxStars, count);
+        probe.batches++;
+        if (probe.capture) {
+          // Wait for all point passes, before the compositor clears the buffer.
+          queueMicrotask(probe.capture);
+          probe.capture = null;
+        }
+      };
+    }
+    return ctx;
+  };
+}
+
+async function frame(page) {
+  return page.locator('#galaxy').evaluate(
+    (canvas) =>
+      new Promise((resolve, reject) => {
+        const guard = setTimeout(() => reject(Error('No WebGL star pass within 5s')), 5000);
+        function capture() {
+          clearTimeout(guard);
+          const small = document.createElement('canvas');
+          small.width = 240;
+          small.height = 96;
+          const ctx = small.getContext('2d');
+          ctx.drawImage(canvas, 0, 0, small.width, small.height);
+          const { data } = ctx.getImageData(0, 0, small.width, small.height);
+          resolve(Array.from(data.filter((_, i) => i % 4 === 2)));
+        }
+        if (canvas.dataset.renderer === 'canvas2d') capture();
+        else window.galaxyProbe.capture = capture;
+      }),
+  );
+}
+
+async function still(page, cpu, message) {
+  const snapshot = () => (cpu ? frame(page) : page.evaluate(() => window.galaxyProbe.batches));
+  const sample = await snapshot();
+  await page.waitForTimeout(300);
+  assert.deepEqual(await snapshot(), sample, message);
+}
+
+async function restoreContext(page) {
+  // Skip this check only if a browser cannot simulate GPU loss.
+  const supported = await page.locator('#galaxy').evaluate((canvas) => {
+    const loss = canvas.getContext('webgl').getExtension('WEBGL_lose_context');
+    if (!loss) return false;
+    canvas.addEventListener(
+      'webglcontextlost',
+      () => {
+        setTimeout(() => loss.restoreContext(), 120);
+      },
+      { once: true },
+    );
+    canvas.addEventListener(
+      'webglcontextrestored',
+      () => {
+        window.galaxyProbe.restored = true;
+      },
+      { once: true },
+    );
+    loss.loseContext();
+    return true;
+  });
+  if (!supported) return;
+  await page.waitForFunction(() => window.galaxyProbe.restored);
+  assert.ok(
+    (await frame(page)).some((v) => v > 120),
+    'GPU context restored without a black canvas',
+  );
+  console.log('PASS WebGL context loss and recovery');
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'msedge', headless: true });
   const errors = [];
   try {
-    for (const touch of [false, true]) {
+    for (const mode of ['desktop', 'touch', 'fallback']) {
+      const touch = mode === 'touch',
+        cpu = mode === 'fallback';
       const page = await browser.newPage({
         viewport: touch ? { width: 390, height: 860 } : { width: 1440, height: 970 },
         hasTouch: touch,
@@ -14,9 +117,27 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
       });
       page.setDefaultTimeout(15000);
       page.on('pageerror', (e) => errors.push(e.message));
-      await page.goto(url, { waitUntil: 'domcontentloaded' });
+      await page.addInitScript(observeGalaxy, cpu);
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       await page.waitForSelector('.news-card');
-      await page.waitForTimeout(1200);
+      await page.waitForSelector(cpu ? '#galaxy[data-renderer=canvas2d]' : '#galaxy[data-renderer=webgl]');
+      await page.waitForTimeout(650);
+      const imageLayers = await page.locator('.cover.starlit').evaluate((cover) => {
+        const visible = [cover, ...cover.children].filter((node) => node.getClientRects().length);
+        return visible.some(
+          (node) =>
+            node.matches('img, video, #landscape, #wall-photo') ||
+            [null, '::before', '::after'].some((pseudo) =>
+              getComputedStyle(node, pseudo).backgroundImage.includes('url('),
+            ),
+        );
+      });
+      assert.equal(imageLayers, false, 'no image layer behind or over the stars');
+      const before = await frame(page);
+      assert.ok(before.filter((v) => v > 100).length > (cpu ? 5 : 150), mode + ' shows a luminous disc');
+      await page.waitForTimeout(350);
+      const current = await frame(page);
+      assert.ok(current.filter((v, i) => v !== before[i]).length > 80, mode + ' animates real pixels');
       const cover = await page.locator('.cover').boundingBox();
       const channel = async (key) => {
         const actual = await page.evaluate(() => [
@@ -32,8 +153,74 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         .locator('.tabs [data-view]')
         .evaluateAll((nodes) => nodes.map((n) => n.dataset.view));
       assert.deepEqual(await ticks.evaluateAll((nodes) => nodes.map((n) => n.dataset.skyJump)), views);
-      assert.equal(views.length, 10);
-      if (touch) {
+      assert.deepEqual(views, [
+        'all',
+        'ai',
+        'world',
+        'games',
+        'films',
+        'books',
+        'discover',
+        'tools',
+        'income',
+        'contests',
+        'archive',
+        'saved',
+      ]);
+      const checkButtons = async (buttons) => {
+        // The tap ripple briefly extends the button's scrollWidth.
+        await page.waitForFunction(() => !document.querySelector('.sky-rail .click-wave'));
+        const clipped = await buttons.evaluateAll((nodes) =>
+          nodes
+            .filter((b) => {
+              const box = b.getBoundingClientRect();
+              const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
+              return (
+                box.left < 0 ||
+                box.right > innerWidth ||
+                b.scrollWidth > b.clientWidth + 1 ||
+                !b.contains(hit)
+              );
+            })
+            .map((b) => b.dataset.skyJump || b.dataset.explore || b.dataset.view),
+        );
+        assert.deepEqual(clipped, [], 'visible and tappable labels');
+      };
+      await checkButtons(ticks);
+      if (!cpu) {
+        for (const key of ['income', 'contests', 'all']) {
+          const control = page.locator('[data-sky-jump="' + key + '"]');
+          if (touch) await control.tap();
+          else await control.click();
+          await channel(key);
+          if (key !== 'all') {
+            assert.match(
+              await page.locator('#list-title').innerText(),
+              key === 'income' ? /变现/ : /比赛|赛事/,
+            );
+          }
+        }
+        assert.equal(await page.evaluate(() => scrollY), 0);
+      }
+      if (!touch) {
+        await page.click('#sky-switch');
+        assert.equal(await page.locator('#galaxy').isVisible(), false);
+        await page.waitForTimeout(180);
+        if (!cpu) await still(page, false, 'photo mode suspends the WebGL renderer');
+        await page.click('#sky-switch');
+        await page.waitForSelector('.cover.starlit #galaxy');
+        await page.waitForTimeout(250);
+        assert.notDeepEqual(await frame(page), current, 'motion resumed after switching from photos');
+      }
+      if (cpu) {
+        await page.click('#sky-pause');
+        await page.waitForTimeout(180);
+        await still(page, true, '2D renderer respects pause');
+        await page.click('#sky-pause');
+        await page.click('[data-sky-jump=games]');
+        await channel('games');
+        console.log('PASS WebGL disabled: animated 2D, photo mode, pause, direct navigation');
+      } else if (touch) {
         const client = await page.context().newCDPSession(page);
         const swipe = async (dx, dy, y = 0.36, cancel = false) => {
           const x = cover.x + cover.width * 0.54,
@@ -66,22 +253,9 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         assert.ok(await page.evaluate(() => scrollY > 0));
         console.log('PASS touch swipe, cancel, swipe across labels and native vertical scroll');
       } else {
-        const frame = () =>
-          page.locator('#galaxy').evaluate((c) => {
-            const small = document.createElement('canvas');
-            small.width = 240;
-            small.height = 96;
-            const context = small.getContext('2d');
-            context.drawImage(c, 0, 0, 240, 96);
-            return Array.from(context.getImageData(0, 0, 240, 96).data.filter((_, i) => i % 4 === 2));
-          });
-        const before = await frame();
-        assert.ok(before.filter((v) => v > 125).length > 260, 'visible spiral arms');
-        await page.waitForTimeout(350);
-        assert.notDeepEqual(before, await frame(), 'default animation');
         await page.mouse.move(cover.x + cover.width * 0.18, cover.y + cover.height * 0.45);
         await page.waitForTimeout(360);
-        const hover = await frame();
+        const hover = await frame(page);
         // Local blue glow in an otherwise quiet area on the left.
         const brightness = (pixels) =>
           pixels.reduce(
@@ -91,9 +265,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         assert.ok(brightness(hover) > brightness(before) * 1.4, 'pointer affects the nearby dust');
         await page.click('#sky-pause');
         await page.waitForTimeout(150);
-        const paused = await frame();
-        await page.waitForTimeout(250);
-        assert.deepEqual(paused, await frame(), 'pause stops the scene');
+        await still(page, false, 'pause stops the scene');
         await page.click('#sky-pause');
         // During a long drag the label under the finger follows every reversal,
         // but a single reader update is dispatched only after release.
@@ -107,8 +279,14 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         const y = cover.y + cover.height * 0.36;
         await page.mouse.move(x, y);
         await page.mouse.down();
+        const start = await frame(page);
         await page.mouse.move(x - pitch * 4, y, { steps: 10 });
         await page.waitForSelector('.selected[data-sky-jump=films]');
+        const moved = await frame(page);
+        assert.ok(
+          moved.filter((v, i) => Math.abs(v - start[i]) > 20).length > 400,
+          'scene moves before pointer release',
+        );
         await channel('all');
         await page.mouse.move(x + pitch, y, { steps: 8 });
         await page.waitForSelector('.selected[data-sky-jump=saved]');
@@ -132,12 +310,17 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         console.log(
           'PASS live multi-channel drag, reversal, wraparound, one commit, flick and direct selection',
         );
+        await restoreContext(page);
+        await page.evaluate(() => window.scrollTo({ top: innerHeight, behavior: 'instant' }));
+        await page.waitForTimeout(150);
+        await still(page, false, 'offscreen galaxy stops rendering');
+        await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+        await frame(page);
         await page.emulateMedia({ reducedMotion: 'reduce' });
         await page.waitForTimeout(230);
-        const still = await frame();
         await page.mouse.move(400, 300);
         await page.waitForTimeout(220);
-        assert.deepEqual(still, await frame(), 'system motion preference respected');
+        await still(page, false, 'system motion preference respected');
         const name = page.locator('[aria-current=true][data-channel]');
         const center = await name.boundingBox();
         await page.mouse.move(center.x + center.width * 0.5, center.y + center.height * 0.5);
@@ -153,6 +336,28 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         await name.press('ArrowRight');
         await channel('all');
         console.log('PASS motion, hover, pause, reduced motion, drag across a name, keyboard wrap');
+      }
+      const probe = await page.evaluate(() => window.galaxyProbe);
+      assert.equal(probe.images, 0, mode + ' uses neither textures nor canvas stamps');
+      if (!cpu) {
+        assert.ok(
+          probe.surfaces > 0 && probe.batches > 1 && probe.maxStars >= 1000,
+          mode + ' submits procedural sky and star vertices',
+        );
+        console.log('PASS', mode, 'WebGL points per largest draw', probe.maxStars, 'textures', probe.images);
+        for (const width of touch ? [390, 320] : [1024, 768]) {
+          await page.setViewportSize({ width, height: 960 });
+          await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+          await page.waitForTimeout(200);
+          await checkButtons(ticks);
+          await checkButtons(page.locator('.tabs [data-view]'));
+          await page.click('#sky-directory');
+          const links = page.locator('#sky-links [data-explore]:visible');
+          assert.equal(await links.count(), views.length);
+          await checkButtons(links);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+          await page.keyboard.press('Escape');
+        }
       }
       await page.close();
     }
