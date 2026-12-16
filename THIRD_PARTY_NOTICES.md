@@ -6,3 +6,12 @@
 - 新闻标题、来源摘要、项目元数据和原文链接来自各公开来源，其内容和商标权归各权利人所有。AI 整理可能有误，不替代原文。
 - 开源发现中的软件与模型有各自许可。公开代码、公开权重、可商用、无条件使用是不同概念；请以项目许可证或模型卡为准，目录不替项目授予许可。
 - Happy DOM 仅用于本机开发逻辑验证，不进入前端或部署包。https://github.com/capricorn86/happy-dom
+
+## 每日壁纸与缩略图
+
+各张照片及静帧分别遵循其原许可。网站保留完整画幅的网页尺寸副本，进行了等比缩放、JPEG 或 WebP 转码与压缩，封面按窗口大小裁切显示。相同方式共享的图片及其缩略图沿用原许可。作品名称、作者、来源页、原图和逐图许可链接分别在下列清单中列出，缩略图以作品 id 命名。原作名可在预览中查看，Commons 原作名见 File 页面。作品版权归原作者所有。涉及真人的公开作品，使用时还需留意肖像和隐私等权益。
+
+- [维基共享资源](site/photos/commons.json) 来自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)。
+- [Flickr 照片](site/photos/open.json) 来自 [Flickr Creative Commons](https://www.flickr.com/creativecommons/)。可用宽度约为 1000 至 1024 像素。
+- [电影静帧](site/photos/film.json) 来自 [Blender Studio 开放电影](https://studio.blender.org/films/)，逐帧文件及各片授权见对应的 Xiph 分发目录与 README。真人演员的肖像权及隐私权仍予保留。
+- [哈勃太空摄影](site/photos/sky.json) 采用 [ESA/Hubble 官方署名规则](https://esahubble.org/copyright/)及 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。完整署名与每张图同列。

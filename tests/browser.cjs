@@ -45,6 +45,9 @@ fs.mkdirSync(out, { recursive: true });
             document.querySelector('.cover-tools').getBoundingClientRect().left,
         ),
       );
+      assert.ok(!(await $('#galaxy').isVisible()));
+      await click('#sky-switch');
+      assert.ok(await $('#galaxy').isVisible());
       console.log(width, 'Home', await txt('#count'), await txt('#resource-count'));
       await click('#sky-switch');
       assert.ok(!(await $('#galaxy').isVisible()));
@@ -146,10 +149,13 @@ fs.mkdirSync(out, { recursive: true });
       }
       await click('.tabs [data-view=all]');
       await top();
+      await click('#sky-switch');
       await $('#quote-source').selectOption('唐诗');
       const initial = await state();
       for (const mode of ['quote', 'wall']) {
         await click('#' + mode + '-next');
+        if (mode === 'wall')
+          await page.waitForFunction((id) => window.RizhiDay.backup().wall.id !== id, initial.wall.id);
         assert.notEqual((await state())[mode].id, initial[mode].id);
         await click('#' + mode + '-history');
         assert.ok((await page.locator('.day-row').count()) >= 2);
@@ -179,9 +185,15 @@ fs.mkdirSync(out, { recursive: true });
           .nth(1)
           .getByText(mode === 'wall' ? '用这张' : '用这句')
           .click();
+        if (mode === 'wall')
+          await page.waitForFunction((id) => window.RizhiDay.backup().wall.id === id, initial.wall.id);
         assert.equal((await state())[mode].id, initial[mode].id);
       }
       if (width === 1440) {
+        await click('#wall-view');
+        assert.ok(await $('#day-body>img').isVisible());
+        await click('#day-close');
+        await $('#wall-source').selectOption('日知插画');
         await click('#wall-view');
         const [file] = await Promise.all([
           page.waitForEvent('download'),
@@ -191,6 +203,9 @@ fs.mkdirSync(out, { recursive: true });
         assert.deepEqual([buffer.readUInt32BE(16), buffer.readUInt32BE(20)], [3840, 2160]);
         await click('#day-close');
         console.log('PASS actual wallpaper download', buffer.length);
+        await click('#wall-history');
+        await page.locator('.day-row').nth(1).getByText('用这张').click();
+        await page.waitForFunction((id) => window.RizhiDay.backup().wall.id === id, initial.wall.id);
         const [backup] = await Promise.all([page.waitForEvent('download'), click('#export')]);
         const record = JSON.parse(fs.readFileSync(await backup.path(), 'utf8'));
         assert.equal(record.daily.wall.id, initial.wall.id);
@@ -206,6 +221,7 @@ fs.mkdirSync(out, { recursive: true });
       console.log(width, 'PASS categories, plain models, history, pin, apply, likes, dates');
       if (width === 1440) {
         await top();
+        await click('#sky-switch');
         await page.evaluate(() => {
           const lines = Object.values(window.RizhiReading.quotes).flat();
           document.querySelector('#quote-text').textContent = lines.sort(

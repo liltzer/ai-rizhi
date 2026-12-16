@@ -1,7 +1,10 @@
 'use strict';
 (() => {
   const { quotes, stories } = window.RizhiReading,
-    art = window.RizhiLandscape;
+    art = window.RizhiLandscape,
+    gallery = window.RizhiGallery;
+  const wallName = (id) =>
+    typeof id === 'number' ? art.name(id) : gallery?.get(id)?.title || '暂不可用的壁纸';
   const node = (id) => document.getElementById(id);
   const make = (tag, text, cls) => {
     const e = document.createElement(tag);
@@ -29,7 +32,10 @@
     body = node('day-body'),
     select = node('quote-source');
   const valid = (type, id) =>
-    type === 'wall' ? Number.isInteger(id) && id >= 0 && id < 100000000 : verseMap.has(id);
+    type === 'wall'
+      ? (Number.isInteger(id) && id >= 0 && id < 100000000) ||
+        (typeof id === 'string' && /^[\w.-]{2,100}$/.test(id))
+      : verseMap.has(id);
   const options = ['全部来源', ...Object.keys(quotes)];
   for (const source of options) {
     const o = make('option', source);
@@ -38,7 +44,7 @@
   }
   const empty = () => ({
     source: options[0],
-    wall: { likes: [], history: [] },
+    wall: { likes: [], history: [], recent: [], source: 'all', topic: 'all' },
     quote: { likes: [], history: [] },
   });
   function normalize(raw) {
@@ -48,12 +54,22 @@
       const r = raw?.[type],
         s = d[type];
       if (!r) continue;
+      if (type === 'wall') {
+        for (const key of ['topic', 'source'])
+          if (typeof r[key] === 'string' && r[key].length < 80) s[key] = r[key];
+        if (Array.isArray(r.recent))
+          s.recent = [...new Set(r.recent.filter((id) => typeof id === 'string' && valid('wall', id)))].slice(
+            0,
+            5000,
+          );
+      }
       if (valid(type, r.id) && Number.isInteger(r.day)) {
         s.day = r.day;
         s.id = r.id;
         s.pinned = r.pinned === true;
       }
-      if (Array.isArray(r.likes)) s.likes = [...new Set(r.likes.filter((id) => valid(type, id)))].slice(0, 500);
+      if (Array.isArray(r.likes))
+        s.likes = [...new Set(r.likes.filter((id) => valid(type, id)))].slice(0, 500);
       if (Array.isArray(r.history))
         s.history = r.history
           .filter(
@@ -78,9 +94,26 @@
     }
   }
   function daily(type, day, step = 0) {
+    if (type === 'wall' && !step) {
+      const photo = gallery?.daily(data.wall, day);
+      if (photo) return photo;
+    }
     if (type === 'wall') return day * 800 + (step % 99) * 8 + ((day + step) % 8);
-    const lines = [...verseMap.values()].filter((v) => data.source === options[0] || data.source === v.source);
+    const lines = [...verseMap.values()].filter(
+      (v) => data.source === options[0] || data.source === v.source,
+    );
     return lines[(day + step) % lines.length].text;
+  }
+  function paintArt(id) {
+    art.paint(node('landscape'), id);
+    node('landscape').setAttribute('aria-label', art.name(id) + '，山水插画');
+  }
+  function toggleLike(type, id) {
+    const s = data[type];
+    if (!valid(type, id)) return;
+    s.likes = s.likes.includes(id) ? s.likes.filter((n) => n !== id) : [id, ...s.likes].slice(0, 500);
+    save();
+    if (type === 'wall') gallery?.render(s);
   }
   function display(type, id, record = true) {
     const s = data[type],
@@ -96,9 +129,13 @@
       }
     }
     if (type === 'wall') {
-      art.paint(node('landscape'), id);
-      node('landscape').setAttribute('aria-label', art.name(id) + '，山水风景');
-      node('wall-name').textContent = (s.pinned ? '已固定' : '每日壁纸') + '  /  ' + art.name(id);
+      const legacy = typeof id === 'number';
+      node('landscape').hidden = !legacy;
+      if (legacy) {
+        paintArt(id);
+        node('wall-name').textContent = (s.pinned ? '已固定' : '日知插画') + '  /  ' + art.name(id);
+      }
+      gallery?.render(s);
     } else {
       const verse = verseMap.get(id);
       node('quote-text').textContent = verse.text;
@@ -117,6 +154,10 @@
     node('day-name').textContent = '星期' + '日一二三四五六'[date.getUTCDay()];
     for (const type of modes) {
       const s = data[type];
+      if (type === 'wall' && gallery) {
+        gallery.refresh(s, day);
+        continue;
+      }
       display(type, s.pinned || s.day === day ? s.id : daily(type, day));
     }
     const [title, story] = stories[day % stories.length];
@@ -128,6 +169,7 @@
     document.dispatchEvent(new CustomEvent('rizhi:day'));
   }
   function change(type) {
+    if (type === 'wall' && gallery) return gallery.next();
     const s = data[type];
     s.pinned = false;
     if (type === 'wall') {
@@ -137,11 +179,17 @@
           : 0;
       display(type, daily(type, dayIndex(), step));
     } else {
-      const list = [...verseMap.values()].filter((v) => data.source === options[0] || data.source === v.source);
+      const list = [...verseMap.values()].filter(
+        (v) => data.source === options[0] || data.source === v.source,
+      );
       display(type, list[(list.findIndex((v) => v.text === s.id) + 1) % list.length].text);
     }
   }
   function picture(id, large = false) {
+    if (typeof id !== 'number') {
+      const p = gallery?.get(id);
+      return p ? gallery.image(p, !large) : make('small', '暂无预览');
+    }
     const c = make('canvas');
     c.width = large ? 1600 : 192;
     c.height = large ? 900 : 108;
@@ -164,11 +212,56 @@
     }, 'image/png');
   }
   function show(title) {
+    dialog.classList.toggle('large-print', !!body.querySelector(':scope > img'));
     node('day-title').textContent = title;
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
   }
-  function preview(id) {
+  function preview(id, onApply, navigate) {
+    if (typeof id !== 'number') {
+      const p = gallery?.get(id);
+      if (!p) return;
+      const actions = make('div', null, 'day-actions');
+      const choose = button(
+        '设为壁纸',
+        () => {
+          dialog.close();
+          if (onApply) onApply();
+          else gallery.apply(id);
+        },
+        'primary',
+      );
+      const original = gallery.link('打开原图 ↗', p.url);
+      actions.append(choose, original);
+      if (p.local) {
+        const local = make('a', '下载本站版');
+        local.download = p.title + '.' + p.local.split('.').pop();
+        local.href = p.local;
+        actions.append(local);
+      }
+      const fav = button(data.wall.likes.includes(id) ? '★ 已喜欢' : '☆ 喜欢', () => {
+        toggleLike('wall', id);
+        fav.textContent = data.wall.likes.includes(id) ? '★ 已喜欢' : '☆ 喜欢';
+      });
+      actions.append(fav);
+      if (!onApply) actions.append(button('壁纸历史', () => historyPanel('wall')));
+      if (navigate) {
+        const nav = make('div', null, 'photo-arrows');
+        nav.append(
+          button('← 上一张', () => navigate(-1)),
+          button('下一张 →', () => navigate(1)),
+        );
+        actions.prepend(nav);
+      }
+      body.replaceChildren(
+        picture(id, true),
+        gallery.credit(p, true),
+        actions,
+        make('p', '本站副本经过缩放和压缩。查看原作或了解使用条件，请点作者和许可链接。', 'note'),
+      );
+      show(p.title);
+      return;
+    }
     body.replaceChildren(picture(id, true));
     const actions = make('div', null, 'day-actions');
     actions.append(
@@ -180,6 +273,11 @@
     show(art.name(id) + ' · 原创壁纸');
   }
   function use(type, id) {
+    if (type === 'wall' && gallery) {
+      dialog.close();
+      gallery.apply(id);
+      return;
+    }
     data[type].pinned = false;
     if (type === 'quote' && data.source !== options[0]) data.source = verseMap.get(id).source;
     display(type, id);
@@ -188,12 +286,16 @@
   function historyPanel(type, tab = '看过的', amount = 12, filter = '') {
     const s = data[type],
       wall = type === 'wall';
+    if (wall && !valid(type, s.id)) {
+      body.replaceChildren(make('p', '正在准备壁纸。图库载入后即可查看记录。'));
+      show('壁纸历史');
+      return;
+    }
     const top = make('div', null, 'day-actions'),
       tabs = make('div', null, 'day-tabs');
     const favorite = (id) =>
       button(s.likes.includes(id) ? '★ 已喜欢' : '☆ 喜欢', () => {
-        s.likes = s.likes.includes(id) ? s.likes.filter((n) => n !== id) : [id, ...s.likes].slice(0, 500);
-        save();
+        toggleLike(type, id);
         historyPanel(type, tab, amount, filter);
       });
     top.append(
@@ -209,7 +311,7 @@
     const current = make('div', null, 'day-current');
     if (wall) current.append(picture(s.id));
     current.append(
-      make('b', wall ? art.name(s.id) : s.id),
+      make('b', wall ? wallName(s.id) : s.id),
       make('small', s.pinned ? '已固定，手动切换后解除' : '北京时间零点更新'),
     );
     const date = make('input');
@@ -263,8 +365,9 @@
         row.append(b);
       }
       if (day) col.append(make('small', day + ' ' + (time || '')));
-      col.append(make('b', wall ? art.name(id) : v.text));
+      col.append(make('b', wall ? wallName(id) : v.text));
       if (!wall) col.append(make('small', v.by));
+      else if (gallery?.get(id)) col.append(gallery.credit(gallery.get(id)));
       row.append(
         col,
         favorite(id),
@@ -289,12 +392,28 @@
     node(mode + '-next').onclick = () => change(mode);
     node(mode + '-history').onclick = () => historyPanel(mode);
   }
-  node('wall-view').onclick = () => preview(data.wall.id);
+  node('wall-view').onclick = () => {
+    const id = data.wall.id;
+    if (typeof id === 'string' && gallery?.get(id)) gallery.preview(id);
+    else preview(typeof id === 'number' ? id : dayIndex() * 800 + (dayIndex() % 8));
+  };
+  dialog.addEventListener('keydown', (e) => {
+    if (e.altKey || e.ctrlKey || e.metaKey || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+    const nav = body.querySelector('.photo-arrows');
+    if (!nav) return;
+    e.preventDefault();
+    nav.children[e.key === 'ArrowRight' ? 1 : 0].click();
+  });
   node('day-close').onclick = () => dialog.close();
   dialog.addEventListener('click', (event) => {
     if (event.target !== dialog) return;
     const r = dialog.getBoundingClientRect();
-    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom)
+    if (
+      event.clientX < r.left ||
+      event.clientX > r.right ||
+      event.clientY < r.top ||
+      event.clientY > r.bottom
+    )
       dialog.close();
   });
   function storyReader(i) {
@@ -322,6 +441,11 @@
         own.history = [...entries.values()].sort((a, b) => b.at - a.at).slice(0, 300);
         if (valid(type, s.id)) {
           if (type === 'quote') data.source = incoming.source;
+          if (type === 'wall') {
+            own.source = s.source;
+            own.topic = s.topic;
+            own.recent = [...new Set([...s.recent, ...own.recent])].slice(0, 5000);
+          }
           own.id = s.id;
           own.day = s.day;
           own.pinned = s.pinned;
@@ -332,6 +456,25 @@
     },
   };
   sync();
+  gallery?.init({
+    state: () => data.wall,
+    today: dayIndex,
+    preview,
+    like: (id) => toggleLike('wall', id),
+    display: (id) => display('wall', id),
+    fallback: () => {
+      node('landscape').hidden = false;
+      paintArt(dayIndex() * 800 + (dayIndex() % 8));
+    },
+    art: (id) => {
+      const seed = dayIndex() * 800;
+      const step =
+        Number.isInteger(data.wall.id) && data.wall.id >= seed && data.wall.id < seed + 800
+          ? Math.floor((data.wall.id - seed) / 8) + 1
+          : 0;
+      display('wall', Number.isInteger(id) ? id : seed + (step % 99) * 8 + ((dayIndex() + step) % 8));
+    },
+  });
   setInterval(sync, 30000);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) sync();

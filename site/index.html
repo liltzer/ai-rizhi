@@ -6,33 +6,47 @@
     <meta name="theme-color" content="#f3f6fc" />
     <meta
       name="description"
-      content="AI 日知，读懂 AI 工具、国内外要闻、游戏和电影。每天一张风景，一首诗，一个小故事。"
+      content="AI 日知，读懂 AI 工具、国内外要闻、游戏和电影。每日摄影与电影静帧，一首诗，一个小故事。"
     />
     <title>AI 日知 · 今天读点什么</title>
     <script>
       try {
         const t = localStorage.getItem('rizhi-theme');
+        if (localStorage.getItem('rizhi-color') === 'site') document.documentElement.dataset.color = 'site';
+        if (!t && window.matchMedia('(prefers-color-scheme:dark)').matches)
+          document.documentElement.dataset.theme = 'night';
         if (
-          ['day', 'night', 'forest', 'cyber', 'sakura', 'sunset', 'ocean', 'grape', 'mono', 'aurora'].includes(
-            t,
-          )
+          [
+            'day',
+            'night',
+            'forest',
+            'cyber',
+            'sakura',
+            'sunset',
+            'ocean',
+            'grape',
+            'mono',
+            'aurora',
+          ].includes(t)
         )
           document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261215-r8" />
-    <script src="./studio.js?v=20261215-r8" defer></script>
-    <script src="./content.js?v=20261215-r8" defer></script>
-    <script src="./catalog.js?v=20261215-r8" defer></script>
-    <link rel="stylesheet" href="./paper.css?v=20261215-r8" />
-    <script src="./plain.js?v=20261215-r8" defer></script>
-    <script src="./reading.js?v=20261215-r8" defer></script>
-    <script src="./landscape.js?v=20261215-r8" defer></script>
-    <script src="./day.js?v=20261215-r8" defer></script>
-    <script src="./app.js?v=20261215-r8" defer></script>
-    <script src="./explore.js?v=20261215-r8" defer></script>
-    <script src="./galaxy.js?v=20261215-r8" defer></script>
-    <script src="./scroll.js?v=20261215-r8" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=20261216-r9" />
+    <script src="./studio.js?v=20261216-r9" defer></script>
+    <script src="./content.js?v=20261216-r9" defer></script>
+    <script src="./catalog.js?v=20261216-r9" defer></script>
+    <link rel="stylesheet" href="./paper.css?v=20261216-r9" />
+    <script src="./plain.js?v=20261216-r9" defer></script>
+    <script src="./reading.js?v=20261216-r9" defer></script>
+    <script src="./landscape.js?v=20261216-r9" defer></script>
+    <link rel="stylesheet" href="./journal.css?v=20261216-r9" />
+    <script src="./gallery.js?v=20261216-r9" defer></script>
+    <script src="./day.js?v=20261216-r9" defer></script>
+    <script src="./app.js?v=20261216-r9" defer></script>
+    <script src="./explore.js?v=20261216-r9" defer></script>
+    <script src="./galaxy.js?v=20261216-r9" defer></script>
+    <script src="./scroll.js?v=20261216-r9" defer></script>
   </head>
   <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
@@ -40,7 +54,22 @@
     <a class="skip-link" href="#reading">跳到新闻</a>
     <header class="top">
       <a class="logo" href="./" aria-label="AI 日知首页"
-        ><span class="logo-icon" aria-hidden="true">知</span><span>AI 日知<small>DAILY JOURNAL</small></span></a
+        ><span class="logo-icon" aria-hidden="true"
+          ><svg viewBox="0 0 44 44" fill="none" width="44" height="44">
+            <circle cx="22" cy="22" r="22" fill="currentColor" />
+            <path
+              d="M10 15l12-5 12 5v14l-12 5-12-5z"
+              stroke="var(--surface)"
+              stroke-width="1.7"
+              stroke-linejoin="round"
+            />
+            <path
+              d="m10 15 12 5 12-5M22 20v14m-12-12 12 5 12-5"
+              fill="none"
+              stroke="var(--surface)"
+              stroke-width="1.7"
+            /></svg></span
+        ><span>AI 日知<small>DAILY JOURNAL</small></span></a
       ><label class="search"
         ><span aria-hidden="true">⌕</span><input id="search" placeholder="搜索本栏内容" aria-label="搜索消息"
       /></label>
@@ -50,7 +79,7 @@
             ◐ <span>主题</span>
           </button>
           <div id="theme-menu" class="theme-menu" hidden>
-            <strong>让阅读空间有点性格</strong>
+            <strong>阅读主题</strong>
             <div class="theme-grid">
               <button data-theme-choice="day" aria-pressed="true">
                 <i class="swatch day"></i><span>晴空<small>干净明亮</small></span></button
@@ -74,6 +103,7 @@
                 <i class="swatch aurora"></i><span>极光<small>青紫流光</small></span>
               </button>
             </div>
+            <label class="contrast-control"><input type="checkbox" id="authored-color" />使用网站配色</label>
             <label class="motion-control"
               >页面动效<select id="motion-mode">
                 <option value="rich">标准 · 细线拖尾与滚动</option>
@@ -91,8 +121,9 @@
       </nav>
     </header>
     <main>
-      <section class="cover starlit" aria-label="每日壁纸与一句话">
+      <section class="cover" aria-label="每日壁纸与一句话">
         <canvas id="landscape" width="2240" height="1260" role="img" aria-label="每日风景画"></canvas>
+        <div id="wall-photo"></div>
         <canvas id="galaxy" aria-hidden="true"></canvas>
         <div class="atlas" role="group" aria-label="星图导航">
           <div class="signal-art" aria-label="左右拖动星空，点星座进入栏目" role="group"></div>
@@ -113,10 +144,15 @@
           <div><b id="day-name"></b><small id="day-month"></small></div>
         </div>
         <div class="cover-tools">
-          <button id="sky-switch" aria-pressed="true" aria-label="星河导航">只看风景</button
-          ><button id="wall-next">换一张</button><button id="wall-history">壁纸历史</button
-          ><button id="wall-view" aria-label="查看与下载完整壁纸" title="查看与下载完整壁纸">⛶</button>
+          <button id="sky-switch" aria-pressed="false" aria-label="打开星图导航">探索星图</button>
+          <button id="wall-history" title="壁纸历史" aria-label="壁纸历史"><span>壁纸历史</span></button>
+          <button id="wall-view" aria-label="查看与下载完整壁纸" title="查看与下载完整壁纸"></button>
         </div>
+        <div class="wall-controls">
+          <button id="wall-like" aria-pressed="false" aria-label="喜欢壁纸" title="喜欢壁纸"></button>
+          <button id="wall-next">换一张</button>
+        </div>
+        <div id="wall-feedback" role="status" hidden></div>
         <div class="verse">
           <p id="quote-text" aria-live="polite"></p>
           <div class="verse-info">
@@ -127,7 +163,20 @@
             </div>
           </div>
         </div>
-        <span id="wall-name"></span>
+      </section>
+      <section id="gallery-dock" aria-label="壁纸来源与题材">
+        <div class="photo-info">
+          <span id="wall-name" aria-live="polite"></span>
+          <button id="star-next">换一张</button><button id="wall-library"><span>浏览图库</span></button>
+        </div>
+        <div class="photo-options">
+          <label class="source-label"
+            >图片来源<select id="wall-source" aria-label="图片来源">
+              <option>加载中…</option>
+            </select></label
+          >
+          <div id="wall-topics" role="group" aria-label="壁纸题材"></div>
+        </div>
       </section>
       <div id="notice" class="notice" hidden role="status"></div>
       <section id="reading" class="reading">
@@ -149,8 +198,8 @@
             <section id="archive" class="archive" hidden>
               <div class="archive-heading">
                 <div>
-                  <h2>把每天的变化，连起来看。</h2>
-                  <p>按收录的新闻日期回看。影院片单在电影栏单独更新。</p>
+                  <h2>往期日历</h2>
+                  <p>点选日期，回看当天收录的新闻。</p>
                 </div>
                 <div class="archive-controls">
                   <div>
@@ -165,7 +214,6 @@
                 </div>
               </div>
               <div id="calendar"></div>
-              <small>没有收录的日期不会凑数；来源原始发布时间保留不变。</small>
             </section>
             <div id="section-filters" class="categories" hidden></div>
             <details id="filters">
@@ -326,6 +374,22 @@
         ><button id="close-glossary" aria-label="关闭词典">✕</button>
       </div>
       <div id="glossary-body"></div>
+    </dialog>
+    <dialog id="gallery" aria-labelledby="gallery-title">
+      <div class="dialog-top">
+        <strong id="gallery-title">壁纸图库</strong
+        ><button aria-label="关闭图库" id="gallery-close">✕</button>
+      </div>
+      <div id="gallery-filters">
+        <select id="gallery-source" aria-label="按图库来源筛选"></select>
+        <select id="gallery-topic" aria-label="按题材筛选"></select>
+        <a id="site-more" target="_blank" rel="noopener noreferrer" hidden>去图库网站 ↗</a
+        ><span id="gallery-count" role="status"></span>
+      </div>
+      <div id="gallery-grid"></div>
+      <div id="gallery-pages">
+        <button id="gallery-prev">上一页</button><span></span><button id="gallery-next">下一页</button>
+      </div>
     </dialog>
     <dialog id="day-dialog" aria-labelledby="day-title">
       <div class="dialog-top">

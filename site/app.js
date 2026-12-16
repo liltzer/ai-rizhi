@@ -21,6 +21,7 @@ let channels = [],
   today = '',
   view = 'all',
   months = 3,
+  calendarMonth = '',
   cat = '全部',
   selected = '',
   busy = false,
@@ -321,7 +322,8 @@ $('#sync').onclick = async () => {
   } finally {
     busy = false;
     $('#sync').disabled = false;
-    $('#sync').textContent = '↻ 刷新';
+    $('#sync').textContent = '刷新';
+    window.RizhiGallery?.icon($('#sync'), 'refresh');
   }
 };
 function toggleSave(a, button) {
@@ -529,7 +531,8 @@ function render() {
     if (a.kind === 'model' && language === 'zh') card.dataset.model = 'true';
     card.dataset.category = a.category;
     card.dataset.channel =
-      Object.keys(sections).find((k) => sections[k].includes(a.category)) || (a.isResource ? 'resource' : 'ai');
+      Object.keys(sections).find((k) => sections[k].includes(a.category)) ||
+      (a.isResource ? 'resource' : 'ai');
     card.style.setProperty('--delay', Math.min(i, 6) * 25 + 'ms');
     const top = el('div', undefined, 'card-top'),
       save = el('button', saved.has(a.id) ? '★' : '☆', 'save');
@@ -586,7 +589,8 @@ function render() {
     if (a.kind === 'model' && a.variants) mode.textContent += ' · ' + a.variants.length + ' 个版本';
     card.append(bottom);
     card.addEventListener('click', (event) => {
-      if (!event.target.closest('button,a,input,select') && !window.getSelection()?.toString()) openArticle(a);
+      if (!event.target.closest('button,a,input,select') && !window.getSelection()?.toString())
+        openArticle(a);
     });
     $('#articles').append(card);
   });
@@ -597,26 +601,54 @@ function render() {
   if (view === 'archive') {
     const counts = new Map();
     datePool.forEach((a) => counts.set(a.eventDate, (counts.get(a.eventDate) || 0) + 1));
-    const dates = [...counts.keys()];
-    for (const month of [...new Set(dates.map((d) => d.slice(0, 7)))]) {
-      const group = el('div', undefined, 'month');
-      group.append(el('strong', month));
-      const days = el('div', undefined, 'days');
-      dates
-        .filter((d) => d.startsWith(month))
-        .forEach((d) => {
-          const b = el('button', undefined, selected === d ? 'day active' : 'day');
-          b.append(el('b', Number(d.slice(8))), el('small', counts.get(d) + ' 条'));
-          b.setAttribute('aria-label', d + ' 的消息');
-          b.setAttribute('aria-pressed', String(selected === d));
-          b.onclick = () => {
-            selected = d;
+    const dates = [...counts.keys()].sort();
+    const monthsHere = [...new Set(dates.map((d) => d.slice(0, 7)))].reverse();
+    if (!monthsHere.includes(calendarMonth)) calendarMonth = monthsHere[0] || '';
+    if (calendarMonth) {
+      const nav = el('div', undefined, 'month-picker');
+      for (const m of monthsHere) {
+        const btn = el('button', m.slice(0, 4) + ' 年 ' + Number(m.slice(5)) + ' 月');
+        btn.setAttribute('aria-pressed', String(m === calendarMonth));
+        btn.onclick = () => {
+          if (selected && selected.slice(0, 7) !== m) {
+            selected = '';
+            $('#date').value = '';
             shown = PAGE_SIZE;
-            $('#date').value = d;
-            render();
-          };
-          days.append(b);
-        });
+          }
+          calendarMonth = m;
+          render();
+        };
+        nav.append(btn);
+      }
+      const group = el('div', undefined, 'month');
+      group.append(nav);
+      const days = el('div', undefined, 'days');
+      for (const day of '一二三四五六日') days.append(el('span', '周' + day, 'weekday'));
+      const first = new Date(calendarMonth + '-01T00:00:00Z');
+      const offset = (first.getUTCDay() + 6) % 7;
+      const end = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + 1, 0)).getUTCDate();
+      for (let i = 1; i <= end; i++) {
+        const d = calendarMonth + '-' + String(i).padStart(2, '0');
+        if (!counts.has(d)) {
+          const empty = el('span', i, 'idle-day');
+          if (i === 1) empty.style.gridColumnStart = String(offset + 1);
+          days.append(empty);
+          continue;
+        }
+        const b = el('button', undefined, selected === d ? 'day active' : 'day');
+        if (i === 1) b.style.gridColumnStart = String(offset + 1);
+        b.style.setProperty('--heat', Math.min(19, 4 + Math.sqrt(counts.get(d)) * 1.4) + '%');
+        b.append(el('b', Number(d.slice(8))), el('small', counts.get(d) + ' 条'));
+        b.setAttribute('aria-label', d + ' 的消息');
+        b.setAttribute('aria-pressed', String(selected === d));
+        b.onclick = () => {
+          selected = d;
+          shown = PAGE_SIZE;
+          $('#date').value = d;
+          render();
+        };
+        days.append(b);
+      }
       group.append(days);
       cal.append(group);
     }
@@ -641,7 +673,10 @@ const GLOSSARY = [
   ['Agent', '能按目标调用工具、执行多个步骤的 AI 助手。能做到哪一步，取决于权限、工具和任务。'],
   ['多模态', '能处理不止一种信息，例如同时理解文字、图片和声音。'],
   ['推理', '模型为解决问题进行的分析过程；“推理更强”不代表每次回答都正确。'],
-  ['开源 / 开放权重', '开源通常涉及代码和许可；开放权重允许下载模型参数，两者并不完全相同，使用前要看许可证。'],
+  [
+    '开源 / 开放权重',
+    '开源通常涉及代码和许可；开放权重允许下载模型参数，两者并不完全相同，使用前要看许可证。',
+  ],
   ['上下文窗口', '模型一次能参考的信息容量。可以想成它做这次任务时桌面上能摊开的资料。'],
   ['Token', '模型处理文字时使用的小片段，可能是一个字、词的一部分或标点；常用于计算容量和费用。'],
   ['API', '软件调用另一个服务的接口。例如把文本交给 AI，再把结果接回自己的程序。'],
@@ -746,7 +781,11 @@ function openArticle(a, choice = language) {
   );
   if (hasTranslation(a))
     root.append(
-      el('p', 'AI 中文整理 · 根据来源标题与摘要生成，产品名和版本号保留，可切换原文核对。', 'translation-note'),
+      el(
+        'p',
+        'AI 中文整理 · 根据来源标题与摘要生成，产品名和版本号保留，可切换原文核对。',
+        'translation-note',
+      ),
     );
   else if (isForeign(a))
     root.append(
@@ -878,7 +917,9 @@ function openTool(a, choice = language) {
     details.append(
       el(
         'p',
-        hasTranslation(a) ? a.translation.summary : '这份发布说明还没有可读的中文细节，可以打开官方原文核对。',
+        hasTranslation(a)
+          ? a.translation.summary
+          : '这份发布说明还没有可读的中文细节，可以打开官方原文核对。',
       ),
     );
     root.append(details);
@@ -1033,11 +1074,15 @@ function openResource(a, choice = language, keepAdvanced = false) {
         download.setAttribute('aria-busy', 'true');
         download.textContent = '正在获取流程…';
         try {
-          const file = await fetch(download.href, { credentials: 'omit', signal: AbortSignal.timeout(16000) });
+          const file = await fetch(download.href, {
+            credentials: 'omit',
+            signal: AbortSignal.timeout(16000),
+          });
           if (!file.ok) throw Error();
           const payload = await file.text(),
             graph = JSON.parse(payload);
-          if (!Array.isArray(graph.nodes) || !graph.nodes.length || !Array.isArray(graph.links)) throw Error();
+          if (!Array.isArray(graph.nodes) || !graph.nodes.length || !Array.isArray(graph.links))
+            throw Error();
           const a = el('a');
           a.download = download.href.split('/').pop();
           a.href = URL.createObjectURL(new Blob([payload], { type: 'application/json' }));
@@ -1053,7 +1098,8 @@ function openResource(a, choice = language, keepAdvanced = false) {
       };
     }
   }
-  for (const source of (a.sources || []).slice(1)) link(source.title || '官方说明', source.url, 'source-link');
+  for (const source of (a.sources || []).slice(1))
+    link(source.title || '官方说明', source.url, 'source-link');
   if (a.kind === 'model') {
     const names = new Set([a.originalTitle, ...(a.variants || []).map((v) => v.originalTitle)]);
     const related = resources.filter(
@@ -1099,6 +1145,7 @@ function chooseView(value) {
   sectionFilter = '全部';
   if (value !== view) $('#search').value = '';
   view = value;
+  calendarMonth = '';
   selected = '';
   cat = '全部';
   shown = PAGE_SIZE;
@@ -1166,6 +1213,7 @@ $('#search').oninput = () => {
 };
 $('#date').onchange = (ev) => {
   selected = ev.target.value;
+  calendarMonth = selected.slice(0, 7);
   shown = PAGE_SIZE;
   render();
 };
@@ -1331,7 +1379,8 @@ for (const id of ['detail', 'health', 'glossary']) {
   d.addEventListener('click', (ev) => {
     if (ev.target === d) {
       const r = d.getBoundingClientRect();
-      if (ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom) d.close();
+      if (ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom)
+        d.close();
     }
   });
 }

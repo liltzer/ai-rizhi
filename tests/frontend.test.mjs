@@ -69,6 +69,8 @@ win.eval(read('site/catalog.js'));
 for (const module of ['plain', 'reading', 'landscape', 'day', 'app']) win.eval(read('site/' + module + '.js'));
 win.eval(read('site/explore.js'));
 win.eval(read('site/galaxy.js'));
+assert.ok(!doc.querySelector('.cover').classList.contains('starlit'));
+doc.querySelector('#sky-switch').click();
 for (let i = 0; i < 40 && !doc.querySelector('.news-card'); i++) await new Promise((r) => setTimeout(r, 10));
 const click = (selector) => {
   const n = doc.querySelector(selector);

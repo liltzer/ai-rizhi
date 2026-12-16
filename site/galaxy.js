@@ -5,16 +5,17 @@
   const toggle = document.getElementById('sky-switch'),
     canvas = document.getElementById('galaxy'),
     ctx = canvas.getContext('2d');
-  let enabled = true;
+  let enabled = false;
   try {
-    enabled = localStorage.getItem('rizhi-sky') !== 'off';
+    enabled = localStorage.getItem('rizhi-sky') === 'on';
   } catch {}
   function switchSky(value) {
     enabled = value;
     cover.classList.toggle('starlit', value);
     toggle.setAttribute('aria-pressed', String(value));
-    toggle.textContent = value ? '只看风景' : '✦ 玩星图';
-    toggle.setAttribute('aria-label', value ? '只看风景，隐藏星图导航' : '打开星图导航');
+    toggle.textContent = value ? '看壁纸' : '探索星图';
+    window.RizhiGallery?.icon(toggle, value ? 'image' : 'stars');
+    toggle.setAttribute('aria-label', value ? '看壁纸，隐藏星图导航' : '打开星图导航');
   }
   switchSky(enabled);
   toggle.addEventListener('click', () => {
