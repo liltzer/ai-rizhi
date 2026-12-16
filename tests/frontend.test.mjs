@@ -59,18 +59,18 @@ win.fetch = async (url) => {
   }
   return { ok: true, status: 200, json: async () => data };
 };
-const stage = doc.querySelector('.signal-art'),
-  orb = doc.querySelector('#explore-enter');
-stage.getBoundingClientRect = () => ({ left: 0, top: 0, width: 360, height: 260, right: 360, bottom: 260 });
-orb.setPointerCapture = () => {};
+const cover = doc.querySelector('.cover');
+cover.getBoundingClientRect = () => ({ left: 0, top: 0, width: 360, height: 260, right: 360, bottom: 260 });
+cover.setPointerCapture = () => {};
+cover.releasePointerCapture = () => {};
 win.eval(read('site/studio.js'));
 win.eval(read('site/content.js'));
 win.eval(read('site/catalog.js'));
 for (const module of ['plain', 'reading', 'landscape', 'day', 'app']) win.eval(read('site/' + module + '.js'));
 win.eval(read('site/explore.js'));
 win.eval(read('site/galaxy.js'));
-assert.ok(!doc.querySelector('.cover').classList.contains('starlit'));
-doc.querySelector('#sky-switch').click();
+assert.ok(cover.classList.contains('starlit'), 'first visit opens the galaxy without canvas support');
+assert.equal(doc.querySelector('#sky-switch').getAttribute('aria-pressed'), 'true');
 for (let i = 0; i < 40 && !doc.querySelector('.news-card'); i++) await new Promise((r) => setTimeout(r, 10));
 const click = (selector) => {
   const n = doc.querySelector(selector);
@@ -154,61 +154,80 @@ const pointer = (node, type, x, y) =>
       bubbles: true,
       pointerId: 7,
       pointerType: 'mouse',
+      isPrimary: true,
       button: 0,
+      buttons: type === 'pointerdown' || type === 'pointermove' ? 1 : 0,
       clientX: x,
       clientY: y,
     }),
   );
-change('#motion-mode', 'rich');
-const stars = [...doc.querySelectorAll('[data-explore]')];
-assert.equal(stars.length, 10);
-stars.forEach(
-  (button, i) =>
-    (button.getBoundingClientRect = () => ({
-      left: 10 + (i % 5) * 120,
-      top: i < 5 ? 0 : 130,
-      width: 100,
-      height: 100,
-    })),
-);
-pointer(orb, 'pointerdown', 180, 270);
-pointer(orb, 'pointermove', 180, 50);
-pointer(orb, 'pointerup', 180, 50);
-assert.equal(
-  doc.querySelector('[data-kind=workflow]').getAttribute('aria-pressed'),
-  'true',
-  'drop on workflow navigates',
-);
+const assertView = (view) => {
+  const active = doc.querySelectorAll('.tabs button.active');
+  assert.equal(active.length, 1, 'one active reading tab');
+  assert.equal(active[0].dataset.view, view);
+  assert.equal(active[0].getAttribute('aria-pressed'), 'true');
+  assert.equal(doc.querySelector('#articles').dataset.view, view, 'feed follows the selected tab');
+};
+const swipe = (dx, dy = 0, end = 'pointerup') => {
+  pointer(cover, 'pointerdown', 180, 110);
+  pointer(cover, 'pointermove', 180 + dx, 110 + dy);
+  pointer(cover, end, 180 + dx, 110 + dy);
+};
+const channelKey = (view, key) => {
+  const channel = doc.querySelector('.sky-rail [data-channel="' + view + '"]');
+  channel.focus();
+  channel.dispatchEvent(new win.KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+};
+change('#motion-mode', 'off');
+assertView('all');
+swipe(-80);
+assertView('ai');
+swipe(-12, 95);
+assertView('ai');
+swipe(-80, 0, 'pointercancel');
+assertView('ai');
+const wheel = new win.WheelEvent('wheel', { deltaY: 100, cancelable: true, bubbles: true });
+cover.dispatchEvent(wheel);
+assert.equal(wheel.defaultPrevented, false, 'the page keeps vertical scrolling');
+assertView('ai');
+swipe(80);
+assertView('all');
+click('.sky-rail [data-channel="ai"]');
+assertView('ai');
+channelKey('ai', 'ArrowRight');
+assertView('world');
+channelKey('world', 'ArrowLeft');
+assertView('ai');
+click('.tabs button[data-view="films"]');
+click('#sky-next');
+assertView('books');
+click('#sky-prev');
+assertView('films');
+
+const explore = (kind) => {
+  const menu = doc.querySelector('#sky-directory');
+  if (menu.getAttribute('aria-expanded') !== 'true') menu.click();
+  assert.equal(menu.getAttribute('aria-expanded'), 'true');
+  assert.equal(doc.querySelector('#sky-links').hidden, false);
+  assert.equal(doc.querySelectorAll('#sky-links [data-explore]').length, 10);
+  click('#sky-links [data-explore="' + kind + '"]');
+};
+explore('workflow');
+assertView('discover');
+assert.equal(doc.querySelector('[data-kind=workflow]').getAttribute('aria-pressed'), 'true');
 change('#resource-origin', 'GitHub');
 change('#resource-format', 'nodes');
-click('[data-explore=model]');
+explore('model');
 assert.equal(doc.querySelector('#resource-origin').value, 'all');
 assert.equal(doc.querySelector('#resource-format').value, 'all');
 assert.equal(doc.querySelector('[data-kind=model]').getAttribute('aria-pressed'), 'true');
-pointer(orb, 'pointerdown', 100, 100);
-pointer(orb, 'pointermove', 160, 120);
-pointer(orb, 'pointercancel', 160, 120);
-assert.equal(
-  doc.querySelector('[data-kind=model]').getAttribute('aria-pressed'),
-  'true',
-  'cancel does not navigate',
-);
-change('#motion-mode', 'off');
-let wheel;
-for (let i = 0; i < 16; i++) {
-  wheel = new win.WheelEvent('wheel', { deltaY: 2, cancelable: true, bubbles: true });
-  stage.dispatchEvent(wheel);
-}
-assert.equal(wheel.defaultPrevented, false);
-assert.equal(stage.dataset.scene, 'workflow');
-assert.equal(doc.querySelector('#explore-name').textContent, '工作流');
-stars[1].dispatchEvent(new win.KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }));
-assert.equal(stage.dataset.scene, 'software');
-click('[data-explore=films]');
-assert.equal(doc.querySelector('.tabs .active').dataset.view, 'films');
-click('[data-explore=story]');
+explore('films');
+assertView('films');
+explore('story');
+assertView('books');
 assert.equal(doc.querySelector('#section-filters .active').textContent, '每日故事');
-click('[data-explore=space]');
+explore('space');
+assertView('discover');
 assert.equal(doc.querySelector('#resource-format').value, 'space');
 change('#motion-mode', 'rich');
 pointer(doc.querySelector('#themes'), 'pointerdown', 20, 20);
@@ -319,9 +338,10 @@ click('#story-open');
 assert.ok(doc.querySelector('.story-paragraph'));
 click('#day-close');
 click('#sky-switch');
-assert.ok(!doc.querySelector('.cover').classList.contains('starlit'));
-assert.equal(win.localStorage.getItem('rizhi-sky'), 'off');
-click('#sky-switch');
+assert.ok(!cover.classList.contains('starlit'));
+assert.equal(win.localStorage.getItem('rizhi-cover-v2'), 'off');
+swipe(-80);
+assertView('books');
 const original = doc.querySelector('#quote-text').textContent;
 click('#quote-next');
 assert.notEqual(doc.querySelector('#quote-text').textContent, original);
@@ -332,12 +352,16 @@ click('#wall-next');
 click('#wall-history');
 assert.equal(doc.querySelectorAll('.day-row').length, 2);
 click('#day-close');
+click('#sky-switch');
+assert.ok(cover.classList.contains('starlit'));
+assert.equal(win.localStorage.getItem('rizhi-cover-v2'), 'on');
+assert.equal(doc.documentElement.dataset.theme, 'cyber');
 change('#motion-mode', 'off');
 const before = doc.querySelectorAll('.click-wave').length;
-pointer(orb, 'pointerdown', 10, 10);
+pointer(doc.querySelector('#sky-next'), 'pointerdown', 10, 10);
 assert.equal(doc.querySelectorAll('.click-wave').length, before, 'off disables decorative click effects');
 console.log(
-  'PASS: 10 themes; visible click layer; pointer drag; keyboard reset; drag/keyboard sorting and persistence; resource filters and reader; original-language search; bookmarks.',
+  'PASS: 10 themes; click feedback; galaxy gestures, keyboard, tabs and directory; photo mode; drag/keyboard sorting and persistence; resource filters and reader; original-language search; bookmarks.',
 );
 await win.happyDOM.abort();
 win.close();

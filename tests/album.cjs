@@ -37,6 +37,9 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
         await page.waitForTimeout(600);
       };
       await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 50000 });
+      await q('.cover.starlit #galaxy').waitFor();
+      await q('#sky-switch').click();
+      assert.ok(!(await q('#galaxy').isVisible()));
       await wait();
       assert.equal((await ids()).length, 3);
       await page.waitForFunction(() =>
@@ -100,6 +103,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8786/';
       await page.route('https://commons.wikimedia.org/**', (route) => route.abort());
       await page.reload({ waitUntil: 'domcontentloaded' });
       await wait();
+      assert.ok(await q('.cover:not(.starlit) #prints').isVisible());
       assert.equal((await wall()).id, id);
       assert.ok((await wall()).likes.includes(id));
       assert.ok((await wall()).pinned);

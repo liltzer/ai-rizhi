@@ -32,26 +32,27 @@
           document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261216-r12" />
-    <script src="./studio.js?v=20261216-r12" defer></script>
-    <script src="./content.js?v=20261216-r12" defer></script>
-    <script src="./catalog.js?v=20261216-r12" defer></script>
-    <link rel="stylesheet" href="./paper.css?v=20261216-r12" />
-    <script src="./plain.js?v=20261216-r12" defer></script>
-    <script src="./reading.js?v=20261216-r12" defer></script>
-    <script src="./landscape.js?v=20261216-r12" defer></script>
-    <link rel="stylesheet" href="./journal.css?v=20261216-r12" />
-    <link rel="stylesheet" href="./album.css?v=20261216-r12" />
-    <script src="./photo-schema.js?v=20261216-r12" defer></script>
-    <script src="./commons-feed.js?v=20261216-r12" defer></script>
-    <script src="./live.js?v=20261216-r12" defer></script>
-    <script src="./gallery.js?v=20261216-r12" defer></script>
-    <script src="./day.js?v=20261216-r12" defer></script>
-    <script src="./app.js?v=20261216-r12" defer></script>
-    <script src="./explore.js?v=20261216-r12" defer></script>
-    <script src="./galaxy.js?v=20261216-r12" defer></script>
-    <script src="./scroll.js?v=20261216-r12" defer></script>
-    <script src="./album.js?v=20261216-r12" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=20261216-r13" />
+    <script src="./studio.js?v=20261216-r13" defer></script>
+    <script src="./content.js?v=20261216-r13" defer></script>
+    <script src="./catalog.js?v=20261216-r13" defer></script>
+    <link rel="stylesheet" href="./paper.css?v=20261216-r13" />
+    <script src="./plain.js?v=20261216-r13" defer></script>
+    <script src="./reading.js?v=20261216-r13" defer></script>
+    <script src="./landscape.js?v=20261216-r13" defer></script>
+    <link rel="stylesheet" href="./journal.css?v=20261216-r13" />
+    <link rel="stylesheet" href="./album.css?v=20261216-r13" />
+    <link rel="stylesheet" href="./sky.css?v=20261216-r13" />
+    <script src="./photo-schema.js?v=20261216-r13" defer></script>
+    <script src="./commons-feed.js?v=20261216-r13" defer></script>
+    <script src="./live.js?v=20261216-r13" defer></script>
+    <script src="./gallery.js?v=20261216-r13" defer></script>
+    <script src="./day.js?v=20261216-r13" defer></script>
+    <script src="./app.js?v=20261216-r13" defer></script>
+    <script src="./explore.js?v=20261216-r13" defer></script>
+    <script src="./galaxy.js?v=20261216-r13" defer></script>
+    <script src="./scroll.js?v=20261216-r13" defer></script>
+    <script src="./album.js?v=20261216-r13" defer></script>
   </head>
   <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
@@ -126,7 +127,7 @@
             ><label class="trail-control"
               ><input id="trail-enabled" type="checkbox" checked /> 鼠标细线拖尾</label
             ><small class="motion-tip"
-              >左右拖动星空切换方向，点星座看栏目，拖动“随机读一篇”到星座也能进入。</small
+              >在星河上左右拖动切换栏目，点栏目名开始阅读。关闭动效后依然可以切换。</small
             >
           </div>
         </div>
@@ -134,23 +135,26 @@
       </nav>
     </header>
     <main>
-      <section class="cover" aria-label="每日壁纸与一句话">
+      <section class="cover starlit" aria-label="星河导航、每日壁纸与一句话">
         <canvas id="landscape" width="2240" height="1260" role="img" aria-label="每日风景画"></canvas>
         <div id="wall-photo"></div>
         <canvas id="galaxy" aria-hidden="true"></canvas>
-        <div class="atlas" role="group" aria-label="星图导航">
-          <div class="signal-art" aria-label="左右拖动星空，点星座进入栏目" role="group"></div>
-          <div class="star-controls">
-            <button id="sky-prev" aria-label="上一组星座">←</button>
-            <button id="explore-enter" aria-label="随机读一篇，可以拖向星座选栏目">
-              <i aria-hidden="true">✦</i> 随机读一篇
+        <div class="sky-rail" role="group" aria-label="星河栏目导航" aria-describedby="sky-help">
+          <div class="sky-scale" aria-hidden="true"><i></i></div>
+          <div class="sky-row">
+            <button id="sky-prev" aria-label="上一栏目">
+              <svg class="journal-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 5l-7 7 7 7" />
+              </svg>
             </button>
-            <button id="sky-next" aria-label="下一组星座">→</button
-            ><span class="star-help">左右滑动 · 10 个星座</span>
+            <div id="sky-channels"></div>
+            <button id="sky-next" aria-label="下一栏目">
+              <svg class="journal-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
           </div>
-        </div>
-        <div class="star-preview">
-          <b id="explore-name">今日星图</b><button id="explore-copy">左右拖动星空，点星座进入栏目</button>
+          <div class="sky-caption">
+            <span id="sky-index"></span><span id="sky-help">左右拖动切换栏目 · 点击阅读</span>
+          </div>
         </div>
         <div class="calendar-date">
           <span id="day-no"></span>
@@ -171,7 +175,25 @@
             </svg>
             <span>纯净</span>
           </button>
-          <button id="sky-switch" aria-pressed="false" aria-label="打开星图导航">星图导航</button>
+          <button id="sky-pause" aria-label="暂停星河" title="暂停星河" aria-pressed="false">
+            <svg class="journal-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5v14M16 5v14" />
+            </svg>
+          </button>
+          <button id="explore-enter" title="随机读一篇" aria-label="随机读一篇"><span>随机阅读</span></button>
+          <div class="sky-menu">
+            <button
+              id="sky-directory"
+              aria-expanded="false"
+              aria-controls="sky-links"
+              title="分类直达"
+              aria-label="分类直达"
+            >
+              <span>分类直达</span>
+            </button>
+            <div id="sky-links" hidden></div>
+          </div>
+          <button id="sky-switch" aria-pressed="true">摄影壁纸</button>
           <button id="wall-history" title="壁纸历史" aria-label="壁纸历史"><span>壁纸历史</span></button>
           <button id="wall-view" aria-label="查看与下载完整壁纸" title="查看与下载完整壁纸"></button>
         </div>

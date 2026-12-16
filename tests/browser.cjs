@@ -48,37 +48,62 @@ fs.mkdirSync(out, { recursive: true });
             document.querySelector('.cover-tools').getBoundingClientRect().left,
         ),
       );
-      assert.ok(!(await $('#galaxy').isVisible()));
-      await click('#sky-switch');
-      assert.ok(await $('#galaxy').isVisible());
+      assert.ok(await $('.cover.starlit #galaxy').isVisible());
       console.log(width, 'Home', await txt('#count'), await txt('#resource-count'));
       await click('#sky-switch');
       assert.ok(!(await $('#galaxy').isVisible()));
       await page.reload();
       await $('.news-card').waitFor({ timeout: 25000 });
       assert.ok(!(await $('#galaxy').isVisible()));
+      assert.ok(await $('.cover:not(.starlit) #prints').isVisible());
       await click('#sky-switch');
-      await page.waitForTimeout(400);
-      const center = async (selector) => {
-        const b = await $(selector).boundingBox();
-        return [b.x + b.width / 2, b.y + b.height / 2];
+      await $('.cover.starlit #galaxy').waitFor();
+      const current = '.sky-rail [aria-current=true]';
+      const checkChannel = async (view) => {
+        assert.equal(await $('.tabs .active').getAttribute('data-view'), view);
+        assert.equal(await page.locator(current).count(), 1);
+        assert.equal(await $(current).getAttribute('data-channel'), view);
       };
-      const sky = await $('.signal-art').boundingBox();
-      assert.equal(await page.locator('.waypoint').count(), 10);
-      const step = sky.width / (width === 1440 ? 5 : 3);
-      await page.mouse.move(sky.x + sky.width * 0.65, sky.y + sky.height * 0.48);
-      await page.mouse.down();
-      await page.mouse.move(sky.x + sky.width * 0.65 - step, sky.y + sky.height * 0.48, { steps: 8 });
-      assert.ok(await $('.signal-art.swirling').count());
-      await page.mouse.up();
-      await page.waitForTimeout(550);
-      assert.equal(await $('.tabs .active').getAttribute('data-view'), 'all');
-      assert.equal(await $('.signal-art').getAttribute('data-offset'), '-1');
-      await page.mouse.move(sky.x + sky.width * 0.5, sky.y + sky.height * 0.48);
+      const switchAtTop = async (action, view) => {
+        await action();
+        await page.waitForTimeout(550);
+        await checkChannel(view);
+        assert.equal(await page.evaluate(() => window.scrollY), 0, 'stay on the cover for ' + view);
+      };
+      const drag = async (dx) => {
+        const cover = await $('.cover').boundingBox();
+        const x = cover.x + cover.width * (dx < 0 ? 0.7 : 0.3);
+        const y = cover.y + cover.height * 0.45;
+        assert.ok(
+          await page.evaluate(([x, y]) => !document.elementFromPoint(x, y).closest('button, select'), [x, y]),
+          'drag starts on the cover at ' + width,
+        );
+        await page.mouse.move(x, y);
+        await page.mouse.down();
+        await page.mouse.move(x + dx, y, { steps: 8 });
+        await page.mouse.up();
+      };
+      const waitForReading = () =>
+        page.waitForFunction(
+          () =>
+            window.scrollY > 0 &&
+            document.querySelector('#reading').getBoundingClientRect().top < innerHeight / 3,
+        );
+      await top();
+      await checkChannel('all');
+      await switchAtTop(() => drag(-90), 'ai');
+      await switchAtTop(() => drag(90), 'all');
+      await switchAtTop(() => click('#sky-next'), 'ai');
+      await switchAtTop(() => click('#sky-prev'), 'all');
+      const sky = await $('.cover').boundingBox();
+      await page.mouse.move(sky.x + sky.width * 0.7, sky.y + sky.height * 0.45);
       await page.mouse.wheel(0, 63);
-      await page.waitForFunction(() => document.querySelector('.signal-art').dataset.offset === '-2');
-      assert.equal(await $('.signal-art').getAttribute('data-offset'), '-2');
-      assert.ok(await page.evaluate(() => window.scrollY > 0));
+      await page.waitForFunction(() => window.scrollY > 0);
+      await checkChannel('all');
+      await top();
+      await click(current);
+      await waitForReading();
+      await checkChannel('all');
       await top();
       await click('#explore-enter');
       await page.locator('dialog[open]').waitFor();
@@ -95,44 +120,38 @@ fs.mkdirSync(out, { recursive: true });
         workflow: 'discover',
         model: 'discover',
       };
+      const entries = page.locator('#sky-links [data-explore]:visible');
       for (const [kind, view] of Object.entries(targets)) {
-        const sel = '[data-explore=' + kind + ']';
+        const sel = '#sky-links [data-explore=' + kind + ']';
         await top();
-        for (let i = 0; i < 5 && (await $(sel).evaluate((b) => b.tabIndex < 0)); i++) {
-          await click('#sky-next');
-          await page.waitForTimeout(500);
-        }
-        assert.equal(await $(sel).evaluate((b) => b.tabIndex), 0);
-        if (kind === 'model' || kind === 'films') {
-          await page.mouse.move(...(await center('#explore-enter')));
-          await page.mouse.down();
-          await page.mouse.move(...(await center(sel)), { steps: 10 });
-          await page.mouse.up();
-        } else if (width < 500) {
-          await $(sel).tap();
-        } else {
-          await click(sel);
-        }
-        await page.waitForTimeout(650);
-        assert.equal(await $('.tabs .active').getAttribute('data-view'), view, kind);
+        await click('#sky-directory');
+        assert.equal(await $('#sky-directory').getAttribute('aria-expanded'), 'true');
+        assert.equal(await entries.count(), 10);
+        await checkWidth();
+        if (width < 500) await $(sel).tap();
+        else await click(sel);
+        await waitForReading();
+        assert.equal(await $('#sky-directory').getAttribute('aria-expanded'), 'false', kind);
+        assert.equal(await entries.count(), 0, kind);
+        await checkChannel(view);
         if (view === 'discover' && kind !== 'space')
           assert.equal(await $('[data-kind=' + kind + ']').getAttribute('aria-pressed'), 'true');
         if (kind === 'space') assert.equal(await $('#resource-format').inputValue(), 'space');
         if (kind === 'story' || kind === 'novel')
           assert.equal(await txt('#section-filters .active'), kind === 'story' ? '每日故事' : '小说');
-        assert.ok(await page.evaluate(() => window.scrollY > 0), kind);
         assert.ok(await $('.news-card').count(), kind);
         await checkWidth();
       }
       await shot('model');
       console.log(
         width,
-        'PASS panorama drag, passive wheel, random reading, tap, click, ten destinations and drop',
+        'PASS cover drag, arrows, native scrolling, current channel, random reading and ten destinations',
       );
       if (width === 320) {
         await page.close();
         continue;
       }
+      await click('.tabs [data-view=discover]');
       await $('#search').fill('WeMM-Embedding-Omni-9B');
       assert.match(await txt('#articles'), /用一句话找照片/);
       assert.doesNotMatch(await txt('#articles'), /向量|框架|参数|嵌入/);
@@ -216,6 +235,7 @@ fs.mkdirSync(out, { recursive: true });
         await page.evaluate(() => localStorage.clear());
         await page.reload();
         await $('.news-card').waitFor({ timeout: 25000 });
+        assert.ok(await $('.cover.starlit #galaxy').isVisible());
         await $('#import').setInputFiles(await backup.path());
         await $('#toast').waitFor();
         assert.match(await txt('#toast'), /已导入/);
@@ -224,7 +244,7 @@ fs.mkdirSync(out, { recursive: true });
       console.log(width, 'PASS categories, plain models, history, pin, apply, likes, dates');
       if (width === 1440) {
         await top();
-        await click('#sky-switch');
+        await $('.sky-rail').waitFor();
         await page.evaluate(() => {
           const lines = Object.values(window.RizhiReading.quotes).flat();
           document.querySelector('#quote-text').textContent = lines.sort(
@@ -236,13 +256,16 @@ fs.mkdirSync(out, { recursive: true });
           await page.setViewportSize({ width: testWidth, height: 900 });
           await page.waitForTimeout(100);
           const separate = await page.evaluate(() => {
-            const rect = (s) => document.querySelector(s).getBoundingClientRect();
+            const verse = document.querySelector('.verse').getBoundingClientRect();
+            const rail = document.querySelector('.sky-rail').getBoundingClientRect();
             return (
-              rect('.verse').right < rect('.signal-art').left &&
-              rect('.verse').top > rect('.star-preview').bottom
+              verse.right <= rail.left ||
+              verse.left >= rail.right ||
+              verse.bottom <= rail.top ||
+              verse.top >= rail.bottom
             );
           });
-          assert.ok(separate, 'independent hit areas for long quotes and constellations at ' + testWidth);
+          assert.ok(separate, 'independent hit areas for long quotes and channel rail at ' + testWidth);
         }
       }
       await page.close();

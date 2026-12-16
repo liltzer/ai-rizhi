@@ -1154,6 +1154,7 @@ function chooseView(value) {
   setActive(document.querySelectorAll('.tabs button'), document.querySelector('[data-view="' + value + '"]'));
   setActive($('#categories').querySelectorAll('button'), $('#categories').querySelector('button'));
   render();
+  document.dispatchEvent(new CustomEvent('rizhi:view', { detail: value }));
 }
 $('.tabs').onclick = (ev) => {
   const b = ev.target.closest('[data-view]');

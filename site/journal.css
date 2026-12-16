@@ -247,12 +247,6 @@ main {
 .cover.starlit .calendar-date {
   top: 6%;
 }
-.starlit .atlas {
-  top: 16%;
-}
-.starlit .star-preview {
-  top: 33%;
-}
 .starlit .cover-tools {
   top: 18px;
 }
@@ -844,9 +838,6 @@ main {
   }
   .cover.starlit {
     height: 465px;
-  }
-  .starlit .atlas {
-    top: 14%;
   }
   .cover.starlit .calendar-date,
   .cover .calendar-date {

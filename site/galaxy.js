@@ -1,248 +1,307 @@
 'use strict';
 (() => {
-  const stage = document.querySelector('.signal-art'),
-    cover = stage.closest('.cover');
-  const toggle = document.getElementById('sky-switch'),
-    canvas = document.getElementById('galaxy'),
-    ctx = canvas.getContext('2d');
-  let enabled = false;
-  try {
-    enabled = localStorage.getItem('rizhi-sky') === 'on';
-  } catch {}
-  function switchSky(value) {
-    enabled = value;
-    cover.classList.toggle('starlit', value);
-    toggle.setAttribute('aria-pressed', String(value));
-    toggle.textContent = value ? '看壁纸' : '栏目导航';
-    window.RizhiGallery?.icon(toggle, value ? 'image' : 'compass');
-    toggle.setAttribute('aria-label', value ? '看壁纸，隐藏星图导航' : '打开星图导航');
+  const canvas = document.getElementById('galaxy');
+  const cover = canvas.closest('.cover');
+  const pause = document.getElementById('sky-pause');
+  const ctx = canvas.getContext('2d', { alpha: false });
+  if (!ctx) {
+    pause.hidden = true;
+    return;
   }
-  switchSky(enabled);
-  toggle.addEventListener('click', () => {
-    switchSky(!enabled);
-    try {
-      localStorage.setItem('rizhi-sky', enabled ? 'on' : 'off');
-    } catch {}
-    if (ctx) resize();
-  });
-  if (!ctx) return;
-  const tau = Math.PI * 2,
-    reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  const rich = () => document.documentElement.dataset.motion === 'rich' && !reduce.matches;
-  let seed = 98;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const matchMediaSmall = matchMedia('(max-width:805px)');
+  const TAU = 2 * Math.PI;
+  const { sin, cos, abs, hypot, min, max, exp } = Math;
+  let seed = 3738;
   const rand = () => (seed = (Math.imul(1664525, seed) + 1013904223) >>> 0) / 4294967296;
-  const noise = () => rand() + rand() + rand() + rand() - 2;
-  function light(c, x, y, r, rgb, alpha) {
+  const normal = () => (rand() + rand() + rand() + rand() - 2) * 1.72;
+  const layer = (w, h = w) => {
+    const c = document.createElement('canvas');
+    c.width = w;
+    c.height = h;
+    return c;
+  };
+  function light(c, x, y, r, rgb, power = 1, soft = false) {
     const g = c.createRadialGradient(x, y, 0, x, y, r);
-    for (const [at, p] of [
-      [0, 1],
-      [0.28, 0.49],
-      [0.65, 0.125],
-      [1, 0],
-    ])
-      g.addColorStop(at, 'rgba(' + rgb + ',' + p * alpha + ')');
+    const stops = soft
+      ? [
+          [0, 1],
+          [0.22, 0.83],
+          [0.46, 0.4],
+          [0.74, 0.09],
+          [1, 0],
+        ]
+      : [
+          [0, 1],
+          [0.1, 0.73],
+          [0.25, 0.35],
+          [0.58, 0.08],
+          [1, 0],
+        ];
+    for (const [at, f] of stops) g.addColorStop(at, 'rgba(' + rgb + ',' + f * power + ')');
     c.fillStyle = g;
     c.fillRect(x - r, y - r, r * 2, r * 2);
   }
-  // Pre-render the star clouds and dust lanes once. Navigation only shifts
-  // the layers and the near stars, without re-sampling the texture.
-  function makeCloud() {
-    const texture = document.createElement('canvas');
-    texture.width = 2250;
-    texture.height = 850;
-    const c = texture.getContext('2d');
-    const path = (x) => 1020 - x * 0.55 + 35 * Math.sin(x / 215);
-    const field = Float32Array.from({ length: 65536 }, () => rand());
-    const sample = (x, y) => {
-      const i = Math.floor(x),
-        j = Math.floor(y),
-        u = x - i,
-        v = y - j;
-      const a = u * u * (3 - 2 * u),
-        b = v * v * (3 - 2 * v);
-      const row = (j & 255) * 256,
-        next = ((j + 1) & 255) * 256,
-        left = i & 255,
-        right = (i + 1) & 255;
-      return (
-        (1 - b) * ((1 - a) * field[row + left] + a * field[row + right]) +
-        b * ((1 - a) * field[next + left] + a * field[next + right])
-      );
-    };
-    const layer = document.createElement('canvas');
-    layer.width = 1125;
-    layer.height = 425;
-    const l = layer.getContext('2d'),
-      pixels = l.createImageData(layer.width, layer.height);
-    for (let i = 0; i < layer.width; i++) {
-      const x = i * 2,
-        axis = path(x),
-        heat = Math.exp(-(((x - 1270) / 270) ** 2)),
-        blue = Math.min(1, Math.max(0, (x - 800) / 540));
-      for (let j = 0; j < layer.height; j++) {
-        const y = j * 2;
-        const d = y - axis + 130 * (sample(x * 0.004, y * 0.005) - 0.5);
-        const dist = (d * d) / 36000;
-        if (dist > 6) continue;
-        let cloud = 0,
-          amp = 0.51;
-        for (let f = 0.006; f < 0.26; f *= 2.13) {
-          cloud += amp * sample((x + y * 0.63) * f, (y - x * 0.23) * f);
-          amp *= 0.61;
-        }
-        const a = Math.max(0, cloud - 0.26);
-        const dust = 0.98 - 0.78 * Math.exp(-((d / 25) ** 2));
-        const energy = Math.exp(-dist) * dust * (0.14 + 1.37 * a * a);
-        const k = (j * layer.width + i) * 4;
-        pixels.data[k] = 60 + blue * 89 + heat * 112 + a * 28;
-        pixels.data[k + 1] = 175 - blue * 56 + heat * 12 + a * 50;
-        pixels.data[k + 2] = 241 - heat * 91;
-        pixels.data[k + 3] = Math.min(217, energy * 198);
+  // Bright points on the focal plane, soft discs close to the lens.
+  const palette = ['139,191,255', '241,247,255', '255,198,147', '169,163,255'];
+  const sprites = palette.flatMap((rgb) =>
+    [false, true].map((soft) => {
+      const s = layer(64),
+        c = s.getContext('2d');
+      light(c, 32, 32, 32, rgb, soft ? 0.8 : 0.6, soft);
+      if (!soft) {
+        light(c, 32, 32, 13, rgb);
+        light(c, 32, 32, 6, '255,255,255', 1, true);
       }
-    }
-    l.putImageData(pixels, 0, 0);
-    c.drawImage(layer, 0, 0, 2250, 850);
+      return s;
+    }),
+  );
+  const dust = Array.from({ length: 1700 }, (_, i) => {
+    const disc = i < 1040;
+    const r = rand() ** 0.8,
+      a = rand() * TAU;
+    const z = disc ? normal() * (0.018 + 0.088 * r) : rand();
+    return {
+      disc,
+      r,
+      a,
+      z,
+      u: rand(),
+      v: rand(),
+      phase: rand() * TAU,
+      size: 0.65 + rand() ** 4 * 3.8,
+      hue: rand() < 0.22 ? 2 : rand() < 0.55 ? 1 : rand() < 0.87 ? 0 : 3,
+      dx: 0,
+      dy: 0,
+    };
+  });
+  const sky = layer(1800, 850);
+  const space = sky.getContext('2d');
+  space.fillStyle = '#030813';
+  space.fillRect(0, 0, sky.width, sky.height);
+  space.globalCompositeOperation = 'lighter';
+  light(space, 1150, 359, 1080, '14,38,82', 0.75, true);
+  light(space, 340, 170, 490, '23,25,65', 0.34, true);
+  light(space, 1550, 400, 520, '51,20,38', 0.36, true);
+  for (let i = 0; i < 6100; i++) {
+    const x = rand() * 1800,
+      y = rand() * 850,
+      s = rand() ** 6;
+    space.fillStyle = i % 8 === 0 ? '#ffe0ba' : '#b2cffa';
+    space.globalAlpha = 0.14 + 0.61 * rand();
+    space.fillRect(x, y, 0.55 + s, 0.55 + s);
+  }
+  // The lightweight spiral remains usable if the browser blocks background workers.
+  const gas = layer(640);
+  let loading = false;
+  function buildField() {
+    if (loading) return;
+    loading = true;
+    const c = gas.getContext('2d');
+    light(c, 320, 320, 305, '69,107,172', 0.62);
     c.globalCompositeOperation = 'lighter';
-    light(c, 1300, 315, 378, '247,169,116', 0.22);
-    light(c, 822, 512, 368, '82,227,249', 0.17);
-    for (let i = 0; i < 31000; i++) {
-      const x = rand() * 2250,
-        y = path(x) + noise() * 225;
-      const r = rand() ** 5 * 1.5 + 0.48;
-      c.fillStyle = i % 5 === 0 ? '#ffdc9d' : '#cddfff';
-      c.globalAlpha = rand() ** 2 * 0.8;
-      c.fillRect(x, y, r, r);
+    for (let i = 0; i < 8500; i++) {
+      const r = rand(),
+        a = Math.PI * (i % 2) - 3.21 * Math.log(1 + 6 * r) - 1.04 + normal() * 0.4;
+      c.globalAlpha = 0.4 * (1 - r);
+      c.drawImage(sprites[(i % 3) * 2], 312 + 300 * r * cos(a), 312 + 300 * r * sin(a), 16, 16);
     }
-    return texture;
+    const size = width < 600 ? 1024 : 1640;
+    try {
+      const url = new URL('./nebula.js', scriptUrl);
+      url.search = new URL(scriptUrl).search;
+      const worker = new Worker(url);
+      worker.onmessage = ({ data }) => {
+        gas.width = gas.height = size;
+        gas.getContext('2d').putImageData(new ImageData(data, size, size), 0, 0);
+        worker.terminate();
+        request();
+      };
+      worker.onerror = () => worker.terminate();
+      worker.postMessage(size);
+    } catch {
+      /* Keep the local star clusters. */
+    }
   }
-  const stars = Array.from({ length: 460 }, () => [rand(), rand(), 0.32 + rand() ** 6 * 1.18, rand() * tau]);
-  let texture,
-    w = 0,
-    h = 0,
+  const scriptUrl = document.currentScript.src;
+  let width = 0,
+    height = 0,
     visible = true,
-    frame = 0,
+    raf = 0,
     last = 0,
-    elapsed = 0,
-    shift = 0,
-    parallax = 0,
-    aim = 0,
-    meteors = [],
-    next = 2300;
-  function request() {
-    if (!frame && visible && enabled && !document.hidden && w) frame = requestAnimationFrame(draw);
-  }
+    clock = 0;
+  let aimX = 0,
+    aimY = 0,
+    px = 0,
+    py = 0,
+    active = false,
+    force = 0;
+  let tx = 0,
+    ty = 0,
+    turn = 0,
+    target = 0,
+    paused = false,
+    lastInput = 0;
+  const on = () => cover.classList.contains('starlit') && visible && !document.hidden;
+  const still = () => paused || reduce.matches || document.documentElement.dataset.motion === 'off';
+  const request = () => {
+    if (!raf && on()) raf = requestAnimationFrame(paint);
+  };
   function resize() {
-    const r = canvas.getBoundingClientRect();
-    w = r.width;
-    h = r.height;
-    aim = parallax = 0;
-    if (!w) return;
-    const scale = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = w * scale;
-    canvas.height = h * scale;
-    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    if (!on()) return;
+    width = cover.clientWidth;
+    height = cover.clientHeight;
+    if (!width || !height) return;
+    const dpr = min(2, devicePixelRatio || 1, Math.sqrt(1850000 / (width * height)));
+    if (canvas.width !== Math.round(width * dpr)) canvas.width = Math.round(width * dpr);
+    if (canvas.height !== Math.round(height * dpr)) canvas.height = Math.round(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    buildField();
+    last = 0;
     request();
   }
-  function meteor(x, y) {
-    meteors.push({ x, y, start: elapsed });
-    meteors = meteors.slice(-5);
-    request();
-  }
-  function draw(time) {
-    frame = 0;
-    if (!enabled || !w || !visible || document.hidden) return;
-    const animate = rich(),
-      dt = animate ? Math.min(64, time - last) : 0;
-    if (animate && dt < 33) {
+  function paint(now) {
+    raf = 0;
+    if (!on() || !width || !height) return;
+    const moving = !still(),
+      soft = document.documentElement.dataset.motion === 'soft';
+    const urgent = (active && now - lastInput < 360) || abs(turn - target) > 0.002;
+    if (moving && last && now - last < (urgent ? 14 : soft ? 62 : 31)) {
       request();
       return;
     }
-    if (!texture) texture = makeCloud();
-    elapsed += dt;
-    last = time;
-    parallax = animate ? parallax + (aim - parallax) * 0.1 : 0;
-    ctx.clearRect(0, 0, w, h);
-    const drift = animate ? Math.sin(shift * 0.4) * 35 + Math.sin(elapsed * 0.00014) * 8 : 0;
-    ctx.globalAlpha = 0.88;
-    const span = Math.max(w * 1.2, h * 2);
-    ctx.drawImage(texture, (w - span) / 2 + drift + parallax * 9, -10, span, h * 0.97);
-    ctx.globalAlpha = 1;
-    const haze = ctx.createLinearGradient(0, h * 0.55, 0, h * 0.98);
-    haze.addColorStop(0, '#ffc58800');
-    haze.addColorStop(0.6, '#ffb67330');
-    haze.addColorStop(1, '#ffa77900');
-    ctx.fillStyle = haze;
-    ctx.fillRect(0, h * 0.55, w, h * 0.45);
-    for (const [u, v, r, p] of stars) {
-      const x = (((u * w + (animate ? (parallax * 18 + shift * 33) * r : 0)) % w) + w) % w,
-        y = v * h;
-      ctx.globalAlpha = (0.72 + 0.28 * Math.sin(elapsed * 0.0012 + p)) * Math.min(1, (1 - v) * 5);
-      if (r > 1.43) {
-        light(ctx, x, y, 9, '153,218,255', 0.5);
-        ctx.fillStyle = '#e1f4ff';
-        ctx.fillRect(x - 4, y - 0.45, 8, 0.9);
-        ctx.fillRect(x - 0.45, y - 5, 0.9, 10);
+    const dt = last && moving ? min(0.066, (now - last) / 1000) : 0;
+    last = now;
+    if (moving) clock += dt * (soft ? 0.38 : 1);
+    const pull = 1 - exp(-dt * 9),
+      ease = 1 - exp(-dt * 14);
+    force += ((active ? 1 : 0) - force) * pull;
+    tx += ((active ? aimX : 0) - tx) * pull;
+    ty += ((active ? aimY : 0) - ty) * pull;
+    turn += (target - turn) * ease;
+    const power = soft ? 0.46 : 1;
+    const mx = tx * power,
+      my = ty * power;
+    const mobile = matchMediaSmall.matches;
+    const radius = mobile ? min(370, width * 0.87) : min(width * 0.53, height * 1.5);
+    const cx = width * (mobile ? 0.505 : 0.626) - mx * radius * 0.033;
+    const cy = height * (mobile ? 0.34 : 0.413) - my * radius * 0.023;
+    const tilt = (mobile ? -0.33 : -0.255) + sin(clock * 0.18) * 0.021 + my * 0.045 + sin(turn * 0.61) * 0.07;
+    const squeeze = (mobile ? 0.355 : 0.368) + my * 0.05 + sin(clock * 0.21) * 0.018;
+    const spin = clock * 0.022 + turn * 0.59 + mx * 0.054;
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.drawImage(sky, -15 - mx * 4, -14 - my * 3, width + 30, height + 28);
+    ctx.globalCompositeOperation = 'lighter';
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(tilt);
+    ctx.save();
+    ctx.scale(1, squeeze);
+    ctx.rotate(spin);
+    ctx.drawImage(gas, -radius, -radius, radius * 2, radius * 2);
+    ctx.restore();
+    ctx.scale(1, 0.54);
+    light(ctx, 0, 0, radius * 0.29, '250,141,63', 0.46);
+    light(ctx, 0, 0, radius * 0.14, '255,191,125', 0.74);
+    light(ctx, 0, 0, radius * 0.046, '255,247,220', 1);
+    ctx.restore();
+    const reach = min(140, width * 0.22);
+    if (force > 0.01) light(ctx, px, py, reach * 1.28, '57,132,246', force * 0.34 * power, true);
+    const ct = cos(tilt),
+      st = sin(tilt);
+    const along = Math.sqrt(1 - squeeze * squeeze);
+    for (const p of dust) {
+      let x, y, z;
+      if (p.disc) {
+        const a = p.a + spin + (clock * 0.045) / (p.r + 0.36);
+        const u = p.r * cos(a),
+          v = p.r * sin(a);
+        z = v * along + p.z * squeeze;
+        const k = radius / (1 - z * 0.24);
+        const b = v * squeeze - p.z * along;
+        x = cx + k * (u * ct - b * st - z * mx * 0.108);
+        y = cy + k * (u * st + b * ct - z * my * 0.079);
+      } else {
+        z = p.z * 1.9 - 0.63;
+        const w = width + 210;
+        x = ((((p.u * w + z * (clock * 3.8 - mx * 64 - turn * 106)) % w) + w) % w) - 105;
+        y = p.v * (height + 150) - 75 - z * my * 53;
       }
-      ctx.fillStyle = p > 4 ? '#ffe4c9' : '#d6e9ff';
-      ctx.beginPath();
-      ctx.arc(x, y, r, 0, tau);
-      ctx.fill();
+      if (x < -35 || y < -35 || x > width + 35 || y > height + 35) continue;
+      const dx = x - px,
+        dy = y - py;
+      const dist = force > 0.01 ? hypot(dx, dy) : reach;
+      const close = max(0, 1 - dist / reach) * force * power;
+      const drift = close * close * (1 + z * 0.46) * 1.96;
+      p.dx += ((dx - dy * 0.89) * drift - p.dx) * ease;
+      p.dy += ((dy + dx * 0.89) * drift - p.dy) * ease;
+      const blurred = z > 0.83;
+      const shine = 0.62 + 0.29 * sin(clock * (0.74 + p.u) + p.phase);
+      const alpha = shine * (p.disc ? 0.85 * (1 - p.r ** 3) : 0.8);
+      ctx.globalAlpha = min(1, (alpha + close * 1.38) * (blurred ? 0.46 : 1));
+      const size =
+        (2.25 + p.size * 2.7) * (1 + close * 0.93) * (blurred ? 1.45 + 3 * (z - 0.83) : 1 + z * 0.28);
+      ctx.drawImage(
+        sprites[p.hue * 2 + Number(blurred)],
+        x + p.dx - size * 0.5,
+        y + p.dy - size * 0.5,
+        size,
+        size,
+      );
     }
     ctx.globalAlpha = 1;
-    if (!animate) {
-      meteors = [];
-      return;
+    if (moving) request();
+  }
+  cover.addEventListener('pointermove', (e) => {
+    if (!on() || still() || !width || e.isPrimary === false) return;
+    lastInput = performance.now();
+    const rect = canvas.getBoundingClientRect();
+    px = e.clientX - rect.left;
+    py = e.clientY - rect.top;
+    active = px >= 0 && px <= width && py >= 0 && py <= height;
+    aimX = (px * 2) / width - 1;
+    aimY = (py * 2) / height - 1;
+  });
+  for (const event of ['pointerleave', 'pointercancel', 'lostpointercapture'])
+    cover.addEventListener(event, () => (active = false));
+  cover.addEventListener('sky:turn', (e) => {
+    target = e.detail;
+  });
+  cover.addEventListener('sky:mode', () => {
+    active = false;
+    resize();
+  });
+  function sync() {
+    pause.hidden = reduce.matches || document.documentElement.dataset.motion === 'off';
+    pause.title = paused ? '播放星河' : '暂停星河';
+    pause.setAttribute('aria-label', pause.title);
+    pause.setAttribute('aria-pressed', String(paused));
+    pause.querySelector('path').setAttribute('d', paused ? 'M7 4l12 8-12 8Z' : 'M8 5v14M16 5v14');
+    if (still()) {
+      active = false;
+      force = 0;
+      tx = ty = 0;
     }
-    if (elapsed > next) {
-      meteor(w * (0.21 + 0.46 * rand()), h * (0.13 + 0.55 * rand()));
-      next = elapsed + 4100 + rand() * 2200;
-    }
-    meteors = meteors.filter((m) => elapsed - m.start < 950);
-    for (const m of meteors) {
-      const t = (elapsed - m.start) / 950,
-        x = m.x + 190 * t,
-        y = m.y - 85 * t;
-      ctx.globalAlpha = Math.sin(t * Math.PI);
-      const g = ctx.createLinearGradient(x - 120, y + 54, x, y);
-      g.addColorStop(0, '#83bbff00');
-      g.addColorStop(1, '#ffeed3');
-      ctx.strokeStyle = g;
-      ctx.lineWidth = 1.6;
-      ctx.beginPath();
-      ctx.moveTo(x - 120, y + 54);
-      ctx.lineTo(x, y);
-      ctx.stroke();
-      light(ctx, x, y, 8, '255,239,194', 0.95);
-    }
-    ctx.globalAlpha = 1;
+    last = 0;
     request();
   }
-  stage.addEventListener('mapmove', (e) => {
-    shift = e.detail.offset;
+  pause.onclick = () => {
+    paused = !paused;
+    sync();
+  };
+  document.getElementById('motion-mode').addEventListener('change', sync);
+  reduce.addEventListener?.('change', sync);
+  document.addEventListener('visibilitychange', () => {
+    active = false;
     request();
   });
-  cover.addEventListener('pointermove', (e) => {
-    if (!enabled || !w || !rich()) return;
-    aim = (e.clientX - cover.getBoundingClientRect().left) / w - 0.5;
-    request();
-  });
-  cover.addEventListener('pointerleave', () => {
-    aim = 0;
-  });
-  cover.addEventListener('pointerdown', (e) => {
-    if (!enabled || !w || !rich() || e.target.closest('.cover-tools,.verse-controls')) return;
-    const r = canvas.getBoundingClientRect();
-    meteor(e.clientX - r.left, e.clientY - r.top);
-  });
-  document.getElementById('motion-mode').addEventListener('change', request);
-  reduce.addEventListener?.('change', request);
-  document.addEventListener('visibilitychange', request);
   if (window.IntersectionObserver)
     new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
-      request();
+      if (visible) resize();
     }).observe(cover);
   if (window.ResizeObserver) new ResizeObserver(resize).observe(cover);
   else window.addEventListener('resize', resize);
+  sync();
   resize();
 })();
