@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-16T13:26:29+08:00",
+  "generatedAt": "2026-12-16T13:30:09+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-16T13:25:52+08:00",
+      "checkedAt": "2026-12-16T13:29:55+08:00",
       "ok": true,
       "count": 11
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-16T13:26:15+08:00",
+      "checkedAt": "2026-12-16T13:29:58+08:00",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-16T13:26:15+08:00",
+      "checkedAt": "2026-12-16T13:29:58+08:00",
       "ok": true,
       "count": 4
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-16T13:26:15+08:00",
+      "checkedAt": "2026-12-16T13:29:58+08:00",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-16T13:26:29+08:00",
+      "checkedAt": "2026-12-16T13:30:09+08:00",
       "ok": true,
       "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-16T13:26:29+08:00",
+      "checkedAt": "2026-12-16T13:30:09+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-16T13:26:29+08:00",
+      "checkedAt": "2026-12-16T13:30:09+08:00",
       "ok": true,
       "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-16T13:26:29+08:00",
+      "checkedAt": "2026-12-16T13:30:09+08:00",
       "ok": true,
       "count": 34
     }
@@ -447,6 +447,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-16T13:26:04+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-f812ee222ce1d4846d0119cf",
+      "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T04:44:02+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:29:56+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -905,6 +927,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-16T13:26:13+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ae1922746930228e2330bd58",
+      "title": "《异形：火力精英2》Switch 2版2027年3月9日发售 实体版同步上市",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "发行商Daybreak Game Company与开发商Cold Iron Studios宣布，合作第三人称射击游戏《异形：火力精英2》Switch 2版将于2027年3月9日正式发售。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T06:59:23+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963396.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T13:30:06+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2647,47 +2691,51 @@
       "examined": 10,
       "kept": 4,
       "reasons": {
+        "reused": 4,
         "date": 5,
         "no_second_report": 1
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 34,
+      "kept": 15,
+      "reasons": {
+        "reused": 14,
+        "low_priority": 14,
+        "unconfirmed_or_promo": 2,
+        "no_attribution": 3
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 33,
+      "kept": 11,
+      "reasons": {
+        "reused": 11,
+        "duplicate": 1,
+        "low_priority": 5,
+        "limit": 13,
+        "no_second_report": 2,
+        "no_attribution": 1
       }
     },
     "1905 电影网": {
       "examined": 10,
       "kept": 6,
       "reasons": {
+        "reused": 6,
         "date": 2,
         "no_attribution": 2
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 63,
-      "kept": 14,
-      "reasons": {
-        "low_priority": 31,
-        "unconfirmed_or_promo": 2,
-        "limit": 13,
-        "no_attribution": 3
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 125,
-      "kept": 11,
-      "reasons": {
-        "duplicate": 5,
-        "low_priority": 44,
-        "limit": 58,
-        "no_second_report": 3,
-        "no_attribution": 4
-      }
-    },
     "3DM 单机新闻": {
-      "examined": 35,
-      "kept": 8,
+      "examined": 16,
+      "kept": 9,
       "reasons": {
-        "unconfirmed_or_promo": 2,
-        "limit": 15,
-        "no_attribution": 9,
-        "fetch_failed": 1
+        "reused": 8,
+        "unconfirmed_or_promo": 1,
+        "no_attribution": 4,
+        "body_mismatch": 1,
+        "no_second_report": 1
       }
     }
   }
