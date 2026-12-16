@@ -78,7 +78,7 @@
   ]);
   const ready = Promise.allSettled(
     ['commons', 'open', 'film', 'sky'].map(async (file) => {
-      const result = await fetch('./photos/' + file + '.json?v=20261216-r11', {
+      const result = await fetch('./photos/' + file + '.json?v=20261216-r12', {
         signal: AbortSignal.timeout?.(15000),
       });
       if (!result.ok) throw new Error(file);

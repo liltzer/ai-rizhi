@@ -681,3 +681,27 @@ body {
     right: 17px;
   }
 }
+@media (min-width: 761px) and (max-width: 1000px) {
+  .reading .tabs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0 14px;
+    overflow: visible;
+  }
+  .reading .tabs button {
+    padding-block: 10px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1140px) {
+  .flip-tools span span {
+    display: none;
+  }
+  .cover:not(.starlit, .quiet) .verse {
+    max-width: 49%;
+  }
+}
+@media (max-width: 610px) {
+  #stack .print {
+    width: min(35%, 118px);
+  }
+}

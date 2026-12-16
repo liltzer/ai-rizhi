@@ -24,6 +24,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
+          fetch-depth: 2
+      - name: 判断是否只更新网页展示
+        id: changes
+        if: github.event_name == 'push'
+        env:
+          PREVIOUS: ${{ github.event.before }}
+        run: |
+          # Only a known, single-commit presentation change may reuse the last news snapshot.
+          if [ "$(git rev-parse --verify HEAD^ 2>/dev/null)" = "$PREVIOUS" ] &&
+             git diff --quiet "$PREVIOUS" HEAD -- . ':(exclude)site/*.css' ':(exclude)site/*.js' ':(exclude)site/index.html' ':(exclude).github/workflows/news.yml' &&
+             ! git diff --quiet "$PREVIOUS" HEAD -- site; then
+            echo "reuse_news=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -39,29 +52,34 @@ jobs:
       - name: 同步开放图源并保留上次可用结果
         run: python scripts/sync_photos.py
       - name: 采集公开新闻源并保留结果
+        if: steps.changes.outputs.reuse_news != 'true'
         id: collect
         run: python scripts/collect.py
       - name: 更新要闻、主机与 PC、电影和小说
+        if: steps.changes.outputs.reuse_news != 'true'
         run: python scripts/channels.py
       - name: 更新 Hugging Face 与 GitHub 资源目录
+        if: steps.changes.outputs.reuse_news != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/discover.py
       - name: 缓存免费 Qwen 中文整理模型
+        if: steps.changes.outputs.reuse_news != 'true'
         uses: actions/cache@v4
         with:
           path: work/qwen
           key: qwen3-4b-bc640142-llama-b12648-${{ runner.os }}-${{ runner.arch }}
       - name: 验证免费文字模型实际运行
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && steps.changes.outputs.reuse_news != 'true'
         run: python scripts/check_translation_model.py
       - name: 发布前补齐少量新增中文稿
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && steps.changes.outputs.reuse_news != 'true'
         run: python scripts/translation.py --limit 8 --seconds 90
       - name: 后台分批整理新旧外文内容
         if: github.event_name != 'push'
         run: python scripts/translation.py --limit 24 --seconds 600
       - name: 免费模型补齐官方模型卡中文说明
+        if: steps.changes.outputs.reuse_news != 'true'
         run: python scripts/enrich_resources.py --limit 8 --seconds 240
       - name: 保存新的内容与来源状态
         run: |
@@ -69,7 +87,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/live.json site/library.json site/discovery.json site/channels.json
           if ! git diff --cached --quiet; then
-            git commit -m '更新新闻与检查状态'
+            git commit -m '更新内容与图源状态'
             git push
           fi
       - uses: actions/configure-pages@v5
