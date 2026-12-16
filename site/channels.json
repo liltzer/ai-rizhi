@@ -1,56 +1,100 @@
 {
-  "generatedAt": "2026-12-16T13:30:09+08:00",
+  "generatedAt": "2026-12-16T14:05:26+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-16T13:29:55+08:00",
+      "checkedAt": "2026-12-16T14:05:13+08:00",
       "ok": true,
       "count": 11
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-16T13:29:58+08:00",
+      "checkedAt": "2026-12-16T14:05:17+08:00",
       "ok": true,
       "count": 15
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-16T13:29:58+08:00",
+      "checkedAt": "2026-12-16T14:05:17+08:00",
       "ok": true,
       "count": 4
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-16T13:29:58+08:00",
+      "checkedAt": "2026-12-16T14:05:17+08:00",
       "ok": true,
       "count": 9
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-16T13:30:09+08:00",
+      "checkedAt": "2026-12-16T14:05:26+08:00",
       "ok": true,
       "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-16T13:30:09+08:00",
+      "checkedAt": "2026-12-16T14:05:26+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-16T13:30:09+08:00",
+      "checkedAt": "2026-12-16T14:05:26+08:00",
       "ok": true,
       "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-16T13:30:09+08:00",
+      "checkedAt": "2026-12-16T14:05:26+08:00",
       "ok": true,
       "count": 34
     }
   ],
   "articles": [
+    {
+      "id": "section-9f6fb1a77250372aed45b76c",
+      "title": "国台办：支持包括两岸城市交流在内各领域交流合作",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会，在会上，有记者问，上海台北城市论坛今天在台北举行，台北市长蒋万安致辞表示，“对话才能促进共好，和平才能追求美好。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T13:32:00+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749619.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T14:05:14+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-af534fb7db513d58f1ba5351",
+      "title": "国台办：民进党当局妄图强行抹去台湾同胞的中华文化印记注定徒劳",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。在会上，有记者就“民进党当局大搞用语审查与双重标准，刻意在日常生活中制造分化对立”相关问题提问。",
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-16T13:29:30+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749614.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-16T14:05:14+08:00",
+        "pageDate": "2026-12-16",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-de941e18c5f02cd3152c446f",
       "title": "国台办推荐台胞来大陆体验冰雪活动",
@@ -179,54 +223,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-16T13:26:02+08:00",
-        "pageDate": "2026-12-16",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-7bb8b418d31d612ef7b1d310",
-      "title": "习近平出席美国总统特朗普举行的晚宴",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社美国迈阿密12月15日电(记者李忠发#8195;韩墨)当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T12:11:46+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749567.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-16T13:26:02+08:00",
-        "pageDate": "2026-12-16",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261216/44d97d60311f4fb3820c914806ce7844/c.html"
-        }
-      }
-    },
-    {
-      "id": "section-4c81f262847d76d060f7a964",
-      "title": "不认同“九二共识”也能开展两岸正常交流？国台办：纯属混淆视听",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者就近日台湾陆委会主委邱垂正接受媒体专访表示，两岸仍存在一些默契，两岸共同打击犯罪机制仍在运作相关言论提问。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T11:24:49+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749541.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-16T13:26:05+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2700,22 +2696,10 @@
       "examined": 34,
       "kept": 15,
       "reasons": {
-        "reused": 14,
+        "reused": 15,
         "low_priority": 14,
         "unconfirmed_or_promo": 2,
         "no_attribution": 3
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 33,
-      "kept": 11,
-      "reasons": {
-        "reused": 11,
-        "duplicate": 1,
-        "low_priority": 5,
-        "limit": 13,
-        "no_second_report": 2,
-        "no_attribution": 1
       }
     },
     "1905 电影网": {
@@ -2727,13 +2711,25 @@
         "no_attribution": 2
       }
     },
+    "中国新闻网 · 时政": {
+      "examined": 33,
+      "kept": 11,
+      "reasons": {
+        "low_priority": 6,
+        "reused": 11,
+        "duplicate": 1,
+        "limit": 11,
+        "no_attribution": 2,
+        "no_second_report": 2
+      }
+    },
     "3DM 单机新闻": {
-      "examined": 16,
+      "examined": 15,
       "kept": 9,
       "reasons": {
-        "reused": 8,
+        "reused": 9,
         "unconfirmed_or_promo": 1,
-        "no_attribution": 4,
+        "no_attribution": 3,
         "body_mismatch": 1,
         "no_second_report": 1
       }
