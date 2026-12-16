@@ -13,8 +13,8 @@
     enabled = value;
     cover.classList.toggle('starlit', value);
     toggle.setAttribute('aria-pressed', String(value));
-    toggle.textContent = value ? '看壁纸' : '探索星图';
-    window.RizhiGallery?.icon(toggle, value ? 'image' : 'stars');
+    toggle.textContent = value ? '看壁纸' : '栏目导航';
+    window.RizhiGallery?.icon(toggle, value ? 'image' : 'compass');
     toggle.setAttribute('aria-label', value ? '看壁纸，隐藏星图导航' : '打开星图导航');
   }
   switchSky(enabled);

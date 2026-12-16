@@ -313,6 +313,7 @@ async function load(force = false) {
   }
 }
 $('#sync').onclick = async () => {
+  window.RizhiLive?.sync(true);
   if (busy) return;
   busy = true;
   $('#sync').disabled = true;

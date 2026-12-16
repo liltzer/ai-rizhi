@@ -46,6 +46,9 @@ const base = process.argv[2] || 'http://127.0.0.1:8786/';
           ),
           'Layout at ' + width,
         );
+      // Exercise the packaged fallback with both live endpoints unavailable.
+      await page.route('**/live.json*', (route) => route.abort());
+      await page.route('https://commons.wikimedia.org/**', (route) => route.abort());
       await page.goto(base, { waitUntil: 'domcontentloaded', timeout: 35000 });
       await wait();
       await fit();

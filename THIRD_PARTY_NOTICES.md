@@ -9,6 +9,10 @@
 
 ## 每日壁纸与缩略图
 
+动态照片直接从图片站加载。`site/live.json` 和网页查询结果会保留每张作品的来源页、作者、许可链接与原图地址。点击壁纸下方的署名或打开图片预览可查阅。维基共享资源使用 [MediaWiki API](https://commons.wikimedia.org/w/api.php)，Flickr 依照[逐项许可](https://www.flickr.com/creativecommons/)，星空图来自 [ESA/Hubble](https://esahubble.org/images/potm/)，电影帧来自 [Xiph](https://media.xiph.org/) 的开放电影。动态图片使用原站提供的尺寸，页面按可用空间裁切显示。
+
+### 站内备用图片
+
 各张照片及静帧分别遵循其原许可。网站保留完整画幅的网页尺寸副本，进行了等比缩放、JPEG 或 WebP 转码与压缩，封面按窗口大小裁切显示。相同方式共享的图片及其缩略图沿用原许可。作品名称、作者、来源页、原图和逐图许可链接分别在下列清单中列出，缩略图以作品 id 命名。原作名可在预览中查看，Commons 原作名见 File 页面。作品版权归原作者所有。涉及真人的公开作品，使用时还需留意肖像和隐私等权益。
 
 - [维基共享资源](site/photos/commons.json) 来自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)。

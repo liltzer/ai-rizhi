@@ -55,6 +55,9 @@
         s = d[type];
       if (!r) continue;
       if (type === 'wall') {
+        s.photos = Array.isArray(r.photos)
+          ? r.photos.slice(0, 801).map(window.RizhiPhotoSchema.clean).filter(Boolean)
+          : [];
         for (const key of ['topic', 'source'])
           if (typeof r[key] === 'string' && r[key].length < 80) s[key] = r[key];
         if (Array.isArray(r.recent))
@@ -86,6 +89,15 @@
     data = normalize(JSON.parse(localStorage.getItem(storageKey)));
   } catch {}
   function save() {
+    // Preserve credits and links to chosen photos even when a feed scrolls past them.
+    const w = data.wall;
+    const ids = new Set([w.id, ...w.likes, ...w.history.map((x) => x.id)]);
+    const keep = new Map((w.photos || []).filter((p) => ids.has(p.id)).map((p) => [p.id, p]));
+    for (const id of ids) {
+      const p = gallery?.get(id);
+      if (p && !p.local) keep.set(id, p);
+    }
+    w.photos = [...keep.values()];
     try {
       localStorage.setItem(storageKey, JSON.stringify(data));
       storageFailed = false;
@@ -433,6 +445,7 @@
     restore(raw) {
       if (!raw) return;
       const incoming = normalize(raw);
+      gallery?.restorePhotos(incoming.wall.photos || []);
       for (const type of modes) {
         const own = data[type],
           s = incoming[type];

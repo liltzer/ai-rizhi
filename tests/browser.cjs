@@ -28,6 +28,9 @@ fs.mkdirSync(out, { recursive: true });
         await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
         await page.waitForTimeout(150);
       };
+      // Exercise the packaged fallback with both live endpoints unavailable.
+      await page.route('**/live.json*', (route) => route.abort());
+      await page.route('https://commons.wikimedia.org/**', (route) => route.abort());
       await page.goto(url, { timeout: 45000 });
       await $('.news-card').waitFor({ timeout: 25000 });
       await page.waitForTimeout(1100);
@@ -73,7 +76,7 @@ fs.mkdirSync(out, { recursive: true });
       assert.equal(await $('.signal-art').getAttribute('data-offset'), '-1');
       await page.mouse.move(sky.x + sky.width * 0.5, sky.y + sky.height * 0.48);
       await page.mouse.wheel(0, 63);
-      await page.waitForTimeout(600);
+      await page.waitForFunction(() => document.querySelector('.signal-art').dataset.offset === '-2');
       assert.equal(await $('.signal-art').getAttribute('data-offset'), '-2');
       assert.ok(await page.evaluate(() => window.scrollY > 0));
       await top();

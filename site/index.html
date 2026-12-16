@@ -32,21 +32,26 @@
           document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261216-r9" />
-    <script src="./studio.js?v=20261216-r9" defer></script>
-    <script src="./content.js?v=20261216-r9" defer></script>
-    <script src="./catalog.js?v=20261216-r9" defer></script>
-    <link rel="stylesheet" href="./paper.css?v=20261216-r9" />
-    <script src="./plain.js?v=20261216-r9" defer></script>
-    <script src="./reading.js?v=20261216-r9" defer></script>
-    <script src="./landscape.js?v=20261216-r9" defer></script>
-    <link rel="stylesheet" href="./journal.css?v=20261216-r9" />
-    <script src="./gallery.js?v=20261216-r9" defer></script>
-    <script src="./day.js?v=20261216-r9" defer></script>
-    <script src="./app.js?v=20261216-r9" defer></script>
-    <script src="./explore.js?v=20261216-r9" defer></script>
-    <script src="./galaxy.js?v=20261216-r9" defer></script>
-    <script src="./scroll.js?v=20261216-r9" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=20261216-r11" />
+    <script src="./studio.js?v=20261216-r11" defer></script>
+    <script src="./content.js?v=20261216-r11" defer></script>
+    <script src="./catalog.js?v=20261216-r11" defer></script>
+    <link rel="stylesheet" href="./paper.css?v=20261216-r11" />
+    <script src="./plain.js?v=20261216-r11" defer></script>
+    <script src="./reading.js?v=20261216-r11" defer></script>
+    <script src="./landscape.js?v=20261216-r11" defer></script>
+    <link rel="stylesheet" href="./journal.css?v=20261216-r11" />
+    <link rel="stylesheet" href="./album.css?v=20261216-r11" />
+    <script src="./photo-schema.js?v=20261216-r11" defer></script>
+    <script src="./commons-feed.js?v=20261216-r11" defer></script>
+    <script src="./live.js?v=20261216-r11" defer></script>
+    <script src="./gallery.js?v=20261216-r11" defer></script>
+    <script src="./day.js?v=20261216-r11" defer></script>
+    <script src="./app.js?v=20261216-r11" defer></script>
+    <script src="./explore.js?v=20261216-r11" defer></script>
+    <script src="./galaxy.js?v=20261216-r11" defer></script>
+    <script src="./scroll.js?v=20261216-r11" defer></script>
+    <script src="./album.js?v=20261216-r11" defer></script>
   </head>
   <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
@@ -56,19 +61,27 @@
       <a class="logo" href="./" aria-label="AI 日知首页"
         ><span class="logo-icon" aria-hidden="true"
           ><svg viewBox="0 0 44 44" fill="none" width="44" height="44">
-            <circle cx="22" cy="22" r="22" fill="currentColor" />
-            <path
-              d="M10 15l12-5 12 5v14l-12 5-12-5z"
-              stroke="var(--surface)"
-              stroke-width="1.7"
-              stroke-linejoin="round"
-            />
-            <path
-              d="m10 15 12 5 12-5M22 20v14m-12-12 12 5 12-5"
+            <g
               fill="none"
-              stroke="var(--surface)"
-              stroke-width="1.7"
-            /></svg></span
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linejoin="round"
+              transform="rotate(-12 22 22)"
+            >
+              <rect x="4" y="6" width="29" height="30" rx="4" />
+            </g>
+            <rect
+              x="10"
+              y="9"
+              width="31"
+              height="32"
+              rx="4"
+              fill="var(--ink)"
+              stroke="var(--bg)"
+              stroke-width="2"
+            />
+            <path fill="var(--bg)" d="m14 34 10-15 5 8 3-4 6 11z" />
+            <circle cx="32" cy="17" r="3.7" fill="#ff8653" /></svg></span
         ><span>AI 日知<small>DAILY JOURNAL</small></span></a
       ><label class="search"
         ><span aria-hidden="true">⌕</span><input id="search" placeholder="搜索本栏内容" aria-label="搜索消息"
@@ -143,8 +156,22 @@
           <span id="day-no"></span>
           <div><b id="day-name"></b><small id="day-month"></small></div>
         </div>
+        <div id="prints" role="group" aria-label="翻看照片，点击照片换壁纸">
+          <div id="stack"></div>
+          <div class="flip-tools">
+            <button id="print-prev" aria-label="上一组照片">←</button>
+            <span>左右拖动翻片 · 点击换壁纸</span>
+            <button id="print-next" aria-label="下一组照片">→</button>
+          </div>
+        </div>
         <div class="cover-tools">
-          <button id="sky-switch" aria-pressed="false" aria-label="打开星图导航">探索星图</button>
+          <button id="quiet" title="隐藏相片" aria-label="隐藏相片" aria-pressed="false">
+            <svg class="journal-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 4h12v14H6zM4 8H2v14h12v-2M9 13l2-3 2 2 2-3" />
+            </svg>
+            <span>纯净</span>
+          </button>
+          <button id="sky-switch" aria-pressed="false" aria-label="打开星图导航">星图导航</button>
           <button id="wall-history" title="壁纸历史" aria-label="壁纸历史"><span>壁纸历史</span></button>
           <button id="wall-view" aria-label="查看与下载完整壁纸" title="查看与下载完整壁纸"></button>
         </div>
@@ -177,6 +204,22 @@
           >
           <div id="wall-topics" role="group" aria-label="壁纸题材"></div>
         </div>
+      </section>
+      <section id="fresh" aria-label="图源同步和照片带">
+        <div class="feed-bar">
+          <button id="feed-panel" aria-expanded="false" aria-controls="feed-state">
+            <i></i><strong>图源动态</strong><span id="feed-count"></span>
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" />
+            </svg>
+          </button>
+          <small id="feed-message" role="status">正在检查各站更新…</small>
+          <button id="feed-refresh">同步新图</button>
+          <button id="reel-prev" aria-label="向左翻图">←</button>
+          <button id="reel-next" aria-label="向右翻图">→</button>
+        </div>
+        <div id="feed-state" hidden></div>
+        <div id="reel" role="group" aria-label="左右拖动，点照片设为壁纸"></div>
       </section>
       <div id="notice" class="notice" hidden role="status"></div>
       <section id="reading" class="reading">
@@ -383,6 +426,7 @@
       <div id="gallery-filters">
         <select id="gallery-source" aria-label="按图库来源筛选"></select>
         <select id="gallery-topic" aria-label="按题材筛选"></select>
+        <button id="live-only" aria-pressed="false">只看同步</button>
         <a id="site-more" target="_blank" rel="noopener noreferrer" hidden>去图库网站 ↗</a
         ><span id="gallery-count" role="status"></span>
       </div>

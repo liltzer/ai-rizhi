@@ -12,6 +12,7 @@
       'M20.8 4.9a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21.4l8.8-8.7a5.5 5.5 0 0 0 0-7.8Z',
     shuffle: 'M3 5h2c6 0 8 14 14 14h2m-4-4 4 4-4 4M3 19h2c2 0 3-2 4-3m6-8c1-2 2-3 4-3h2m-4-4 4 4-4 4',
     expand: 'M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5',
+    compass: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16 8l-2.5 5.5L8 16l2.5-5.5L16 8Z',
     stars: 'm11 3 2.6 6.4L20 12l-6.4 2.6L11 21l-2.6-6.4L2 12l6.4-2.6L11 3Zm8-2v6m-3-3h6',
     history: 'M3 4v6h6M3 10a9 9 0 1 1 2 8m7-11v5l3 2',
     image: 'M4 4h16v16H4zM4 17l5-5 4 4 3-3 4 4M15 9a1 1 0 1 0 0-.01',
@@ -77,7 +78,7 @@
   ]);
   const ready = Promise.allSettled(
     ['commons', 'open', 'film', 'sky'].map(async (file) => {
-      const result = await fetch('./photos/' + file + '.json?v=20261216-r9', {
+      const result = await fetch('./photos/' + file + '.json?v=20261216-r11', {
         signal: AbortSignal.timeout?.(15000),
       });
       if (!result.ok) throw new Error(file);
@@ -133,7 +134,11 @@
     img.style.objectPosition = p.position || (p.category === 'portrait' ? '50% 34%' : '50% 50%');
     if (small) img.loading = 'lazy';
     const variants = [
-      ...new Set([small && 'photos/previews/' + p.id + '.webp', p.local, p.url, p.thumb].filter(Boolean)),
+      ...new Set(
+        [small && (p.local ? 'photos/previews/' + p.id + '.webp' : p.thumb), p.local, p.url, p.thumb].filter(
+          Boolean,
+        ),
+      ),
     ];
     img.onerror = () => {
       if (variants.length) img.src = variants.shift();
@@ -145,6 +150,58 @@
     };
     img.src = variants.shift();
     return img;
+  }
+  const liveIds = new Set();
+  // Past favorites stay accessible without counting as fresh feed items.
+  function restorePhotos(rows) {
+    for (const p of rows) if (!catalog.has(p.id)) catalog.set(p.id, p);
+  }
+  function merge(rows) {
+    const newPhotos = [];
+    const urls = new Set(photos.map((p) => p.url));
+    for (const p of rows) {
+      if (liveIds.has(p.id) || catalog.get(p.id)?.local || urls.has(p.url)) continue;
+      urls.add(p.url);
+      liveIds.add(p.id);
+      catalog.set(p.id, p);
+      sources.add(p.source);
+      newPhotos.push(p);
+    }
+    if (!newPhotos.length) return 0;
+    photos.unshift(...newPhotos);
+    // Keep a bounded rolling window even in a tab left open for days.
+    const counts = new Map(),
+      current = api.state();
+    const keep = new Set([current.id, ...current.likes, ...current.history.map((x) => x.id)]);
+    for (const p of photos) {
+      if (!liveIds.has(p.id)) continue;
+      const n = (counts.get(p.source) || 0) + 1;
+      counts.set(p.source, n);
+      if (n <= 180 || keep.has(p.id) || modal.open) continue;
+      liveIds.delete(p.id);
+      if (!document.querySelector('[data-id="' + p.id + '"]')) catalog.delete(p.id);
+    }
+    const next = photos.filter((p) => p.local || liveIds.has(p.id));
+    photos.splice(0, photos.length, ...next);
+
+    for (const select of [dock, $('gallery-source')]) {
+      if (![...sources].every((name) => [...select.options].some((o) => o.value === name))) {
+        const value = select.value;
+        sourceOptions(select, select === dock);
+        select.value = value || 'all';
+      }
+    }
+    $('wall-library').disabled = false;
+    $('wall-library').lastElementChild.textContent = '浏览图库 · ' + photos.length;
+    for (const opt of $('gallery-topic').options) {
+      const count = filter('all', opt.value).length;
+      opt.textContent = labels[opt.value] + ' · ' + count;
+      const b = $('wall-topics').querySelector('[data-topic="' + opt.value + '"]');
+      if (b) b.title = labels[opt.value] + ' · ' + count + ' 张';
+    }
+    if (modal.open && $('live-only').getAttribute('aria-pressed') === 'true' && !items.length)
+      browse('source');
+    return newPhotos.length;
   }
   const filter = (source, topic) =>
     photos.filter(
@@ -184,6 +241,8 @@
   }
   function daily(s, day) {
     const list = arranged(s.source, s.topic);
+    const fresh = list.filter((p) => liveIds.has(p.id) && !s.recent?.includes(p.id));
+    if (fresh.length) return fresh[day % fresh.length].id;
     if (!list.length) return;
     const start = Math.max(
       0,
@@ -197,7 +256,7 @@
     const pool = mix(filter(prefs.source, prefs.topic));
     const rank = new Map(s.recent.map((key, i) => [key, i]));
     const score = (p) => (p.id === s.id ? -2 : (rank.get(p.id) ?? Infinity));
-    pool.sort((a, b) => score(b) - score(a));
+    pool.sort((a, b) => score(b) - score(a) || Number(liveIds.has(b.id)) - Number(liveIds.has(a.id)));
     const list = pool.map((p) => p.id);
     if (preferred) return [preferred, ...list.filter((id) => id !== preferred)];
     return list;
@@ -238,6 +297,7 @@
       if (s.pinned) name.prepend(el('span', '已固定', 'pin-label'));
     } else $('wall-photo').replaceChildren();
     updateLikes(s);
+    window.RizhiLive?.changed();
     dock.value = s.source || 'all';
     for (const b of $('wall-topics').children) {
       b.setAttribute('aria-pressed', String(b.dataset.topic === s.topic && s.source !== legacy));
@@ -263,6 +323,13 @@
     // The select can change before the previous picture has finished downloading.
     dock.value = prefs.source;
     const ids = only ? [preferred] : sequence(s, prefs, preferred);
+    // A slow image host should not hold up a whole rotation.
+    if (!only && liveIds.has(ids[0])) {
+      const local = ids.findIndex(
+        (key) => catalog.get(key)?.local && key !== s.id && !s.recent.includes(key),
+      );
+      if (local > 1) ids.splice(1, 0, ...ids.splice(local, 1));
+    }
     const area = $('wall-photo');
     const wait = setTimeout(() => {
       if (run === ticket) note('正在加载壁纸…', true);
@@ -286,7 +353,7 @@
         img.dataset.key = id;
         // Do not commit an attempted image or add it to history until it is decoded.
         const ok = await new Promise((resolve) => {
-          const timer = setTimeout(() => resolve(false), 6000);
+          const timer = setTimeout(() => resolve(false), p.local || only ? 8500 : 3300);
           const finish = (v) => {
             clearTimeout(timer);
             resolve(v);
@@ -324,7 +391,9 @@
     const prefs = combo(which === 'source' ? value : dock.value, which === 'topic' ? value : s.topic, which);
     if (which === 'topic' && prefs.source !== s.source) prefs.reset = '原图库没有这个题材，已切换到全部图库';
     if (which === 'source' && prefs.topic !== s.topic) prefs.reset = '已显示该图库的全部题材';
-    return choose(prefs);
+    return choose(prefs).then(() => {
+      if (s.source === prefs.source && s.topic === prefs.topic) window.RizhiLive?.requestTopic(prefs);
+    });
   }
   function refresh(s, day) {
     if (!loaded) return;
@@ -409,6 +478,7 @@
       card.append(tile, desc);
       grid.append(card);
     }
+    if (!items.length) grid.append(el('p', '这个组合暂无同步图片，试试切换来源或关闭「只看同步」。'));
     modal.scrollTop = 0;
   }
   function browse(changed) {
@@ -420,11 +490,14 @@
     more.hidden = !site;
     if (site) more.href = site;
     items = arranged(browsing.source, browsing.topic);
+    if ($('live-only').getAttribute('aria-pressed') === 'true')
+      items = items.filter((p) => liveIds.has(p.id));
     page = 0;
     showPage();
   }
   function open() {
     const s = api.state();
+    $('live-only').setAttribute('aria-pressed', 'false');
     $('gallery-source').value = s.source === legacy ? 'all' : s.source;
     $('gallery-topic').value = s.topic;
     browse('source');
@@ -448,18 +521,14 @@
         if (!list.length) continue;
         const b = el('button'),
           opt = el('option', title + ' · ' + list.length);
-        const p = list.find((x) => x.id === featured[key]) || list.find((x) => x.local) || list[0];
+
         opt.value = key;
         $('gallery-topic').append(opt);
         b.dataset.topic = key;
         b.onclick = () => change('topic', key);
         b.setAttribute('aria-label', title);
         b.title = title + ' · ' + list.length + ' 张';
-        if (key !== 'all') {
-          const im = image(p, true);
-          im.alt = '';
-          b.append(im);
-        } else icon(b, 'shuffle');
+        if (key === 'all') icon(b, 'shuffle');
         b.append(el('span', title));
         $('wall-topics').append(b);
       }
@@ -486,11 +555,19 @@
         updateLikes(s);
         note(s.likes.includes(s.id) ? '已加入壁纸历史中的「喜欢的」' : '已取消喜欢');
       };
+      $('live-only').onclick = (e) => {
+        const button = e.currentTarget;
+        button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+        browse('source');
+      };
+      restorePhotos(api.state().photos || []);
+      window.RizhiLive?.start({ merge, filter, labels, state: api.state, image, icon, apply, liveIds });
       return refresh(api.state(), api.today());
     });
   }
   window.RizhiGallery = {
     init,
+    restorePhotos,
     icon,
     refresh,
     apply,
