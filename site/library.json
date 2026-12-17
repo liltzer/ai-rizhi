@@ -1,8 +1,225 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-17T22:35:28+08:00",
+  "exportedAt": "2026-12-18T03:17:38+08:00",
   "articles": [
+    {
+      "id": "rss-808acf29cd40247392f0453b",
+      "title": "b13435",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T03:09:48+08:00",
+      "summary": "common : add --moe-cache-fit to pick the MoE cache arguments ( #34318 ) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size it reads the memory use from the no-alloc load that --fit uses, the free device memory with the margin of --fit-target, the available RAM, the number of CPUs and the device type, and logs the choices in one block with a command line that gives the same result th",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:27+08:00",
+      "checkedAt": "2026-12-18T03:17:27+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-1a8d3ec6ae55cde725b037ff",
+      "title": "b13433",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T02:53:03+08:00",
+      "summary": "models: add Aion Instruct support ( #34205 ) Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct architecture coverage tests. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f tests : add aion to the Metal fusion baseline Co-authored-by: Pascal admin@serveurperso.com Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83032289 macOS/iOS: macOS App",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:27+08:00",
+      "checkedAt": "2026-12-18T03:17:27+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-ee706ac258555a120e8475b6",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "category": "模型进展",
+      "company": "Hugging Face",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T01:52:43+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Hugging Face · 原文",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "author"
+      },
+      "translation": {
+        "title": "Granite Switch 4.1.2：用 Granite Switch 增强 Frontier 模型",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "7db0765b57509aec1f58bcfb4ffc037a05e910af51e3db0b8cc74725d5fe3fb9",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-18T03:20:03+08:00",
+        "style": "natural-zh",
+        "simple": ""
+      }
+    },
+    {
+      "id": "rss-87588e29dd0215bb95082882",
+      "title": "Global post-election report",
+      "category": "模型进展",
+      "company": "OpenAI",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T01:00:00+08:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "OpenAI · 原文",
+          "url": "https://openai.com/index/global-post-election-report"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "选举后全球报告",
+        "summary": "OpenAI 调查 ChatGPT 如何帮助选民在 2026 年找到可靠信息。报告涵盖遏制 AI 滥用和保护选举系统的努力。",
+        "sourceHash": "8375236e1a91f79221f5a0c42bf2375fd2eb89530b80fda791de2933a6438fac",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-18T03:20:03+08:00",
+        "style": "natural-zh",
+        "simple": "OpenAI 调查 ChatGPT 在 2026 年帮助选民获取可靠信息的情况。"
+      }
+    },
+    {
+      "id": "rss-78f8c504bb7bc87e0a2761da",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "category": "产品动态",
+      "company": "Google AI",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T01:00:00+08:00",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:26+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "iOS 上新 Google Finance 应用：实时市场数据和即时洞察",
+        "summary": "新 Google Finance 应用现已上架 iOS。可实时跟踪投资组合并获取即时 AI 洞察。现在下载应用。",
+        "sourceHash": "f7a33b29b96bf017d2b9abee110ec393cd15d74f4b4425bebbfddc01b1cc146a",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-18T03:20:03+08:00",
+        "style": "natural-zh",
+        "simple": "Google 为 iOS 推出新 Finance 应用，提供实时市场数据和 AI 洞察。"
+      }
+    },
+    {
+      "id": "rss-4b512fbdde871c84489d8811",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "category": "图像与设计",
+      "company": "Google AI",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T01:00:00+08:00",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "推出 Biomedicine 嵌入式 Gemma",
+        "summary": "使用 EmbeddingGemma 为生物医学构建私有、多模态搜索和分类，涵盖文本、图像和单细胞数据。",
+        "sourceHash": "dff998304a255c8aa5238bcdc0e9f8583efa4f9060112e50b8cf40c59e4bda7e",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-18T03:20:03+08:00",
+        "style": "natural-zh",
+        "simple": "Google 推出 Biomedicine 嵌入式 Gemma，用于多模态生物医学数据处理。"
+      }
+    },
+    {
+      "id": "rss-d28168283fc4f914ea76ef6e",
+      "title": "b13436: CUDA : support the indexed bias in the FA MMA f16 kernel (#33180)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T22:42:12+08:00",
+      "summary": "Add the bias in the mask loops of the mma kernel and use the kernel for large batches on all GPUs that can run it. The Q heads of a K/V head are not grouped because the bias has a head dimension. Assisted-by: Claude Code Co-authored-by: Flo5k5 Flo5k5@users.noreply.github.com Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13436"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:27+08:00",
+      "checkedAt": "2026-12-18T03:17:27+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-e99ab91a6db5fad816f7c94e",
       "title": "b13418",
@@ -154,6 +371,33 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-5a15cc44fd843126747c0d81",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T17:34:39+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517765.html"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:27+08:00",
+      "checkedAt": "2026-12-18T03:17:27+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:32+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-555026bf66e514e3b100197c",
@@ -317,6 +561,33 @@
       ]
     },
     {
+      "id": "rss-a63494d4114bb39ce606bc04",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T14:04:03+08:00",
+      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517693.html"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:27+08:00",
+      "checkedAt": "2026-12-18T03:17:27+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:33+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "rss-b77d6fce16e72cc54da8c084",
       "title": "b13409",
       "category": "本地部署",
@@ -407,6 +678,33 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-2d3017ceadd9ed06657de609",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "category": "图像与设计",
+      "company": "量子位",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T11:24:00+08:00",
+      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517675.html"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:27+08:00",
+      "checkedAt": "2026-12-18T03:17:27+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:35+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-b05cdca776561b40c9619a55",
@@ -650,6 +948,80 @@
         "translatedAt": "2026-12-17T22:38:32+08:00",
         "style": "natural-zh",
         "simple": "PerfectTed 通过 AI 提升团队效率和品牌影响力。"
+      }
+    },
+    {
+      "id": "rss-995fb32450b59999efcb1b63",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "category": "产品动态",
+      "company": "Hugging Face",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Hugging Face · 原文",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "映射AI评估生态系统：专业知识、访问与开放性",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "f09ccca2c566eb2fd8d207210ed57df951138bc226b67f0e03b5748f9f65c8eb",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-18T03:20:34+08:00",
+        "style": "natural-zh",
+        "simple": ""
+      }
+    },
+    {
+      "id": "rss-41ca1e71c1d1023b9e2cd0d5",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "category": "产品动态",
+      "company": "Hugging Face",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Hugging Face · 原文",
+          "url": "https://huggingface.co/blog/smolswarm"
+        }
+      ],
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "SmolSwarm：通过自我蒸馏学习协作",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "04191bc2cdc24022fa8a86f3bab987012917b1f68032ae02ef548a137f57aa74",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-18T03:20:34+08:00",
+        "style": "natural-zh",
+        "simple": ""
       }
     },
     {
@@ -1049,40 +1421,40 @@
       ]
     },
     {
-      "id": "rss-4cebee8e00bfdb0d777c3d23",
+      "id": "rss-624afa75f327c5f9ad8d2e78",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "category": "模型进展",
-      "company": "Google DeepMind",
+      "company": "Google AI",
       "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:35+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "mode": "source",
       "sources": [
         {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
         }
       ],
-      "collectedAt": "2026-12-17T22:35:23+08:00",
-      "checkedAt": "2026-12-17T22:35:23+08:00",
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T22:35:23+08:00",
+        "checkedAt": "2026-12-18T03:17:26+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Google DeepMind 用 Gemini Titanium 推进前沿网络防御",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "0a60e00aa723445735b2018f5618f2d58cfb5c9de54ce072de14e8513ba26646",
+        "title": "用Gemini Titanium推进前沿网络防御",
+        "summary": "Gemini Titanium是我们具有最先进的网络防御性能的前沿网络安全模型。",
+        "sourceHash": "844f673a2ff215d58f4e669dfec41e6f68464f22fd09ca487953973ccc669e93",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-17T22:38:41+08:00",
+        "translatedAt": "2026-12-18T03:20:34+08:00",
         "style": "natural-zh",
-        "simple": ""
+        "simple": "Gemini Titanium是Google开发的先进网络安全模型。"
       }
     },
     {
@@ -1199,7 +1571,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "checkedAt": "2026-12-18T03:17:25+08:00",
         "pageDate": "2026-12-16",
         "basis": "author"
       },
@@ -1259,7 +1631,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:41+08:00",
+        "checkedAt": "2026-12-18T03:17:37+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1401,7 +1773,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:42+08:00",
+        "checkedAt": "2026-12-18T03:17:37+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1543,7 +1915,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:44+08:00",
+        "checkedAt": "2026-12-18T03:17:38+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1570,7 +1942,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "checkedAt": "2026-12-18T03:17:25+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -1607,7 +1979,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "checkedAt": "2026-12-18T03:17:26+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -1644,7 +2016,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T02:52:39+08:00",
+        "checkedAt": "2026-12-18T03:17:26+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -2052,40 +2424,40 @@
       }
     },
     {
-      "id": "rss-a97f5886210b87424268ae4c",
+      "id": "rss-c6f69cb6981c8bfd8f3562b8",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "category": "模型进展",
-      "company": "Google AI",
+      "company": "Google DeepMind",
       "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:30:00+08:00",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "publishedAt": "2026-12-16T01:53:30+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
       "mode": "source",
       "sources": [
         {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
         }
       ],
-      "collectedAt": "2026-12-17T22:35:23+08:00",
-      "checkedAt": "2026-12-17T22:35:23+08:00",
+      "collectedAt": "2026-12-18T03:17:25+08:00",
+      "checkedAt": "2026-12-18T03:17:25+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T22:35:23+08:00",
+        "checkedAt": "2026-12-18T03:17:26+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Gemini 4助力科学家加速研究",
-        "summary": "Gemini 4与Google Antigravity助力科学家在量子物理、蛋白质生物学和科学模拟领域加速发现。",
-        "sourceHash": "6660a3123b39d3734293299cf3a46bfda236dbac54284c93c33ec41b6700e57f",
+        "title": "Gemini 4如何帮助科学家加速研究",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-17T22:38:54+08:00",
+        "translatedAt": "2026-12-18T03:20:34+08:00",
         "style": "natural-zh",
-        "simple": "Gemini 4帮助科学家更快进行科研发现。"
+        "simple": ""
       }
     },
     {
@@ -34775,122 +35147,6 @@
         "style": "natural-zh",
         "simple": "谷歌与联合国推出新平台，让全球数据更易访问和搜索。"
       }
-    },
-    {
-      "id": "rss-d22acfa5d0cc1d093c4a65f6",
-      "title": "How Cooley is accelerating IPO work with ChatGPT",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-09-17",
-      "publishedAt": "2026-09-17T20:00:00+08:00",
-      "summary": "Cooley built GO Public with ChatGPT Work to bring intelligence to the IPO process, helping lawyers surface issues earlier and focus judgment where it matters most.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/cooley-gopublic"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Cooley 用 ChatGPT 加速 IPO 工作",
-        "summary": "Cooley 利用 ChatGPT Work 构建 GO Public，为 IPO 过程引入智能，帮助律师更早发现潜在问题并聚焦关键判断。",
-        "sourceHash": "7958a7b9eb7d8e5957b38be4de1f9dafb9c2866f60e7bb582c625dbefaddb33c",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:13+08:00",
-        "style": "natural-zh",
-        "simple": "Cooley 用 ChatGPT 提高 IPO 过程效率，帮助律师更早发现问题。"
-      }
-    },
-    {
-      "id": "rss-192794312f979cbd50ee7eab",
-      "title": "Introducing Astra for Law",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-09-17",
-      "publishedAt": "2026-09-17T08:00:00+08:00",
-      "summary": "OpenAI for Law brings frontier intelligence for law, custom firm workflows, connected legal data sources, and legal-grade controls for confidential client work.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/astra-for-law"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "推出 Astra for Law",
-        "summary": "OpenAI for Law 提供前沿法律智能，定制律所工作流程，连接法律数据源，保障客户隐私工作安全。",
-        "sourceHash": "b13f5020b24725dd426c7db93d210b62a1bdf8fec20aebc4826f4cec89654f4c",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:13+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI 推出法律智能工具，帮助律所提升工作效率和数据安全。"
-      }
-    },
-    {
-      "id": "rss-f3899afd4d6a0a2de4790fb5",
-      "title": "Our framework for reporting model misalignment",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-09-17",
-      "publishedAt": "2026-09-17T01:00:00+08:00",
-      "summary": "OpenAI shares a framework for tracking, investigating, and disclosing model misalignment, alongside six reports of unexpected or concerning model behavior.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/model-misalignment-reporting-framework"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "我们的模型偏差报告框架",
-        "summary": "OpenAI 公布一套用于追踪、调查和披露模型偏差的框架，同时发布六份关于意外或令人担忧模型行为的报告。",
-        "sourceHash": "cfc65a2ff4a1e873f85fb333c5aedf9eea9baaaca40a767b101c67dcc23e6405",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:13+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI 释放模型偏差追踪框架，披露六份模型异常行为报告。"
-      }
-    },
-    {
-      "id": "rss-b0366f9850a9d166d4a5ba39",
-      "title": "Helping older adults use AI in everyday life",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-09-17",
-      "publishedAt": "2026-09-17T00:00:00+08:00",
-      "summary": "OpenAI and AARP are bringing free, hands-on ChatGPT workshops to 1,000 older adults across 10 U.S. cities to build practical AI skills safely.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "帮助老年人日常使用AI",
-        "summary": "OpenAI与AARP联合举办免费ChatGPT工作坊，帮助1000名老年人在10个美国城市掌握实用AI技能。",
-        "sourceHash": "8e104d3b3a4009829fe46129779c413e683e51e210b1587ba7f9616bd847f373",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:22+08:00",
-        "style": "natural-zh",
-        "simple": "帮助老年人安全学习使用AI"
-      }
     }
   ],
   "status": {
@@ -34898,21 +35154,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-17T22:35:22+08:00",
-      "finishedAt": "2026-12-17T22:35:28+08:00",
-      "added": 16,
+      "startedAt": "2026-12-18T03:17:25+08:00",
+      "finishedAt": "2026-12-18T03:17:38+08:00",
+      "added": 14,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 16 条。"
+      "message": "检查完成，新增 14 条。"
     },
-    "lastCheckedAt": "2026-12-17T22:35:28+08:00",
-    "lastSuccessfulAt": "2026-12-17T22:35:28+08:00",
-    "latestArticleDate": "2026-12-17",
-    "articles": 1351,
+    "lastCheckedAt": "2026-12-18T03:17:38+08:00",
+    "lastSuccessfulAt": "2026-12-18T03:17:38+08:00",
+    "latestArticleDate": "2026-12-18",
+    "articles": 1359,
     "sources": [
       {
         "name": "AI 超元域",
@@ -34920,7 +35176,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:25+08:00"
+        "checkedAt": "2026-12-18T03:17:28+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -34928,7 +35184,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:25+08:00"
+        "checkedAt": "2026-12-18T03:17:27+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -34936,7 +35192,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:23+08:00"
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -34944,7 +35200,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:25+08:00"
+        "checkedAt": "2026-12-18T03:17:27+08:00"
       },
       {
         "name": "Dify 更新",
@@ -34952,7 +35208,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:27+08:00"
+        "checkedAt": "2026-12-18T03:17:29+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -34960,31 +35216,31 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:25+08:00"
+        "checkedAt": "2026-12-18T03:17:27+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
-        "count": 10,
-        "added": 2,
-        "checkedAt": "2026-12-17T22:35:23+08:00"
+        "count": 8,
+        "added": 3,
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
-        "count": 6,
+        "count": 4,
         "added": 1,
-        "checkedAt": "2026-12-17T22:35:23+08:00"
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "count": 11,
-        "added": 0,
-        "checkedAt": "2026-12-17T22:35:23+08:00"
+        "added": 3,
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -34992,7 +35248,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:24+08:00"
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "OpenAI",
@@ -35000,7 +35256,7 @@
         "ok": true,
         "count": 14,
         "added": 1,
-        "checkedAt": "2026-12-17T22:35:23+08:00"
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -35008,7 +35264,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:25+08:00"
+        "checkedAt": "2026-12-18T03:17:27+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -35016,71 +35272,71 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-17T22:35:25+08:00"
+        "checkedAt": "2026-12-18T03:17:27+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 9,
-        "checkedAt": "2026-12-17T22:35:24+08:00"
+        "added": 3,
+        "checkedAt": "2026-12-18T03:17:27+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 3,
-        "checkedAt": "2026-12-17T22:35:24+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-18T03:17:26+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-17T22:35:28+08:00"
+        "count": 13,
+        "added": 3,
+        "checkedAt": "2026-12-18T03:17:38+08:00"
       }
     ],
-    "lastContentAt": "2026-12-17T22:35:28+08:00",
+    "lastContentAt": "2026-12-18T03:17:38+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
+      "Google DeepMind": {
+        "examined": 39,
+        "kept": 4,
+        "reasons": {
+          "reused": 3,
+          "date": 34,
+          "date_mismatch": 1
+        }
+      },
       "Hugging Face": {
-        "examined": 82,
+        "examined": 84,
         "kept": 11,
         "reasons": {
-          "reused": 11,
-          "date": 71
+          "reused": 6,
+          "date": 73
         }
       },
       "Google AI": {
         "examined": 20,
-        "kept": 10,
-        "reasons": {
-          "reused": 8,
-          "date": 10
-        }
-      },
-      "Google DeepMind": {
-        "examined": 39,
-        "kept": 6,
+        "kept": 8,
         "reasons": {
           "reused": 5,
-          "date": 32,
-          "date_mismatch": 1
+          "date": 12
         }
       },
       "OpenAI": {
-        "examined": 242,
+        "examined": 239,
         "kept": 14,
         "reasons": {
-          "reused": 13,
-          "date": 221,
+          "reused": 11,
+          "date": 218,
           "redated": 5,
           "body_mismatch": 1,
           "title_mismatch": 1
@@ -35104,25 +35360,24 @@
         }
       },
       "量子位": {
-        "examined": 17,
-        "kept": 10,
+        "examined": 20,
+        "kept": 13,
         "reasons": {
-          "reused": 10,
-          "unconfirmed_or_promo": 1,
+          "reused": 7,
           "no_attribution": 5,
-          "too_large": 1
+          "unconfirmed_or_promo": 2
         }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 435,
+      "translated": 437,
       "pending": 1,
-      "total": 436,
+      "total": 438,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 5,
+      "doneThisRun": 9,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-17T22:39:06+08:00",
+      "checkedAt": "2026-12-18T03:20:51+08:00",
       "state": "partial"
     }
   }
