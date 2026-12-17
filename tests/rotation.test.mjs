@@ -28,7 +28,7 @@ w.HTMLDialogElement.prototype.showModal = function () {
 w.HTMLDialogElement.prototype.close = function () {
   this.open = false;
 };
-for (const file of ['reading.js', 'day.js']) w.eval(read(file));
+for (const file of ['reading.js', 'shelf.js', 'editions.js', 'books.js', 'day.js']) w.eval(read(file));
 const state = () => w.RizhiDay.backup(),
   click = (s) => d.querySelector(s).click();
 assert.equal(d.getElementById('day-no').textContent, '15');

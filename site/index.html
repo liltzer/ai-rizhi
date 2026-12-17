@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f3f6fc" />
     <meta
       name="description"
-      content="AI 日知，读懂 AI 工具、变现路径与比赛，关注国内外要闻、游戏和电影。每日摄影与电影静帧，一首诗，一个小故事。"
+      content="AI 日知，读懂 AI 工具、变现路径与比赛，关注国内外要闻、游戏和电影。每日摄影、诗词与故事馆，读笑话、悬疑和真实逸闻。"
     />
     <link
       rel="icon"
@@ -36,33 +36,41 @@
           document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./styles.css?v=20261216-r15" />
-    <script src="./studio.js?v=20261216-r15" defer></script>
-    <script src="./content.js?v=20261216-r15" defer></script>
-    <script src="./catalog.js?v=20261216-r15" defer></script>
-    <link rel="stylesheet" href="./paper.css?v=20261216-r15" />
-    <script src="./topics.js?v=20261216-r15" defer></script>
-    <script src="./plain.js?v=20261216-r15" defer></script>
-    <script src="./reading.js?v=20261216-r15" defer></script>
-    <script src="./landscape.js?v=20261216-r15" defer></script>
-    <link rel="stylesheet" href="./journal.css?v=20261216-r15" />
-    <link rel="stylesheet" href="./album.css?v=20261216-r15" />
-    <link rel="stylesheet" href="./browse.css?v=20261216-r15" />
-    <link rel="stylesheet" href="./sky.css?v=20261216-r15" />
-    <script src="./photo-schema.js?v=20261216-r15" defer></script>
-    <script src="./commons-feed.js?v=20261216-r15" defer></script>
-    <script src="./live.js?v=20261216-r15" defer></script>
-    <script src="./gallery.js?v=20261216-r15" defer></script>
-    <script src="./day.js?v=20261216-r15" defer></script>
-    <link rel="stylesheet" href="./guide.css?v=20261216-r15" />
-    <script src="./guide.js?v=20261216-r15" defer></script>
-    <script src="./app.js?v=20261216-r15" defer></script>
-    <script src="./explore.js?v=20261216-r15" defer></script>
-    <script src="./nebula.js?v=20261216-r15" defer></script>
-    <script src="./galaxy-cpu.js?v=20261216-r15" defer></script>
-    <script src="./galaxy.js?v=20261216-r15" defer></script>
-    <script src="./scroll.js?v=20261216-r15" defer></script>
-    <script src="./album.js?v=20261216-r15" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=20261217-r16" />
+    <script src="./studio.js?v=20261217-r16" defer></script>
+    <script src="./content.js?v=20261217-r16" defer></script>
+    <script src="./catalog.js?v=20261217-r16" defer></script>
+    <link rel="stylesheet" href="./paper.css?v=20261217-r16" />
+    <script src="./topics.js?v=20261217-r16" defer></script>
+    <script src="./plain.js?v=20261217-r16" defer></script>
+    <script src="./reading.js?v=20261217-r16" defer></script>
+    <script src="./landscape.js?v=20261217-r16" defer></script>
+    <link rel="stylesheet" href="./journal.css?v=20261217-r16" />
+    <link rel="stylesheet" href="./album.css?v=20261217-r16" />
+    <link rel="stylesheet" href="./browse.css?v=20261217-r16" />
+    <link rel="stylesheet" href="./sky.css?v=20261217-r16" />
+    <script src="./photo-schema.js?v=20261217-r16" defer></script>
+    <script src="./commons-feed.js?v=20261217-r16" defer></script>
+    <script src="./live.js?v=20261217-r16" defer></script>
+    <script src="./gallery.js?v=20261217-r16" defer></script>
+    <link rel="stylesheet" href="./edition.css?v=20261217-r16" />
+    <script src="./shelf.js?v=20261217-r16" defer></script>
+    <script src="./editions.js?v=20261217-r16" defer></script>
+    <script src="./books.js?v=20261217-r16" defer></script>
+    <script src="./day.js?v=20261217-r16" defer></script>
+    <link rel="stylesheet" href="./guide.css?v=20261217-r16" />
+    <script src="./guide.js?v=20261217-r16" defer></script>
+    <link rel="stylesheet" href="./library.css?v=20261217-r16" />
+    <script src="./woodcuts.js?v=20261217-r16" defer></script>
+    <script src="./webfiction.js?v=20261217-r16" defer></script>
+    <script src="./library.js?v=20261217-r16" defer></script>
+    <script src="./app.js?v=20261217-r16" defer></script>
+    <script src="./explore.js?v=20261217-r16" defer></script>
+    <script src="./nebula.js?v=20261217-r16" defer></script>
+    <script src="./galaxy-cpu.js?v=20261217-r16" defer></script>
+    <script src="./galaxy.js?v=20261217-r16" defer></script>
+    <script src="./scroll.js?v=20261217-r16" defer></script>
+    <script src="./album.js?v=20261217-r16" defer></script>
   </head>
   <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
@@ -260,7 +268,7 @@
             <button data-view="all" class="active" aria-pressed="true">今日精选</button
             ><button data-view="ai">AI 资讯</button><button data-view="world">要闻</button
             ><button data-view="games">主机与 PC</button><button data-view="films">电影</button
-            ><button data-view="books">小说与故事</button
+            ><button data-view="books">故事馆</button
             ><button data-view="discover" aria-pressed="false">
               开源发现 <span id="resource-count">0</span></button
             ><button data-view="tools" aria-pressed="false">工具更新 <span id="tool-count">0</span></button
@@ -292,6 +300,51 @@
               </div>
               <div id="calendar"></div>
             </section>
+            <nav id="library-nav" hidden aria-label="故事馆分区">
+              <button data-room="short" aria-pressed="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 6C9 4 5 4 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14" /></svg
+                >短篇故事
+              </button>
+              <button data-room="novels" aria-pressed="false">
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 20V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M10 3v8l2.5-2 2.5 2V3" /></svg
+                >网文追更
+              </button>
+              <button data-room="press" aria-pressed="false">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20 4H5v14a2 2 0 0 1-4 0V9M3 20h15a2 2 0 0 0 2-2zM9 8h7M9 12h7M9 16h3" /></svg
+                >书刊上新
+              </button>
+              <button data-room="classics" aria-pressed="false">
+                <svg viewBox="0 0 24 24"><path d="M3 4h5v16H3zM10 4h3v16h-3zM15 5l4-1 3 15-4 1Z" /></svg
+                >经典连读
+              </button>
+              <input
+                id="shelf-search"
+                type="search"
+                autocomplete="off"
+                placeholder="搜书名、作者或题材"
+                aria-label="在当前书架搜索"
+                hidden
+              />
+              <button id="press-health" aria-label="查看书源与更新">书源与更新</button>
+            </nav>
+            <div id="library-panel" hidden></div>
+            <div id="shelf-stage">
+              <section id="book-feature" aria-label="选一篇读" hidden>
+                <div id="feature-scene" aria-hidden="true"></div>
+                <button id="feature-read"></button>
+                <div id="feature-pager">
+                  <button id="story-prev" aria-label="上一张封面">←</button>
+                  <span id="feature-counter" aria-live="polite"></span>
+                  <button id="story-next" aria-label="下一张封面">→</button>
+                </div>
+              </section>
+              <section id="incoming" hidden aria-label="最近收录"></section>
+            </div>
+            <div id="digest-tabs" role="group" aria-label="按内容筛选" hidden></div>
+            <button type="button" class="text-button" id="saved-adult" aria-pressed="false" hidden></button>
             <div id="section-filters" class="categories" hidden></div>
             <details id="filters">
               <summary>按主题筛选 · 阅读语言</summary>
@@ -367,6 +420,62 @@
                 <h2 id="list-title">最近七天，值得知道</h2>
               </div>
               <span id="count"></span>
+              <div id="book-controls" hidden>
+                <small id="book-progress"></small>
+                <label><input type="checkbox" id="fresh-only" /> 站内未读</label>
+                <select id="book-length" aria-label="阅读用时">
+                  <option value="all">不限时长</option>
+                  <option value="30">半分钟内</option>
+                  <option value="60">1 分钟内</option>
+                  <option value="long">1 分钟以上</option>
+                </select>
+                <button id="surprise">
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.85"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M3 5C11 5 12 19 20 19M17 16l3 3-3 3M3 19Q7 19 10 14M14 9Q17 5 20 5M17 2l3 3-3 3"
+                    /></svg
+                  >抽一篇
+                </button>
+              </div>
+              <div id="density" role="group" aria-label="阅读布局">
+                <button data-density="cards" title="卡片" aria-label="卡片">
+                  <svg
+                    viewBox="0 0 20 20"
+                    width="17"
+                    height="17"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <rect x="2" y="2" width="6" height="6" rx="1" />
+                    <rect x="12" y="2" width="6" height="6" rx="1" />
+                    <rect x="2" y="12" width="6" height="6" rx="1" />
+                    <rect x="12" y="12" width="6" height="6" rx="1" />
+                  </svg>
+                </button>
+                <button data-density="list" title="紧凑列表" aria-label="紧凑列表">
+                  <svg
+                    viewBox="0 0 20 20"
+                    width="17"
+                    height="17"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                  >
+                    <path d="M3 4h1M3 10h1M3 16h1M8 4h9M8 10h9M8 16h9" />
+                  </svg>
+                </button>
+              </div>
             </div>
             <p id="reading-context" class="reading-context"></p>
             <p id="pending-news" class="notice" hidden></p>
@@ -376,9 +485,11 @@
           <aside class="rail">
             <section class="story-teaser">
               <div class="rail-heading">
-                <span>每日故事</span><button id="story-shelf" class="text-button">全部故事 ↗</button>
+                <span>每日故事</span><button id="story-shuffle" class="text-button">换一篇 ↻</button
+                ><button id="story-shelf" class="text-button">故事馆 ↗</button>
               </div>
-              <button id="story-open"></button>
+              <button id="story-open"></button
+              ><button id="web-novels-link">网文追更 <span>看榜单与连载 →</span></button>
             </section>
             <div class="resource-guide">
               <div class="rail-heading">想用 AI 做什么？</div>
@@ -480,9 +591,25 @@
         <button id="gallery-prev">上一页</button><span></span><button id="gallery-next">下一页</button>
       </div>
     </dialog>
+    <dialog id="periodical-info" aria-label="书源与更新">
+      <div class="dialog-top">
+        <strong>书源与更新</strong><button aria-label="关闭书源" id="close-press">✕</button>
+      </div>
+      <div id="press-stats"></div>
+    </dialog>
+    <dialog id="volume" aria-labelledby="volume-heading">
+      <div class="dialog-top">
+        <div id="volume-heading"></div>
+        <button id="font-minus" aria-label="缩小正文">A−</button
+        ><button id="font-plus" aria-label="放大正文">A＋</button>
+        <button id="volume-close" aria-label="关闭书籍">✕</button>
+        <span id="chapter-progress"></span>
+      </div>
+      <article id="volume-page"></article>
+    </dialog>
     <dialog id="day-dialog" aria-labelledby="day-title">
       <div class="dialog-top">
-        <strong id="day-title"></strong><button id="day-close" aria-label="关闭回看">✕</button>
+        <strong id="day-title"></strong><button id="day-close" aria-label="关闭阅读窗口">✕</button>
       </div>
       <div id="day-body"></div>
     </dialog>

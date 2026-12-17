@@ -46,7 +46,7 @@
     all: '今日',
     ai: 'AI',
     games: '游戏',
-    books: '小说',
+    books: '故事',
     discover: '开源',
     tools: '工具',
     income: '变现',
@@ -99,10 +99,11 @@
     const delta = distance(index - from);
     const start = performance.now();
     const instant = still() || Math.abs(delta) > 1.5 || Math.abs(delta) < 0.01;
-    const duration = Math.min(150, 75 + 65 * Math.abs(delta));
+    const duration = Math.min(180, 100 + 65 * Math.abs(delta));
     function step(now) {
       const t = instant ? 1 : Math.max(0, Math.min(1, (now - start) / duration));
-      layout(from + delta * (1 - (1 - t) ** 3));
+      // Follow the pointer directly. Only ease the last fraction of a turn on release.
+      layout(from + delta * (1 - (1 - t) ** 3 + 1.55 * t * (1 - t) ** 2));
       angle(position);
       frame = t < 1 ? requestAnimationFrame(step) : 0;
     }
@@ -224,10 +225,10 @@
     world: '国内外要闻',
     games: '主机与 PC',
     films: '电影',
-    story: '每日故事',
+    story: '故事馆',
     income: 'AI 变现',
     contests: 'AI 比赛',
-    novel: '小说',
+    novel: '网文追更',
   })) {
     const b = document.createElement('button');
     b.dataset.explore = kind;

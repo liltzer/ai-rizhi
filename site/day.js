@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const { quotes, stories } = window.RizhiReading,
+  const { quotes } = window.RizhiReading,
     art = window.RizhiLandscape,
     gallery = window.RizhiGallery;
   const wallName = (id) =>
@@ -172,12 +172,7 @@
       }
       display(type, s.pinned || s.day === day ? s.id : daily(type, day));
     }
-    const [title, story] = stories[day % stories.length];
-    node('story-open').replaceChildren(
-      make('strong', title),
-      make('span', story.split('\n')[0]),
-      make('b', '读完这个故事 →'),
-    );
+    window.RizhiBooks.initTeaser(day);
     document.dispatchEvent(new CustomEvent('rizhi:day'));
   }
   function change(type) {
@@ -428,18 +423,8 @@
     )
       dialog.close();
   });
-  function storyReader(i) {
-    if (!Number.isInteger(i) || !stories[i]) return;
-    const [title, text] = stories[i];
-    body.replaceChildren(make('small', '日知原创 · 微小说'), make('h2', title));
-    for (const part of text.split('\n')) body.append(make('p', part, 'story-paragraph'));
-    body.append(button('再读一篇 →', () => storyReader((i + 1) % stories.length)));
-    show('每日故事');
-  }
-  node('story-open').onclick = () => storyReader(dayIndex() % stories.length);
   node('story-shelf').onclick = () => document.dispatchEvent(new CustomEvent('rizhi:stories'));
   window.RizhiDay = {
-    storyReader,
     dayIndex,
     backup: () => data,
     restore(raw) {

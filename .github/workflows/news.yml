@@ -49,6 +49,7 @@ jobs:
           node tests/photo-schema.test.mjs
           node tests/topics.test.mjs
           node tests/guide.test.mjs
+          node tests/books.test.mjs
       - name: 验证备份结构与安全边界
         run: python -m unittest discover -s tests -v
       - name: 同步开放图源并保留上次可用结果
@@ -60,6 +61,10 @@ jobs:
       - name: 更新要闻、主机与 PC、电影和小说
         if: steps.changes.outputs.reuse_news != 'true'
         run: python scripts/channels.py
+      - name: 分站更新小说和故事目录
+        run: |
+          python scripts/sync_reading.py
+          python scripts/sync_reading.py --web
       - name: 核对 AI 比赛与截止时间
         run: python scripts/contests.py
       - name: 更新 Hugging Face 与 GitHub 资源目录
@@ -89,7 +94,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/live.json site/library.json site/discovery.json site/channels.json site/contests.json
+          git add site/webfiction.json site/serials.json site/live.json site/library.json site/discovery.json site/channels.json site/contests.json
           if ! git diff --cached --quiet; then
             git commit -m '更新内容与图源状态'
             git push

@@ -132,16 +132,30 @@ fs.mkdirSync(out, { recursive: true });
         await checkWidth();
         if (width < 500) await $(sel).tap();
         else await click(sel);
-        await waitForReading();
+        await waitForReading().catch(async (err) => {
+          console.error(
+            'Failed to reach section',
+            kind,
+            await page.evaluate(() => [
+              scrollY,
+              document.querySelector('#reading').getBoundingClientRect().top,
+              document.documentElement.scrollHeight,
+            ]),
+            errors,
+          );
+          throw err;
+        });
         assert.equal(await $('#sky-directory').getAttribute('aria-expanded'), 'false', kind);
         assert.equal(await entries.count(), 0, kind);
         await checkChannel(view);
         if (view === 'discover' && kind !== 'space')
           assert.equal(await $('[data-kind=' + kind + ']').getAttribute('aria-pressed'), 'true');
         if (kind === 'space') assert.equal(await $('#resource-format').inputValue(), 'space');
-        if (kind === 'story' || kind === 'novel')
-          assert.equal(await txt('#section-filters .active'), kind === 'story' ? '每日故事' : '小说');
-        assert.ok(await $('.news-card').count(), kind);
+        if (kind === 'story') assert.equal(await txt('#section-filters .active'), '全部');
+        if (kind === 'novel') {
+          assert.equal((await txt('#library-nav [aria-pressed=true]')).trim(), '网文追更');
+          await $('.web-card').first().waitFor({ state: 'visible' });
+        } else assert.ok(await $('.news-card').count(), kind);
         await checkWidth();
       }
       await shot('model');
@@ -164,7 +178,7 @@ fs.mkdirSync(out, { recursive: true });
         ['world', '国内要闻'],
         ['games', '主机游戏'],
         ['films', '即将上映'],
-        ['books', '小说'],
+        ['books', '名刊小说'],
       ]) {
         await click('.tabs [data-view=' + view + ']');
         await page.locator('#section-filters').getByText(filter, { exact: true }).click();

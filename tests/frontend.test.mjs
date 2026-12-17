@@ -72,7 +72,20 @@ win.eval(read('site/studio.js'));
 win.eval(read('site/content.js'));
 win.eval(read('site/catalog.js'));
 win.eval(read('site/topics.js'));
-for (const module of ['plain', 'reading', 'landscape', 'day', 'guide', 'app'])
+for (const module of [
+  'plain',
+  'reading',
+  'shelf',
+  'editions',
+  'books',
+  'landscape',
+  'day',
+  'guide',
+  'woodcuts',
+  'webfiction',
+  'library',
+  'app',
+])
   win.eval(read('site/' + module + '.js'));
 win.eval(read('site/explore.js'));
 win.eval(read('site/galaxy.js'));
@@ -232,7 +245,7 @@ explore('films');
 assertView('films');
 explore('story');
 assertView('books');
-assert.equal(doc.querySelector('#section-filters .active').textContent, '每日故事');
+assert.equal(doc.querySelector('#section-filters .active').textContent, '全部');
 explore('space');
 assertView('discover');
 assert.equal(doc.querySelector('#resource-format').value, 'space');
