@@ -1,5 +1,6 @@
 'use strict';
 window.RizhiNovels = ({
+  comic = false,
   el,
   btn,
   link,
@@ -25,24 +26,43 @@ window.RizhiNovels = ({
     limit = 18,
     query = '',
     following = false;
-  const genres = [
-    ['玄幻奇幻', /玄幻|奇幻/, '逸闻趣事'],
-    ['武侠仙侠', /仙侠|武侠/, '治愈短篇'],
-    ['都市', /都市/, '悬疑推理'],
-    ['悬疑', /悬疑|奇闻|灵异/, '恐怖小说'],
-    ['科幻末世', /科幻|末世/, '逸闻趣事'],
-    ['言情', /言情/, '小说'],
-    ['历史', /历史/, '笑话'],
-    ['游戏电竞', /游戏|电竞/, '悬疑推理'],
-    ['无限流', /无限流|诸天/, '恐怖小说'],
-    ['同人', /同人/, '小说'],
-    ['纯爱', /纯爱/, '小说'],
-    ['其他', /.*/, '治愈短篇'],
-  ];
+  const unit = comic ? ' 部' : ' 本',
+    subject = comic ? '漫画' : '网文';
+  let compact = false;
+  try {
+    compact = localStorage.getItem('rizhi-layout-' + subject) === 'list';
+  } catch {}
+  const genres = comic
+    ? [
+        ['冒险热血', /冒险|热血|动作|战斗|格斗|武侠/],
+        ['玄幻奇幻', /奇幻|玄幻|仙侠|魔幻|异能|修真|魔法|异世/],
+        ['恋爱', /爱情|言情|甜宠|恋爱|恋情|情感|浪漫/],
+        ['悬疑推理', /悬疑|恐怖|惊悚|推理|灵异/],
+        ['校园青春', /校园|青春/],
+        ['都市日常', /日常|都市|现代|生活|治愈|职场/],
+        ['搞笑', /搞笑|喜剧|幽默/],
+        ['科幻游戏', /科幻|游戏|电竞|末日|末世/],
+        ['古风穿越', /古风|历史|穿越|宫廷|古代/],
+        ['其他', /.*/],
+      ]
+    : [
+        ['玄幻奇幻', /玄幻|奇幻/, '逸闻趣事'],
+        ['武侠仙侠', /仙侠|武侠/, '治愈短篇'],
+        ['都市', /都市|现实/, '悬疑推理'],
+        ['悬疑', /悬疑|奇闻|灵异/, '恐怖小说'],
+        ['科幻末世', /科幻|末世/, '逸闻趣事'],
+        ['言情', /言情|爱情|古代|婚恋|甜宠|青春|现言|古言/, '小说'],
+        ['历史', /历史|军事/, '笑话'],
+        ['游戏电竞', /游戏|电竞/, '悬疑推理'],
+        ['无限流', /无限流|诸天/, '恐怖小说'],
+        ['同人', /同人|二次元/, '小说'],
+        ['纯爱', /纯爱/, '小说'],
+        ['其他', /.*/, '治愈短篇'],
+      ];
   function unique(rows) {
     const seen = new Map();
     for (const a of rows) {
-      const key = JSON.stringify([a.title.trim(), a.author.trim()]);
+      const key = JSON.stringify([a.title.trim(), (a.author || '').trim()]);
       if (!seen.has(key)) seen.set(key, a);
     }
     return [...seen.values()];
@@ -68,22 +88,25 @@ window.RizhiNovels = ({
     )
       return;
     const [category, , art] = genres.find(([, re]) => re.test(row.kind));
+    const searchable = [row.kind, row.tag].filter(Boolean).join(' ');
     const dateNote = row.date ? (src.name.startsWith('QQ阅读') ? '发布于 ' : '更新于 ') + row.date : '';
     return {
-      id: 'web-' + row.id,
+      id: (comic ? 'comic-' : 'web-') + row.id,
+      comic,
       webNovel: true,
       title: row.title,
       summary: row.summary,
       category,
-      art,
+      art: comic ? { 搞笑: '笑话', 悬疑推理: '恐怖小说' }[category] || '治愈短篇' : art,
       company: src.name,
+      searchable,
       channel: 'section',
       sources: [{ url: u.href }],
       publication: [src.name, row.author].filter(Boolean).join(' · '),
       eventDate: date,
       addedAt: row.addedAt,
       author: row.author,
-      tag: row.tag || row.kind,
+      tag: row.tag && !/人气榜|完结榜/.test(row.tag) ? row.tag : row.kind,
       status: row.status || '状态未标明',
       latest: row.latest || '',
       dateNote,
@@ -97,7 +120,9 @@ window.RizhiNovels = ({
     if (loading || (!force && Date.now() - checked < 60000)) return;
     loading = true;
     try {
-      const res = await fetch('./webfiction.json?t=' + Date.now(), { cache: 'no-store' });
+      const res = await fetch((comic ? './comics.json?t=' : './webfiction.json?t=') + Date.now(), {
+        cache: 'no-store',
+      });
       if (!res.ok) throw Error();
       const data = await res.json();
       const publishers = data.sources.filter((s) => safe(s.url) && s.name && Array.isArray(s.items));
@@ -138,11 +163,11 @@ window.RizhiNovels = ({
   }
   // Original, deterministic jacket art. No publisher covers or feed text in SVG.
   function jacket(row) {
-    const choice = ['玄幻奇幻', '武侠仙侠', '历史'].includes(row.category)
+    const choice = ['冒险热血', '古风穿越', '玄幻奇幻', '武侠仙侠', '历史'].includes(row.category)
       ? 'tower'
-      : ['游戏电竞', '同人', '无限流', '科幻末世'].includes(row.category)
+      : ['科幻游戏', '游戏电竞', '同人', '无限流', '科幻末世'].includes(row.category)
         ? 'orbit'
-        : ['纯爱', '言情'].includes(row.category)
+        : ['恋爱', '校园青春', '纯爱', '言情'].includes(row.category)
           ? 'petals'
           : '';
     if (!choice) return window.rizhiArt({ id: row.id, category: row.art }, true);
@@ -263,7 +288,10 @@ window.RizhiNovels = ({
     const cover = btn('', open, 'web-cover');
     cover.tabIndex = -1;
     cover.setAttribute('aria-label', '阅读简介 ' + row.title);
-    const art = jacket(row);
+    const art =
+      comic && ['其他', '都市日常', '玄幻奇幻'].includes(row.category)
+        ? window.RizhiShowcase.print(row)
+        : jacket(row);
     const prefix = row.title.split(/[：:，！]/)[0];
     const shortTitle = prefix.length < 4 ? row.title : prefix;
     const print = el('strong', shortTitle.length > 12 ? shortTitle.slice(0, 11) + '…' : shortTitle);
@@ -293,7 +321,7 @@ window.RizhiNovels = ({
     const last = el(
       'span',
       row.latest
-        ? '最近章节　' + row.latest
+        ? (comic ? '最近一话　' : '最近章节　') + row.latest
         : row.dateNote || (row.status === '已完结' ? '已完结，可从原站查看目录' : '查看原站目录'),
       'web-latest',
     );
@@ -301,7 +329,7 @@ window.RizhiNovels = ({
     const foot = el('div', null, 'web-foot');
     foot.append(
       el('span', row.company + (row.stale ? ' · 上次记录' : '')),
-      link('原站阅读 ↗', row.sources[0].url),
+      link(comic ? '原站看漫 ↗' : '原站阅读 ↗', row.sources[0].url),
     );
     box.append(cover, meta, intro, last, foot);
     box.onclick = (e) => {
@@ -315,7 +343,7 @@ window.RizhiNovels = ({
     if (!checked) load();
     if (!entries.length)
       return notice(
-        loading ? '正在打开网文书架…' : '本次未能读取榜单。',
+        loading ? '正在打开' + subject + '书架…' : '本次未能读取榜单。',
         loading
           ? null
           : () => {
@@ -335,7 +363,10 @@ window.RizhiNovels = ({
     const hits = base.filter(
       (a) =>
         (!genre || genre === a.category) &&
-        [a.title, a.author, a.tag, a.category, a.summary, a.company].join(' ').toLowerCase().includes(query),
+        [a.title, a.author, a.tag, a.category, a.summary, a.company, a.searchable]
+          .join(' ')
+          .toLowerCase()
+          .includes(query),
     );
     const list = unique(source ? hits : mix(hits));
     const caption = el('div', null, 'library-caption web-caption');
@@ -354,7 +385,10 @@ window.RizhiNovels = ({
         : !selected && sources.some((s) => !s.ok)
           ? '部分书源未更新'
           : '最近同步';
-    caption.append(el('h2', '网文追更'), el('span', list.length + ' 本　·　' + summary + ' ' + fresh));
+    caption.append(
+      el('h2', comic ? '漫画馆' : '网文追更'),
+      el('span', list.length + unit + '　·　' + summary + ' ' + fresh),
+    );
     const controls = el('div', null, 'web-controls');
     const follow = btn(
       '★ 已收藏',
@@ -395,11 +429,47 @@ window.RizhiNovels = ({
       chips.append(b);
     }
     const grid = el('div', null, 'web-grid');
+    const layout = btn(
+      '',
+      () => {
+        compact = !compact;
+        style();
+        try {
+          localStorage.setItem('rizhi-layout-' + subject, compact ? 'list' : 'cards');
+        } catch {}
+      },
+      'shelf-layout',
+    );
+    function style() {
+      grid.classList.toggle('web-list', compact);
+      panel.querySelector('.spotlight')?.toggleAttribute('hidden', compact);
+      layout.textContent = compact ? '▦　卡片' : '☰　列表';
+      layout.setAttribute('aria-label', compact ? '切换到卡片' : '切换到列表');
+    }
+    style();
     const note = el('div', null, 'web-note');
     if (selected) note.append(link('查看' + selected.name + ' ↗', selected.url), '　');
-    else note.append('各站榜单与分类交替展示。');
-    note.append('点书名看简介，正文和付费规则以原站为准。');
+    else note.append(el('span', '共 ' + names.length + ' 个目录　·　本站绘制配图，原站阅读', 'source-note'));
+    note.append(
+      btn(
+        '更多' + subject + '站 ↗',
+        () => {
+          document.getElementById('press-health').click();
+          document.querySelector('#press-stats .outlets a')?.focus({ preventScroll: true });
+          document
+            .querySelector('#press-stats .outlets')
+            ?.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+        },
+        'more-publishers',
+      ),
+      layout,
+    );
     panel.replaceChildren(caption, chips, note, grid);
+    if (!query && !genre && !source && !status && !following && list.length > 1) {
+      const banner = window.RizhiShowcase.banner({ list, api, el, btn, comic });
+      banner.hidden = compact;
+      panel.prepend(banner);
+    }
     let shown = 0;
     const more = btn('', append, 'press-more');
     function append() {
@@ -407,7 +477,7 @@ window.RizhiNovels = ({
       for (const a of list.slice(shown, limit)) grid.append(card(a));
       shown = grid.childElementCount;
       more.hidden = shown === list.length;
-      more.textContent = '再看 ' + Math.min(18, list.length - shown) + ' 本';
+      more.textContent = '再看 ' + Math.min(18, list.length - shown) + unit;
     }
     append();
     panel.append(more);
@@ -424,6 +494,7 @@ window.RizhiNovels = ({
       );
   }
   return {
+    direct: () => window.RizhiShowcase.direct({ comic, el, link }),
     load,
     render,
     reset,

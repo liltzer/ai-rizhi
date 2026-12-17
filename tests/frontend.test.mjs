@@ -82,6 +82,7 @@ for (const module of [
   'day',
   'guide',
   'woodcuts',
+  'showcase',
   'webfiction',
   'library',
   'app',

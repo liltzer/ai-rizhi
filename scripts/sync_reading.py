@@ -124,14 +124,22 @@ if __name__ == '__main__':
     import story_feeds
     import sys
 
-    ranked = '--web' in sys.argv
+    comics = '--comics' in sys.argv
+    ranked = comics or '--web' in sys.argv
     modules = (fiction_feeds, story_feeds)
-    if ranked:
+    if comics:
+        import comic_feeds
+        import extra_comics
+
+        TARGET = TARGET.with_name('comics.json')
+        modules = (comic_feeds, extra_comics)
+    elif ranked:
+        import more_novels
         import qimao_feeds
         import ranked_feeds
 
         TARGET = TARGET.with_name('webfiction.json')
-        modules = (ranked_feeds, qimao_feeds)
+        modules = (ranked_feeds, more_novels, qimao_feeds)
     providers = [(name, url, module.fetch) for module in modules for name, url in module.SOURCES]
     previous = json.loads(TARGET.read_text()) if TARGET.exists() else {}
     data = combine(previous, providers, refresh='--force' in sys.argv, ranked=ranked)

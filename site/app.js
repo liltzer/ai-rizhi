@@ -1106,15 +1106,17 @@ function openArticle(a, choice = language) {
       r = $('#detail-body'),
       link = el(
         'a',
-        a.webNovel
-          ? '去原站看目录 ↗'
-          : a.category === '声音故事'
-            ? '去原站收听 ↗'
-            : a.category === '小说' && !a.id.startsWith('press-')
-              ? '到中国作家网阅读 ↗'
-              : a.releaseDate
-                ? '查看电影介绍 ↗'
-                : '到来源网站阅读全文 ↗',
+        a.comic
+          ? '去原站看漫画 ↗'
+          : a.webNovel
+            ? '去原站看目录 ↗'
+            : a.category === '声音故事'
+              ? '去原站收听 ↗'
+              : a.category === '小说' && !a.id.startsWith('press-')
+                ? '到中国作家网阅读 ↗'
+                : a.releaseDate
+                  ? '查看电影介绍 ↗'
+                  : '到来源网站阅读全文 ↗',
         'resource-launch',
       );
     link.href = safeURL(a.sources[0].url);
@@ -1134,9 +1136,9 @@ function openArticle(a, choice = language) {
     );
     if (a.summary) r.append(el('p', a.summary, 'lead'));
     if (a.webNovel) {
-      $('#detail-label').textContent = '网文追更';
+      $('#detail-label').textContent = a.comic ? '漫画馆' : '网文追更';
       r.append(el('p', [a.tag, a.status, a.length, a.dateNote].filter(Boolean).join('　·　'), 'meta'));
-      if (a.latest) r.append(el('p', '目录最近一章　' + a.latest));
+      if (a.latest) r.append(el('p', (a.comic ? '最近一话　' : '目录最近一章　') + a.latest));
       const origin = el('a', '查看书源 ↗', 'text-button');
       if (safeURL(a.listUrl)) {
         origin.href = safeURL(a.listUrl);
@@ -2007,6 +2009,11 @@ books.init({
     render();
   },
 });
+$('#web-comics-link').onclick = () => {
+  chooseView('books');
+  newsroom.go('comics');
+  $('#reading').scrollIntoView();
+};
 $('#web-novels-link').onclick = () => {
   chooseView('books');
   newsroom.go('novels');

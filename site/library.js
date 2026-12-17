@@ -81,31 +81,37 @@
           timeZone: 'Asia/Shanghai',
         })
       : '尚未成功';
-  const hiddenNav = () => get('reading').dataset.section !== 'books';
+
   let novels,
+    comics,
     savedPage = false;
   function init(context) {
     api = context;
-    novels = window.RizhiNovels({
-      el,
-      btn,
-      link,
-      safe,
-      when,
-      panel,
-      notice,
-      mix,
-      api: { ...api, clear: () => go('novels') },
-      active: () => active && room === 'novels',
-      isSavedPage: () => savedPage,
-      refreshStats: () => {
-        if (modal.open) stats();
-      },
-    });
+    const shelf = (key) =>
+      window.RizhiNovels({
+        comic: key === 'comics',
+        el,
+        btn,
+        link,
+        safe,
+        when,
+        panel,
+        notice,
+        mix,
+        api: { ...api, clear: () => go(key) },
+        active: () => active && room === key,
+        isSavedPage: () => savedPage,
+        refreshStats: () => {
+          if (modal.open) stats();
+        },
+      });
+    novels = shelf('novels');
+    comics = shelf('comics');
   }
   // Keep publisher text as plain text. Never insert feed markup into the page.
   async function load(force = false) {
     if (force || room === 'novels' || savedPage) novels.load(force);
+    if (force || room === 'comics' || savedPage) comics.load(force);
     if (catalogPending || (!force && Date.now() - checked < 60000)) return;
     catalogPending = true;
     try {
@@ -177,7 +183,7 @@
     pageSize = 18;
   }
   function go(next, source = '') {
-    if (!['short', 'novels', 'press', 'classics'].includes(next)) return;
+    if (!['short', 'novels', 'comics', 'press', 'classics'].includes(next)) return;
     room = next;
     publisher = source;
     kind = '';
@@ -185,13 +191,17 @@
     get('search').value = '';
     search = '';
     if (next === 'novels') novels.reset(source);
+    if (next === 'comics') comics.reset(source);
     if (next === 'short') window.RizhiBooks.reset();
     api.render();
   }
   function render(view, q) {
     active = view === 'books';
     savedPage = view === 'saved';
-    if (savedPage) novels.load();
+    if (savedPage) {
+      novels.load();
+      comics.load();
+    }
     nav.hidden = !active;
     get('reading').dataset.room = active ? room : '';
     panel.hidden = !active || room === 'short';
@@ -199,11 +209,13 @@
     if (!finder.hidden) {
       if (finder.value !== get('search').value) finder.value = get('search').value;
       finder.placeholder =
-        room === 'novels'
-          ? '搜书名、作者或题材'
-          : room === 'classics'
-            ? '搜书名、章节或作者'
-            : '搜篇名、作者或书源';
+        room === 'comics'
+          ? '搜漫画、作者或题材'
+          : room === 'novels'
+            ? '搜书名、作者或题材'
+            : room === 'classics'
+              ? '搜书名、章节或作者'
+              : '搜篇名、作者或书源';
     }
     if (!active) return;
     if (search !== q) pageSize = 18;
@@ -214,6 +226,7 @@
     if (room === 'short') renderIncoming();
     if (room === 'press') renderPress();
     if (room === 'novels') novels.render(search);
+    if (room === 'comics') comics.render(search);
     if (room === 'classics') renderClassics();
   }
   nav.onclick = (e) => {
@@ -257,24 +270,25 @@
       ),
     );
     if (offline) body.prepend(el('p', '暂时无法获取新目录。请稍后重试。'));
-    const web = room === 'novels';
+    const web = room === 'novels' ? novels : room === 'comics' ? comics : null;
     if (web)
       body.replaceChildren(
         el('p', '约每四小时检查一次公开榜单与分类。来源暂时打不开时保留上次结果。各平台的排名独立计算。'),
       );
-    for (const src of web ? novels.sources() : sources) {
+    for (const src of web ? web.sources() : sources) {
       const row = el('section');
       row.append(
         link(src.name + ' ↗', src.url),
-        el('span', src.items.length + (web ? ' 本' : ' 篇')),
+        el('span', src.items.length + (room === 'comics' ? ' 部' : web ? ' 本' : ' 篇')),
         el('small', (src.ok ? '上次成功 ' : '本次未更新 · 上次成功 ') + when(src.lastGood)),
         btn('只看这家', () => {
           modal.close();
-          go(web ? 'novels' : 'press', src.name);
+          go(web ? room : 'press', src.name);
         }),
       );
       body.append(row);
     }
+    if (web) body.append(web.direct());
     const refresh = btn(
       catalogPending ? '读取中…' : '重新读取已发布目录',
       () => {
@@ -289,6 +303,7 @@
   get('press-health').onclick = () => {
     stats();
     modal.showModal();
+    modal.scrollTop = 0;
   };
   get('close-press').onclick = () => modal.close();
   function notice(text, handler) {
@@ -412,7 +427,7 @@
     if (classicPending) return;
     classicPending = true;
     try {
-      const res = await fetch('./classics.json?v=20261217-r16');
+      const res = await fetch('./classics.json?v=20261217-r17');
       if (!res.ok) throw Error();
       const data = await res.json();
       titles = data.books.filter(
@@ -629,7 +644,7 @@
   });
   window.addEventListener('pagehide', savePlace);
   window.RizhiLibrary = {
-    current: (a) => novels?.current(a) || a,
+    current: (a) => (a.comic ? comics : novels)?.current(a) || a,
     init,
     load,
     render,

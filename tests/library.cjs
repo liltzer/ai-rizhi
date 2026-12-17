@@ -70,7 +70,7 @@ async function exercise(page, width) {
   await selected('press');
   assert.deepEqual(
     await page.locator('#library-nav [data-room]').evaluateAll((nodes) => nodes.map((n) => n.dataset.room)),
-    ['short', 'novels', 'press', 'classics'],
+    ['short', 'novels', 'comics', 'press', 'classics'],
   );
   assert.deepEqual(await page.locator('.source-chip').allTextContents(), [
     '全部来源',
@@ -220,6 +220,46 @@ async function exercise(page, width) {
   await click('.press-entry .save');
   assert.equal(await $('#save-count').textContent(), '0');
   // Compare the live DOM with this visit's snapshot, not hard-coded rankings.
+  const comics = page.waitForResponse((r) => new URL(r.url()).pathname.endsWith('/comics.json'), {
+    timeout: 30000,
+  });
+  await visit('comics');
+  await selected('comics');
+  const providers = (await (await comics).json()).sources;
+  const series = providers.flatMap((s) => s.items);
+  assert.ok(providers.filter((s) => s.items.length).length >= 2);
+  await $('.web-card').waitFor({ timeout: 20000 });
+  assert.equal(await text('.web-caption h2'), '漫画馆');
+  const firstPick = await text('.spot-open');
+  await click('.spot-next');
+  assert.notEqual(await text('.spot-open'), firstPick);
+  await click('.spot-prev');
+  assert.equal(await text('.spot-open'), firstPick);
+  await click('.spot-open');
+  assert.equal(await text('#detail-label'), '漫画馆');
+  assert.equal(await text('#detail-body h2'), firstPick);
+  await click('#close-detail');
+  await fit('comic recommendations');
+  await click('.shelf-layout');
+  await $('.web-grid.web-list').waitFor();
+  await fit('comic list');
+  await click('.shelf-layout');
+  await click('.more-publishers');
+  assert.ok((await page.locator('#press-stats .outlets a').count()) >= 2);
+  await click('#close-press');
+  const comicTitle = await text('.web-title');
+  await $('#shelf-search').fill(comicTitle);
+  const current = series.find((s) => s.title === comicTitle);
+  assert.equal(await $('.web-foot a').getAttribute('href'), current.url);
+  await click('.web-card .save');
+  await click('.tabs [data-view=saved]');
+  assert.equal(await text('#articles .article-title'), comicTitle);
+  await click('#articles .save');
+  await click('.tabs [data-view=all]');
+  if (width > 960) {
+    await click('#web-comics-link');
+    await selected('comics');
+  }
   const fiction = page.waitForResponse((r) => new URL(r.url()).pathname.endsWith('/webfiction.json'), {
     timeout: 30000,
   });

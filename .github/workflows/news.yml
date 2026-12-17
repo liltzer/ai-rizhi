@@ -25,15 +25,18 @@ jobs:
         with:
           persist-credentials: true
           fetch-depth: 2
-      - name: 判断是否只更新网页展示
+      - name: 判断是否只更新网页或阅读目录
         id: changes
         if: github.event_name == 'push'
         env:
           PREVIOUS: ${{ github.event.before }}
         run: |
-          # Only a known, single-commit presentation change may reuse the last news snapshot.
+          # Reading indexes have their own update step and do not require another news/model run.
           if [ "$(git rev-parse --verify HEAD^ 2>/dev/null)" = "$PREVIOUS" ] &&
-             git diff --quiet "$PREVIOUS" HEAD -- . ':(exclude)site/*.css' ':(exclude)site/*.js' ':(exclude)site/index.html' ':(exclude).github/workflows/news.yml' &&
+             git diff --quiet "$PREVIOUS" HEAD -- . ':(exclude)site/*.css' ':(exclude)site/*.js' ':(exclude)site/index.html' ':(exclude).github/workflows/news.yml' \
+               ':(exclude)site/comics.json' ':(exclude)site/webfiction.json' ':(exclude)site/serials.json' \
+               ':(exclude)scripts/sync_reading.py' ':(exclude)scripts/more_novels.py' ':(exclude)scripts/comic_feeds.py' ':(exclude)scripts/extra_comics.py' \
+               ':(exclude)tests' ':(exclude)README.md' &&
              ! git diff --quiet "$PREVIOUS" HEAD -- site; then
             echo "reuse_news=true" >> "$GITHUB_OUTPUT"
           fi
@@ -61,10 +64,11 @@ jobs:
       - name: 更新要闻、主机与 PC、电影和小说
         if: steps.changes.outputs.reuse_news != 'true'
         run: python scripts/channels.py
-      - name: 分站更新小说和故事目录
+      - name: 分站更新网文、漫画和书刊目录
         run: |
           python scripts/sync_reading.py
           python scripts/sync_reading.py --web
+          python scripts/sync_reading.py --comics
       - name: 核对 AI 比赛与截止时间
         run: python scripts/contests.py
       - name: 更新 Hugging Face 与 GitHub 资源目录
@@ -94,7 +98,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/webfiction.json site/serials.json site/live.json site/library.json site/discovery.json site/channels.json site/contests.json
+          git add site/comics.json site/webfiction.json site/serials.json site/live.json site/library.json site/discovery.json site/channels.json site/contests.json
           if ! git diff --cached --quiet; then
             git commit -m '更新内容与图源状态'
             git push

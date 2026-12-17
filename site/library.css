@@ -1,5 +1,5 @@
 /* A common masthead and two reading modes for the periodicals and classics. */
-#reading:is([data-room='novels'], [data-room='press'], [data-room='classics'])
+#reading:is([data-room='novels'], [data-room='comics'], [data-room='press'], [data-room='classics'])
   .feed
   > :not(#library-nav, #library-panel),
 #reading:not([data-section='books']) #shelf-stage,
