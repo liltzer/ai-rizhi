@@ -1,56 +1,108 @@
 {
-  "generatedAt": "2026-12-17T08:53:34+08:00",
+  "generatedAt": "2026-12-17T10:53:08+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-17T08:53:22+08:00",
+      "checkedAt": "2026-12-17T10:53:00+08:00",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-17T08:53:24+08:00",
+      "checkedAt": "2026-12-17T10:53:03+08:00",
       "ok": true,
-      "count": 17
+      "count": 18
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-17T08:53:25+08:00",
+      "checkedAt": "2026-12-17T10:53:03+08:00",
       "ok": true,
       "count": 6
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-17T08:53:25+08:00",
+      "checkedAt": "2026-12-17T10:53:03+08:00",
       "ok": true,
       "count": 14
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-17T08:53:34+08:00",
+      "checkedAt": "2026-12-17T10:53:08+08:00",
       "ok": true,
       "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-17T08:53:34+08:00",
+      "checkedAt": "2026-12-17T10:53:08+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-17T08:53:34+08:00",
+      "checkedAt": "2026-12-17T10:53:08+08:00",
       "ok": true,
       "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-17T08:53:34+08:00",
+      "checkedAt": "2026-12-17T10:53:08+08:00",
       "ok": true,
       "count": 34
     }
   ],
   "articles": [
+    {
+      "id": "section-55b4872de59badc0c652cd38",
+      "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T09:18:49+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750101.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T10:53:01+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261216/b109636230414e67af67ab662c7b1ff2/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-91acc234f482cf345bf49a71",
+      "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:29:44+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T10:53:01+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261216/b109636230414e67af67ab662c7b1ff2/c.html"
+        }
+      }
+    },
     {
       "id": "section-7a37b1021ee51bee32060a03",
       "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
@@ -71,32 +123,6 @@
         "checkedAt": "2026-12-17T02:52:47+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-0590d06fae23af051d564141",
-      "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社美国迈阿密12月16日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月16日上午，中国国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:22:38+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-17T02:52:47+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261216/53b1081ca5484aa8b158fea339fb6bcf/c.html"
-        }
       }
     },
     {
@@ -338,6 +364,28 @@
         "version": 1,
         "checkedAt": "2026-12-16T13:26:13+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d2cf4cfb08269536af7f1843",
+      "title": "柬埔寨首相：2027年柬经济料增长4.8%",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社金边12月16日电 (张堰林 杨强)柬埔寨首相洪玛奈当地时间16日在金边表示，尽管面临一系列复杂危机，该国经济依然保持韧性，预计今年经济增长率达到4%，2027年将进一步提升至4.8%。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T10:11:28+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750084.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T10:53:01+08:00",
+        "pageDate": "2026-12-17",
         "basis": "attributed"
       }
     },
@@ -2364,6 +2412,70 @@
       "releaseDate": "2027-04-17"
     },
     {
+      "id": "section-91bfa62ba4d0b562b8d9f4b0",
+      "title": "梯 子（小小说）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "在中国作家网阅读小说。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c404017-40852155.html"
+        }
+      ]
+    },
+    {
+      "id": "section-fb1b570c7db6884f0150b62d",
+      "title": "肖不洒：梦幻乐园",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《草原》2026年第10期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418989-40852598.html"
+        }
+      ]
+    },
+    {
+      "id": "section-a9b4ad85925b64bcd657d569",
+      "title": "杨乾：定福庄生活指南（中篇小说）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《朔方》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1203/c418991-40845213.html"
+        }
+      ]
+    },
+    {
+      "id": "section-290f4915f07396db32fbc65e",
+      "title": "齐东：张庆之死",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《上海文学》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418962-40852558.html"
+        }
+      ]
+    },
+    {
       "id": "section-f57c22088029061caf6d8642",
       "title": "风雅人物（小说二题）",
       "company": "中国作家网 · 小说",
@@ -2977,19 +3089,8 @@
       "examined": 10,
       "kept": 6,
       "reasons": {
-        "reused": 4,
+        "reused": 6,
         "date": 3,
-        "no_second_report": 1
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 34,
-      "kept": 13,
-      "reasons": {
-        "low_priority": 16,
-        "reused": 13,
-        "duplicate": 1,
-        "no_attribution": 3,
         "no_second_report": 1
       }
     },
@@ -2997,19 +3098,30 @@
       "examined": 9,
       "kept": 6,
       "reasons": {
-        "reused": 5,
+        "reused": 6,
         "date": 2,
         "no_attribution": 1
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 37,
-      "kept": 17,
+      "examined": 39,
+      "kept": 18,
       "reasons": {
-        "low_priority": 11,
-        "reused": 15,
-        "unconfirmed_or_promo": 2,
-        "no_second_report": 3,
+        "low_priority": 13,
+        "reused": 17,
+        "no_second_report": 4,
+        "no_attribution": 3,
+        "unconfirmed_or_promo": 1
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 38,
+      "kept": 14,
+      "reasons": {
+        "low_priority": 17,
+        "unconfirmed_or_promo": 1,
+        "reused": 12,
+        "duplicate": 2,
         "no_attribution": 4
       }
     },
@@ -3017,10 +3129,10 @@
       "examined": 21,
       "kept": 14,
       "reasons": {
-        "limit": 1,
-        "reused": 10,
-        "no_attribution": 5,
-        "unconfirmed_or_promo": 1
+        "unconfirmed_or_promo": 3,
+        "reused": 14,
+        "no_attribution": 3,
+        "no_second_report": 1
       }
     }
   }
