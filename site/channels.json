@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-17T02:52:55+08:00",
+  "generatedAt": "2026-12-17T08:53:34+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-17T02:52:46+08:00",
+      "checkedAt": "2026-12-17T08:53:22+08:00",
       "ok": true,
       "count": 13
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-17T02:52:49+08:00",
+      "checkedAt": "2026-12-17T08:53:24+08:00",
       "ok": true,
-      "count": 15
+      "count": 17
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-17T02:52:49+08:00",
+      "checkedAt": "2026-12-17T08:53:25+08:00",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-17T02:52:49+08:00",
+      "checkedAt": "2026-12-17T08:53:25+08:00",
       "ok": true,
-      "count": 10
+      "count": 14
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-17T02:52:55+08:00",
+      "checkedAt": "2026-12-17T08:53:34+08:00",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-17T02:52:55+08:00",
+      "checkedAt": "2026-12-17T08:53:34+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-17T02:52:55+08:00",
+      "checkedAt": "2026-12-17T08:53:34+08:00",
       "ok": true,
       "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-17T02:52:55+08:00",
+      "checkedAt": "2026-12-17T08:53:34+08:00",
       "ok": true,
       "count": 34
     }
@@ -338,6 +338,50 @@
         "version": 1,
         "checkedAt": "2026-12-16T13:26:13+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-854ad7a6dd88ae880397e8b8",
+      "title": "“反弹道导弹联盟”会议在巴黎举行",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社巴黎12月16日电 (记者 李洋)“反弹道导弹联盟”会议当地时间16日在巴黎举行。法国总统马克龙与到访的乌克兰总统泽连斯基举行会谈，继续推进联合反弹道导弹计划。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:17:31+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:24+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-35b2a2470e330b5e4f412326",
+      "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社伦敦12月16日电 (记者 欧阳开宇)英国国家统计局16日公布数据显示，英国11月消费者价格指数(CPI)同比涨幅持平于3.6%，未如市场预期小幅上行。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:16:25+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:24+08:00",
+        "pageDate": "2026-12-17",
         "basis": "attributed"
       }
     },
@@ -676,6 +720,50 @@
       }
     },
     {
+      "id": "section-a7c93a4e328fde1f5acddc91",
+      "title": "《跑車浪漫旅7》Spec IV更新背後的展望：系列製作人山內一典專訪",
+      "company": "PlayStation 官方博客",
+      "category": "主机游戏",
+      "channel": "section",
+      "summary": "《跑車浪漫旅7》Spec IV第二部分免費更新現已推出。除了經典原創賽道「秋色環狀賽道」的回歸（現已採用新路線 […]",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:39:42+08:00",
+      "sources": [
+        {
+          "title": "PlayStation 官方博客",
+          "url": "https://blog.zh-hant.playstation.com/2026/12/17/20261217-gt7/"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:23+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "publisher"
+      }
+    },
+    {
+      "id": "section-f6a4d64eb3b7afbd87d005b2",
+      "title": "2026年7款讓PlayStation Indies團隊愛不釋手的獨立遊戲",
+      "company": "PlayStation 官方博客",
+      "category": "主机游戏",
+      "channel": "section",
+      "summary": "從令人難忘的故事與獨特的世界觀，到嶄新的遊戲體驗與意想不到的驚喜，這些在過去一年間推出的優異獨立遊戲，充分展現 […]",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:39:35+08:00",
+      "sources": [
+        {
+          "title": "PlayStation 官方博客",
+          "url": "https://blog.zh-hant.playstation.com/2026/12/17/20261217-indies/"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:23+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "publisher"
+      }
+    },
+    {
       "id": "section-cbd69b3f74dc04bfdf6c2175",
       "title": "PlayStation Blog與一眾好友獻上2026節日祝賀",
       "company": "PlayStation 官方博客",
@@ -864,6 +952,94 @@
           "url": "https://blog.zh-hant.playstation.com/2026/12/07/20261207-wolv/"
         }
       ]
+    },
+    {
+      "id": "section-1977a4382db6848d10a86b82",
+      "title": "《猿公剑》两大核心战斗系统 武器折断也能化作进攻手段",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "近日国产志怪动作RPG《猿公剑》制作人接受日媒GameSpark采访，深度解析本作两大独创战斗机制——“避青入红”的见招拆招体系，以及把武器耐久转化为进攻连招的剑匣系统，揭秘这套融合传统武学与游戏设计的开发思路。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:32:45+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963478.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:27+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d2aa9190845bd7e19cd3c69d",
+      "title": "《恶意不息》12月17日开启Steam公开测试 重做职业系统",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "独立开发商Moon Studios将于12月17日在PC端Steam开启《恶意不息》公开测试，持续至1月11日。这款备受期待的类魂动作角色扮演游戏，目前已在PC端Steam开放抢先体验，玩家超过200万。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:20:01+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963477.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:27+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-088161c77342d8183e5b1c78",
+      "title": "肉鸽动作游戏《天祝我也》将于2027年1月26日登陆Steam",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "开发商Gino Inc. 宣布，动漫风格的3D动作Roguelite游戏《天祝我也》将于2027年1月26日通过Steam登陆PC，售价为16.99美元。游戏发售时将限时打九折，试玩版现已开放。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:16:04+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963476.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:30+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-3cc1d4036a01fb72c969c898",
+      "title": "《污痕圣杯：预言之王》公布 系列最终冒险是一款独立动作RPG",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "开发商Questline和发行商Awaken Realms公布了《污痕圣杯：预言之王》。这是一款独立游戏，也是《污痕圣杯》世界里的最后一场冒险。Questline在Steam页面上介绍了游戏内容。",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T06:05:14+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963474.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:29+08:00",
+        "pageDate": "2026-12-17",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-9e036925e1256024de02fb81",
@@ -1103,6 +1279,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-16T13:26:05+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "film_material"
+      }
+    },
+    {
+      "id": "section-f414a5817fc9facc4dec83d8",
+      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-17T08:53:24+08:00",
         "pageDate": "2026-12-15",
         "basis": "film_material"
       }
@@ -2777,53 +2975,52 @@
   "review": {
     "PlayStation 官方博客": {
       "examined": 10,
-      "kept": 4,
+      "kept": 6,
       "reasons": {
         "reused": 4,
-        "date": 5,
+        "date": 3,
         "no_second_report": 1
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 37,
-      "kept": 15,
-      "reasons": {
-        "low_priority": 11,
-        "reused": 15,
-        "unconfirmed_or_promo": 2,
-        "no_attribution": 4,
-        "limit": 5
-      }
-    },
-    "1905 电影网": {
-      "examined": 10,
-      "kept": 5,
-      "reasons": {
-        "reused": 5,
-        "date": 4,
-        "no_attribution": 1
-      }
-    },
     "中国新闻网 · 时政": {
-      "examined": 41,
+      "examined": 34,
       "kept": 13,
       "reasons": {
-        "low_priority": 15,
+        "low_priority": 16,
+        "reused": 13,
         "duplicate": 1,
-        "limit": 8,
-        "reused": 11,
         "no_attribution": 3,
         "no_second_report": 1
       }
     },
+    "1905 电影网": {
+      "examined": 9,
+      "kept": 6,
+      "reasons": {
+        "reused": 5,
+        "date": 2,
+        "no_attribution": 1
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 37,
+      "kept": 17,
+      "reasons": {
+        "low_priority": 11,
+        "reused": 15,
+        "unconfirmed_or_promo": 2,
+        "no_second_report": 3,
+        "no_attribution": 4
+      }
+    },
     "3DM 单机新闻": {
       "examined": 21,
-      "kept": 10,
+      "kept": 14,
       "reasons": {
-        "unconfirmed_or_promo": 1,
+        "limit": 1,
         "reused": 10,
         "no_attribution": 5,
-        "limit": 5
+        "unconfirmed_or_promo": 1
       }
     }
   }
