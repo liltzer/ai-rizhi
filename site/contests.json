@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T23:43:55+08:00",
+  "generatedAt": "2026-12-19T04:29:23+08:00",
   "items": [
     {
       "id": "codegeist-2026",
@@ -13,7 +13,7 @@
       "deadline": "2026-12-23T04:00:00+08:00",
       "deadlineLabel": "报名截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "cloud9-2026",
@@ -26,7 +26,7 @@
       "deadline": "2027-01-13T03:00:00+08:00",
       "deadlineLabel": "报名截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "k12-literacy-2027",
@@ -39,7 +39,7 @@
       "deadline": "2027-01-20T07:59:00+08:00",
       "deadlineLabel": "报名截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "mdc-speaking-2027",
@@ -52,7 +52,7 @@
       "deadline": "2027-01-20T07:59:00+08:00",
       "deadlineLabel": "投稿截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "twilio-voice-2027",
@@ -65,7 +65,7 @@
       "deadline": "2027-01-26T09:00:00+08:00",
       "deadlineLabel": "报名截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "hkaiiff-2027",
@@ -78,20 +78,7 @@
       "deadline": "2027-03-01T23:59:00+08:00",
       "deadlineLabel": "报名截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
-    },
-    {
-      "id": "eu-china-2027",
-      "title": "中国—欧盟电影节 · AI 影像与未来叙事",
-      "category": "影视与动画",
-      "organizer": "中国—欧盟电影节",
-      "summary": "可投电影、短片、微短剧或数字艺术。2024 年起完成的作品均可考虑，已展映也能投，免报名费。",
-      "deliverable": "交完整片链接、剧照和 AI 创作说明。中文对白要加英文字幕，中国地区还要准备中英文作品和主创简介。",
-      "url": "https://www.eucnff.com/ai-cinema/call-for-entries/",
-      "deadline": "2027-03-16T06:59:00+08:00",
-      "deadlineLabel": "报名截止",
-      "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "runway-design-2027",
@@ -104,7 +91,7 @@
       "deadline": "2027-04-05T23:59:59+08:00",
       "deadlineLabel": "投稿截止",
       "status": "ongoing",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "runway-film-2027",
@@ -117,6 +104,19 @@
       "deadline": "2027-04-05T23:59:59+08:00",
       "deadlineLabel": "投稿截止",
       "status": "ongoing",
+      "checkedAt": "2026-12-19T04:29:23+08:00"
+    },
+    {
+      "id": "eu-china-2027",
+      "title": "中国—欧盟电影节 · AI 影像与未来叙事",
+      "category": "影视与动画",
+      "organizer": "中国—欧盟电影节",
+      "summary": "可投电影、短片、微短剧或数字艺术。2024 年起完成的作品均可考虑，已展映也能投，免报名费。",
+      "deliverable": "交完整片链接、剧照和 AI 创作说明。中文对白要加英文字幕，中国地区还要准备中英文作品和主创简介。",
+      "url": "https://www.eucnff.com/ai-cinema/call-for-entries/",
+      "deadline": "2027-03-16T06:59:00+08:00",
+      "deadlineLabel": "报名截止",
+      "status": "verify",
       "checkedAt": "2026-12-18T23:43:55+08:00"
     },
     {
@@ -130,7 +130,20 @@
       "deadline": "2027-05-05T23:59:00+08:00",
       "deadlineLabel": "报名截止",
       "status": "verify",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
+    },
+    {
+      "id": "devpost-nebiusaibuilderhackathon",
+      "title": "Nebius AI Builder Hackathon",
+      "category": "应用开发",
+      "organizer": "nebius",
+      "summary": "Devpost 管理的线上 AI 挑战。平台列出的交稿结束日为 2027-03-11，时区和报名资格见赛事规则。",
+      "deliverable": "先打开官网的 Requirements 查看要做什么，再按 What to Submit 核对必交材料。",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "deadline": null,
+      "deadlineLabel": "投稿截止",
+      "status": "verify",
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     },
     {
       "id": "jciaff-2027",
@@ -143,72 +156,72 @@
       "deadline": null,
       "deadlineLabel": "报名截止",
       "status": "verify",
-      "checkedAt": "2026-12-18T23:43:55+08:00"
+      "checkedAt": "2026-12-19T04:29:23+08:00"
     }
   ],
   "sources": [
     {
       "name": "中国—欧盟电影节 · AI 影像与未来叙事",
       "url": "https://www.eucnff.com/ai-cinema/call-for-entries/",
-      "ok": true,
+      "ok": false,
       "checkedAt": "2026-12-18T23:43:55+08:00",
-      "count": 1
+      "count": 0
     },
     {
       "name": "香港 AI 国际电影节 · 电影与互动作品",
       "url": "https://www.hkaiiff.org/zh-hans/festival/2027/documents/entry-guide",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "中日国际动画 AI 电影节 · 不足一分钟也能投",
       "url": "https://www.jciaff.net/cn/",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "Runway AI Festival · 叙事短片",
       "url": "https://aif.runwayml.com/submit/film",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "Runway AI Festival · 平面与产品设计",
       "url": "https://aif.runwayml.com/submit/design",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "未来设计师 · 高校 AIGC 生成设计",
       "url": "https://ncda.org.cn/dsjs/dsnr/fmtsd/",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "把英语说慢，听起来还像本人",
       "url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "从朗读录音里找出影响阅读表现的线索",
       "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
+      "checkedAt": "2026-12-19T04:29:23+08:00",
       "count": 1
     },
     {
       "name": "Devpost · 线上 AI 赛",
       "url": "https://devpost.com/api/hackathons?status%5B%5D=open&themes%5B%5D=Machine%20Learning%2FAI&per_page=40",
       "ok": true,
-      "checkedAt": "2026-12-18T23:43:55+08:00",
-      "count": 3
+      "checkedAt": "2026-12-19T04:29:23+08:00",
+      "count": 4
     }
   ]
 }

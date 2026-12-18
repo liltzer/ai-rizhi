@@ -1,8 +1,114 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-18T23:42:58+08:00",
+  "exportedAt": "2026-12-19T04:28:38+08:00",
   "articles": [
+    {
+      "id": "rss-d3f6cf895b4ce8c810f6c0ae",
+      "title": "v0.49.3",
+      "category": "ComfyUI 工作流",
+      "company": "ComfyUI 更新",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T03:03:43+08:00",
+      "summary": "ComfyUI v0.49.3",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "ComfyUI 更新 · 原文",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:28+08:00",
+      "checkedAt": "2026-12-19T04:28:28+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-19d635a98d3ebde458803b7c",
+      "title": "b13467",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T03:01:24+08:00",
+      "summary": "tests : split test-backend-ops into one file per op group ( #35075 ) tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp, other.cpp and main.cpp. Each group file holds its test structs and registers its eval and perf cases with add_eval_cases_() / add_perf_cases_(). The test cases are unchanged; only the order between the groups changes. The group of a test is the group of the op of its output tensor, the op that -o matches, from the table in test_op_group(). The table sits next to a static",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:29+08:00",
+      "checkedAt": "2026-12-19T04:28:29+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-4f3661a5955767928c8c801b",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "编程与 Agent",
+      "company": "Google AI",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T00:00:00+08:00",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:27+08:00",
+      "checkedAt": "2026-12-19T04:28:27+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "Google 2026 年回顾：代理时代的研究突破",
+        "summary": "回顾 Google 一年的进展，展示了如何改变人们的工作、创作和解决问题的方式。",
+        "sourceHash": "f5f4c28d8a2218b53d6e17817d19e44ea3138d175c6f969fa5d1503252275685",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-19T04:31:18+08:00",
+        "style": "natural-zh",
+        "simple": "Google 2026 年回顾：代理时代的研究突破"
+      }
+    },
+    {
+      "id": "rss-88025a066ce02832c2d2747d",
+      "title": "b13468: jinja : fix dictsort to return list of tuples (#35099)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T21:05:51+08:00",
+      "summary": "dictsort sanity test dictsort returns a list of tuples",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:29+08:00",
+      "checkedAt": "2026-12-19T04:28:29+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-182ff1cbef59848416b4a7af",
       "title": "b13465: ggml-hip : compress the embedded device code by default (#35094)",
@@ -25,6 +131,43 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-88f5bfc0a828ea1a25fbd3da",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "category": "编程与 Agent",
+      "company": "OpenAI",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T19:30:00+08:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "OpenAI · 原文",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:27+08:00",
+      "checkedAt": "2026-12-19T04:28:27+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T04:28:27+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "保持同步：测量代理中介 AI 研究中的人类监督",
+        "summary": "OpenAI 测量 AI 研究中的人类监督，跟踪 Codex 在设计实验时的决策，以及研究人员识别这些决策的频率。",
+        "sourceHash": "50a7278b237f4e320d372055f06500c6f5a87aec4005f243082757993ba2a8e6",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-19T04:31:18+08:00",
+        "style": "natural-zh",
+        "simple": "OpenAI 跟踪 AI 研究中人类对 AI 的监督"
+      }
     },
     {
       "id": "rss-2b8a02d82bd53e7522b5fed9",
@@ -94,6 +237,60 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-48eb9704d67b3868950be287",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T17:38:37+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517873.html"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:29+08:00",
+      "checkedAt": "2026-12-19T04:28:29+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T04:28:31+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-5de56de2333fbd90e9a57ab1",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T17:32:41+08:00",
+      "summary": "还是算力的问题",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/517864.html"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:29+08:00",
+      "checkedAt": "2026-12-19T04:28:29+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T04:28:32+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-cb05302e6cd6a62a7c3acf70",
@@ -255,6 +452,43 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-59a3bc9939b05d6be576fd5b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "category": "视频与动画",
+      "company": "OpenAI",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T16:00:00+08:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "OpenAI · 原文",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ],
+      "collectedAt": "2026-12-19T04:28:27+08:00",
+      "checkedAt": "2026-12-19T04:28:27+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "推出 GPT-Live-1.2 带全双工视频",
+        "summary": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频功能。它能同时看到你分享的内容并实时响应。",
+        "sourceHash": "7458585cc6f286dcd1a880eb09184b440bf44e8808f33f5fdf5674bb28954357",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-19T04:31:18+08:00",
+        "style": "natural-zh",
+        "simple": "GPT-Live-1.2 支持实时视频交互"
+      }
     },
     {
       "id": "rss-e22dc7205555ed58b44b8506",
@@ -840,7 +1074,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:27+08:00",
         "pageDate": "2026-12-18",
         "basis": "author"
       },
@@ -877,7 +1111,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -914,7 +1148,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:26+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -951,7 +1185,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -1209,7 +1443,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:32+08:00",
+        "checkedAt": "2026-12-19T04:28:35+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1397,7 +1631,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:33+08:00",
+        "checkedAt": "2026-12-19T04:28:36+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1516,7 +1750,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:35+08:00",
+        "checkedAt": "2026-12-19T04:28:36+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1787,7 +2021,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:27+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -1824,7 +2058,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -2236,40 +2470,40 @@
       ]
     },
     {
-      "id": "rss-624afa75f327c5f9ad8d2e78",
+      "id": "rss-4cebee8e00bfdb0d777c3d23",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "category": "模型进展",
-      "company": "Google AI",
+      "company": "Google DeepMind",
       "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-17T00:00:35+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
       "mode": "source",
       "sources": [
         {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
         }
       ],
-      "collectedAt": "2026-12-18T23:42:52+08:00",
-      "checkedAt": "2026-12-18T23:42:52+08:00",
+      "collectedAt": "2026-12-19T04:28:27+08:00",
+      "checkedAt": "2026-12-19T04:28:27+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T23:42:52+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Gemini Titanium 推动前沿网络防御",
-        "summary": "Gemini Titanium 是我们的前沿网络安全模型，具备最先进的网络防御性能。",
-        "sourceHash": "844f673a2ff215d58f4e669dfec41e6f68464f22fd09ca487953973ccc669e93",
+        "title": "用 Gemini Titanium 推动前沿网络防御",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "0a60e00aa723445735b2018f5618f2d58cfb5c9de54ce072de14e8513ba26646",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-18T23:45:04+08:00",
+        "translatedAt": "2026-12-19T04:31:18+08:00",
         "style": "natural-zh",
-        "simple": "Gemini Titanium 是一款先进的网络安全模型，用于提升网络防御能力。"
+        "simple": ""
       }
     },
     {
@@ -2386,7 +2620,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-16",
         "basis": "author"
       },
@@ -2446,7 +2680,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:37+08:00",
+        "checkedAt": "2026-12-19T04:28:37+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2588,7 +2822,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:37+08:00",
+        "checkedAt": "2026-12-19T04:28:38+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2730,7 +2964,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:38+08:00",
+        "checkedAt": "2026-12-19T04:28:38+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2757,7 +2991,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:25+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -2794,7 +3028,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:26+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -2831,7 +3065,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T03:17:26+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -3239,40 +3473,40 @@
       }
     },
     {
-      "id": "rss-c6f69cb6981c8bfd8f3562b8",
+      "id": "rss-a97f5886210b87424268ae4c",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "category": "模型进展",
-      "company": "Google DeepMind",
+      "company": "Google AI",
       "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:53:30+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "publishedAt": "2026-12-16T01:30:00+08:00",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "mode": "source",
       "sources": [
         {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ],
-      "collectedAt": "2026-12-18T23:42:52+08:00",
-      "checkedAt": "2026-12-18T23:42:52+08:00",
+      "collectedAt": "2026-12-19T04:28:27+08:00",
+      "checkedAt": "2026-12-19T04:28:27+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T23:42:52+08:00",
+        "checkedAt": "2026-12-19T04:28:28+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Gemini 4 帮助科学家加速研究",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
+        "title": "Gemini 4助力科学家加速研究",
+        "summary": "Gemini 4与Google Antigravity助力科学家在量子物理、蛋白质生物学和科学模拟领域加速发现。",
+        "sourceHash": "6660a3123b39d3734293299cf3a46bfda236dbac54284c93c33ec41b6700e57f",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-18T23:45:04+08:00",
+        "translatedAt": "2026-12-19T04:31:29+08:00",
         "style": "natural-zh",
-        "simple": ""
+        "simple": "Gemini 4帮助科学家更快进行科研发现。"
       }
     },
     {
@@ -35850,122 +36084,6 @@
         "style": "natural-zh",
         "simple": ""
       }
-    },
-    {
-      "id": "rss-2ad49dd9b65fe3aef9a78421",
-      "title": "New experts join Google’s AI & Economy team",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-09-18",
-      "publishedAt": "2026-09-18T22:00:00+08:00",
-      "summary": "We are expanding our AI & Economy team with world-class academic advisors, fellows, and core internal researchers.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Google 增加 AI 与经济团队专家",
-        "summary": "Google 通过引入顶尖的学术顾问、 fellows 和核心研究人员来扩大 AI 与经济团队。",
-        "sourceHash": "11c87ab263948b460080b450596d976d21342060777d368d4c8a4f7c86fe16b7",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:02+08:00",
-        "style": "natural-zh",
-        "simple": "Google 增加 AI 与经济团队专家。"
-      }
-    },
-    {
-      "id": "rss-332bec2b752a921dc0773eff",
-      "title": "Co-creating the future of fashion with Google",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-09-18",
-      "publishedAt": "2026-09-18T21:00:00+08:00",
-      "summary": "Google worked side-by-side with designers Jane Wade and Sergio Hudson to custom-design Google Flow tools to prep for NYFW.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "与 Google 共创时尚未来",
-        "summary": "Google 与设计师 Jane Wade 和 Sergio Hudson 合作，定制 Google Flow 工具，为纽约时装周做准备。",
-        "sourceHash": "37594fe503a20c8c2165de454ed299174831dc9a079a137f30870daab2566d9a",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:02+08:00",
-        "style": "natural-zh",
-        "simple": "Google 与设计师合作定制工具为纽约时装周做准备。"
-      }
-    },
-    {
-      "id": "rss-a00923bf4ddda715364788a2",
-      "title": "Introducing the Australian Youth Safety Blueprint",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-09-18",
-      "publishedAt": "2026-09-18T20:00:00+08:00",
-      "summary": "OpenAI introduces the Australian Youth Safety Blueprint, a six-pillar roadmap for safer AI experiences that protect and empower young people.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/australian-youth-safety-blueprint"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "介绍澳大利亚青少年安全蓝图",
-        "summary": "OpenAI 推出澳大利亚青少年安全蓝图，这是一个六支柱路线图，旨在创造更安全的 AI 体验，保护和赋能年轻人。",
-        "sourceHash": "91615cfb1a9ead99d8a29e87f98cc65999dea91515ab59dd22c11c3a60d6adcb",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:02+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI 推出澳大利亚青少年安全蓝图。"
-      }
-    },
-    {
-      "id": "rss-57bb3f72439b837e28ac1b35",
-      "title": "Making global data easier to explore",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-09-18",
-      "publishedAt": "2026-09-18T04:00:00+08:00",
-      "summary": "Google and the UN system have launched the UN System Data Commons, a new open platform making global statistics accessible and easy to search.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "让全球数据更易探索",
-        "summary": "谷歌与联合国系统联合推出联合国系统数据共同体，新平台让全球统计数据更易获取和搜索。",
-        "sourceHash": "3688ab4c0c09e80f3f0d0cc7f231d405665cf07d92828781525e9a0ff6e8bf3e",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:37:13+08:00",
-        "style": "natural-zh",
-        "simple": "谷歌与联合国推出新平台，让全球数据更易访问和搜索。"
-      }
     }
   ],
   "status": {
@@ -35973,29 +36091,29 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-18T23:42:51+08:00",
-      "finishedAt": "2026-12-18T23:42:58+08:00",
-      "added": 9,
+      "startedAt": "2026-12-19T04:28:27+08:00",
+      "finishedAt": "2026-12-19T04:28:38+08:00",
+      "added": 10,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 9 条。"
+      "message": "检查完成，新增 10 条。"
     },
-    "lastCheckedAt": "2026-12-18T23:42:58+08:00",
-    "lastSuccessfulAt": "2026-12-18T23:42:58+08:00",
-    "latestArticleDate": "2026-12-18",
-    "articles": 1392,
+    "lastCheckedAt": "2026-12-19T04:28:38+08:00",
+    "lastSuccessfulAt": "2026-12-19T04:28:38+08:00",
+    "latestArticleDate": "2026-12-19",
+    "articles": 1396,
     "sources": [
       {
         "name": "AI 超元域",
         "url": "https://www.aivi.fyi/feed.xml",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:54+08:00"
+        "checkedAt": "2026-12-19T04:28:30+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -36003,15 +36121,15 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:54+08:00"
+        "checkedAt": "2026-12-19T04:28:30+08:00"
       },
       {
         "name": "ComfyUI 更新",
         "url": "https://github.com/Comfy-Org/ComfyUI/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-18T23:42:52+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-19T04:28:28+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -36019,7 +36137,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:54+08:00"
+        "checkedAt": "2026-12-19T04:28:30+08:00"
       },
       {
         "name": "Dify 更新",
@@ -36027,7 +36145,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:56+08:00"
+        "checkedAt": "2026-12-19T04:28:32+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -36035,15 +36153,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:53+08:00"
+        "checkedAt": "2026-12-19T04:28:29+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
-        "count": 8,
-        "added": 1,
-        "checkedAt": "2026-12-18T23:42:52+08:00"
+        "count": 9,
+        "added": 2,
+        "checkedAt": "2026-12-19T04:28:28+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -36051,15 +36169,15 @@
         "ok": true,
         "count": 4,
         "added": 1,
-        "checkedAt": "2026-12-18T23:42:52+08:00"
+        "checkedAt": "2026-12-19T04:28:28+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "count": 15,
-        "added": 1,
-        "checkedAt": "2026-12-18T23:42:52+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-19T04:28:28+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -36067,15 +36185,15 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:53+08:00"
+        "checkedAt": "2026-12-19T04:28:28+08:00"
       },
       {
         "name": "OpenAI",
         "url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "count": 14,
-        "added": 0,
-        "checkedAt": "2026-12-18T23:42:52+08:00"
+        "count": 16,
+        "added": 2,
+        "checkedAt": "2026-12-19T04:28:28+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -36083,7 +36201,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:53+08:00"
+        "checkedAt": "2026-12-19T04:28:30+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -36091,74 +36209,74 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-18T23:42:54+08:00"
+        "checkedAt": "2026-12-19T04:28:30+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 4,
-        "checkedAt": "2026-12-18T23:42:53+08:00"
+        "added": 2,
+        "checkedAt": "2026-12-19T04:28:29+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 2,
-        "checkedAt": "2026-12-18T23:42:53+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-19T04:28:29+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 13,
-        "added": 0,
-        "checkedAt": "2026-12-18T23:42:58+08:00"
+        "count": 15,
+        "added": 2,
+        "checkedAt": "2026-12-19T04:28:38+08:00"
       }
     ],
-    "lastContentAt": "2026-12-18T23:42:58+08:00",
+    "lastContentAt": "2026-12-19T04:28:38+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
-      "Hugging Face": {
-        "examined": 87,
-        "kept": 15,
+      "Google DeepMind": {
+        "examined": 40,
+        "kept": 4,
         "reasons": {
-          "reused": 14,
-          "date": 72
+          "reused": 3,
+          "date": 35,
+          "date_mismatch": 1
         }
       },
       "Google AI": {
         "examined": 20,
-        "kept": 8,
+        "kept": 9,
         "reasons": {
-          "reused": 6,
-          "date": 12
+          "reused": 5,
+          "date": 11
+        }
+      },
+      "Hugging Face": {
+        "examined": 87,
+        "kept": 15,
+        "reasons": {
+          "reused": 10,
+          "date": 72
         }
       },
       "OpenAI": {
-        "examined": 239,
-        "kept": 14,
+        "examined": 242,
+        "kept": 16,
         "reasons": {
-          "reused": 13,
+          "reused": 11,
           "date": 218,
           "redated": 5,
-          "body_mismatch": 1,
-          "title_mismatch": 1
-        }
-      },
-      "Google DeepMind": {
-        "examined": 39,
-        "kept": 4,
-        "reasons": {
-          "reused": 3,
-          "date": 34,
-          "date_mismatch": 1
+          "title_mismatch": 1,
+          "body_mismatch": 2
         }
       },
       "ComfyUI 官方博客": {
@@ -36171,32 +36289,33 @@
       },
       "AI 超元域": {
         "examined": 10,
-        "kept": 2,
+        "kept": 1,
         "reasons": {
-          "reused": 2,
-          "date": 7,
+          "reused": 1,
+          "date": 8,
           "no_attribution": 1
         }
       },
       "量子位": {
-        "examined": 20,
-        "kept": 13,
+        "examined": 23,
+        "kept": 15,
         "reasons": {
-          "reused": 13,
-          "no_attribution": 5,
-          "unconfirmed_or_promo": 2
+          "reused": 7,
+          "no_attribution": 6,
+          "no_second_report": 1,
+          "unconfirmed_or_promo": 1
         }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 442,
+      "translated": 441,
       "pending": 0,
-      "total": 442,
+      "total": 441,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 3,
+      "doneThisRun": 5,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-18T23:45:04+08:00",
+      "checkedAt": "2026-12-19T04:31:29+08:00",
       "state": "ready"
     }
   }
