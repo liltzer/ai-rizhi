@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-19T04:28:52+08:00",
+  "generatedAt": "2026-12-19T07:52:25+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-19T04:28:42+08:00",
+      "checkedAt": "2026-12-19T07:52:18+08:00",
       "ok": true,
       "count": 28
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-19T04:28:45+08:00",
+      "checkedAt": "2026-12-19T07:52:20+08:00",
       "ok": true,
-      "count": 27
+      "count": 28
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-19T04:28:45+08:00",
+      "checkedAt": "2026-12-19T07:52:21+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-19T04:28:45+08:00",
+      "checkedAt": "2026-12-19T07:52:21+08:00",
       "ok": true,
-      "count": 26
+      "count": 27
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-19T04:28:52+08:00",
+      "checkedAt": "2026-12-19T07:52:25+08:00",
       "ok": true,
       "count": 7
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-19T04:28:52+08:00",
+      "checkedAt": "2026-12-19T07:52:25+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-19T04:28:52+08:00",
+      "checkedAt": "2026-12-19T07:52:25+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-19T04:28:52+08:00",
+      "checkedAt": "2026-12-19T07:52:25+08:00",
       "ok": true,
       "count": 37
     }
@@ -664,6 +664,28 @@
         "version": 1,
         "checkedAt": "2026-12-18T16:43:03+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-bfe3f9aebf00afe8bae4ce4a",
+      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T07:04:51+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T07:52:19+08:00",
+        "pageDate": "2026-12-19",
         "basis": "attributed"
       }
     },
@@ -1498,6 +1520,28 @@
           "url": "https://blog.zh-hant.playstation.com/2026/12/07/20261207-wolv/"
         }
       ]
+    },
+    {
+      "id": "section-9369bcc62cd7fb00824f502e",
+      "title": "《007：初露锋芒》续作开发中 IOI继续操刀、销量突破500万",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "IO互动与亚马逊米高梅影业宣布，广受好评的《007：初露锋芒》续作正在开发中，目标是扩展玩家在系列首作中所喜爱的一切。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T07:10:30+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963661.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T07:52:22+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-b0aeba58d7c24b49ca3563b1",
@@ -4044,40 +4088,40 @@
       "kept": 7,
       "reasons": {
         "reused": 7,
-        "date": 2,
+        "no_attribution": 1,
+        "unconfirmed_or_promo": 1,
         "no_second_report": 1
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 52,
+      "kept": 28,
+      "reasons": {
+        "reused": 28,
+        "low_priority": 17,
+        "no_attribution": 5,
+        "no_second_report": 2
       }
     },
     "中国新闻网 · 国际": {
       "examined": 48,
-      "kept": 27,
-      "reasons": {
-        "reused": 20,
-        "low_priority": 8,
-        "limit": 5,
-        "no_second_report": 3,
-        "no_attribution": 5
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 53,
       "kept": 28,
       "reasons": {
-        "reused": 19,
-        "low_priority": 17,
-        "no_attribution": 5,
-        "no_second_report": 2,
-        "limit": 1
+        "low_priority": 7,
+        "reused": 27,
+        "limit": 3,
+        "no_second_report": 5,
+        "no_attribution": 5
       }
     },
     "3DM 单机新闻": {
       "examined": 33,
-      "kept": 26,
+      "kept": 27,
       "reasons": {
         "unconfirmed_or_promo": 1,
-        "reused": 21,
+        "reused": 26,
         "no_second_report": 2,
-        "no_attribution": 4
+        "no_attribution": 3
       }
     }
   }
