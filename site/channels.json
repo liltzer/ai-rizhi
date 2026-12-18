@@ -1,56 +1,78 @@
 {
-  "generatedAt": "2026-12-18T07:02:10+08:00",
+  "generatedAt": "2026-12-18T10:08:33+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-18T07:02:00+08:00",
+      "checkedAt": "2026-12-18T10:08:16+08:00",
       "ok": true,
-      "count": 19
+      "count": 20
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-18T07:02:02+08:00",
+      "checkedAt": "2026-12-18T10:08:18+08:00",
       "ok": true,
-      "count": 21
+      "count": 26
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-18T07:02:02+08:00",
+      "checkedAt": "2026-12-18T10:08:20+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-18T07:02:02+08:00",
+      "checkedAt": "2026-12-18T10:08:20+08:00",
       "ok": true,
-      "count": 23
+      "count": 26
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-18T07:02:10+08:00",
+      "checkedAt": "2026-12-18T10:08:33+08:00",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-18T07:02:10+08:00",
+      "checkedAt": "2026-12-18T10:08:33+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-18T07:02:10+08:00",
+      "checkedAt": "2026-12-18T10:08:33+08:00",
       "ok": true,
       "count": 18
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-18T07:02:10+08:00",
+      "checkedAt": "2026-12-18T10:08:33+08:00",
       "ok": true,
-      "count": 34
+      "count": 37
     }
   ],
   "articles": [
+    {
+      "id": "section-a8bafbf159ce2e602a15e4cf",
+      "title": "时政微纪录丨习主席的迈阿密时间",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团(G20)领导人第二十一次峰会。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T10:05:52+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750780.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:17+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-58ee8ca3d1588e3a645b28d8",
       "title": "德国专家：中国倡议为全球经济治理改革注入新动力",
@@ -470,6 +492,120 @@
         "version": 1,
         "checkedAt": "2026-12-17T15:09:01+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-bb48c45695d040d4b8bb03aa",
+      "title": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月18日电 综合报道，联合国安理会17日通过一项决议，向即将卸任的联合国秘书长古特雷斯致敬。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:51:03+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750805.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:18+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261218/f495f92bcb0d4a73b90cd9e47ac5483c/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-cfa73e1ba53dd23923ce5d0f",
+      "title": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社华盛顿12月17日电 (记者 沙晗汀)美国国会参议院和众议院当地时间17日均投票推翻美国总统特朗普对公开更多爱泼斯坦案文件法案的否决，这意味着该法案将成为法律。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:09:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:17+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-35d5edde899bddc8d7bbfb02",
+      "title": "美国30年期贷款利率降至7.15% 为5周来最低值",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社华盛顿12月17日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间17日公布数据显示，美国30年期固定抵押贷款平均利率降至7.15%，是近5周以来的最低值。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:07:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:18+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-e92a57717f361fcb6cef101f",
+      "title": "巴西央行下调2027年经济增长预期至0.7%",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社圣保罗12月17日电 (记者 林春茵)巴西中央银行17日发布今年最后一期《货币政策报告》，将2027年巴西国内生产总值(GDP)增长预期由1.4%下调至0.7%，同时将2026年经济增长预期由1.8%下调至1.7%…",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:01:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750761.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:18+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7dd4714951a4a282a6c35b2e",
+      "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月18日电 据路透社等外媒报道，当地时间17日，美国国会众议院和参议院先后以压倒性多数推翻美总统特朗普对一项要求强制公开更多与爱泼斯坦案相关文件的法案的否决，使法案正式生效。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T07:24:58+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750750.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:18+08:00",
+        "pageDate": "2026-12-18",
         "basis": "attributed"
       }
     },
@@ -960,7 +1096,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:23+08:00",
+        "checkedAt": "2026-12-18T10:08:17+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -982,7 +1118,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:23+08:00",
+        "checkedAt": "2026-12-18T10:08:17+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -1176,6 +1312,72 @@
           "url": "https://blog.zh-hant.playstation.com/2026/12/07/20261207-wolv/"
         }
       ]
+    },
+    {
+      "id": "section-7ba8afb2ef12b4a00085b47d",
+      "title": "《飞空艇时代2：王国烽火》正式公布 现已开放Steam测试申请",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "独立游戏开发工作室Revolution Industry与发行商Light Up Games公布了《飞空艇时代2：王国烽火》。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:46:39+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963572.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:26+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ec42ebee5487108f3936f790",
+      "title": "用没用都要交代？Paradox据称要求内部员工在工作中使用AI",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "策略游戏发行商Paradox Interactive据称正将生成式AI纳入游戏开发流程的强制要求。Vertical Slice最先披露了这场内部全员会议的内容，PC Gamer随后作了进一步报道。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:16:27+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963568.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:28+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7cfca92e76c8569cd60ec991",
+      "title": "《孤寂：血脉回响》Steam免费试玩上线，包含审讯和生存小游戏",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "第一人称心理恐怖游戏《孤寂：血脉回响》于12月17日在Steam上线免费试玩，目前仅提供PC版。试玩包含“审讯”和一项生存小游戏，两段内容均可反复体验。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T08:10:07+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963564.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:28+08:00",
+        "pageDate": "2026-12-18",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-b8c87ed441087fdbd6516a89",
@@ -1440,7 +1642,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:27+08:00",
+        "checkedAt": "2026-12-18T10:08:33+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1462,7 +1664,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:27+08:00",
+        "checkedAt": "2026-12-18T10:08:33+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1688,24 +1890,24 @@
       }
     },
     {
-      "id": "section-f414a5817fc9facc4dec83d8",
-      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "id": "section-e8f454f39cc715404160add5",
+      "title": "《无名之辈：意义非凡》曝新海报 照见一年苦与乐",
       "company": "1905 电影网",
       "category": "电影新闻",
       "channel": "section",
       "summary": "",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+          "url": "https://www.1905.com/news/20261217/1769407.shtml"
         }
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:24+08:00",
-        "pageDate": "2026-12-15",
+        "checkedAt": "2026-12-18T10:08:18+08:00",
+        "pageDate": "2026-12-17",
         "basis": "film_material"
       }
     },
@@ -1727,6 +1929,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-17T15:09:00+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "film_material"
+      }
+    },
+    {
+      "id": "section-f414a5817fc9facc4dec83d8",
+      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-18T10:08:19+08:00",
         "pageDate": "2026-12-15",
         "basis": "film_material"
       }
@@ -2773,6 +2997,70 @@
       "releaseDate": "2027-04-17"
     },
     {
+      "id": "section-5827e733dd3ade3919194abb",
+      "title": "李治邦：地下穿行的人（中篇小说）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《天津文学》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c419004-40852599.html"
+        }
+      ]
+    },
+    {
+      "id": "section-1e8e8ce03272e6facb607ba3",
+      "title": "杨晓民：公差",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《福建文学》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c419003-40852555.html"
+        }
+      ]
+    },
+    {
+      "id": "section-4951186110425ae88282f60f",
+      "title": "宁经榕：海的舍利（节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《人民文学》2026年第10期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c418925-40845910.html"
+        }
+      ]
+    },
+    {
+      "id": "section-1b14f896682312803530811f",
+      "title": "景文玺：秋岭还没落日",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《胶东文学》2026年第11期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c448973-40845936.html"
+        }
+      ]
+    },
+    {
       "id": "section-91bfa62ba4d0b562b8d9f4b0",
       "title": "梯 子（小小说）",
       "company": "中国作家网 · 小说",
@@ -3450,47 +3738,48 @@
       "examined": 10,
       "kept": 5,
       "reasons": {
-        "reused": 5,
+        "reused": 3,
         "date": 5
       }
     },
-    "1905 电影网": {
-      "examined": 9,
-      "kept": 5,
-      "reasons": {
-        "reused": 5,
-        "date": 4
-      }
-    },
     "中国新闻网 · 时政": {
-      "examined": 42,
-      "kept": 19,
+      "examined": 45,
+      "kept": 20,
       "reasons": {
-        "low_priority": 17,
+        "low_priority": 19,
         "reused": 19,
         "no_attribution": 6
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 43,
-      "kept": 21,
+    "1905 电影网": {
+      "examined": 10,
+      "kept": 6,
       "reasons": {
-        "duplicate": 3,
-        "reused": 21,
-        "low_priority": 8,
+        "reused": 4,
+        "date": 2,
         "unconfirmed_or_promo": 1,
-        "no_attribution": 6,
-        "no_second_report": 4
+        "no_second_report": 1
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 45,
+      "kept": 26,
+      "reasons": {
+        "low_priority": 10,
+        "reused": 21,
+        "duplicate": 2,
+        "unconfirmed_or_promo": 1,
+        "no_attribution": 4,
+        "no_second_report": 2
       }
     },
     "3DM 单机新闻": {
-      "examined": 31,
-      "kept": 23,
+      "examined": 34,
+      "kept": 26,
       "reasons": {
-        "unconfirmed_or_promo": 1,
-        "limit": 2,
-        "reused": 18,
-        "no_attribution": 5
+        "unconfirmed_or_promo": 4,
+        "reused": 21,
+        "no_attribution": 4
       }
     }
   }

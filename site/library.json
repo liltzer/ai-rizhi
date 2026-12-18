@@ -1,8 +1,123 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-18T07:01:59+08:00",
+  "exportedAt": "2026-12-18T10:08:15+08:00",
   "articles": [
+    {
+      "id": "rss-069dde50819744c0a6f0260f",
+      "title": "v0.40.24",
+      "category": "本地部署",
+      "company": "Ollama 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T09:20:09+08:00",
+      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen models no longer return an error when a reply contains a ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Ollama 更新 · 原文",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1"
+        }
+      ],
+      "collectedAt": "2026-12-18T10:08:07+08:00",
+      "checkedAt": "2026-12-18T10:08:07+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-cfd1104a8f08de47ea25c4f1",
+      "title": "b13448",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T08:21:20+08:00",
+      "summary": "model : support built-in MTP for NemoChonk ( #35052 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448"
+        }
+      ],
+      "collectedAt": "2026-12-18T10:08:08+08:00",
+      "checkedAt": "2026-12-18T10:08:08+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-0cb8377f4e9063fb56caf226",
+      "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T07:58:35+08:00",
+      "summary": "A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other's rows. Fail at load time instead of running with degraded quality. Assisted-by: Claude Opus 5.5",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447"
+        }
+      ],
+      "collectedAt": "2026-12-18T10:08:08+08:00",
+      "checkedAt": "2026-12-18T10:08:08+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-80fcf795a4d49beecca313b4",
+      "title": "b13446: app: llama serve now uses service mode (#34350)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T07:34:08+08:00",
+      "summary": "app: llama serve now uses service mode nits from 34328 nits: shorter msg app: llama serve waits for the unload on Ctrl+C app, server: llama serve holds its model through the log stream Proposal on top of the service mode, to discuss; revert if it does not fit. A terminal now holds its model through the log stream it follows (GET /service/logs?follow=1&lease=1). When the last stream of a model closes, whatever the reason (Ctrl+C, SIGHUP, kill -9, lost SSH session), the service unloads it, so a model is never left running without a terminal and llama serve needs no signal handling beyond closing the stream. A service started by llama serve stop",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446"
+        }
+      ],
+      "collectedAt": "2026-12-18T10:08:08+08:00",
+      "checkedAt": "2026-12-18T10:08:08+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-9dd315e7d2693f6e31578187",
+      "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18T07:19:45+08:00",
+      "summary": "server: allow shared-prefix prompt across slots ability to \"mark split point\" for shared-prefix prompts server : reuse checkpoints from slots past the shared prefix server : test prompt sharing with multi-turn conversations llama : read KV rows in position order for single-sequence slices server : require KV rows and an active donor task for prompt sharing server : require a gain of 256 tokens for prompt sharing server : check prompt sharing logs after the first request",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445"
+        }
+      ],
+      "collectedAt": "2026-12-18T10:08:08+08:00",
+      "checkedAt": "2026-12-18T10:08:08+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-2a314de7e8671607f3d5be0a",
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -1327,7 +1442,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:16+08:00",
+        "checkedAt": "2026-12-18T10:08:08+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -1387,7 +1502,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-17T08:53:14+08:00",
+        "checkedAt": "2026-12-18T10:08:07+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -1610,40 +1725,40 @@
       ]
     },
     {
-      "id": "rss-4cebee8e00bfdb0d777c3d23",
+      "id": "rss-624afa75f327c5f9ad8d2e78",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "category": "模型进展",
-      "company": "Google DeepMind",
+      "company": "Google AI",
       "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:35+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "mode": "source",
       "sources": [
         {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
         }
       ],
-      "collectedAt": "2026-12-18T07:01:50+08:00",
-      "checkedAt": "2026-12-18T07:01:50+08:00",
+      "collectedAt": "2026-12-18T10:08:07+08:00",
+      "checkedAt": "2026-12-18T10:08:07+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T07:01:51+08:00",
+        "checkedAt": "2026-12-18T10:08:07+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
       "translation": {
-        "title": "用 Gemini Titanium 推动前沿网络防御",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "0a60e00aa723445735b2018f5618f2d58cfb5c9de54ce072de14e8513ba26646",
+        "title": "Google AI 用 Gemini Titanium 推动前沿网络防御",
+        "summary": "Gemini Titanium 是 Google AI 开发的前沿网络安全模型，具备最先进的网络防御性能。",
+        "sourceHash": "844f673a2ff215d58f4e669dfec41e6f68464f22fd09ca487953973ccc669e93",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-18T07:03:15+08:00",
+        "translatedAt": "2026-12-18T10:10:24+08:00",
         "style": "natural-zh",
-        "simple": ""
+        "simple": "Google AI 用 Gemini Titanium 提升网络防御能力"
       }
     },
     {
@@ -2613,40 +2728,40 @@
       }
     },
     {
-      "id": "rss-a97f5886210b87424268ae4c",
+      "id": "rss-c6f69cb6981c8bfd8f3562b8",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "category": "模型进展",
-      "company": "Google AI",
+      "company": "Google DeepMind",
       "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:30:00+08:00",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "publishedAt": "2026-12-16T01:53:30+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
       "mode": "source",
       "sources": [
         {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
         }
       ],
-      "collectedAt": "2026-12-18T07:01:50+08:00",
-      "checkedAt": "2026-12-18T07:01:50+08:00",
+      "collectedAt": "2026-12-18T10:08:06+08:00",
+      "checkedAt": "2026-12-18T10:08:06+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T07:01:51+08:00",
+        "checkedAt": "2026-12-18T10:08:07+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Gemini 4 如何帮助科学家加速研究",
-        "summary": "Gemini 4 和 Google Antigravity 正在加速量子物理、蛋白质生物学和科学模拟领域的发现。",
-        "sourceHash": "6660a3123b39d3734293299cf3a46bfda236dbac54284c93c33ec41b6700e57f",
+        "title": "Google DeepMind 用 Gemini 4 加速科学家研究",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-18T07:03:15+08:00",
+        "translatedAt": "2026-12-18T10:10:24+08:00",
         "style": "natural-zh",
-        "simple": "Gemini 4 帮助科学家更快地进行科研发现。"
+        "simple": ""
       }
     },
     {
@@ -35343,21 +35458,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-18T07:01:50+08:00",
-      "finishedAt": "2026-12-18T07:01:58+08:00",
-      "added": 9,
+      "startedAt": "2026-12-18T10:08:06+08:00",
+      "finishedAt": "2026-12-18T10:08:15+08:00",
+      "added": 7,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 9 条。"
+      "message": "检查完成，新增 7 条。"
     },
-    "lastCheckedAt": "2026-12-18T07:01:58+08:00",
-    "lastSuccessfulAt": "2026-12-18T07:01:58+08:00",
+    "lastCheckedAt": "2026-12-18T10:08:15+08:00",
+    "lastSuccessfulAt": "2026-12-18T10:08:15+08:00",
     "latestArticleDate": "2026-12-18",
-    "articles": 1366,
+    "articles": 1371,
     "sources": [
       {
         "name": "AI 超元域",
@@ -35365,7 +35480,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:09+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -35373,7 +35488,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -35381,7 +35496,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:51+08:00"
+        "checkedAt": "2026-12-18T10:08:07+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -35389,7 +35504,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "Dify 更新",
@@ -35397,7 +35512,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:55+08:00"
+        "checkedAt": "2026-12-18T10:08:10+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -35405,7 +35520,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "Google AI",
@@ -35413,7 +35528,7 @@
         "ok": true,
         "count": 8,
         "added": 1,
-        "checkedAt": "2026-12-18T07:01:51+08:00"
+        "checkedAt": "2026-12-18T10:08:07+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -35421,15 +35536,15 @@
         "ok": true,
         "count": 4,
         "added": 1,
-        "checkedAt": "2026-12-18T07:01:51+08:00"
+        "checkedAt": "2026-12-18T10:08:07+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "count": 13,
-        "added": 2,
-        "checkedAt": "2026-12-18T07:01:50+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-18T10:08:07+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -35437,7 +35552,7 @@
         "ok": true,
         "count": 3,
         "added": 1,
-        "checkedAt": "2026-12-18T07:01:51+08:00"
+        "checkedAt": "2026-12-18T10:08:07+08:00"
       },
       {
         "name": "OpenAI",
@@ -35445,7 +35560,7 @@
         "ok": true,
         "count": 14,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:50+08:00"
+        "checkedAt": "2026-12-18T10:08:07+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -35453,7 +35568,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -35461,7 +35576,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "llama.cpp 更新",
@@ -35469,7 +35584,7 @@
         "ok": true,
         "count": 10,
         "added": 4,
-        "checkedAt": "2026-12-18T07:01:52+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "n8n 更新",
@@ -35477,7 +35592,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:51+08:00"
+        "checkedAt": "2026-12-18T10:08:08+08:00"
       },
       {
         "name": "量子位",
@@ -35485,10 +35600,10 @@
         "ok": true,
         "count": 13,
         "added": 0,
-        "checkedAt": "2026-12-18T07:01:58+08:00"
+        "checkedAt": "2026-12-18T10:08:15+08:00"
       }
     ],
-    "lastContentAt": "2026-12-18T07:01:58+08:00",
+    "lastContentAt": "2026-12-18T10:08:15+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -35499,7 +35614,7 @@
         "examined": 85,
         "kept": 13,
         "reasons": {
-          "reused": 11,
+          "reused": 13,
           "date": 72
         }
       },
@@ -35526,7 +35641,7 @@
         "examined": 39,
         "kept": 4,
         "reasons": {
-          "reused": 3,
+          "reused": 2,
           "date": 34,
           "date_mismatch": 1
         }
@@ -35535,7 +35650,7 @@
         "examined": 20,
         "kept": 2,
         "reasons": {
-          "reused": 2,
+          "reused": 1,
           "date": 18
         }
       },
@@ -35564,9 +35679,9 @@
       "pending": 1,
       "total": 440,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 7,
+      "doneThisRun": 4,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-18T07:03:38+08:00",
+      "checkedAt": "2026-12-18T10:10:24+08:00",
       "state": "partial"
     }
   }
