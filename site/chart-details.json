@@ -667,7 +667,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T18:47:51+08:00"
+      "cardCheckedAt": "2026-12-20T07:08:30+08:00"
     },
     {
       "id": "hf-ec31e4028af631f207e55d2a",
@@ -686,7 +686,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:19+08:00"
+      "cardCheckedAt": "2026-12-20T07:08:30+08:00"
     },
     {
       "id": "hf-e25a3450309187fcc2e9300b",
@@ -1747,7 +1747,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T03:51:58+08:00"
+      "cardCheckedAt": "2026-12-20T07:08:30+08:00"
     },
     {
       "id": "hf-1b667ae1ccff94f7a35dca7c",
@@ -1775,6 +1775,39 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-20T03:51:58+08:00"
+    },
+    {
+      "id": "hf-1ec9901167fa64f00b224d5b",
+      "originalTitle": "Mayradai/ID4.6_Upscale_lora",
+      "lastActivityAt": "2026-12-19T18:57:21.000Z",
+      "cardHash": "4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8",
+      "cardSha": "8ae7bd88821016db309b0d1ff42e3b02bcb8c984",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "ideogram-ai/Ideogram-4.6-dev"
+        }
+      ],
+      "profile": {
+        "plain": "修复模糊图片",
+        "sample": "给一张模糊的宠物照片，得到清晰的宠物图像",
+        "purpose": "修复低分辨率图片的细节",
+        "summary": "该模型用于修复低分辨率或损坏的图片，提升清晰度和细节。输入是低分辨率图片，输出是高分辨率清晰图像，特色是能恢复被压缩或模糊的细节，但无法恢复真正丢失的细节。",
+        "difference": "本版本是LoRA扩展，基于Ideogram 4.6 dev模型，专门用于修复图片细节，不改变基础模型结构，仅增加特定修复功能。",
+        "example": "例如：给一张模糊的宠物照片，使用该模型修复后得到清晰的宠物图像。",
+        "requirements": "需要安装ComfyUI，将模型文件放入指定目录，使用提供的工作流文件。",
+        "start": "将模型文件放入ComfyUI/models/loras/目录，加载工作流文件，上传图片运行。",
+        "cardHash": "4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T07:10:14+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T07:08:30+08:00",
+      "attemptedAt": "2026-12-20T07:08:35+08:00"
     }
   ]
 }

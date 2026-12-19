@@ -1,8 +1,31 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-20T03:45:21+08:00",
+  "exportedAt": "2026-12-20T06:57:26+08:00",
   "articles": [
+    {
+      "id": "rss-bbb8c416511fd2aa7a013e36",
+      "title": "v0.40.25",
+      "category": "本地部署",
+      "company": "Ollama 更新",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T05:04:12+08:00",
+      "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog : v0.40.24...v0.40.25-rc0",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Ollama 更新 · 原文",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+        }
+      ],
+      "collectedAt": "2026-12-20T06:57:08+08:00",
+      "checkedAt": "2026-12-20T06:57:08+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-16822611172c98e90de12ed1",
       "title": "b13525",
@@ -89,6 +112,29 @@
       ],
       "collectedAt": "2026-12-20T03:45:12+08:00",
       "checkedAt": "2026-12-20T03:45:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-0253258c38a09639808a1db2",
+      "title": "b13527",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T01:16:01+08:00",
+      "summary": "vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527"
+        }
+      ],
+      "collectedAt": "2026-12-20T06:57:08+08:00",
+      "checkedAt": "2026-12-20T06:57:08+08:00",
       "sourceType": "official",
       "channel": "tool-update",
       "tags": [
@@ -925,7 +971,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-19",
         "basis": "publisher"
       },
@@ -1008,7 +1054,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:27+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -1114,7 +1160,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:31+08:00",
+        "checkedAt": "2026-12-20T06:57:19+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1141,7 +1187,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:32+08:00",
+        "checkedAt": "2026-12-20T06:57:21+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1329,7 +1375,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -2039,7 +2085,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:27+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-18",
         "basis": "author"
       },
@@ -2076,7 +2122,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:08+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -2113,7 +2159,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -2150,7 +2196,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:08+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -2408,7 +2454,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:35+08:00",
+        "checkedAt": "2026-12-20T06:57:23+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2596,7 +2642,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:36+08:00",
+        "checkedAt": "2026-12-20T06:57:23+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2715,7 +2761,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:36+08:00",
+        "checkedAt": "2026-12-20T06:57:24+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2986,7 +3032,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:27+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -3023,7 +3069,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
@@ -3435,40 +3481,40 @@
       ]
     },
     {
-      "id": "rss-624afa75f327c5f9ad8d2e78",
+      "id": "rss-4cebee8e00bfdb0d777c3d23",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "category": "模型进展",
-      "company": "Google AI",
+      "company": "Google DeepMind",
       "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-17T00:00:35+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
       "mode": "source",
       "sources": [
         {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
         }
       ],
-      "collectedAt": "2026-12-20T03:45:11+08:00",
-      "checkedAt": "2026-12-20T03:45:11+08:00",
+      "collectedAt": "2026-12-20T06:57:07+08:00",
+      "checkedAt": "2026-12-20T06:57:07+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T03:45:11+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Google AI 用 Gemini Titanium 推进前沿网络安全防御",
-        "summary": "Gemini Titanium 是 Google AI 开发的前沿网络安全模型，具备最先进的网络安全防御性能。",
-        "sourceHash": "844f673a2ff215d58f4e669dfec41e6f68464f22fd09ca487953973ccc669e93",
+        "title": "Google DeepMind：用 Gemini Titanium 推进前沿网络防御",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "0a60e00aa723445735b2018f5618f2d58cfb5c9de54ce072de14e8513ba26646",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-20T03:46:49+08:00",
+        "translatedAt": "2026-12-20T07:00:11+08:00",
         "style": "natural-zh",
-        "simple": "Google AI 用 Gemini Titanium 提升网络安全防御能力。"
+        "simple": ""
       }
     },
     {
@@ -3585,7 +3631,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-16",
         "basis": "author"
       },
@@ -3645,7 +3691,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:37+08:00",
+        "checkedAt": "2026-12-20T06:57:25+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -3787,7 +3833,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:38+08:00",
+        "checkedAt": "2026-12-20T06:57:25+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -3929,7 +3975,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:38+08:00",
+        "checkedAt": "2026-12-20T06:57:26+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -3956,7 +4002,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:08+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -3993,7 +4039,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:08+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -4030,7 +4076,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T04:28:28+08:00",
+        "checkedAt": "2026-12-20T06:57:07+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
@@ -4438,40 +4484,40 @@
       }
     },
     {
-      "id": "rss-c6f69cb6981c8bfd8f3562b8",
+      "id": "rss-a97f5886210b87424268ae4c",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "category": "模型进展",
-      "company": "Google DeepMind",
+      "company": "Google AI",
       "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T01:53:30+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "publishedAt": "2026-12-16T01:30:00+08:00",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "mode": "source",
       "sources": [
         {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
         }
       ],
-      "collectedAt": "2026-12-20T03:45:11+08:00",
-      "checkedAt": "2026-12-20T03:45:11+08:00",
+      "collectedAt": "2026-12-20T06:57:07+08:00",
+      "checkedAt": "2026-12-20T06:57:07+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T03:45:11+08:00",
+        "checkedAt": "2026-12-20T06:57:08+08:00",
         "pageDate": "2026-12-16",
         "basis": "publisher"
       },
       "translation": {
         "title": "Gemini 4 帮助科学家加速研究",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "4b0e0d669eb3289a53fb0dfef7b3e8a0464ccdbe6554f172e28295b774eabdb5",
+        "summary": "Gemini 4 和 Google Antigravity 正在加速量子物理、蛋白质生物学和科学模拟领域的发现。",
+        "sourceHash": "6660a3123b39d3734293299cf3a46bfda236dbac54284c93c33ec41b6700e57f",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-20T03:46:49+08:00",
+        "translatedAt": "2026-12-20T07:00:11+08:00",
         "style": "natural-zh",
-        "simple": ""
+        "simple": "Gemini 4 帮助科学家更快地进行研究"
       }
     },
     {
@@ -37056,21 +37102,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-20T03:45:11+08:00",
-      "finishedAt": "2026-12-20T03:45:21+08:00",
-      "added": 12,
+      "startedAt": "2026-12-20T06:57:07+08:00",
+      "finishedAt": "2026-12-20T06:57:26+08:00",
+      "added": 4,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 12 条。"
+      "message": "检查完成，新增 4 条。"
     },
-    "lastCheckedAt": "2026-12-20T03:45:21+08:00",
-    "lastSuccessfulAt": "2026-12-20T03:45:21+08:00",
+    "lastCheckedAt": "2026-12-20T06:57:26+08:00",
+    "lastSuccessfulAt": "2026-12-20T06:57:26+08:00",
     "latestArticleDate": "2026-12-19",
-    "articles": 1435,
+    "articles": 1437,
     "sources": [
       {
         "name": "AI 超元域",
@@ -37078,7 +37124,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:09+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -37086,7 +37132,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:09+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -37094,7 +37140,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:11+08:00"
+        "checkedAt": "2026-12-20T06:57:08+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -37102,7 +37148,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:09+08:00"
       },
       {
         "name": "Dify 更新",
@@ -37110,7 +37156,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:15+08:00"
+        "checkedAt": "2026-12-20T06:57:10+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -37118,7 +37164,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:09+08:00"
       },
       {
         "name": "Google AI",
@@ -37126,7 +37172,7 @@
         "ok": true,
         "count": 9,
         "added": 1,
-        "checkedAt": "2026-12-20T03:45:11+08:00"
+        "checkedAt": "2026-12-20T06:57:08+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -37134,7 +37180,7 @@
         "ok": true,
         "count": 4,
         "added": 1,
-        "checkedAt": "2026-12-20T03:45:11+08:00"
+        "checkedAt": "2026-12-20T06:57:07+08:00"
       },
       {
         "name": "Hugging Face",
@@ -37142,15 +37188,15 @@
         "ok": true,
         "count": 15,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:11+08:00"
+        "checkedAt": "2026-12-20T06:57:07+08:00"
       },
       {
         "name": "Ollama 更新",
         "url": "https://github.com/ollama/ollama/releases.atom",
         "ok": true,
         "count": 3,
-        "added": 0,
-        "checkedAt": "2026-12-20T03:45:11+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-20T06:57:08+08:00"
       },
       {
         "name": "OpenAI",
@@ -37158,7 +37204,7 @@
         "ok": true,
         "count": 19,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:11+08:00"
+        "checkedAt": "2026-12-20T06:57:08+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -37166,7 +37212,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:09+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -37174,15 +37220,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:09+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 8,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-20T06:57:08+08:00"
       },
       {
         "name": "n8n 更新",
@@ -37190,51 +37236,24 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-20T03:45:12+08:00"
+        "checkedAt": "2026-12-20T06:57:08+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
         "count": 17,
-        "added": 2,
-        "checkedAt": "2026-12-20T03:45:21+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-20T06:57:26+08:00"
       }
     ],
-    "lastContentAt": "2026-12-20T03:45:21+08:00",
+    "lastContentAt": "2026-12-20T06:57:26+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
-      "Hugging Face": {
-        "examined": 87,
-        "kept": 15,
-        "reasons": {
-          "reused": 15,
-          "date": 72
-        }
-      },
-      "OpenAI": {
-        "examined": 245,
-        "kept": 19,
-        "reasons": {
-          "reused": 19,
-          "date": 218,
-          "redated": 5,
-          "title_mismatch": 1,
-          "body_mismatch": 2
-        }
-      },
-      "Google AI": {
-        "examined": 20,
-        "kept": 9,
-        "reasons": {
-          "reused": 8,
-          "date": 11
-        }
-      },
       "Google DeepMind": {
         "examined": 40,
         "kept": 4,
@@ -37242,6 +37261,33 @@
           "reused": 3,
           "date": 35,
           "date_mismatch": 1
+        }
+      },
+      "Hugging Face": {
+        "examined": 87,
+        "kept": 15,
+        "reasons": {
+          "reused": 10,
+          "date": 72
+        }
+      },
+      "Google AI": {
+        "examined": 20,
+        "kept": 9,
+        "reasons": {
+          "reused": 5,
+          "date": 11
+        }
+      },
+      "OpenAI": {
+        "examined": 245,
+        "kept": 19,
+        "reasons": {
+          "reused": 14,
+          "date": 218,
+          "redated": 5,
+          "title_mismatch": 1,
+          "body_mismatch": 2
         }
       },
       "ComfyUI 官方博客": {
@@ -37264,8 +37310,9 @@
         "examined": 24,
         "kept": 17,
         "reasons": {
-          "reused": 15,
-          "no_attribution": 6,
+          "reused": 9,
+          "no_attribution": 5,
+          "fetch_failed": 1,
           "no_second_report": 1
         }
       }
@@ -37276,9 +37323,9 @@
       "pending": 0,
       "total": 445,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 3,
+      "doneThisRun": 4,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-20T03:46:49+08:00",
+      "checkedAt": "2026-12-20T07:00:12+08:00",
       "state": "ready"
     }
   }
