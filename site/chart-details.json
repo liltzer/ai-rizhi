@@ -89,43 +89,6 @@
       "attemptedAt": "2026-12-19T13:37:11+08:00"
     },
     {
-      "id": "hf-1aa3312e0bcf3cef481cc376",
-      "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "lastActivityAt": "2026-12-19T03:55:15.000Z",
-      "cardHash": "d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f",
-      "cardSha": "2dd5a0f81302c37277e463196ef0f0fe71d331ee",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "基于模型",
-          "value": "meta-models/Muse-Glimmer-1.5-30B"
-        }
-      ],
-      "profile": {
-        "plain": "帮助编写代码",
-        "sample": "给它代码和错误信息，得到修复方案",
-        "purpose": "用于本地开发和调试",
-        "summary": "Muse Glimmer 1.5 是一个30B的视觉模型，支持视频输入和长上下文，可跨代码库工作，支持工具调用和多模态输入。它能处理代码和视频，适合本地开发和调试。",
-        "difference": "本版本为GGUF格式，支持视频输入和1M+上下文，适配框架为transformers，基于meta-models/Muse-Glimmer-1.5-30B。",
-        "example": "例如：给模型一段代码和错误信息，它能分析问题并提供修复方案。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:37:25+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:02+08:00",
-      "attemptedAt": "2026-12-19T13:37:18+08:00"
-    },
-    {
       "id": "hf-0dab8ebde218bc755e15e8fd",
       "originalTitle": "ACE-Music/ACE-Music-V1-Flash",
       "lastActivityAt": "2026-12-12T09:15:05.000Z",
@@ -438,43 +401,6 @@
       "attemptedAt": "2026-12-19T13:38:04+08:00"
     },
     {
-      "id": "hf-60014b3e11633dc4758d4b5b",
-      "originalTitle": "peerax11/peera-drama3-thai-gguf",
-      "lastActivityAt": "2026-12-18T20:37:14.000Z",
-      "cardHash": "23730889456990a31c40f4f3aadef8275804d83e76e9830b767cebf293cd134c",
-      "cardSha": "c6ae3c911e22832c796d96f356d74900e3b214ef",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "标注语言",
-          "value": "th / en"
-        },
-        {
-          "label": "基于模型",
-          "value": "fishaudio/drama-3"
-        }
-      ],
-      "profile": {
-        "plain": "生成泰语和英语的配音",
-        "sample": "给一部泰语电影添加自然的旁白，得到符合剧情的配音效果",
-        "purpose": "用于泰语和英语的配音生成",
-        "summary": "该模型专为泰语和英语的配音设计，支持44.1kHz高质量音频输出，包含情绪和表演标记，可生成自然流畅的语音。模型以GGUF格式提供，支持多种显存配置，适用于长时间配音任务，且具备自动分段和高通滤波功能，确保音频清晰度。",
-        "difference": "本版本为GGUF格式，包含44.1kHz音频编解码器，支持8GB/12GB/16GB显存，可直接在不同显存配置下运行，且支持多种平台包括NVIDIA/AMD/Intel及CPU模式。",
-        "example": "例如：生成一段泰语电影的旁白，输入剧本文本，输出符合剧情的自然语音。",
-        "requirements": "需要安装0xShug0/audio.cpp引擎和Peera Drama3 Thai Studio软件，支持NVIDIA/AMD/Intel显卡及CPU模式。",
-        "start": "通过Peera Drama3 Thai Studio软件，点击安装按钮，系统会自动检测显存并下载模型和引擎。",
-        "cardHash": "23730889456990a31c40f4f3aadef8275804d83e76e9830b767cebf293cd134c",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:38:31+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:12+08:00",
-      "attemptedAt": "2026-12-19T13:38:11+08:00"
-    },
-    {
       "id": "hf-26f905ef09d17e886366620c",
       "originalTitle": "sensenova/SenseNova-Realita-V1.0",
       "lastActivityAt": "2026-12-12T12:14:48.000Z",
@@ -618,51 +544,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-19T13:36:16+08:00",
       "attemptedAt": "2026-12-19T13:39:02+08:00"
-    },
-    {
-      "id": "hf-7fd39394bc6ca4227593ac45",
-      "originalTitle": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "lastActivityAt": "2026-12-19T00:12:06.000Z",
-      "cardHash": "faae6d8c6a9e662fff4f47d7aded60d9faf04207ca8cb246de34f01597ef1b33",
-      "cardSha": "69f8b672dd1512d2c3025183798d2276ef400c52",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "31.58B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "基于模型",
-          "value": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16"
-        },
-        {
-          "label": "架构标记",
-          "value": "nemotron_h"
-        }
-      ],
-      "profile": {
-        "plain": "编写代码",
-        "sample": "给它一个编程任务，它能生成符合要求的代码。",
-        "purpose": "支持编程任务的生成与执行",
-        "summary": "该模型是基于专家混合的30B参数模型，专为编程任务设计。它能处理复杂的编程任务，如代码生成和调试。模型支持多种编程语言，并能理解上下文以生成更准确的代码。",
-        "difference": "该版本基于NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16模型进行微调，并使用Safetensors格式存储权重，适配transformers框架。",
-        "example": "例如：给定一个软件工程任务，模型可以生成符合要求的代码并进行调试。",
-        "requirements": "需要安装transformers框架和vllm>=0.25.1，以及Hugging Face CLI。",
-        "start": "从Hugging Face Hub加载模型并使用vllm启动服务。",
-        "cardHash": "faae6d8c6a9e662fff4f47d7aded60d9faf04207ca8cb246de34f01597ef1b33",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:39:38+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:16+08:00",
-      "attemptedAt": "2026-12-19T13:39:21+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1349,7 +1230,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:39+08:00"
+      "cardCheckedAt": "2026-12-20T00:01:56+08:00"
     },
     {
       "id": "hf-c7963fe4056b146988181d63",
@@ -1730,33 +1611,6 @@
       "cardCheckedAt": "2026-12-19T13:36:52+08:00"
     },
     {
-      "id": "hf-59f00d2f2e1309234ac598f2",
-      "originalTitle": "WarmBloodAban/Minimax-h3_Singularity",
-      "lastActivityAt": "2026-10-23T15:20:56.000Z",
-      "cardHash": "b1541ccfa7ad3a2e065b442c7a6e3ebc2c8218ffaf9d6dd5066298365d788adb",
-      "cardSha": "1259cf16cd0b655ba691a32fb46a409142762972",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:52+08:00"
-    },
-    {
       "id": "hf-ba08e383b48333faf26133d4",
       "originalTitle": "Cloudflare/clef-2",
       "lastActivityAt": "2026-12-11T06:42:07.000Z",
@@ -1796,6 +1650,103 @@
       "lastActivityAt": "2024-09-27T15:52:33.000Z",
       "detailStatus": "unavailable",
       "attemptedAt": "2026-12-19T13:36:57+08:00"
+    },
+    {
+      "id": "hf-8237eef56a87943440907651",
+      "originalTitle": "DataifyResearch/Minimax-h3_Singularity_V3",
+      "lastActivityAt": "2026-12-19T14:03:52.000Z",
+      "cardHash": "c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da",
+      "cardSha": "84f681f33ae00fe194b508392da926555b502e95",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一张参考图和一段音频，得到一个完整的视频片段。",
+        "purpose": "视频生成与编辑",
+        "summary": "该模型专注于动态动作、电影级视觉质量、多参考生成和音频参考兼容性。通过调整参考图像训练策略、选择性合并基础模型权重和分层调优，提升视频生成的鲁棒性和视觉保真度。支持多参考图像和音频输入，生成高质量视频序列。",
+        "difference": "本版本采用Gaussian-Blurred参考图像训练策略，选择性合并ref2va和fl2va权重，并对通用概念、战斗和HDR权重进行分层调优，提升视频生成的视觉质量和音频兼容性。",
+        "example": "例如：使用参考图像和音频生成一个包含战斗动作和复杂镜头运动的视频片段。",
+        "requirements": "需要安装ComfyUI工作流支持MiniMax-H3 `ref2va`，并确保参考索引与提示定义匹配。",
+        "start": "通过ComfyUI工作流加载模型，连接提示、参考图像和参考音频，按照任务要求进行设置。",
+        "cardHash": "c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T00:03:15+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T00:01:57+08:00",
+      "attemptedAt": "2026-12-20T00:02:01+08:00"
+    },
+    {
+      "id": "hf-1aa3312e0bcf3cef481cc376",
+      "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "lastActivityAt": "2026-12-19T09:15:33.000Z",
+      "cardHash": "d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f",
+      "cardSha": "2f2d818a542e31d00203291df69713c8fbbf11bf",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "基于模型",
+          "value": "meta-models/Muse-Glimmer-1.5-30B"
+        }
+      ],
+      "profile": {
+        "plain": "帮助编写代码",
+        "sample": "给它一个错误的代码，得到修复后的代码和测试结果",
+        "purpose": "用于本地开发和调试",
+        "summary": "Muse Glimmer 1.5 是一个30B的视觉模型，支持视频输入和长上下文。它能跨代码库工作，编写修复并运行测试。支持工具调用和多模态输入，适合本地开发和调试。",
+        "difference": "本版本为GGUF格式，支持视频输入和1M+上下文，适配框架为transformers，基于meta-models/Muse-Glimmer-1.5-30B。",
+        "example": "例如：给模型一个包含错误的代码和错误日志，让它找出问题并提供修复方案。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T00:04:34+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T00:01:56+08:00",
+      "attemptedAt": "2026-12-20T00:03:15+08:00"
+    },
+    {
+      "id": "hf-bbae7924bad9b43341c5252d",
+      "originalTitle": "kandinskylab/Kandinsky-ImageSR-2.0-Flash-INT8-ConvRot",
+      "lastActivityAt": "2026-12-18T18:47:37.000Z",
+      "cardHash": "6bdc09e2685ed79158177483eef0d46047da8836148ff2a66cc64015c6889cb5",
+      "cardSha": "b20680de1a5f756a0fa0c4f25683c656460263e2",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "kandinskylab/Kandinsky-ImageSR-2.0-Flash"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T00:01:56+08:00"
     }
   ]
 }
