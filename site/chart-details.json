@@ -680,8 +680,22 @@
           "value": "magenta-realtime-3"
         }
       ],
+      "profile": {
+        "plain": "生成音乐",
+        "sample": "给它一段鼓点，得到同步的贝斯伴奏。",
+        "purpose": "实时音乐伴奏生成",
+        "summary": "Magenta RealTime 3 是一个用于实时音乐伴奏生成的模型，能够根据输入音频生成同步的音乐伴奏。它支持多种音乐风格，并且可以根据提示词调整伴奏类型。模型基于音频流和语言模型，能够实时生成音乐，适用于音乐创作和表演场景。",
+        "difference": "本版本使用了2.3B参数的流式编码器-解码器模型，支持实时音频输入和生成，具有更长的上下文窗口和更精细的控制选项。",
+        "example": "例如：给它一段鼓点，得到同步的贝斯伴奏。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "a731074c82186f62f3abd857c36a0f2d5d84a355037f2c2f0e7a5b8ac9be3a7a",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-19T18:48:47+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:16+08:00"
+      "cardCheckedAt": "2026-12-19T18:47:51+08:00",
+      "attemptedAt": "2026-12-19T18:47:55+08:00"
     },
     {
       "id": "hf-144e695856163b805c9cd55e",
@@ -703,8 +717,22 @@
           "value": "Qwen/Qwen4-35B-A3B"
         }
       ],
+      "profile": {
+        "plain": "用于文本生成",
+        "sample": "给它一个问题，得到一个回答",
+        "purpose": "文本生成",
+        "summary": "该模型是基于Qwen4-35B-A3B的非均匀量化版本，使用GGUF格式。它通过GSQ和RCO方法对不同张量分配不同量化类型，以在精度和大小之间取得平衡。模型支持多种量化版本，适用于不同硬件和应用场景。",
+        "difference": "本版本采用非均匀量化，每个张量分配独立量化类型，基于梯度搜索分配精度，符合总大小预算。文件格式为标准GGUF。",
+        "example": "例如：输入一个自然语言问题，得到一个详细的回答",
+        "requirements": "需要llama.cpp支持Qwen4，官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "7cce5e9e9fb5461c0ce09dd9c3965ba1772e27f9f434b2c6373db2bffc6cd6be",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-19T18:49:44+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:17+08:00"
+      "cardCheckedAt": "2026-12-19T18:47:51+08:00",
+      "attemptedAt": "2026-12-19T18:48:47+08:00"
     },
     {
       "id": "hf-62974c961e39fb228fac6885",
@@ -731,7 +759,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:19+08:00"
+      "cardCheckedAt": "2026-12-19T18:47:51+08:00"
     },
     {
       "id": "hf-084c6554c81edd4300506780",
@@ -758,7 +786,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:19+08:00"
+      "cardCheckedAt": "2026-12-19T18:47:51+08:00"
     },
     {
       "id": "hf-ec31e4028af631f207e55d2a",

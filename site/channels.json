@@ -1,56 +1,122 @@
 {
-  "generatedAt": "2026-12-19T12:57:55+08:00",
+  "generatedAt": "2026-12-19T18:40:11+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-19T12:57:44+08:00",
+      "checkedAt": "2026-12-19T18:39:51+08:00",
       "ok": true,
-      "count": 33
+      "count": 35
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-19T12:57:48+08:00",
+      "checkedAt": "2026-12-19T18:39:55+08:00",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-19T12:57:48+08:00",
+      "checkedAt": "2026-12-19T18:39:55+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-19T12:57:48+08:00",
+      "checkedAt": "2026-12-19T18:39:55+08:00",
       "ok": true,
       "count": 32
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-19T12:57:55+08:00",
+      "checkedAt": "2026-12-19T18:40:11+08:00",
       "ok": true,
       "count": 7
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-19T12:57:55+08:00",
+      "checkedAt": "2026-12-19T18:40:11+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-19T12:57:55+08:00",
+      "checkedAt": "2026-12-19T18:40:11+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-19T12:57:55+08:00",
+      "checkedAt": "2026-12-19T18:40:11+08:00",
       "ok": true,
       "count": 37
     }
   ],
   "articles": [
+    {
+      "id": "section-4a40aba4a139893953b7dbef",
+      "title": "福建师范大学发布大千新文科大模型",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网福州12月19日电 (叶秋云吕明)19日，“大千新文科大模型发布会暨面向中国哲学社会科学自主知识体系的新文科建设圆桌论坛”在福建师范大学旗山校区举行。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T16:13:25+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751605.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:52+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-9c4c798d1e186ce2b0b3c325",
+      "title": "一见·“尊重”，G20迈阿密峰会上的中美互动",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "当地时间12月15日晚，习近平主席在美国迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴。这是两国元首年内第四次会晤。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T15:41:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751567.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:52+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-816d3c19c603d94220d6b190",
+      "title": "台青聚大江论坛：发挥所长 顺势而为",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月19日电 (金志成 李百加)大江论坛·第九届两岸青年成长创业论坛18日在北京举行。近20名台湾青年与会，就青年如何在发展中开创民生经济文化福祉作交流研讨。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T14:30:26+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:53+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-f2bed93b592f127d225ed258",
       "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
@@ -161,28 +227,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-19T12:57:47+08:00",
-        "pageDate": "2026-12-19",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-3cc32871efbb1ab36329f547",
-      "title": "我国成功发射遥感五十号05星",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "新华社太原12月19日电(李国利、李宸)12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-      "eventDate": "2026-12-19",
-      "publishedAt": "2026-12-19T02:07:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-19T04:28:42+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -314,7 +358,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:00+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -336,7 +380,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:01+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -358,7 +402,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:01+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -534,7 +578,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:02+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -732,7 +776,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:02+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-15",
         "basis": "attributed"
       }
@@ -754,7 +798,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-15",
         "basis": "attributed"
       }
@@ -776,8 +820,74 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-65cf333cd46094e70b173381",
+      "title": "日本通过新版“安保三文件” 专家称将影响亚洲安全格局",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，增强持续作战能力。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T18:25:51+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751689.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:52+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-a0dd2076b2f37995f438a353",
+      "title": "妄图为军国主义招魂 日本通过新版“安保三文件”引多方谴责",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "当地时间18日，日本政府通过新版“安保三文件”，涵盖大幅增加防卫开支，研究引进核动力潜艇，发展AI、无人机等新型作战能力，持续推进扩军备武。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T18:23:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751688.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:52+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7bb7576d79c30fc5da4c66a5",
+      "title": "抛弃战后和平承诺，日本新版“安保三文件”为新型军国主义招魂",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "日本政府12月18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。与此前版本相比，新版“安保三文件”实现了哪些实质性突破？将给亚太地区安全格局带来什么样的破坏和影响？",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T14:19:20+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751573.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:52+08:00",
+        "pageDate": "2026-12-19",
         "basis": "attributed"
       }
     },
@@ -891,28 +1001,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-19T07:52:19+08:00",
-        "pageDate": "2026-12-19",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-6e3421cc5beeddeda78c59ff",
-      "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社首尔12月19日电 (记者 金旭)韩国外交部当地时间18日强烈抗议日本通过新版“安保三文件”有关独岛(日本称“竹岛”)主权的不当主张，强调日本的防卫与安保政策应坚持和平宪法精神，朝着有助于维护地区和平与稳定的方向推…",
-      "eventDate": "2026-12-19",
-      "publishedAt": "2026-12-19T00:03:34+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-19T04:28:42+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1066,7 +1154,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:00+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1088,7 +1176,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:01+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1220,7 +1308,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-17",
         "basis": "coverage",
         "reference": {
@@ -1246,7 +1334,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1378,7 +1466,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:04+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1400,7 +1488,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:04+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1422,74 +1510,8 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:05+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-16",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-2b42d5a21ccf2cfaf39b6474",
-      "title": "泰国加快推进汽车减排 应对PM2.5污染",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社曼谷12月15日电 (梁峻祥 李映民)针对近期PM2.5污染提前加重的情况，泰国政府加快推进交通领域减排措施。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T23:42:37+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-18T16:43:05+08:00",
-        "pageDate": "2026-12-15",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-4eb40e91b1cabe2b5e4e0c7e",
-      "title": "泰国批准向外国游客统一收取450泰铢入境费",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社曼谷12月15日电(梁峻祥 李映民)泰国政府15日发布公告称，批准向外国游客统一收取450泰铢(约合人民币90元)旅游入境费的方案。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T21:10:28+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-18T16:43:05+08:00",
-        "pageDate": "2026-12-15",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-334c4c4dbc92835c510336c7",
-      "title": "普京重温中俄美元首会晤，呼吁G20效仿深圳发声",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月15日电 综合报道，当地时间14日，俄罗斯总统普京在二十国集团峰会上发表视频讲话时称，二十国集团可以向世界传递一个“迈阿密信号”，即经贸战没有赢家，并表示必须携手制定并落实富有建设性的合作议程。",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T20:58:22+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749300.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-18T16:43:05+08:00",
-        "pageDate": "2026-12-15",
         "basis": "attributed"
       }
     },
@@ -1576,7 +1598,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:39:51+08:00",
         "pageDate": "2026-12-14",
         "basis": "publisher"
       }
@@ -1598,7 +1620,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:00+08:00",
+        "checkedAt": "2026-12-19T18:39:52+08:00",
         "pageDate": "2026-12-14",
         "basis": "publisher"
       }
@@ -1726,6 +1748,28 @@
           "url": "https://blog.zh-hant.playstation.com/2026/12/07/20261207-wolv/"
         }
       ]
+    },
+    {
+      "id": "section-c8d38b832818ee79439073f3",
+      "title": "索尼做PS5积灰测试 确保多年不清理仍能正常运行",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "说真的，我不是要特意点名谁，但我猜正在看这篇文章的人里，至少有一部分人的PS5已经好几个月没擦过灰了。有的是好几年，甚至有的从买回来就没清理过。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T14:27:32+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963677.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:56+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-0fce365d65a8e89a6c5adcbd",
@@ -1968,7 +2012,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:39:59+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1990,35 +2034,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:03+08:00",
+        "checkedAt": "2026-12-19T18:40:02+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-061ac6b2caf98a78741c7e13",
-      "title": "《零秒：时光的归途》全新终局模式“ZERO次元”正式上线",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "30分钟限时挑战，开启随机变化的探索旅程【2026年12月18日，韩国首尔】Flyway Games今日宣布，旗下时间操控动作Roguelike游戏《零秒：时光的归途》推出全新免费更新，新增终局模式“ZERO次元”。",
-      "eventDate": "2026-12-18",
-      "publishedAt": "2026-12-18T15:42:00+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963612.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-18T16:43:05+08:00",
-        "pageDate": "2026-12-18",
-        "basis": "coverage",
-        "reference": {
-          "title": "机核",
-          "url": "https://www.gcores.com/articles/223700"
-        }
       }
     },
     {
@@ -2038,7 +2056,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:08+08:00",
+        "checkedAt": "2026-12-19T18:40:03+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -2126,7 +2144,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:12+08:00",
+        "checkedAt": "2026-12-19T18:40:05+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2148,7 +2166,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:18+08:00",
+        "checkedAt": "2026-12-19T18:40:06+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2170,7 +2188,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:17+08:00",
+        "checkedAt": "2026-12-19T18:40:10+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2412,7 +2430,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:20+08:00",
+        "checkedAt": "2026-12-19T18:40:08+08:00",
         "pageDate": "2026-12-15",
         "basis": "attributed"
       }
@@ -2434,31 +2452,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:19+08:00",
+        "checkedAt": "2026-12-19T18:40:11+08:00",
         "pageDate": "2026-12-15",
         "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-dee702d87272675728f7e158",
-      "title": "《人逢喜事》定档春节 大鹏携手高叶魏翔李治廷",
-      "company": "1905 电影网",
-      "category": "电影新闻",
-      "channel": "section",
-      "summary": "",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261217/1769419.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-18T16:43:04+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "film_material"
       }
     },
     {
@@ -2484,24 +2480,24 @@
       }
     },
     {
-      "id": "section-286e8e239413d6f202029285",
-      "title": "电影《明天，会更好》定档 周迅王骁演绎中年夫妻",
+      "id": "section-dee702d87272675728f7e158",
+      "title": "《人逢喜事》定档春节 大鹏携手高叶魏翔李治廷",
       "company": "1905 电影网",
       "category": "电影新闻",
       "channel": "section",
       "summary": "",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261215/1769355.shtml"
+          "url": "https://www.1905.com/news/20261217/1769419.shtml"
         }
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:04+08:00",
-        "pageDate": "2026-12-15",
+        "checkedAt": "2026-12-19T18:39:54+08:00",
+        "pageDate": "2026-12-17",
         "basis": "film_material"
       }
     },
@@ -2528,6 +2524,28 @@
       }
     },
     {
+      "id": "section-286e8e239413d6f202029285",
+      "title": "电影《明天，会更好》定档 周迅王骁演绎中年夫妻",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261215/1769355.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T18:39:54+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "film_material"
+      }
+    },
+    {
       "id": "section-b386f3b5eb3ce8b18147161b",
       "title": "电影《偷偷藏不住》上映 解锁全员角色单人海报",
       "company": "1905 电影网",
@@ -2544,7 +2562,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:04+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-14",
         "basis": "film_material"
       }
@@ -2566,7 +2584,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:04+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-14",
         "basis": "film_material"
       }
@@ -2588,7 +2606,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T16:43:05+08:00",
+        "checkedAt": "2026-12-19T18:39:55+08:00",
         "pageDate": "2026-12-14",
         "basis": "film_material"
       }
@@ -3297,23 +3315,6 @@
       "releaseDate": "2026-12-26"
     },
     {
-      "id": "section-1d12ba57e2628479893e4625",
-      "title": "沙丘3",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
-      "eventDate": "2026-12-19",
-      "publishedAt": "2026-12-19T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258445/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-97eb43d7e77a0fc34b2304db",
       "title": "无名之辈：意义非凡",
       "company": "1905 电影网 · 片单",
@@ -3331,18 +3332,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-31c8dfc3806a62a23d49181a",
-      "title": "愤怒的小鸟3",
+      "id": "section-1d12ba57e2628479893e4625",
+      "title": "沙丘3",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
       "eventDate": "2026-12-19",
       "publishedAt": "2026-12-19T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258893/"
+          "url": "https://www.1905.com/mdb/film/2258445/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -3360,6 +3361,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259447/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-31c8dfc3806a62a23d49181a",
+      "title": "愤怒的小鸟3",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2258893/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4399,34 +4417,36 @@
         "date": 5
       }
     },
+    "中国新闻网 · 时政": {
+      "examined": 61,
+      "kept": 35,
+      "reasons": {
+        "low_priority": 18,
+        "reused": 26,
+        "no_attribution": 7,
+        "limit": 1
+      }
+    },
     "1905 电影网": {
       "examined": 10,
       "kept": 7,
       "reasons": {
-        "reused": 5,
+        "reused": 2,
         "no_attribution": 1,
         "unconfirmed_or_promo": 1,
         "no_second_report": 1
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 51,
-      "kept": 32,
+      "examined": 53,
+      "kept": 31,
       "reasons": {
         "low_priority": 10,
-        "reused": 28,
+        "reused": 22,
+        "limit": 4,
+        "no_attribution": 4,
         "unconfirmed_or_promo": 1,
-        "no_second_report": 4,
-        "no_attribution": 4
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 53,
-      "kept": 33,
-      "reasons": {
-        "low_priority": 13,
-        "reused": 28,
-        "no_attribution": 7
+        "no_second_report": 3
       }
     },
     "3DM 单机新闻": {
@@ -4434,9 +4454,8 @@
       "kept": 32,
       "reasons": {
         "unconfirmed_or_promo": 3,
-        "reused": 25,
-        "no_attribution": 1,
-        "no_second_report": 1
+        "reused": 23,
+        "no_attribution": 2
       }
     }
   }
