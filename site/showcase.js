@@ -207,7 +207,8 @@ window.RizhiShowcase = (() => {
       const small = el('span', a.company + '　 /　' + (a.tag || a.category));
       const title = btn(a.title, () => api.openArticle(a), 'spot-open');
       title.title = a.title;
-      const read = btn('查看简介　↗', () => api.openArticle(a), 'spot-more');
+      const read =
+        window.RizhiFolio.launch(a, 'spot-more') || btn('查看简介　↗', () => api.openArticle(a), 'spot-more');
       const desc = el('p', a.summary);
       text.append(small, title, desc, read);
       const pic = illustration(a, true);

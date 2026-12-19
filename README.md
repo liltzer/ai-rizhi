@@ -13,17 +13,20 @@
 - **[AI 变现](https://liltzer.github.io/ai-rizhi/?view=income)**。按影视剪辑、图像设计、语音字幕、办公提效、应用开发和数字产品选方向。打开卡片看交付、试做、找客户、报价范围与验收注意事项，可复制联系模板或查看相关开源工具。案例不代表当前有订单。
 - **[AI 比赛](https://liltzer.github.io/ai-rizhi/?view=contests)**。按方向和状态筛选，日期换算到北京时间。点开查看需提交的作品、最近核对时间和官方入口。赛程内仅表示仍在所列截止时间前，报名条件、费用、赛题变动请确认官方简章。已知截止时间过后自动归入已截止。
 - **日历与回看**。开放图库按日期轮换，可下载本站副本或打开原图。日知插画仍在本机绘制，可下载 4K PNG。诗句可选唐诗、宋词、古文和日知短句。两项按北京时间零点轮换，支持单独固定、喜欢、查看历史和恢复轮换。手动换图或换句会解除该项固定。“看过的”各保留最近 300 次本机展示，“往期推荐”按日期回算 30 天，无法补录旧版本浏览历史。备份能带走收藏和这两项记录。清除站点数据会丢失未备份的记录。
-- **开源发现**。用顶部的 11 个用途分组找工具、游戏、工作流、图像、视频等资源，再选 GitHub 或 Hugging Face。项目可同时属于两个用途，不同格式的同一模型合并计数。展开更多筛选可以只看在线体验、工作流文件等。
+- **[开源发现](https://liltzer.github.io/ai-rizhi/?view=discover)** 按 11 种用途分组，可按平台筛选。「换一批」刷新整组推荐，「换一个」只更换当前项目。轮播可以暂停，也可点「全部项目」翻页。精选合并同一模型的不同格式，排行榜按仓库分别计算。
+- **[GitHub 星标](https://liltzer.github.io/ai-rizhi/?view=discover&rank=stars)** 支持按累计星标、Fork 和新鲜度排序。近期热门选近 30 天创建并至少获得 75 星的仓库，按星数排名。
+- **[Hugging Face 下载](https://liltzer.github.io/ai-rizhi/?view=discover&rank=downloads)** 支持按近 30 天下载、喜欢和平台热度排序。下载次数可能包含同一人的多次下载。两平台都可按创建或更新时间排序，只在本站收录且具备相应指标的项目中比较。
 - **少看术语**。模型卡先说用途并给一个例子，参数、不同文件格式和使用条件在详情里按需展开。资料不足时会标明。模型与配套流程可跳转，代码、在线应用和下载文件分别标注。工具的小版本集中在“工具更新”，同一工具的多条记录合并。
 - **资讯与阅读**。首页穿插 AI、国内外要闻、电影和游戏。游戏栏目只接主机和电脑渠道，并用关键词过滤手游，规则可能漏判。电影分新闻、热映与即将上映。今日精选按栏目筛选，AI 资讯按创作、模型、开发与自动化、研究、产品与行业分组。可切换卡片或紧凑列表，浏览器会记住偏好。
-- **[故事馆](https://liltzer.github.io/ai-rizhi/?view=books)**。站内共 68 篇，含笑话 18 篇、恐怖小说 8 篇、悬疑推理 6 篇、附出处的逸闻 10 篇、治愈短篇 14 篇和成人双关段子 12 篇。成人段子单独点「荤段子 18+」进入，默认轮换、抽取和首页均排除，收藏默认收起。这是内容分组，不验证年龄。
+- **[故事馆](https://liltzer.github.io/ai-rizhi/?view=books)** 首批收录 125 篇有出处的作品，可按作品集或题材筛选。每日推荐和默认列表只展示原作，卡片摘录直接取自正文。阅读器提供作者、篇名、原始网页与版本入口。旧版 AI 生成及整理的内容保留在「AI 旧作」和「AI 18+」内，原有收藏仍可回访。
 - **挑选和阅读**。横滑插画或点箭头切换推荐，勾选站内未读或按时长找故事。点「全部」清空时长和未读筛选。点开后用左右键或底部按钮翻篇，可放大字号、收藏或随机读一篇。打开即算读过，时长按每分钟约 300 字估算。字号和已读保存在本机，可随完整备份导出。
-- **[网文追更](https://liltzer.github.io/ai-rizhi/?view=books&room=novels)** 汇合纵横、晋江、QQ 阅读、七猫、17K、红袖、潇湘和书旗的公开榜单、分类与编辑推荐。按题材、进度和来源挑选，也可搜书名和作者。点星标可从本机收藏回访，作品下榜后仍保留原站入口。目录只展示榜单提供的章节，QQ 阅读标出的作品发布日期与七猫的更新时间分开显示。章节、付费和登录要求以原站为准。
-- **[漫画馆](https://liltzer.github.io/ai-rizhi/?view=books&room=comics)** 读取腾讯动漫、快看漫画、咚漫、漫漫和看漫画的公开目录。可筛选题材、连载状态或来源，搜索作品和作者。未标明的连载状态保持未知，目录里的话数以来源最近一次成功返回的信息为准。点击「原站看漫」到对应作品页阅读。日知提供短导读和自己绘制的装饰图，不保存付费篇章、漫画原图或登录资料。
+- **[网文追更](https://liltzer.github.io/ai-rizhi/?view=books&room=novels)** 可按来源、题材和连载进度挑书。点[站内读](https://liltzer.github.io/ai-rizhi/?view=books&room=novels&read=inline)筛选可在本站打开官方阅读页的七猫、17K 作品。17K 每部最多列出前 80 个公开章节，遇 VIP 章停止。
+- **[漫画馆](https://liltzer.github.io/ai-rizhi/?view=books&room=comics)** 连接腾讯动漫、快看漫画、咚漫、漫漫和看漫画。[站内读](https://liltzer.github.io/ai-rizhi/?view=books&room=comics&read=inline)可打开漫漫的部分作品。
+- **阅读器** 点击「站内读」后，浏览器会直接访问对应平台的页面。收起后可在当前页面继续，刷新或关闭页面后原站进度可能丢失。若平台限制内嵌，可点原站入口。登录、付费与访问条件由各平台决定。
 - **在推荐和列表之间切换**。网文与漫画的头图支持轻扫、方向键和两侧按钮换书。点「列表」收起头图和书封，恢复「卡片」即可重新浏览插画。两栏分开记住布局。「更多网文站」和「更多漫画站」附独立的原站入口，只提供跳转的站点不会混入收录数字。
-- **[书刊上新](https://liltzer.github.io/ai-rizhi/?view=books&room=press)** 连接零重力科幻、另一页、晋江文学城、江山文学网、故事 FM、ONE 和中国作家网。各家轮流展示，可点“书源与更新”查最近一次成功时间。
+- **[书刊上新](https://liltzer.github.io/ai-rizhi/?view=books&room=press)** 包括[机核故事烩](https://www.gcores.com/categories/35)、[机核轻科幻选集](https://www.gcores.com/collections/31)、零重力科幻、另一页、晋江文学城、江山文学网、故事 FM、ONE 和中国作家网等。可筛选来源并查看各站更新状态，点击作品回原站阅读全文或收听。
 - **[经典连读](https://liltzer.github.io/ai-rizhi/?view=books&room=classics)** 提供《呐喊》《西游记》《聊斋志异》《笑林广记》共 86 篇章选读。点目录选篇、左右键翻页，进度按本机保存。校录文本来自维基文库，选篇、简体转换及分段整理后按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans) 共享，每篇末尾附作品、作者和原文链接。
-- **名刊小说**。中国作家网的选篇随栏目更新，跳转原站阅读。已为首批 38 篇编写导读，未编写导读的新篇目显示来源和作品类型。本站不保存外站小说全文，也不推断在外站的阅读进度。
+- **名刊原站**。中国作家网的选篇随栏目更新，跳转原站阅读。已为首批 38 篇编写导读，未编写导读的新篇目显示来源和作品类型。本站不保存外站小说全文，也不推断在外站的阅读进度。
 - **阅读设置**。10 套主题，点击与滚动反馈，收藏、主题和关键词筛选、中文与原文对照。可在“主题”里调低或关闭动效。收藏和偏好保存在本浏览器，跨设备使用时可手动导入备份。
 
 ## 图库维护
@@ -86,7 +89,8 @@ GitHub API 在 Actions 中使用本次任务的短期 `GH_TOKEN`；本机可使�
 - 给目录加来源时，在 `scripts/fiction_feeds.py`、`scripts/story_feeds.py` 或 `scripts/ranked_feeds.py`、`scripts/qimao_feeds.py`、`scripts/more_novels.py`、`scripts/comic_feeds.py`、`scripts/extra_comics.py` 配置公开页面和解析器。导入程序检查同域 HTTPS 网址、日期和必需字段，只保留目录、短导读和原站入口。插画和书封由本站代码生成。运行 `node tests/library.cjs http://127.0.0.1:8080/` 检查来源选择、搜索、筛选、收藏和续读。
 - `python3 scripts/classic_loader.py` 可重建经典选篇。经典文本单独存放在 `site/classics.json`，与新闻、网文目录分开加载。
 
-- `site/reading.js` 保留原有微小说的顺序，避免旧收藏错位。新故事追加到 `site/shelf.js` 的 `items`，使用固定 ID、题材、标题、导读和正文。真实逸闻另填出处与原文网址。名刊导读按原文网址在 `prefaces` 中维护。
+- 运行 `python3 scripts/story_texts.py` 从中文维基文库重新整理选篇。更新后检查出处、正文边界和选篇重复情况。旧故事在 `site/reading.js` 与 `site/shelf.js` 中保留原有 ID 与顺序，避免收藏错位。机核选篇规则见 `scripts/magazine_feeds.py`。
+- 运行 `python3 scripts/folio.py` 根据已同步的目录更新官方阅读入口。此步骤不存储站外网文或漫画正文。可用 `node tests/folio.cjs` 在本地站点验证阅读器。
 - 题材导航参考 [Reedsy](https://reedsy.com/short-stories/)，短导读参考 [豆瓣阅读的看点](https://read.douban.com/ebook/469082008/)，字数提示参考 [Longreads](https://longreads.com/picks/)，阅读布局参考 [Feedly](https://docs.feedly.com/docs/personalization-reading-experience)。插画由 `site/editions.js` 在本地绘制。
 - `node tests/books.test.mjs` 检查故事与导读数据。安装浏览器测试依赖并启动本地服务后，运行 `node tests/books.cjs http://127.0.0.1:8080/` 验证桌面和移动布局、手势、分类、已读与收藏。
 
@@ -129,6 +133,8 @@ node tests/scroll.test.mjs
 - `scripts/core.py`、`collect.py`：RSS/Atom 采集、日期、去重与滚动保留。
 - `site/guide.js` 保存手写的接单示例和赛事展示逻辑。`scripts/contests.py` 按官方简章核对精选赛项，并从 Devpost 管理的线上公开 AI 赛中发现新项目，写入 `site/contests.json`。平台列表只提供日期的新项目、缺少时区或核对失败的条目单列为待核对。超过 48 小时未核对也会降级。已有明确截止时间的赛项最多保留到截止后 30 天。
 - `scripts/discover.py`：公开模型／软件目录采集与失败保留。
+- `python3 scripts/charts.py` 从 [GitHub 公开仓库搜索](https://docs.github.com/en/rest/search/search#search-repositories) 和 [Hugging Face](https://huggingface.co/docs/hub/en/models-download-stats) 更新 `site/charts.json`。成功后六小时内复用同一批榜单，部分失败时按榜保留前次结果，一小时后可重试。加 `--force` 可立即检查。
+- `python3 scripts/chart_details.py --limit 4` 分批读取公开模型卡。后台任务可加 `--translate 3 --seconds 90` 用免费模型补充说明。网站按仓库名和最后修改时间匹配缓存。用 `node tests/charts.cjs` 检查排行、筛选、翻页、推荐切换及详情。
 - `scripts/editor.py`、`translation.py`：免费文字模型整理与缓存。
 - `scripts/editorial-zh.json`：少量按来源摘要校订的中文稿，只匹配完全相同的来源哈希。
 - `.github/workflows/news.yml`：定时采集、保存数据、发布。

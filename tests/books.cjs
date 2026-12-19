@@ -72,9 +72,13 @@ async function exercise(page, width) {
     const { rows, daily } = window.RizhiBooks;
     return { rows, daily: daily.map((a) => a.id) };
   });
-  const safe = rows.filter((a) => a.category !== adult),
+  const safe = rows.filter((a) => a.author),
     restricted = rows.filter((a) => a.category === adult);
   assert.ok(restricted.length);
+  assert.ok(
+    rows.every((a) => /^\d{4}-\d{2}-\d{2}$/.test(a.eventDate)),
+    'backup-compatible inclusion dates',
+  );
   assert.deepEqual(daily.sort(), safe.map((a) => a.id).sort());
   assert.equal(await page.locator('#articles [data-edition="' + adult + '"]').count(), 0);
   const teaser = await text('#story-open strong');
@@ -105,6 +109,16 @@ async function exercise(page, width) {
     assert.equal(await page.locator('#articles .article-title').last().textContent(), firstPick);
     assert.equal(await count(), await page.locator('#articles article').count());
   }
+  await $('#story-source').selectOption('朱自清散文');
+  assert.equal(await count(), 5);
+  assert.equal(
+    await page
+      .locator('#articles .story-credit span')
+      .evaluateAll((ns) => ns.every((n) => n.textContent.includes('朱自清'))),
+    true,
+  );
+  await click(genre('全部'));
+  assert.equal(await $('#story-source').inputValue(), '');
   await click('#surprise');
   const picked = await title();
   assert.ok(safe.some((a) => a.title === picked));
@@ -114,7 +128,17 @@ async function exercise(page, width) {
   assert.ok(safe.some((a) => a.title === next));
   await close();
 
-  for (const g of ['笑话', '恐怖小说', '悬疑推理', '治愈短篇', '小说', adult, '逸闻趣事']) {
+  for (const g of [
+    '白话小说',
+    '志怪传奇',
+    '散文随笔',
+    '古代笑话',
+    '小说',
+    adult,
+    'AI 旧作',
+    '唐传奇',
+    '公案推理',
+  ]) {
     await click(genre(g));
     assert.equal(await $(genre(g)).getAttribute('aria-pressed'), 'true');
     const cards = await page
@@ -138,7 +162,16 @@ async function exercise(page, width) {
   assert.equal(await feature(), original, 'right swipe');
   await click('#feature-read');
   assert.equal(await title(), original);
-  assert.match(await $('.fact-source').getAttribute('href'), /^https:\/\//);
+  assert.match(await $('.original-note a').getAttribute('href'), /^https:\/\/zh\.wikisource\.org/);
+  assert.match(await text('.original-credits'), /CC BY-SA 4.0/);
+  assert.match(await text('.reader-bar small'), /明代无名氏/);
+  assert.equal(
+    await page
+      .locator('.reader-text p')
+      .allTextContents()
+      .then((lines) => lines.join('\n')),
+    await page.evaluate((name) => window.RizhiStoryTexts.find((t) => t.title === name).text, original),
+  );
   assert.match(await text('#day-title'), /\d+ 字.*(半分钟内|约 \d+ 分钟)/);
   await fit('reader');
   if (!touch) {
@@ -179,12 +212,12 @@ async function exercise(page, width) {
 
   const alreadyRead = new Set([picked, next, original, second, third]);
   await $('#book-length').selectOption('60');
-  await click(genre('笑话'));
+  await click(genre('古代笑话'));
   assert.equal(await $('#fresh-only').isChecked(), true);
   assert.equal(await $('#book-length').inputValue(), '60');
   assert.equal(
     await count(),
-    safe.filter((a) => a.category === '笑话' && a.seconds <= 60 && !alreadyRead.has(a.title)).length,
+    safe.filter((a) => a.category === '古代笑话' && a.seconds <= 60 && !alreadyRead.has(a.title)).length,
   );
   await click(genre('小说'));
   assert.equal(await $('#book-controls').isVisible(), false);
@@ -206,6 +239,19 @@ async function exercise(page, width) {
       .evaluateAll((cards) => cards.map((n) => n.dataset.story));
     assert.ok(shown.length && shown.every((id) => expected.some((a) => a.id === id)), value + ' duration');
   }
+  await click(genre('全部'));
+  await $('#story-source').selectOption('彷徨');
+  await click('#feature-read');
+  const readingName = await title();
+  await $('#day-dialog').evaluate((d) => (d.scrollTop = (d.scrollHeight - d.clientHeight) * 0.43));
+  await page.waitForFunction(() => Object.values(window.RizhiBooks.backup().positions).includes(43));
+  await close();
+  await click('#feature-read');
+  assert.equal(await title(), readingName);
+  await click('.resume-original');
+  const restored = await $('#day-dialog').evaluate((d) => d.scrollTop / (d.scrollHeight - d.clientHeight));
+  assert.ok(Math.abs(restored - 0.43) < 0.01);
+  await close();
   await click('#density [data-density="list"]');
   assert.equal(await $('#articles').getAttribute('data-density'), 'list');
   assert.equal(await $('#articles .jacket-art').isVisible(), false);
@@ -222,7 +268,7 @@ async function exercise(page, width) {
   assert.equal(await $('#articles').getAttribute('data-density'), 'list');
   await click('#density [data-density="cards"]');
   assert.equal(await $('#articles .jacket-art').isVisible(), true);
-  await click(genre('逸闻趣事'));
+  await click(genre('公案推理'));
   assert.equal(await text(card + ' .read-flag'), '看过');
   await click('.tabs [data-view="saved"]');
   assert.equal(await count(), 1);
@@ -248,9 +294,15 @@ async function exercise(page, width) {
   assert.ok((await count()) > 0);
   await click('.tabs [data-view="books"]');
   await $('#search').fill('水印以上');
+  await page.waitForFunction(() => document.querySelector('#articles [data-story]') === null);
+  assert.equal(await count(), 0);
+  await click(genre('AI 旧作'));
   assert.equal(await count(), 1);
   assert.equal(await text('#articles .article-title'), '水印以上');
   assert.equal(await $('#book-feature').isVisible(), false);
+  await click('#articles .article-title');
+  assert.match(await text('.original-note'), /AI/);
+  await close();
   console.log(
     'PASS',
     width,

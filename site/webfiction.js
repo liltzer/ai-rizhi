@@ -28,7 +28,11 @@ window.RizhiNovels = ({
     following = false;
   const unit = comic ? ' 部' : ' 本',
     subject = comic ? '漫画' : '网文';
-  let compact = false;
+  const folio = window.RizhiFolio;
+  const route = new URLSearchParams(location.search);
+  let initialInline = route.get('room') === (comic ? 'comics' : 'novels') && route.get('read') === 'inline';
+  let compact = false,
+    inSite = false;
   try {
     compact = localStorage.getItem('rizhi-layout-' + subject) === 'list';
   } catch {}
@@ -63,7 +67,8 @@ window.RizhiNovels = ({
     const seen = new Map();
     for (const a of rows) {
       const key = JSON.stringify([a.title.trim(), (a.author || '').trim()]);
-      if (!seen.has(key)) seen.set(key, a);
+      // Keep the cross-listed title in its original slot, favoring a readable edition.
+      if (!seen.has(key) || (folio.entry(a) && !folio.entry(seen.get(key)))) seen.set(key, a);
     }
     return [...seen.values()];
   }
@@ -72,6 +77,8 @@ window.RizhiNovels = ({
     source = name;
     status = '';
     following = false;
+    inSite = initialInline && !name;
+    initialInline = false;
     query = '';
     limit = 18;
   }
@@ -120,9 +127,10 @@ window.RizhiNovels = ({
     if (loading || (!force && Date.now() - checked < 60000)) return;
     loading = true;
     try {
-      const res = await fetch((comic ? './comics.json?t=' : './webfiction.json?t=') + Date.now(), {
-        cache: 'no-store',
-      });
+      const [res] = await Promise.all([
+        fetch((comic ? './comics.json?t=' : './webfiction.json?t=') + Date.now(), { cache: 'no-store' }),
+        folio.load(force),
+      ]);
       if (!res.ok) throw Error();
       const data = await res.json();
       const publishers = data.sources.filter((s) => safe(s.url) && s.name && Array.isArray(s.items));
@@ -327,10 +335,12 @@ window.RizhiNovels = ({
     );
     last.title = last.textContent;
     const foot = el('div', null, 'web-foot');
+    const go = folio.launch(row);
     foot.append(
       el('span', row.company + (row.stale ? ' · 上次记录' : '')),
-      link(comic ? '原站看漫 ↗' : '原站阅读 ↗', row.sources[0].url),
+      link(go ? '原站 ↗' : '仅原站阅读 ↗', row.sources[0].url),
     );
+    if (go) foot.append(go);
     box.append(cover, meta, intro, last, foot);
     box.onclick = (e) => {
       if (!e.target.closest('button,a') && !window.getSelection()?.toString()) open();
@@ -368,7 +378,32 @@ window.RizhiNovels = ({
           .toLowerCase()
           .includes(query),
     );
-    const list = unique(source ? hits : mix(hits));
+    const all = unique(source ? hits : mix(hits));
+    const inside = all.filter((a) => folio.entry(a));
+    const list = inSite ? inside : all;
+    const bar = el('div', null, 'folio-bar');
+    const tabs = el('div', null, 'folio-tabs');
+    tabs.setAttribute('role', 'group');
+    tabs.setAttribute('aria-label', '阅读方式');
+    for (const [key, label] of [
+      [false, '全部作品'],
+      [true, '站内读 · ' + inside.length],
+    ]) {
+      const action = btn(label, () => {
+        if (inSite === key) return;
+        inSite = key;
+        limit = 18;
+        render(query);
+        panel.querySelector('.folio-tabs [aria-pressed=true]')?.focus({ preventScroll: true });
+      });
+      action.setAttribute('aria-pressed', String(inSite === key));
+      tabs.append(action);
+    }
+    bar.append(
+      tabs,
+      folio.pickup(comic),
+      el('small', comic ? '漫漫漫画提供站内阅读' : '七猫、17K 提供站内阅读'),
+    );
     const caption = el('div', null, 'library-caption web-caption');
     const fresh = when(
       selected?.lastGood ||
@@ -449,7 +484,7 @@ window.RizhiNovels = ({
     style();
     const note = el('div', null, 'web-note');
     if (selected) note.append(link('查看' + selected.name + ' ↗', selected.url), '　');
-    else note.append(el('span', '共 ' + names.length + ' 个目录　·　本站绘制配图，原站阅读', 'source-note'));
+    else note.append(el('span', '共 ' + names.length + ' 个目录　·　本站绘制配图', 'source-note'));
     note.append(
       btn(
         '更多' + subject + '站 ↗',
@@ -464,9 +499,15 @@ window.RizhiNovels = ({
       ),
       layout,
     );
-    panel.replaceChildren(caption, chips, note, grid);
+    panel.replaceChildren(caption, bar, chips, note, grid);
     if (!query && !genre && !source && !status && !following && list.length > 1) {
-      const banner = window.RizhiShowcase.banner({ list, api, el, btn, comic });
+      const banner = window.RizhiShowcase.banner({
+        list: inside.length > 1 ? inside : list,
+        api,
+        el,
+        btn,
+        comic,
+      });
       banner.hidden = compact;
       panel.prepend(banner);
     }
@@ -487,7 +528,9 @@ window.RizhiNovels = ({
           'p',
           following
             ? '当前榜单没有匹配的收藏。已下榜的书可到「收藏」里找。'
-            : '没有匹配的书，试试其他题材、书名或作者。',
+            : inSite && all.length
+              ? '这些作品暂时只能去原站看，切换到「全部作品」即可查看。'
+              : '没有匹配的书，试试其他题材、书名或作者。',
           'library-empty',
         ),
         btn('清除筛选', () => api.clear(), 'press-refresh'),

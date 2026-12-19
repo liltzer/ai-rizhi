@@ -19,3 +19,9 @@
 - [Flickr 照片](site/photos/open.json) 来自 [Flickr Creative Commons](https://www.flickr.com/creativecommons/)。可用宽度约为 1000 至 1024 像素。
 - [电影静帧](site/photos/film.json) 来自 [Blender Studio 开放电影](https://studio.blender.org/films/)，逐帧文件及各片授权见对应的 Xiph 分发目录与 README。真人演员的肖像权及隐私权仍予保留。
 - [哈勃太空摄影](site/photos/sky.json) 采用 [ESA/Hubble 官方署名规则](https://esahubble.org/copyright/)及 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。完整署名与每张图同列。
+
+## 站内原作与阅读来源
+
+[故事选篇](site/story-texts.js)和[经典连读](site/classics.json)采用[中文维基文库](https://zh.wikisource.org/)贡献者校录文本，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享。本文库整理选篇、转换简体、调整分段并去除导航及部分注释。各篇标注原作者、来源链接和版本信息，原页面的历史记录列出贡献者。相关许可仅适用于相应文本。
+
+七猫、17K 和漫漫等平台的作品由用户点击后从官方页面直接加载。本站的目录和链接不包含这些平台的小说正文或漫画图页。书刊目录中的标题、作者、链接与简短摘录归相应来源及作者所有。

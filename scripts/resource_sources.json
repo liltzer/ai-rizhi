@@ -281,6 +281,366 @@
       "start": "按仓库说明配置环境变量，选择与电脑硬件匹配的启动方式，再打开示例工作流。",
       "requirements": "需要 Docker Compose 以及下载模型的空间。示例环境用于试验，正式上线前需另行配置。",
       "assetType": "部署模板与示例流程"
+    },
+    {
+      "repo": "mifi/lossless-cut",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "LosslessCut",
+      "summary": "把一场两小时的直播拆成十个片段。只裁头尾时可以跳过重新压制，保留原有画质。",
+      "start": "导入一段录像，按 I、O 标出范围，导出后核对首帧和声音。",
+      "requirements": "剪切位置会受到视频关键帧限制，先保留原片。"
+    },
+    {
+      "repo": "HandBrake/HandBrake",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "HandBrake",
+      "summary": "把相机素材压成方便发给同事的预览片，可以在画质、体积与导出速度间取舍。",
+      "start": "取一段暗部和运动画面，选预设转出小样，再比较原片。",
+      "requirements": "转码会改变画质，存档请保留原文件。"
+    },
+    {
+      "repo": "KDE/kdenlive",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "Kdenlive",
+      "summary": "把对白、环境声和两路机位放在同一条时间线上。机器吃力时，用轻量副本剪辑。",
+      "start": "导入两个镜头，把声音对齐后做一次切换，再导出样片。",
+      "requirements": "剪大文件时为代理素材预留磁盘空间。"
+    },
+    {
+      "repo": "NatronGitHub/Natron",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "Natron",
+      "summary": "用节点把绿幕中的人物放进另一处场景，能分开调整抠像、边缘和颜色。",
+      "start": "将一张背景和一段绿幕视频读入，抠出主体后叠在背景上。",
+      "requirements": "先用低分辨率片段检查头发和运动边缘。"
+    },
+    {
+      "repo": "OpenShot/openshot-qt",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "OpenShot",
+      "summary": "给旅行短片加片头、淡入淡出和背景音乐。适合只需要几条轨道的小项目。",
+      "start": "把两段视频放在相邻轨道，做一个短转场并预览。",
+      "requirements": "时间线项目依赖原素材路径，移动文件前先归档。"
+    },
+    {
+      "repo": "SubtitleEdit/subtitleedit",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "Subtitle Edit",
+      "summary": "字幕总比人声慢半秒？可以看着音频波形对齐，批量改时间，顺便检查过长的台词。",
+      "start": "加载视频和一份 SRT，对准第一句和最后一句，另存修订版。",
+      "requirements": "语音识别等扩展功能可能还要准备模型。"
+    },
+    {
+      "repo": "OpenCut-app/OpenCut",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "OpenCut",
+      "summary": "看看网页剪辑器如何做素材拖放、时间线和画布预览，适合给自己的网站加一段交互式剪辑。",
+      "start": "先试一段十秒素材，再沿着时间线组件查拖拽事件。",
+      "requirements": "开发中的功能随版本变化，确认浏览器能读入你的格式。"
+    },
+    {
+      "repo": "audacity/audacity",
+      "kind": "software",
+      "category": "音频与语音",
+      "name": "Audacity",
+      "summary": "把采访录音里持续的空调声压低，剪掉长停顿，顺便检查左右声道。",
+      "start": "先选一段只有空调声的录音获取噪声样本，小幅降噪后试听人声。",
+      "requirements": "处理过重会让声音发闷或带金属感。"
+    },
+    {
+      "repo": "LMMS/lmms",
+      "kind": "software",
+      "category": "音频与语音",
+      "name": "LMMS",
+      "summary": "摆放鼓点、画旋律、调合成器，给短视频做一段自己的循环配乐。",
+      "start": "从四小节开始，加上底鼓和贝斯，再把结尾接回开头。",
+      "requirements": "发布前核对外部音色和采样的使用条件。"
+    },
+    {
+      "repo": "hydrogen-music/hydrogen",
+      "kind": "software",
+      "category": "音频与语音",
+      "name": "Hydrogen",
+      "summary": "像在方格纸上打点一样编鼓。每一行是一个鼓件，每一列是一个时间点。",
+      "start": "先放底鼓和军鼓，再用踩镲填空，切换速度听变化。",
+      "requirements": "专注节奏编排，完整配器还需要其他工具。"
+    },
+    {
+      "repo": "mixxxdj/mixxx",
+      "kind": "software",
+      "category": "音频与语音",
+      "name": "Mixxx",
+      "summary": "两首歌怎样自然接力？把节拍和波形摆在一起，练习对拍、预听和过渡。",
+      "start": "加载两首本地歌曲，找准第一个重拍，慢慢移动交叉推子。",
+      "requirements": "独立耳机预听需要相应的音频输出。"
+    },
+    {
+      "repo": "openscad/openscad",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "OpenSCAD",
+      "summary": "用几行代码画一个可调整尺寸的零件。改一次孔径，整排螺丝孔一起变。",
+      "start": "用长方体减掉圆柱，预览打孔效果，再试着导出模型。",
+      "requirements": "适合规则几何形体，尺寸与打印公差要自行检查。"
+    },
+    {
+      "repo": "Orama-Interactive/Pixelorama",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "Pixelorama",
+      "summary": "画一个会走路的像素小人。对照前一帧的淡影调整手脚，再导出整套动作。",
+      "start": "新建 32 像素画布，画四帧，打开循环预览检查脚步。",
+      "requirements": "导出前确定游戏需要的每格尺寸和帧率。"
+    },
+    {
+      "repo": "LibreSprite/LibreSprite",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "LibreSprite",
+      "summary": "给游戏里的宝箱做开盖动画。图层管理箱体和光效，时间轴决定动作快慢。",
+      "start": "先画关盖和开盖两张图，再中间补一帧。",
+      "requirements": "小尺寸贴图放大时宜保留清晰像素边缘。"
+    },
+    {
+      "repo": "piskelapp/piskel",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "Piskel",
+      "summary": "在浏览器中画像素动画，一边改一边看循环。适合制作动图头像或游戏道具。",
+      "start": "用两个颜色画一盏闪烁的灯，导出 GIF 看节奏。",
+      "requirements": "浏览器数据可能被清理，保存工程文件更稳妥。"
+    },
+    {
+      "repo": "KDE/krita",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "Krita",
+      "summary": "用笔刷和图层画角色设定稿，也能直接给草图加逐帧动作。",
+      "start": "建线稿和上色两层，试着给角色做一个眨眼循环。",
+      "requirements": "数位板的压力感应取决于系统和驱动。"
+    },
+    {
+      "repo": "opentoonz/opentoonz",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "OpenToonz",
+      "summary": "按摄影表组织手绘动画。一个角色只画一次的动作，可以和背景、镜头分开调整。",
+      "start": "画一个弹跳球，改变落地前后的帧间距，观察重量感。",
+      "requirements": "留意场景与画稿文件的相对位置。"
+    },
+    {
+      "repo": "pencil2d/pencil",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "Pencil2D",
+      "summary": "把手绘草图变成逐帧动画。可以先画粗略动作，再加干净的描线层。",
+      "start": "打开前后帧参考，画一个挥手动作，用不同速度预览。",
+      "requirements": "更适合练习二维动作和快速分镜。"
+    },
+    {
+      "repo": "synfig/synfig",
+      "kind": "software",
+      "category": "视频与动画",
+      "name": "Synfig",
+      "summary": "给矢量图形设置起点和终点，让软件补出中间过程，适合做动态标志。",
+      "start": "从一个小圆点开始，设置两处关键帧，再调加减速。",
+      "requirements": "复杂变形仍需自己检查中间帧。"
+    },
+    {
+      "repo": "excalidraw/excalidraw",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "Excalidraw",
+      "summary": "快速画一张像手写的流程图，给同事说明视频制作流程或产品界面。",
+      "start": "拖三个方框，用带箭头的线连接，再导出透明背景图。",
+      "requirements": "协作白板和本地文件的保存方式不同。"
+    },
+    {
+      "repo": "GraphiteEditor/Graphite",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "Graphite",
+      "summary": "在浏览器里画矢量图形，还能用节点把一组图形变成可调的重复纹样。",
+      "start": "先从一个简单的形状开始，尝试复制、改变间距和颜色。",
+      "requirements": "功能还在持续变化，建议另存源文件。"
+    },
+    {
+      "repo": "OpenRA/OpenRA",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "OpenRA",
+      "summary": "拆开即时战略游戏，看看一队单位如何接到指令、移动和寻找目标。",
+      "start": "从一个模组里的单位规则读起，对照地图上的实际变化。",
+      "requirements": "不同模组可能需要单独准备游戏素材。"
+    },
+    {
+      "repo": "Anuken/Mindustry",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Mindustry",
+      "summary": "把传送带、工厂和塔防放在同一张地图里。运得慢一点，前线就会断弹。",
+      "start": "先搭出从采矿到供弹的最短路线，再看代码如何分配物品。",
+      "requirements": "各平台的成品发行方式不同，仓库提供源码。"
+    },
+    {
+      "repo": "CleverRaven/Cataclysm-DDA",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Cataclysm DDA",
+      "summary": "研究末日生存世界里食物、天气和受伤怎样互相影响，许多规则能直接在数据文件里读到。",
+      "start": "从熟悉的一个物品名称入手，跟着配方找它的来源和用途。",
+      "requirements": "游戏为英文项目，查看模组时注意适配版本。"
+    },
+    {
+      "repo": "wesnoth/wesnoth",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "韦诺之战",
+      "summary": "在六角格地图上调兵遣将，地形和昼夜都会改变战局。适合研究回合制关卡设计。",
+      "start": "先过教学关，再用地图编辑器摆出一条狭窄山路。",
+      "requirements": "自制战役需要检查所用版本与资源依赖。"
+    },
+    {
+      "repo": "The-Powder-Toy/The-Powder-Toy",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "The Powder Toy",
+      "summary": "一块可以随手涂画的像素实验台。画一堵墙、倒进水、加热，看蒸汽往哪里跑。",
+      "start": "先用几笔做个水槽，再沿着仓库里的元素定义看看规则怎么写。",
+      "requirements": "模拟规则为游戏体验设计，不能用于工程计算。"
+    },
+    {
+      "repo": "luanti-org/luanti",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Luanti",
+      "summary": "搭一个能挖掘和建造的方块世界。游戏、地图和扩展分开，方便读懂沙盒玩法。",
+      "start": "先从内容库选择一款游戏，再试着给单机世界加一个小模组。",
+      "requirements": "引擎与具体游戏分开发行。"
+    },
+    {
+      "repo": "SuperTux/supertux",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "SuperTux",
+      "summary": "一款横版跳跃游戏。可以拆解跳跃手感，也能用关卡编辑器自己摆障碍。",
+      "start": "做一段只有三块平台的练习关，逐步拉大平台间距。",
+      "requirements": "关卡和程序可能分别维护，注意文件版本。"
+    },
+    {
+      "repo": "4ian/GDevelop",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "GDevelop",
+      "summary": "把碰撞、计分、过关写成一条条条件和动作，不熟悉代码也能试做小游戏。",
+      "start": "创建一个角色和一枚硬币，让角色碰到硬币时分数加一。",
+      "requirements": "云端发布等服务可能有独立的账号与额度限制。"
+    },
+    {
+      "repo": "renpy/renpy",
+      "kind": "software",
+      "category": "游戏与开发",
+      "name": "Ren’Py",
+      "summary": "把一段带选择的剧情做成可玩的视觉小说。台词、立绘和分支都能写在脚本里。",
+      "start": "打开自带教程，改一句台词，添加一个会走向不同结局的选项。",
+      "requirements": "发布作品前需要准备可用的字体、图片和音频。"
+    },
+    {
+      "repo": "drawpile/Drawpile",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "Drawpile",
+      "summary": "几个人在同一张画布上画分镜，一人搭透视，另一人补角色和细节。",
+      "start": "先在本地建画布，为每个参与者分一层，再建立协作会话。",
+      "requirements": "联网协作需要可访问的会话服务器。"
+    },
+    {
+      "repo": "upscayl/upscayl",
+      "kind": "software",
+      "category": "图像与设计",
+      "name": "Upscayl",
+      "summary": "把低分辨率插画放大，放大前后对照看细线和纹理是否自然。",
+      "start": "用一张小图测试不同放大效果，尤其检查文字和人脸。",
+      "requirements": "需要兼容的图形硬件，算法补出的细节可能失真。"
+    },
+    {
+      "repo": "immich-app/immich",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "Immich",
+      "summary": "在自己的服务器上整理手机相册，按拍摄时间浏览，也能分相册共享。",
+      "start": "用少量照片建立测试图库，确认时间和位置显示正确后再做批量导入。",
+      "requirements": "需要服务器、存储空间和独立备份。"
+    },
+    {
+      "repo": "photoprism/photoprism",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "PhotoPrism",
+      "summary": "给已有照片文件夹建立可搜索的目录，按日期、地点和标签找素材。",
+      "start": "先用测试文件夹建立索引，检查相机拍摄时间和目录层次。",
+      "requirements": "索引需要计算时间和磁盘空间。"
+    },
+    {
+      "repo": "jellyfin/jellyfin",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "Jellyfin",
+      "summary": "把自有影片整理成家庭媒体库，在电视、平板和电脑之间接着看。",
+      "start": "用一个电影文件夹建库，核对海报与字幕，再试不同设备播放。",
+      "requirements": "服务器实时转码大文件时会占用较多资源。"
+    },
+    {
+      "repo": "koodo-reader/koodo-reader",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "Koodo Reader",
+      "summary": "把电子书放进同一个书架，边读边标注，适合整理长篇小说和读书笔记。",
+      "start": "导入一本 EPUB，试试目录跳章、划线和书签。",
+      "requirements": "需要自备可正常打开的电子书文件。"
+    },
+    {
+      "repo": "Kareadita/Kavita",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "Kavita",
+      "summary": "给自己的漫画和电子书搭一个网页书架，按系列、卷和章节整理。",
+      "start": "先选一个卷号清楚的漫画文件夹，扫描后检查阅读顺序。",
+      "requirements": "需要自备文件和一台运行服务的电脑。"
+    },
+    {
+      "repo": "jgraph/drawio",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "draw.io",
+      "summary": "把分散的想法画成结构图，适合整理故事人物关系或软件模块。",
+      "start": "建两个角色卡，用带文字的连线标记关系，留一份可编辑文件。",
+      "requirements": "导出普通图片后可能无法保留图形结构。"
+    },
+    {
+      "repo": "qarmin/czkawka",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "Czkawka",
+      "summary": "扫描素材盘里的重复视频和相似照片，找出多次拷贝的同一批文件。",
+      "start": "只选一个测试目录先看扫描结果，逐组核对大小、路径与图片内容。",
+      "requirements": "相似文件可能是不同版本，删除前要逐一确认。"
+    },
+    {
+      "repo": "ShareX/ShareX",
+      "kind": "software",
+      "category": "实用工具",
+      "name": "ShareX",
+      "summary": "在 Windows 上把一段软件操作录成 GIF，或给截图加箭头、编号和文字。",
+      "start": "先把截图后的任务设为只保存本地，再录一段框选区域。",
+      "requirements": "分享或上传前检查画面和自动任务设置。"
     }
   ],
   "githubSearch": [

@@ -49,3 +49,37 @@ console.log(
   intros.length,
   'novel introductions',
 );
+
+// Imported primary texts remain separate from all old AI-generated entries.
+vm.runInNewContext(readFileSync(new URL('../site/story-texts.js', import.meta.url), 'utf8'), { window });
+const texts = window.RizhiStoryTexts;
+const volumes = JSON.parse(readFileSync(new URL('../site/classics.json', import.meta.url), 'utf8')).books;
+const classicTitles = new Set(volumes.flatMap((b) => b.chapters.map((c) => c.title)));
+const sourcePages = new Set();
+const collections = new Set();
+assert.ok(texts.length >= 125);
+for (const a of texts) {
+  assert.ok(!ids.has(a.id) && !titles.has(a.title) && !classicTitles.has(a.title), a.title);
+  titles.add(a.title);
+  ids.add(a.id);
+  assert.match(a.id, /^text-[a-f0-9]{16}$/);
+  assert.ok(a.author && a.collection && a.source === '中文维基文库贡献者');
+  assert.ok(a.text.length >= 20 && a.text.includes(a.teaser.replace(/…$/, '')), a.title);
+  assert.doesNotMatch(a.text, /<script|https?:|\[编辑\]|\ufffd|公有领域|版权期限|\[\d+\]|药性发作/);
+  assert.ok(Number.isInteger(a.revision) && a.revision > 0);
+  assert.match(a.url, /^https:\/\/zh\.wikisource\.org\/zh-hans\//);
+  assert.ok(!sourcePages.has(a.url));
+  sourcePages.add(a.url);
+  collections.add(a.collection);
+}
+assert.ok(collections.size >= 11);
+assert.equal(texts.filter((a) => a.collection === '彷徨').length, 11);
+assert.equal(texts.find((a) => a.title === '示众').author, '鲁迅');
+assert.ok(texts.find((a) => a.title === '示众').text.length > 2500);
+console.log(
+  'PASS',
+  texts.length,
+  'non-duplicate sourced originals,',
+  collections.size,
+  'source groups with traceable text excerpts',
+);

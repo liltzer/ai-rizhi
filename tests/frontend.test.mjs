@@ -29,13 +29,17 @@ win.requestAnimationFrame = () => 0;
 win.cancelAnimationFrame = () => {};
 win.setInterval = () => 0;
 win.fetch = async (url) => {
-  const p = String(url).includes('contests.json')
-    ? 'site/contests.json'
-    : String(url).includes('channels.json')
-      ? 'site/channels.json'
-      : String(url).includes('discovery.json')
-        ? 'site/discovery.json'
-        : 'site/library.json';
+  const p = String(url).includes('chart-details.json')
+    ? 'site/chart-details.json'
+    : String(url).includes('charts.json')
+      ? 'site/charts.json'
+      : String(url).includes('contests.json')
+        ? 'site/contests.json'
+        : String(url).includes('channels.json')
+          ? 'site/channels.json'
+          : String(url).includes('discovery.json')
+            ? 'site/discovery.json'
+            : 'site/library.json';
   const data = JSON.parse(read(p));
   if (p.includes('library')) {
     const today = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
@@ -76,6 +80,7 @@ for (const module of [
   'plain',
   'reading',
   'shelf',
+  'story-texts',
   'editions',
   'books',
   'landscape',
@@ -83,6 +88,8 @@ for (const module of [
   'guide',
   'woodcuts',
   'showcase',
+  'folio',
+  'charts',
   'webfiction',
   'library',
   'app',

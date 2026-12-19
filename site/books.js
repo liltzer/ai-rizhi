@@ -18,12 +18,34 @@
     '入春时，孩子们把雪人分给邻居保管。到了七月，他们拿着名单来敲门了。',
   ];
   const adult = '荤段子',
-    external = '小说';
-  const genres = ['全部', '笑话', '恐怖小说', '悬疑推理', '逸闻趣事', '治愈短篇', external, adult];
-  const labels = { 全部: '全部', 小说: '名刊小说', 荤段子: '荤段子 18+' };
-  const records = window.RizhiReading.stories
+    external = '小说',
+    legacy = 'AI 旧作';
+  const originals = window.RizhiStoryTexts || [];
+  const genres = [
+    '全部',
+    '白话小说',
+    '公案推理',
+    '志怪传奇',
+    '古代笑话',
+    '散文随笔',
+    '唐传奇',
+    external,
+    legacy,
+    adult,
+  ];
+  const labels = { 全部: '全部', 小说: '名刊原站', 荤段子: 'AI 18+' };
+  const old = window.RizhiReading.stories
     .map(([title, text], i) => ({ title, text, id: 'story-' + i, genre: '治愈短篇', teaser: oldTeasers[i] }))
     .concat(items);
+  // Preserve old IDs for currently saved stories, without surfacing generated text
+  // in the default feed, daily picks, public rotation or the new source selector.
+  const records = originals.concat(
+    old.map((r) => ({
+      ...r,
+      genre: r.genre === adult ? adult : legacy,
+      formerGenre: r.genre,
+    })),
+  );
   const byId = new Map(records.map((r) => [r.id, r]));
   const by = (id) => document.getElementById(id);
   function node(tag, cls = '', text) {
@@ -50,6 +72,13 @@
       localStorage.setItem('rizhi-books-' + key, JSON.stringify(value));
     } catch {}
   };
+  const positions = new Map();
+  function loadPositions(state) {
+    for (const [id, percent] of Object.entries(state || {}))
+      if (byId.get(id)?.author && Number.isInteger(percent) && percent > 0 && percent < 100)
+        positions.set(id, percent);
+  }
+  loadPositions(local('positions', {}));
   const seen = new Set([].concat(local('seen', [])).filter((id) => byId.has(id)));
   let font = Math.max(16, Math.min(26, Number(local('font', 19)) || 19));
   const words = (r) => Array.from(r.text.replace(/[\s\p{P}]/gu, '')).length;
@@ -63,26 +92,25 @@
     return {
       id,
       category: genre,
-      company: source || '日知原创',
+      company: record.author || (source ? 'AI 整理 · ' + source : 'AI 旧作'),
+      author: record.author,
+      collection: record.collection,
+      formerGenre: record.formerGenre,
       channel: 'story',
       title,
       summary: teaser,
       seconds: seconds(record),
       characters: words(record),
-      eventDate: id.startsWith('story-') ? '2026-12-15' : '2026-12-17',
+      // Local catalog date for backup compatibility. Not a publication date.
+      eventDate: record.author ? '2026-12-19' : id.startsWith('story-') ? '2026-12-15' : '2026-12-17',
       sources: [{ url: url || new URL('./?view=books#' + id, location.href).href }],
     };
   }
   const rows = records.map(article),
     lookup = new Map(rows.map((a) => [a.id, a]));
-  // Interleave genres, keep older bookmarks stable, and give every general-audience story a day.
-  const buckets = genres
-    .filter((g) => g !== '全部' && g !== adult && g !== external)
-    .map((g) => rows.filter((a) => a.category === g));
-  const daily = [];
-  while (buckets.some((g) => g.length))
-    for (const group of buckets) if (group.length) daily.push(group.shift());
-  const launchDay = Date.UTC(2026, 11, 17) / 86400000;
+  // Rotate across sourced stories only. No external links in a reading session.
+  const daily = variety(rows.filter((a) => a.author));
+  const launchDay = Date.UTC(2026, 11, 19) / 86400000;
   function today(day) {
     return daily[(((day - launchDay) % daily.length) + daily.length) % daily.length];
   }
@@ -108,13 +136,27 @@
       title,
       publication: credit,
       company: '中国作家网',
-      summary: summary || [credit, /节选|选读/.test(title) ? '作品选读' : '小说原文'].join(' · '),
+      summary: summary
+        ? 'AI 导读 · ' + summary
+        : [credit, /节选|选读/.test(title) ? '作品选读' : '小说原文'].join(' · '),
     };
   }
   const localStory = (a) => a.channel === 'story' && lookup.has(a.id);
   const story = (a) => localStory(a) || a.category === external;
   function variety(list) {
-    const groups = genres.slice(1, -1).map((g) => list.filter((a) => a.category === g));
+    // Rotate titles within a genre across authors or books, then across genres.
+    const groups = genres.slice(1, genres.indexOf(external)).map((g) => {
+      const editions = new Map();
+      for (const story of list) {
+        if (story.category !== g) continue;
+        if (!editions.has(story.collection)) editions.set(story.collection, []);
+        editions.get(story.collection).push(story);
+      }
+      const titles = [];
+      while ([...editions.values()].some((v) => v.length))
+        for (const parts of editions.values()) if (parts.length) titles.push(parts.shift());
+      return titles;
+    });
     const result = [];
     while (groups.some((g) => g.length))
       for (const group of groups) if (group.length) result.push(group.shift());
@@ -128,10 +170,29 @@
     reading,
     teaserIndex,
     openingId;
+  const palettes = {
+    白话小说: '悬疑推理',
+    公案推理: '逸闻趣事',
+    志怪传奇: '恐怖小说',
+    古代笑话: '笑话',
+    散文随笔: '治愈短篇',
+    唐传奇: '小说',
+  };
+  function collection(a) {
+    return a.collection?.startsWith(a.author) || a.collection === '唐传奇'
+      ? a.collection
+      : '《' + a.collection + '》';
+  }
+  function credit(a) {
+    if (!a.author) return a.formerGenre ? 'AI 旧作 · ' + a.formerGenre : '名刊选读';
+    return a.collection.startsWith(a.author) ? a.author : a.author + ' · ' + collection(a);
+  }
   function cover(a, mini = false) {
     const frame = node('span', 'jacket-art');
     frame.setAttribute('aria-hidden', 'true');
-    frame.append(window.rizhiArt(a, mini));
+    frame.append(
+      window.rizhiArt({ ...a, category: a.formerGenre || palettes[a.category] || a.category }, mini),
+    );
     return frame;
   }
   function teaser(a) {
@@ -140,14 +201,19 @@
     top.dataset.genre = a.category;
     host.replaceChildren(
       cover(a),
-      node('small', '', a.category + '　/　' + duration(a)),
+      node('small', '', credit(a) + '　/　' + duration(a)),
       node('strong', '', a.title),
-      node('span', 'teaser-line', a.summary),
+      node('span', 'teaser-line', '原文摘录　' + a.summary),
       node('b', '', '开始阅读　→'),
     );
     host.onclick = () => open(a.id, daily);
   }
   function initTeaser(day) {
+    if (!daily.length) {
+      by('story-open').textContent = '原文暂未加载，请刷新页面。';
+      by('story-shuffle').disabled = true;
+      return;
+    }
     const initial = today(day);
     teaserIndex = daily.indexOf(initial);
     teaser(initial);
@@ -156,15 +222,20 @@
       teaser(daily[teaserIndex]);
     };
   }
+  let sourceFilter = '';
+  function matches(a, genre) {
+    return genre === '全部' ? !!a.author && localStory(a) : a.category === genre;
+  }
   function makeFilters(host, list, genre, change) {
     host.setAttribute('aria-label', '故事题材');
     for (const g of genres) {
-      const total = list.filter((a) => (g === '全部' ? a.category !== adult : a.category === g)).length;
+      const total = list.filter((a) => matches(a, g)).length;
       if (!total) continue;
       const b = button(
         labels[g] || g,
         () => {
           if (g === '全部') reset();
+          sourceFilter = '';
           change(g);
         },
         g === genre ? 'active' : '',
@@ -175,13 +246,40 @@
       b.setAttribute('aria-label', (labels[g] || g) + '，共 ' + total + ' 篇');
       host.append(b);
     }
+    if (genre === adult || genre === external) return;
+    const archive = genre === legacy;
+    const choices = [
+      ...new Set(list.filter((a) => matches(a, genre)).map((a) => a.collection || a.formerGenre)),
+    ];
+    const select = node('select', 'story-source');
+    select.id = 'story-source';
+    select.setAttribute('aria-label', archive ? '筛选 AI 旧作题材' : '按作品来源筛选');
+    const all = node('option', '', archive ? '全部旧作' : '全部来源');
+    all.value = '';
+    if (choices.length > 1) select.append(all);
+    for (const key of choices) {
+      const option = node('option', '', key);
+      option.value = key;
+      select.append(option);
+    }
+    if (choices.length === 1) select.disabled = true;
+    else select.value = sourceFilter;
+    select.onchange = () => {
+      sourceFilter = select.value;
+      change(genre);
+    };
+    if (choices.length) host.append(select);
   }
   const room = by('book-feature'),
     length = by('book-length'),
     fresh = by('fresh-only');
   function filter(list, genre) {
-    const values = list.filter((a) => (genre === '全部' ? a.category !== adult : a.category === genre));
-    return (genre === '全部' ? variety(values) : values).filter((a) => {
+    const values = list.filter(
+      (a) =>
+        matches(a, genre) &&
+        (!sourceFilter || a.collection === sourceFilter || a.formerGenre === sourceFilter),
+    );
+    return (['全部', '白话小说', '散文随笔'].includes(genre) ? variety(values) : values).filter((a) => {
       if (genre === external) return true;
       if (fresh.checked && (!localStory(a) || seen.has(a.id))) return false;
       if (length.value === 'all') return true;
@@ -233,22 +331,18 @@
     room.style.setProperty('--y', '0px');
     room.classList.remove('dragged');
     scene.replaceChildren(art);
-    const tag =
-      a.id === today(window.RizhiDay.dayIndex()).id
-        ? '今日故事　·　' + a.category
-        : a.category === external
-          ? '名刊选读'
-          : a.category;
+    const tag = credit(a);
     const info = node('div', 'feature-copy');
+    const byline = node('small', '');
+    byline.append(
+      node('span', 'byline-work', tag),
+      node('span', 'byline-time', a.characters ? a.characters + ' 字　·　' + duration(a) : a.publication),
+    );
     info.append(
-      node(
-        'small',
-        '',
-        tag + '　/　' + (a.characters ? a.characters + ' 字　·　' + duration(a) : a.publication),
-      ),
+      byline,
       node('strong', '', a.title),
-      node('span', '', a.summary),
-      node('b', '', localStory(a) ? '开始阅读　↗' : '查看作品　↗'),
+      node('span', '', (a.author ? '原文摘录　' : '') + a.summary),
+      node('b', '', a.author ? '读原文　→' : localStory(a) ? '查看旧作　→' : '查看作品　↗'),
     );
     read.replaceChildren(info);
     read.onclick = () => api.openArticle(a);
@@ -356,7 +450,7 @@
     by('book-controls').hidden = genre === external;
     const newKey = genre + '|' + list.map((a) => a.id).join('|');
     const prev = deck[cursor]?.id;
-    const first = genre === '全部' ? today(window.RizhiDay.dayIndex()).id : list[0]?.id;
+    const first = genre === '全部' ? today(window.RizhiDay.dayIndex())?.id : list[0]?.id;
     deck = list;
     cursor =
       key === newKey
@@ -401,15 +495,18 @@
     return choices[Math.floor(Math.random() * choices.length)] || scope[0];
   }
   function reset() {
+    sourceFilter = '';
     length.value = 'all';
     fresh.checked = false;
     key = '';
   }
   function backup() {
-    return { seen: [...seen], font };
+    return { seen: [...seen], font, positions: Object.fromEntries(positions) };
   }
   function restore(state) {
     if (!Array.isArray(state?.seen)) return;
+    loadPositions(state.positions);
+    put('positions', Object.fromEntries(positions));
     for (const id of state.seen) if (byId.has(id)) seen.add(id);
     put('seen', [...seen]);
     if (Number.isInteger(state.font) && state.font >= 16 && state.font <= 26) {
@@ -428,19 +525,38 @@
       save,
     );
     const row = node('div', 'story-credit');
-    row.append(
-      node(
-        'span',
-        '',
-        local ? (a.category === '逸闻趣事' ? a.company : a.characters + ' 字') : a.publication || a.company,
-      ),
-    );
+    row.append(node('span', '', local ? credit(a) : a.publication || a.company));
     if (local) row.append(node('small', 'read-flag', seen.has(a.id) ? '看过' : ''));
-    copy.append(top, title, node('p', 'card-summary', a.summary), row);
+    const summary = node('p', 'card-summary', a.summary);
+    if (a.author) summary.prepend(node('span', 'source-passage', '原文摘录'));
+    copy.append(top, title, summary, row);
     card.replaceChildren(cover(a, true), copy);
   }
   const dialog = by('day-dialog'),
     body = by('day-body');
+  // Store only local progress. Offer an explicit jump to it instead of skipping
+  // the byline or source note when someone reopens a long story.
+  let progressTimer;
+  function savePosition() {
+    clearTimeout(progressTimer);
+    if (!byId.get(reading)?.author || !dialog.classList.contains('story-dialog')) return;
+    const range = dialog.scrollHeight - dialog.clientHeight;
+    if (range <= 0 || dialog.scrollTop < 120) return;
+    const percent = Math.round((dialog.scrollTop * 100) / range);
+    if (percent >= 99) positions.delete(reading);
+    else if (percent > 0) positions.set(reading, percent);
+    put('positions', Object.fromEntries(positions));
+  }
+  dialog.addEventListener(
+    'scroll',
+    () => {
+      if (!dialog.classList.contains('story-dialog') || !byId.get(reading)?.author) return;
+      clearTimeout(progressTimer);
+      progressTimer = setTimeout(savePosition, 160);
+    },
+    { passive: true },
+  );
+  window.addEventListener('pagehide', savePosition);
   let currentScope = [],
     fromBooks = false;
   function open(id, scope) {
@@ -453,6 +569,7 @@
     if (!scope.some((s) => s.id === id)) scope = rows.filter((s) => s.category === a.category);
     currentScope = scope;
     const index = scope.findIndex((s) => s.id === id);
+    if (dialog.open) savePosition();
     reading = id;
     seen.add(id);
     put('seen', [...seen]);
@@ -464,6 +581,7 @@
     by('day-title').textContent =
       (labels[a.category] || a.category) + '　·　' + a.characters + ' 字　·　' + duration(a);
     const page = node('article', 'reader-page');
+    if (r.author) page.dataset.original = 'true';
     const art = node('div', 'reader-art');
     art.append(cover(a));
     const bar = node('div', 'reader-bar');
@@ -492,18 +610,58 @@
       favorite.textContent = api.saved(a.id) ? '★ 已收藏' : '☆ 收藏';
     }
     update();
-    bar.append(node('small', '', a.company), smaller, larger, favorite);
+    bar.append(node('small', '', r.author || 'AI 旧作'), smaller, larger, favorite);
     const chapter = node('div', 'reader-text');
     const headline = node('h2', '', r.title);
     headline.tabIndex = -1;
     for (const s of r.text.split('\n').filter(Boolean)) chapter.append(node('p', 'story-paragraph', s));
-    page.append(art, bar, headline, chapter);
-    if (r.source) {
-      const link = node('a', 'fact-source', '查阅出处　' + r.source + ' ↗');
-      link.href = r.url;
+    page.append(art, bar, headline);
+    function sourceLink(title, url) {
+      const link = node('a', 'origin-link', title + ' ↗');
+      link.href = url;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      page.append(link);
+      return link;
+    }
+    if (r.author) {
+      const note = node('div', 'original-note');
+      note.append(node('b', '', collection(a) + ' · 正文'), sourceLink('维基文库原页', r.url));
+      page.append(note);
+      const percent = positions.get(id);
+      if (percent) {
+        const resume = button(
+          '接着读　' + percent + '%　↓',
+          () => {
+            resume.remove();
+            dialog.scrollTop = ((dialog.scrollHeight - dialog.clientHeight) * percent) / 100;
+          },
+          'resume-original',
+        );
+        page.append(resume);
+      }
+      page.append(chapter);
+      const credits = node('footer', 'original-credits');
+      credits.append(
+        node('b', '', r.author + '　' + r.title),
+        node('p', '', r.source + '校录。采用简体显示，移除编注与导航，调整段落排版。'),
+        sourceLink('来源版本 ' + r.revision, 'https://zh.wikisource.org/w/index.php?oldid=' + r.revision),
+        sourceLink('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans'),
+      );
+      page.append(credits);
+    } else {
+      page.append(
+        node(
+          'div',
+          'original-note',
+          r.source ? '旧版 AI 整理的逸闻，原始资料见文末。' : '旧版 AI 生成的' + a.formerGenre + '。',
+        ),
+        chapter,
+      );
+      if (r.source) {
+        const link = sourceLink('查阅出处　' + r.source, r.url);
+        link.classList.add('fact-source');
+        page.append(link);
+      }
     }
     const foot = node('div', 'story-turn');
     const move = (delta) => open(scope[(index + delta + scope.length) % scope.length].id, scope);

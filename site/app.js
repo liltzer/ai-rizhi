@@ -6,6 +6,13 @@ const el = (tag, text, cls) => {
   if (cls) n.className = cls;
   return n;
 };
+const charts = window.RizhiCharts;
+let baseProjects = [],
+  rankDetails = [],
+  leaderboards = {},
+  rankProblem = '',
+  shuffleCycle = 0,
+  browseAll = false;
 const books = window.RizhiBooks;
 const newsroom = window.RizhiLibrary;
 const STORE = 'rizhi-independent-v2',
@@ -131,7 +138,7 @@ function hasTranslation(a) {
 function display(a, choice = language) {
   if (choice === 'zh' && a.kind === 'model') {
     const plain = modelSummary(a);
-    return { title: plain.job, summary: plain.example };
+    return charts.tips(a, plain) || { title: plain.job, summary: plain.example };
   }
   if (choice === 'original' && a.isResource && a.originalTitle)
     return { ...a, title: a.originalTitle, summary: a.originalSummary || a.summary };
@@ -154,6 +161,7 @@ function modelSummary(a) {
   return explanationCache.get(a);
 }
 function resetResources(origin = 'all') {
+  clearOrder();
   resourceTopic = 'all';
   $('#resource-origin').value = origin;
   $('#resource-format').value = 'all';
@@ -199,7 +207,29 @@ $('#platforms').onclick = (e) => {
   if (!b) return;
   selectPlatform(b.dataset.platform);
 };
+function clearOrder() {
+  browseAll = false;
+  $('#resource-sort').value = 'curated';
+  $('#license-filter').checked = false;
+}
+function selectRank(mode) {
+  if (!charts.supported(mode)) return;
+  const platform = charts.platform(mode);
+  if (platform) {
+    $('#resource-origin').value = platform;
+    $('#resource-format').value = 'all';
+    if (platform !== 'Hugging Face') $('#license-filter').checked = false;
+    setResourceKind('all', false);
+  }
+  $('#resource-sort').value = mode;
+  shown = PAGE_SIZE;
+  render();
+}
 function selectPlatform(origin) {
+  const order = charts.platform($('#resource-sort').value);
+  if (order && order !== origin) clearOrder();
+  if (origin !== 'Hugging Face') $('#license-filter').checked = false;
+
   $('#resource-origin').value = origin;
   const format = $('#resource-format').value;
   if (
@@ -235,6 +265,7 @@ function filterShelf(rows, q) {
     b.setAttribute('aria-pressed', String(b.dataset.platform === origin));
   $('#clear-resource').hidden = !(
     q ||
+    $('#license-filter').checked ||
     resourceTopic !== 'all' ||
     origin !== 'all' ||
     cat !== '全部' ||
@@ -261,8 +292,14 @@ function shelves(rows, headers) {
     };
     heading.append(el('h3', label), b);
     // Put an immediately usable project beside a related model where both are available.
-    const first = group.find((a) => a.curated && a.platform === 'GitHub') || group[0];
-    const another = group.find((a) => a.platform !== first.platform) || group.find((a) => a !== first);
+    const sorted = group
+      .slice()
+      .sort((a, b) => Number(!!(b.fromChart || b.curated)) - Number(!!(a.fromChart || a.curated)));
+    const offset = Math.floor(Date.parse(today) / 86400000) + shuffleCycle;
+    const first = sorted[offset % sorted.length];
+    let options = sorted.filter((a) => a.platform !== first.platform);
+    if (!options.length) options = sorted.filter((a) => a !== first);
+    const another = options[offset % options.length];
     headers.set(first, heading);
     result.push(first);
     if (another) result.push(another);
@@ -315,7 +352,7 @@ function label(a) {
   if (a.privateOnly) return '本机保存';
   if (a.channel === 'section')
     return a.releaseDate ? '院线片单' : a.category === '小说' ? '原站阅读' : '来源报道';
-  if (a.channel === 'story') return '日知原创';
+  if (a.channel === 'story') return a.company || 'AI 旧作';
   if (a.kind === 'model') return a.gated ? '需申请访问' : '需配套工具';
   if (rizhiContent.isToolUpdate(a)) return a.relatedUpdates ? '合并版本动态' : '工具版本记录';
   if (a.isResource) return a.assetType || '开源发现';
@@ -389,27 +426,53 @@ function resourceArticle(a) {
     dateLabel: a.lastActivityAt ? '项目更新' : '收录日期',
   };
 }
-async function loadResources() {
-  try {
-    const r = await fetch('./discovery.json?t=' + Date.now(), { cache: 'no-store' });
-    if (!r.ok) throw Error('资源目录暂不可用');
-    const v = await r.json();
-    resources = (v.items || []).map(resourceArticle).filter(validArticle);
-    discoveryStatus = v;
-    for (const [id, type] of [
-      ['hf-models-count', 'weights'],
-      ['hf-spaces-count', 'space'],
-      ['hf-workflows-count', 'workflow-file'],
-    ])
-      $('#' + id).textContent = window.RizhiCatalog.group(
-        resources.filter((a) => a.platform === 'Hugging Face' && window.RizhiCatalog.type(a) === type),
-      ).length;
-    $('#resource-count').textContent = window.RizhiCatalog.group(resources).length;
-  } catch (error) {
-    discoveryStatus.error = error.message;
-    $('#resource-status').textContent = '资源目录暂时无法读取，稍后点击读取最新重试。';
+let resourcesCheckedAt = 0;
+async function loadResources(force = false) {
+  if (!force && resourcesCheckedAt && Date.now() - resourcesCheckedAt < 10 * 60000) return;
+  async function get(name) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000);
+    try {
+      const r = await fetch('./' + name + '.json?t=' + Date.now(), {
+        cache: 'no-store',
+        signal: controller.signal,
+      });
+      if (!r.ok) throw Error();
+      const v = await r.json();
+      if (!Array.isArray(v.items) || (name !== 'chart-details' && !v.items.length)) throw Error();
+      return v;
+    } finally {
+      clearTimeout(timeout);
+    }
   }
+  const [base, rank, supplement] = await Promise.allSettled([
+    get('discovery'),
+    get('charts'),
+    get('chart-details'),
+  ]);
+  if (supplement.status === 'fulfilled') rankDetails = supplement.value.items;
+  if (base.status === 'fulfilled') {
+    discoveryStatus = base.value;
+    baseProjects = base.value.items.map(resourceArticle).filter(validArticle);
+  } else discoveryStatus.error = '资源目录本次读取失败，可稍后刷新。';
+  rankProblem = '';
+  if (rank.status === 'fulfilled' && Array.isArray(rank.value.boards)) {
+    leaderboards = { ...rank.value, items: rank.value.items.map(resourceArticle).filter(validArticle) };
+  } else rankProblem = leaderboards.items ? '榜单刷新失败，保留之前的数据。' : '暂时无法读取独立榜单。';
+  resources = charts.merge(baseProjects, leaderboards, rankDetails);
+  resourcesCheckedAt =
+    rankProblem || base.status !== 'fulfilled' || supplement.status !== 'fulfilled' ? 0 : Date.now();
+  for (const [id, type] of [
+    ['hf-models-count', 'weights'],
+    ['hf-spaces-count', 'space'],
+    ['hf-workflows-count', 'workflow-file'],
+  ])
+    $('#' + id).textContent = window.RizhiCatalog.group(
+      resources.filter((a) => a.platform === 'Hugging Face' && window.RizhiCatalog.type(a) === type),
+    ).length;
+  $('#resource-count').textContent = window.RizhiCatalog.group(resources).length;
 }
+
 const sections = {
   world: ['国内要闻', '国际要闻'],
   games: ['电脑与主机', '主机游戏'],
@@ -471,7 +534,7 @@ async function load(force = false) {
   loading = true;
   let success = false;
   if (force || view === 'books') newsroom.load(force);
-  const extra = Promise.all([loadResources(), loadChannels(), guide.load()]);
+  const extra = Promise.all([loadResources(force), loadChannels(), guide.load()]);
   try {
     const r = await fetch('./library.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw Error('无法读取新闻，其他栏目仍可使用。');
@@ -496,6 +559,8 @@ async function load(force = false) {
       status.lastCheckedAt,
       discoveryStatus.generatedAt,
       discoveryStatus.error,
+      leaderboards.generatedAt,
+      rankProblem,
       channelHealth,
       guide.revision,
     ]);
@@ -734,14 +799,16 @@ function render() {
         (origin === 'all' || a.platform === origin) &&
         (format === 'all' || window.RizhiCatalog.type(a) === format),
     );
-    pool.sort((a, b) =>
-      sort === 'updated'
-        ? (b.lastActivityAt || '').localeCompare(a.lastActivityAt || '')
-        : sort === 'popular'
-          ? (b.stars || b.downloads || 0) - (a.stars || a.downloads || 0)
-          : Number(!!b.curated) - Number(!!a.curated) ||
-            (b.lastActivityAt || '').localeCompare(a.lastActivityAt || ''),
-    );
+    $('#license-choice').hidden = origin !== 'Hugging Face';
+    if (origin === 'Hugging Face' && $('#license-filter').checked)
+      pool = pool.filter(
+        (a) =>
+          a.kind === 'model' &&
+          !a.gated &&
+          /^(?:apache-2\.0|mit|bsd-[23]-clause|cc0-1\.0)$/i.test((a.license || '').split(' · ')[0]),
+      );
+    pool = charts.sort(pool, sort, leaderboards);
+    charts.paintFilters(sort, origin, leaderboards, rankProblem, selectRank);
   }
   pool = pool.filter(
     (a) =>
@@ -752,7 +819,7 @@ function render() {
         (a.kind === 'model' && JSON.stringify(modelSummary(a)).toLowerCase().includes(q))),
   );
   if (view === 'discover') {
-    pool = filterShelf(window.RizhiCatalog.group(pool), q);
+    pool = filterShelf($('#resource-sort').value === 'curated' ? window.RizhiCatalog.group(pool) : pool, q);
     if ($('#resource-sort').value === 'curated') {
       const seen = new Set(),
         first = [],
@@ -816,7 +883,11 @@ function render() {
         workflow: '工作流与在线体验',
       }[resourceKind],
   };
-  $('#list-title').textContent = headings[view];
+  const order = view === 'discover' ? $('#resource-sort').value : 'curated';
+  $('#list-title').textContent =
+    order === 'curated'
+      ? headings[view]
+      : charts.modes[order][3] + (byUse.has(resourceTopic) ? ' · ' + byUse.get(resourceTopic) : '');
   $('#archive').hidden = view !== 'archive';
   $('#resource-toolbar').hidden = view !== 'discover';
   const customFilters = ['format', 'sort']
@@ -849,15 +920,43 @@ function render() {
           ? ' · 部分来源暂不可用'
           : '');
   const list = document.createDocumentFragment();
-  const showcase =
+  const mayRotate =
     view === 'discover' &&
     !q &&
     cat === '全部' &&
     resourceTopic === 'all' &&
     resourceKind === 'all' &&
     $('#resource-format').value === 'all' &&
+    $('#resource-origin').value === 'all' &&
     $('#resource-sort').value === 'curated';
+  const showcase = mayRotate && !browseAll;
+  $('#browse-projects').hidden = !mayRotate;
+  $('#browse-projects').textContent = showcase ? '全部项目' : '回到分组';
   const visible = showcase ? shelves(pool, shelfHeaders) : pool.slice(0, shown);
+  $('#rotate-shelf').hidden = !showcase;
+  $('#articles').classList.toggle('ranked', order !== 'curated');
+  const picks = showcase
+    ? pool.filter(
+        (a) =>
+          (a.kind === 'software' &&
+            (a.curated || a.fromChart) &&
+            a.summary?.length > 16 &&
+            /[一-龥]{3}/.test(a.summary)) ||
+          (a.kind === 'model' &&
+            (a.fromChart || modelSummary(a).specific) &&
+            !a.gated &&
+            !/lora|gguf/i.test(a.originalTitle)),
+      )
+    : [];
+  const streams = [
+    picks.filter((a) => a.kind === 'software' && !a.title.includes('/')),
+    picks.filter((a) => a.kind === 'model'),
+    picks.filter((a) => a.kind === 'software' && a.title.includes('/')),
+  ];
+  const deck = [];
+  for (let i = 0; i < Math.max(...streams.map((group) => group.length)); i++)
+    for (const group of streams) if (group[i]) deck.push(group[i]);
+  charts.setPicks(deck, $('#resource-origin').value, today, display, openArticle);
   $('#articles').classList.toggle('showcase', showcase);
   if (!pool.length) {
     const box = el('div', undefined, 'empty');
@@ -929,9 +1028,9 @@ function render() {
       ),
     );
     if (a.releaseDate) meta.lastChild.textContent = a.releaseDate + ' 上映';
-    if (a.channel === 'story') meta.lastChild.textContent = a.eventDate === today ? '今日故事' : '故事集';
+    if (a.channel === 'story') meta.lastChild.textContent = a.collection || 'AI 旧作';
     if (a.kind === 'model' && language === 'zh') {
-      meta.lastChild.textContent = modelSummary(a).name;
+      meta.lastChild.textContent = a.originalTitle;
       meta.lastChild.title = a.originalTitle;
     }
     const title = el('button', text.title, 'article-title');
@@ -967,6 +1066,7 @@ function render() {
         (b !== takeaway || /[\u3400-\u9fff]{2}/.test(b)),
     );
     if (brief) card.append(el('p', brief, 'card-summary'));
+    if (a.isResource) charts.decorate(a, top, card, order, i);
     if (a.resourceType === 'space') mode.textContent = window.RizhiCatalog.state(a);
     if (a.resourceType === 'workflow-file') mode.textContent = '可下载流程文件';
     if (a.relatedUpdates) mode.textContent = (a.recordCount || a.relatedUpdates.length) + ' 条版本记录';
@@ -1147,6 +1247,7 @@ function openArticle(a, choice = language) {
         r.append(origin);
       }
       r.append(el('p', '收录时的目录信息，更新及收费以原站为准。', 'translation-note'));
+      window.RizhiFolio?.append(r, a);
     } else if (a.id.startsWith('press-')) $('#detail-label').textContent = '书刊上新';
     else reviewNote(a, r);
     r.append(link);
@@ -1414,6 +1515,7 @@ function openResource(a, choice = language, keepAdvanced = false) {
     el('h2', text.title),
     el('p', text.summary, 'lead'),
   );
+  charts.details(a, plain, root);
   if (plain) {
     if (choice === 'zh') root.append(el('p', plain.limit, 'plain-limit'));
     root.append(el('p', a.originalTitle, 'model-id'));
@@ -1434,7 +1536,10 @@ function openResource(a, choice = language, keepAdvanced = false) {
       section(advanced, '实际例子', p.example);
       section(advanced, '安装和使用', p.start);
       section(advanced, '需要准备什么', p.requirements);
-    } else section(advanced, '从哪里开始', a.start);
+    } else {
+      section(advanced, '从哪里开始', a.start);
+      section(advanced, '使用准备', a.requirements);
+    }
     if (a.modelFacts?.length) {
       const specs = el('dl', undefined, 'model-specs');
       for (const fact of a.modelFacts) {
@@ -1442,15 +1547,15 @@ function openResource(a, choice = language, keepAdvanced = false) {
       }
       advanced.append(specs, el('p', '文件大小和运行所需的内存可能不同。', 'note'));
     }
-    if (a.downloads != null) advanced.append(el('p', '近月下载 ' + Number(a.downloads).toLocaleString()));
+
     section(advanced, '许可与访问条件', a.license + (a.gated ? ' · 模型需要申请访问。' : ''));
     if (a.gated) root.append(el('p', '需先申请访问。', 'note'));
   } else {
-    section(root, '适合谁', a.fit);
+    if (a.fit && !a.fit.startsWith('按仓库说明') && !text.summary.includes(a.fit))
+      section(root, '适合谁', a.fit);
     section(root, '怎样开始', a.start);
     section(root, '需要准备什么', a.requirements);
     section(root, '使用条件', a.license);
-    if (a.stars != null) root.append(el('p', 'GitHub 星标 ' + Number(a.stars).toLocaleString(), 'note'));
   }
   if (a.resourceType === 'space')
     section(
@@ -1628,6 +1733,7 @@ $('#categories').onclick = (ev) => {
 $('.discovery').onclick = (ev) => {
   const b = ev.target.closest('[data-resource-kind]');
   if (b) {
+    clearOrder();
     $('#search').value = '';
     $('#resource-origin').value = 'all';
     $('#resource-format').value = 'all';
@@ -1955,6 +2061,7 @@ function setResourceKind(value, refresh = true) {
 $('.resource-kinds').onclick = (event) => {
   const b = event.target.closest('[data-kind]');
   if (b) {
+    clearOrder();
     const source = $('#resource-origin');
     if (
       (source.value === 'Hugging Face' && b.dataset.kind === 'software') ||
@@ -1966,6 +2073,7 @@ $('.resource-kinds').onclick = (event) => {
   }
 };
 $('#resource-format').onchange = (ev) => {
+  clearOrder();
   const value = ev.target.value;
   if (value === 'nodes' && $('#resource-origin').value === 'Hugging Face')
     $('#resource-origin').value = 'GitHub';
@@ -1974,12 +2082,24 @@ $('#resource-format').onchange = (ev) => {
   setResourceKind(value === 'all' ? 'all' : value === 'weights' ? 'model' : 'workflow');
 };
 $('#resource-origin').onchange = (ev) => selectPlatform(ev.target.value);
-$('#resource-sort').onchange = () => {
+$('#resource-sort').onchange = (ev) => selectRank(ev.target.value);
+$('#license-filter').onchange = () => {
   shown = PAGE_SIZE;
   render();
 };
+$('#browse-projects').onclick = () => {
+  browseAll = !browseAll;
+  shown = PAGE_SIZE;
+  render();
+};
+$('#rotate-shelf').onclick = () => {
+  shuffleCycle += 1;
+  render();
+  charts.next();
+};
 document.addEventListener('rizhi:topic', (event) => {
   const topic = event.detail;
+  clearOrder();
   $('#search').value = '';
   $('#resource-origin').value = 'all';
   $('#resource-format').value = 'all';
@@ -2027,13 +2147,21 @@ load().then(() => {
     Array.from(document.querySelectorAll('.tabs [data-view]')).some((b) => b.dataset.view === initialGuide)
   ) {
     chooseView(initialGuide);
+    if (initialGuide === 'discover') {
+      const params = new URLSearchParams(location.search);
+      if (['GitHub', 'Hugging Face'].includes(params.get('platform'))) selectPlatform(params.get('platform'));
+      if (charts.supported(params.get('rank'))) selectRank(params.get('rank'));
+    }
     if (initialGuide === 'books') newsroom.go(new URLSearchParams(location.search).get('room'));
     const requested = new URLSearchParams(location.search).get('genre');
     if (initialGuide === 'books' && books.genres.includes(requested) && requested !== books.adult) {
       sectionFilter = requested;
       render();
     }
-    if (initialGuide === 'books' && books.daily.some((s) => s.id === location.hash.slice(1)))
+    if (
+      initialGuide === 'books' &&
+      books.rows.some((s) => s.category !== books.adult && s.id === location.hash.slice(1))
+    )
       books.open(location.hash.slice(1));
     $('#reading').scrollIntoView({ behavior: 'instant' });
   }
@@ -2107,6 +2235,7 @@ window.RizhiAtlas = {
 };
 document.addEventListener('rizhi:explore', (event) => {
   const kind = event.detail?.kind;
+  clearOrder();
   $('#search').value = '';
   $('#resource-origin').value = 'all';
   $('#resource-format').value = 'all';
@@ -2133,6 +2262,7 @@ document.addEventListener('rizhi:explore', (event) => {
 
 document.querySelectorAll('[data-hf-entry]').forEach((b) =>
   b.addEventListener('click', () => {
+    clearOrder();
     $('#search').value = '';
     $('#resource-origin').value = 'Hugging Face';
     $('#resource-format').value = b.dataset.hfEntry;

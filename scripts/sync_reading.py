@@ -121,12 +121,13 @@ def combine(previous, sources, refresh=False, ranked=False):
 
 if __name__ == '__main__':
     import fiction_feeds
+    import magazine_feeds
     import story_feeds
     import sys
 
     comics = '--comics' in sys.argv
     ranked = comics or '--web' in sys.argv
-    modules = (fiction_feeds, story_feeds)
+    modules = (fiction_feeds, story_feeds, magazine_feeds)
     if comics:
         import comic_feeds
         import extra_comics

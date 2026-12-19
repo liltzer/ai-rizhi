@@ -1,0 +1,137 @@
+/* The shelf, reader and daily teaser share the same source labels. */
+[data-genre='白话小说'] {
+  --shade: #071f2b;
+}
+[data-genre='志怪传奇'] {
+  --shade: #141a30;
+}
+[data-genre='古代笑话'] {
+  --shade: #632134;
+}
+[data-genre='公案推理'] {
+  --shade: #152044;
+}
+[data-genre='散文随笔'] {
+  --shade: #103038;
+}
+[data-genre='唐传奇'] {
+  --shade: #2b1d39;
+}
+[data-genre='AI 旧作'] {
+  --shade: #252333;
+}
+#reading #section-filters .story-source {
+  min-width: 0;
+  max-width: 160px;
+  min-height: 36px;
+  padding: 6px 27px 6px 11px;
+  border-radius: 10px;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-weight: 550;
+  font-size: 14px;
+  margin-left: auto;
+}
+#reading #section-filters .story-source:disabled {
+  opacity: 1;
+  color: var(--muted);
+  background-image: none;
+  padding-right: 11px;
+}
+#reading #section-filters button[data-genre='AI 旧作']:not(.active) {
+  border-style: dashed;
+}
+#articles .source-passage {
+  color: var(--accent);
+  font-size: 12px;
+  margin-right: 0.7em;
+  white-space: nowrap;
+}
+#articles .story-credit span {
+  text-wrap: balance;
+}
+#articles .story-credit .read-flag {
+  flex-shrink: 0;
+}
+#day-body .original-note,
+#day-body .original-credits {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 16px;
+  margin: 0 var(--margin) 24px;
+  color: var(--muted);
+  font: 14px/1.65 system-ui;
+}
+#day-body .origin-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 4px;
+}
+#day-body .original-note {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+}
+#day-body .original-credits {
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+#day-body .original-credits p {
+  width: 100%;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+#day-body .reader-page[data-original] .reader-bar small {
+  font-weight: 650;
+  color: var(--ink);
+}
+#day-body .reader-page[data-original] h2 {
+  margin-bottom: 12px;
+}
+@media (max-width: 620px) {
+  #reading #section-filters .story-source {
+    grid-column: span 2;
+    justify-self: stretch;
+    max-width: none;
+    margin: 0;
+    padding-block: 4px;
+    font-size: 13px;
+  }
+  #day-body .original-note,
+  #day-body .original-credits {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+  #day-body .reader-bar {
+    flex-wrap: wrap;
+  }
+}
+.feature-copy small:has(.byline-time) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 14px;
+  align-items: baseline;
+}
+.feature-copy small .byline-work,
+.feature-copy small .byline-time {
+  color: inherit;
+  font: inherit;
+  line-height: 1.45;
+}
+.feature-copy small .byline-time {
+  color: #fffdeb;
+}
+#day-dialog .reader-page .resume-original {
+  color: var(--accent);
+  background: var(--surface-soft);
+  border-radius: 9px;
+  font-size: 14px;
+  margin: 0 var(--margin);
+  border: 1px solid var(--line);
+  padding: 7px 13px;
+}

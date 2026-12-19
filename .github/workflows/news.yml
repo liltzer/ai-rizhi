@@ -36,6 +36,9 @@ jobs:
              git diff --quiet "$PREVIOUS" HEAD -- . ':(exclude)site/*.css' ':(exclude)site/*.js' ':(exclude)site/index.html' ':(exclude).github/workflows/news.yml' \
                ':(exclude)site/comics.json' ':(exclude)site/webfiction.json' ':(exclude)site/serials.json' \
                ':(exclude)scripts/sync_reading.py' ':(exclude)scripts/more_novels.py' ':(exclude)scripts/comic_feeds.py' ':(exclude)scripts/extra_comics.py' \
+               ':(exclude)site/folio.json' ':(exclude)site/charts.json' ':(exclude)site/chart-details.json' ':(exclude)site/discovery.json' \
+               ':(exclude)scripts/folio.py' ':(exclude)scripts/story_texts.py' ':(exclude)scripts/magazine_feeds.py' ':(exclude)scripts/chart*.py' ':(exclude)scripts/chart*.json' \
+               ':(exclude)scripts/resource_sources.json' ':(exclude)scripts/discover.py' ':(exclude)THIRD_PARTY_NOTICES.md' \
                ':(exclude)tests' ':(exclude)README.md' &&
              ! git diff --quiet "$PREVIOUS" HEAD -- site; then
             echo "reuse_news=true" >> "$GITHUB_OUTPUT"
@@ -69,6 +72,7 @@ jobs:
           python scripts/sync_reading.py
           python scripts/sync_reading.py --web
           python scripts/sync_reading.py --comics
+          python scripts/folio.py
       - name: 核对 AI 比赛与截止时间
         run: python scripts/contests.py
       - name: 更新 Hugging Face 与 GitHub 资源目录
@@ -94,11 +98,19 @@ jobs:
       - name: 免费模型补齐官方模型卡中文说明
         if: steps.changes.outputs.reuse_news != 'true'
         run: python scripts/enrich_resources.py --limit 8 --seconds 240
+      - name: 同步 GitHub 和 Hugging Face 榜单
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANGUAGE_BUDGET: ${{ steps.changes.outputs.reuse_news == 'true' && '0' || '16' }}
+        run: python scripts/charts.py --translate "$LANGUAGE_BUDGET"
+      - name: 按模型卡逐批补充榜单说明
+        if: steps.changes.outputs.reuse_news != 'true'
+        run: python scripts/chart_details.py --limit 4 --translate 3 --seconds 90
       - name: 保存新的内容与来源状态
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/comics.json site/webfiction.json site/serials.json site/live.json site/library.json site/discovery.json site/channels.json site/contests.json
+          git add site/charts.json site/folio.json site/chart-details.json site/comics.json site/webfiction.json site/serials.json site/live.json site/library.json site/discovery.json site/channels.json site/contests.json
           if ! git diff --cached --quiet; then
             git commit -m '更新内容与图源状态'
             git push

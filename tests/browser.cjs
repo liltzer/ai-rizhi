@@ -178,7 +178,7 @@ fs.mkdirSync(out, { recursive: true });
         ['world', '国内要闻'],
         ['games', '主机游戏'],
         ['films', '即将上映'],
-        ['books', '名刊小说'],
+        ['books', '名刊原站'],
       ]) {
         await click('.tabs [data-view=' + view + ']');
         await page.locator('#section-filters').getByText(filter, { exact: true }).click();
