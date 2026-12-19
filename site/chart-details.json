@@ -1229,8 +1229,22 @@
           "value": "muse_glimmer"
         }
       ],
+      "profile": {
+        "plain": "用于生成文本",
+        "sample": "给它一个编程问题，得到一个解决方案。",
+        "purpose": "支持复杂编码和多步骤任务",
+        "summary": "Muse-Glimmer-1.5-30B 是一个300亿参数的因果语言模型，专为本地部署设计，支持图像和视频输入，具备更强的编码和多步骤任务处理能力，以及更高效的推理和更长的上下文处理。它通过量化和蒸馏技术优化了本地推理速度，同时保持了较高的准确性。",
+        "difference": "本版本包含两个量化方案，通过量化感知蒸馏从BF16模型训练而来，配合DFlash-2和混合精度PTQ感知编码器，支持W4A16格式，适用于没有NVFP4或INT8加速的运行环境。",
+        "example": "例如：给模型一个包含多步骤指令的编程任务，得到一个完整的解决方案。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "3b95f2f4f54dddb7096d71d6218dcf711b7c1f815610d5baa50c3ec329ca42d6",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T03:53:06+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T00:01:56+08:00"
+      "cardCheckedAt": "2026-12-20T03:51:58+08:00",
+      "attemptedAt": "2026-12-20T03:52:02+08:00"
     },
     {
       "id": "hf-c7963fe4056b146988181d63",
@@ -1652,43 +1666,6 @@
       "attemptedAt": "2026-12-19T13:36:57+08:00"
     },
     {
-      "id": "hf-8237eef56a87943440907651",
-      "originalTitle": "DataifyResearch/Minimax-h3_Singularity_V3",
-      "lastActivityAt": "2026-12-19T14:03:52.000Z",
-      "cardHash": "c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da",
-      "cardSha": "84f681f33ae00fe194b508392da926555b502e95",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一张参考图和一段音频，得到一个完整的视频片段。",
-        "purpose": "视频生成与编辑",
-        "summary": "该模型专注于动态动作、电影级视觉质量、多参考生成和音频参考兼容性。通过调整参考图像训练策略、选择性合并基础模型权重和分层调优，提升视频生成的鲁棒性和视觉保真度。支持多参考图像和音频输入，生成高质量视频序列。",
-        "difference": "本版本采用Gaussian-Blurred参考图像训练策略，选择性合并ref2va和fl2va权重，并对通用概念、战斗和HDR权重进行分层调优，提升视频生成的视觉质量和音频兼容性。",
-        "example": "例如：使用参考图像和音频生成一个包含战斗动作和复杂镜头运动的视频片段。",
-        "requirements": "需要安装ComfyUI工作流支持MiniMax-H3 `ref2va`，并确保参考索引与提示定义匹配。",
-        "start": "通过ComfyUI工作流加载模型，连接提示、参考图像和参考音频，按照任务要求进行设置。",
-        "cardHash": "c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T00:03:15+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T00:01:57+08:00",
-      "attemptedAt": "2026-12-20T00:02:01+08:00"
-    },
-    {
       "id": "hf-1aa3312e0bcf3cef481cc376",
       "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "lastActivityAt": "2026-12-19T09:15:33.000Z",
@@ -1746,7 +1723,58 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T00:01:56+08:00"
+      "cardCheckedAt": "2026-12-20T03:51:58+08:00",
+      "attemptedAt": "2026-12-20T03:53:06+08:00"
+    },
+    {
+      "id": "hf-ac0800c0473266396ee9bdf9",
+      "originalTitle": "kandinskylab/Kandinsky-ImageSR-2.0-Flash-GGUF",
+      "lastActivityAt": "2026-12-18T18:47:37.000Z",
+      "cardHash": "102a7cec89c5bb1969adfcebea0952add810b856714bfe00a65f039530672ada",
+      "cardSha": "4c1adf1eac12d9a48734c28583c834aa9fb77a6d",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "kandinskylab/Kandinsky-ImageSR-2.0-Flash"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T03:51:58+08:00"
+    },
+    {
+      "id": "hf-1b667ae1ccff94f7a35dca7c",
+      "originalTitle": "kandinskylab/Kandinsky-ImageSR-2.0-Flash",
+      "lastActivityAt": "2026-12-18T18:47:35.000Z",
+      "cardHash": "addbe2260e72313328ae1427bb48be3fc138f31349f8d71f6c42589176ad050b",
+      "cardSha": "18fa6a871d88c80bc02c92cfe36e8d8eaf98bff6",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "2.03B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "kandinskylab/Kandinsky-ImageSR-2.0"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T03:51:58+08:00"
     }
   ]
 }
