@@ -1,56 +1,170 @@
 {
-  "generatedAt": "2026-12-19T07:52:25+08:00",
+  "generatedAt": "2026-12-19T12:57:55+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-19T07:52:18+08:00",
+      "checkedAt": "2026-12-19T12:57:44+08:00",
       "ok": true,
-      "count": 28
+      "count": 33
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-19T07:52:20+08:00",
+      "checkedAt": "2026-12-19T12:57:48+08:00",
       "ok": true,
-      "count": 28
+      "count": 32
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-19T07:52:21+08:00",
+      "checkedAt": "2026-12-19T12:57:48+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-19T07:52:21+08:00",
+      "checkedAt": "2026-12-19T12:57:48+08:00",
       "ok": true,
-      "count": 27
+      "count": 32
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-19T07:52:25+08:00",
+      "checkedAt": "2026-12-19T12:57:55+08:00",
       "ok": true,
       "count": 7
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-19T07:52:25+08:00",
+      "checkedAt": "2026-12-19T12:57:55+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-19T07:52:25+08:00",
+      "checkedAt": "2026-12-19T12:57:55+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-19T07:52:25+08:00",
+      "checkedAt": "2026-12-19T12:57:55+08:00",
       "ok": true,
       "count": 37
     }
   ],
   "articles": [
+    {
+      "id": "section-f2bed93b592f127d225ed258",
+      "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社东京12月18日电(记者陈泽安#8195;梁晨#8195;李子越)日本政府18日召开内阁会议正式通过新版“安保三文件”，谋求进一步强化远程攻击、持续作战等军事能力，鼓吹通过发展军工产业刺激经济增长，并在涉核问题上搞…",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T10:31:26+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751490.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:46+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-17f665c59a4dfaf5b1ef0f7a",
+      "title": "视频画报｜习近平主席的G20峰会时间",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月13日至16日，国家主席习近平应邀赴美国迈阿密出席二十国集团(G20)领导人第二十一次峰会。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T10:03:32+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751465.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:46+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-65d50bcc09d4af5128105b74",
+      "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "拉开历史的景深，在中国与世界关系的深刻变迁中，2026年无疑是具有标志性意义的一年。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T09:57:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751464.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:47+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261219/f0142778e02540f6968e9704ecd4910e/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-7c7415a44ff4e8181b72c1b6",
+      "title": "中国成功发射遥感五十号05星",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月19日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月19日1时12分，中国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T09:38:22+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:47+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ca4bc5729d46f2d22b3635d4",
+      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T09:18:15+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:47+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-3cc32871efbb1ab36329f547",
       "title": "我国成功发射遥感五十号05星",
@@ -664,6 +778,98 @@
         "version": 1,
         "checkedAt": "2026-12-18T16:43:03+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-8394319c96120fc470e54035",
+      "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "日本前首相鸠山由纪夫日前在马来西亚接受新华社记者专访时表示，军费扩张暴露日本外交不自信。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T11:10:10+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751503.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:45+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261218/160e6ba2f79f4fe3bb3eb59f56da848e/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-b2a49119c9b011663ce388ef",
+      "title": "巴西圣保罗立法将“圣母妈祖纪念日”纳入官方活动日历",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社圣保罗12月18日电 (记者 林春茵)当地时间12月18日，巴西圣保罗市市长里卡多·努内斯(Ricardo Nunes)签署法案，将中国农历三月廿三妈祖诞辰日定为“圣母妈祖纪念日”，纳入圣保罗市官方活动日历。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T10:58:43+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751491.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:45+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7c1096b86ce46c6890aebd52",
+      "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "新华社东京12月18日电(记者梁晨#8195;陈泽安)日本政府18日正式通过旨在进一步扩军备武的新版“安保三文件”。其中新版《国家安全保障战略》提出，日本拟在2027财年内决定是否引进核动力潜艇。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T10:45:46+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751502.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:45+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ebe6c32ad7b74d8e5fd49460",
+      "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月19日电 综合报道，日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力，并称将研究是否引进核动力潜艇。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T09:37:14+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:46+08:00",
+        "pageDate": "2026-12-19",
         "basis": "attributed"
       }
     },
@@ -1304,7 +1510,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T10:08:17+08:00",
+        "checkedAt": "2026-12-19T12:57:46+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -1326,7 +1532,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T10:08:17+08:00",
+        "checkedAt": "2026-12-19T12:57:46+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -1520,6 +1726,116 @@
           "url": "https://blog.zh-hant.playstation.com/2026/12/07/20261207-wolv/"
         }
       ]
+    },
+    {
+      "id": "section-0fce365d65a8e89a6c5adcbd",
+      "title": "命运2民间复刻项目与Bungie会谈后终止 称系自主决定",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《命运》与《命运2》的多个民间复刻项目，在与开发商Bungie会面讨论系列未来规划后，均已停止开发。所有项目方都表示，停更属于自主决定，并非受到工作室的施压或法律威胁。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T11:40:12+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963673.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:48+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-48446b07629d803a4e814adc",
+      "title": "Epic高管称2027初AI数月可造GTA级游戏 需小型核心团队",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "几天前，Epic Games首席运营官丹尼尔·沃格尔提出观点：“《GTA》是一款由各类可拆解功能组成的杰作，但这些功能没有一项是AI无法实现的”。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T11:35:27+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963672.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:49+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-6b7c8ea6add30f0615c6bd3c",
+      "title": "2026最佳类银河恶魔城《女王魔域》销量破五十万",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "令人称奇的是，在《侠盗猎车6》发售前的游戏扎堆上市潮中，最出圈的竟是一款此前无人问津的作品。这款游戏就是《女王魔域》，一款复古低像素风格的RPG，仅由两名开发者打造，于10月底悄然登陆Steam。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T11:30:45+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963670.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:50+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-b54bb93a618f3a713581c396",
+      "title": "《木筏求生》公布追加内容《深海》，预计2027年初推出",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "开发商Redbeet Interactive和发行商Axolot Games宣布，木筏漂流生存游戏《木筏求生》将推出DLC《深海》，计划于2027年初登陆PC（Steam）、PS5和Xbox Series X|S。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T07:59:47+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963663.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:52+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-61a8ae7ba748335cfbfb5aa6",
+      "title": "《皇牌空战8》Steam试玩版上线 收录前四个任务",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《皇牌空战8：希孚之翼》试玩版现已在Steam上线，收录完整版的前四个任务，试玩进度可以继承到完整版。PC Gamer在9月的评测中给本作打出了92%的高分，并称它是“一部街机飞行动作游戏的杰作”。",
+      "eventDate": "2026-12-19",
+      "publishedAt": "2026-12-19T07:57:14+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963662.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:52+08:00",
+        "pageDate": "2026-12-19",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-9369bcc62cd7fb00824f502e",
@@ -1876,7 +2192,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T10:08:33+08:00",
+        "checkedAt": "2026-12-19T12:57:54+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1898,7 +2214,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T10:08:33+08:00",
+        "checkedAt": "2026-12-19T12:57:55+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2124,28 +2440,6 @@
       }
     },
     {
-      "id": "section-e8f454f39cc715404160add5",
-      "title": "《无名之辈：意义非凡》曝新海报 照见一年苦与乐",
-      "company": "1905 电影网",
-      "category": "电影新闻",
-      "channel": "section",
-      "summary": "",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261217/1769407.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-18T10:08:18+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "film_material"
-      }
-    },
-    {
       "id": "section-dee702d87272675728f7e158",
       "title": "《人逢喜事》定档春节 大鹏携手高叶魏翔李治廷",
       "company": "1905 电影网",
@@ -2168,24 +2462,24 @@
       }
     },
     {
-      "id": "section-f414a5817fc9facc4dec83d8",
-      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "id": "section-e8f454f39cc715404160add5",
+      "title": "《无名之辈：意义非凡》曝新海报 照见一年苦与乐",
       "company": "1905 电影网",
       "category": "电影新闻",
       "channel": "section",
       "summary": "",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+          "url": "https://www.1905.com/news/20261217/1769407.shtml"
         }
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-18T10:08:19+08:00",
-        "pageDate": "2026-12-15",
+        "checkedAt": "2026-12-19T12:57:47+08:00",
+        "pageDate": "2026-12-17",
         "basis": "film_material"
       }
     },
@@ -2207,6 +2501,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-18T16:43:04+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "film_material"
+      }
+    },
+    {
+      "id": "section-f414a5817fc9facc4dec83d8",
+      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-19T12:57:47+08:00",
         "pageDate": "2026-12-15",
         "basis": "film_material"
       }
@@ -4079,7 +4395,7 @@
       "examined": 10,
       "kept": 5,
       "reasons": {
-        "reused": 5,
+        "reused": 3,
         "date": 5
       }
     },
@@ -4087,41 +4403,40 @@
       "examined": 10,
       "kept": 7,
       "reasons": {
-        "reused": 7,
+        "reused": 5,
         "no_attribution": 1,
         "unconfirmed_or_promo": 1,
         "no_second_report": 1
       }
     },
-    "中国新闻网 · 时政": {
-      "examined": 52,
-      "kept": 28,
+    "中国新闻网 · 国际": {
+      "examined": 51,
+      "kept": 32,
       "reasons": {
+        "low_priority": 10,
         "reused": 28,
-        "low_priority": 17,
-        "no_attribution": 5,
-        "no_second_report": 2
+        "unconfirmed_or_promo": 1,
+        "no_second_report": 4,
+        "no_attribution": 4
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 48,
-      "kept": 28,
+    "中国新闻网 · 时政": {
+      "examined": 53,
+      "kept": 33,
       "reasons": {
-        "low_priority": 7,
-        "reused": 27,
-        "limit": 3,
-        "no_second_report": 5,
-        "no_attribution": 5
+        "low_priority": 13,
+        "reused": 28,
+        "no_attribution": 7
       }
     },
     "3DM 单机新闻": {
-      "examined": 33,
-      "kept": 27,
+      "examined": 37,
+      "kept": 32,
       "reasons": {
-        "unconfirmed_or_promo": 1,
-        "reused": 26,
-        "no_second_report": 2,
-        "no_attribution": 3
+        "unconfirmed_or_promo": 3,
+        "reused": 25,
+        "no_attribution": 1,
+        "no_second_report": 1
       }
     }
   }
