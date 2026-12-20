@@ -1,56 +1,78 @@
 {
-  "generatedAt": "2026-12-21T02:47:24+08:00",
+  "generatedAt": "2026-12-21T06:16:50+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-21T02:47:08+08:00",
+      "checkedAt": "2026-12-21T06:16:39+08:00",
       "ok": true,
-      "count": 31
+      "count": 32
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-21T02:47:14+08:00",
+      "checkedAt": "2026-12-21T06:16:42+08:00",
       "ok": true,
       "count": 32
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-21T02:47:14+08:00",
+      "checkedAt": "2026-12-21T06:16:42+08:00",
       "ok": true,
       "count": 3
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-21T02:47:14+08:00",
+      "checkedAt": "2026-12-21T06:16:42+08:00",
       "ok": true,
-      "count": 35
+      "count": 36
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-21T02:47:24+08:00",
+      "checkedAt": "2026-12-21T06:16:50+08:00",
       "ok": true,
       "count": 4
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-21T02:47:24+08:00",
+      "checkedAt": "2026-12-21T06:16:50+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-21T02:47:24+08:00",
+      "checkedAt": "2026-12-21T06:16:50+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-21T02:47:24+08:00",
+      "checkedAt": "2026-12-21T06:16:50+08:00",
       "ok": true,
       "count": 37
     }
   ],
   "articles": [
+    {
+      "id": "section-5683569eccbb86ee5f0a3fa4",
+      "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "记者从中央纪委国家监委获悉，自2024年开展群众身边不正之风和腐败问题集中整治以来，截至2026年11月，全国查处群众身边不正之风和腐败问题257万起、处分178.1万人，移送检察机关6.3万人。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T06:03:22+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752140.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T06:16:40+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-5f1757b02e27d8d65d53a1b9",
       "title": "王毅会见乌兹别克斯坦外长赛义多夫",
@@ -318,7 +340,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T03:45:25+08:00",
+        "checkedAt": "2026-12-21T06:16:42+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1688,6 +1710,28 @@
       ]
     },
     {
+      "id": "section-d8043cae0d0371eaa15db49c",
+      "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Epic Games更新了使用条款，新规将于2027年1月21日生效，适用于《堡垒之夜》《火箭联盟》和《糖豆人》等游戏。届时，用户不得将从许可产品中取得的代码或内容用于训练生成式人工智能程序。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T04:48:49+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963725.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T06:16:48+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-8595739a9a3c767841ab72a8",
       "title": "Xbox两款大作跻身PS5预购前列 独占策略或难再回头",
       "company": "3DM 单机新闻",
@@ -2724,142 +2768,6 @@
       ]
     },
     {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-d54dcdc7d4293f86cd946bf3",
-      "title": "循环街区",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259411/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-70d03bd4ac8169593777abd5",
-      "title": "指尖谋杀",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259414/"
-        }
-      ],
-      "releaseDate": "2026-11-28"
-    },
-    {
-      "id": "section-4a02c2d0a6f366d7169f3f48",
-      "title": "试探",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 侯逍遥 · 主演： 冯绍峰 陈雨锶 李梦 郭月",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2255408/"
-        }
-      ],
-      "releaseDate": "2026-11-21"
-    },
-    {
       "id": "section-6b1aa7d4b00911c6b986c7e7",
       "title": "悲伤逆流成河",
       "company": "1905 电影网 · 热映",
@@ -2894,6 +2802,23 @@
       "releaseDate": "2026-11-27"
     },
     {
+      "id": "section-4a02c2d0a6f366d7169f3f48",
+      "title": "试探",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 侯逍遥 · 主演： 冯绍峰 陈雨锶 李梦 郭月",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2255408/"
+        }
+      ],
+      "releaseDate": "2026-11-21"
+    },
+    {
       "id": "section-741eef8e59e821e32f3b07cd",
       "title": "沙丘2",
       "company": "1905 电影网 · 热映",
@@ -2909,6 +2834,23 @@
         }
       ],
       "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
     },
     {
       "id": "section-9e24c43dedf2fade51332786",
@@ -3115,6 +3057,57 @@
       "releaseDate": "2026-11-27"
     },
     {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-d54dcdc7d4293f86cd946bf3",
+      "title": "循环街区",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259411/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -3132,6 +3125,23 @@
       "releaseDate": "2026-12-04"
     },
     {
+      "id": "section-70d03bd4ac8169593777abd5",
+      "title": "指尖谋杀",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259414/"
+        }
+      ],
+      "releaseDate": "2026-11-28"
+    },
+    {
       "id": "section-b8fb5d45f932e7db50279de1",
       "title": "大漠孤鹰",
       "company": "1905 电影网 · 热映",
@@ -3147,6 +3157,23 @@
         }
       ],
       "releaseDate": "2026-12-18"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -3215,6 +3242,23 @@
         }
       ],
       "releaseDate": "2026-11-28"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-58a578dcf9d3ae333dfa0015",
@@ -4366,7 +4410,7 @@
       "examined": 10,
       "kept": 3,
       "reasons": {
-        "reused": 2,
+        "reused": 3,
         "date": 7
       }
     },
@@ -4386,30 +4430,30 @@
       "kept": 32,
       "reasons": {
         "low_priority": 18,
-        "reused": 22,
+        "reused": 32,
         "no_attribution": 3,
         "no_second_report": 3,
         "unconfirmed_or_promo": 2
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 60,
-      "kept": 31,
+      "examined": 55,
+      "kept": 32,
       "reasons": {
-        "reused": 22,
-        "low_priority": 14,
-        "limit": 6,
-        "no_attribution": 7,
+        "reused": 30,
+        "low_priority": 13,
+        "no_attribution": 8,
         "no_second_report": 2
       }
     },
     "3DM 单机新闻": {
-      "examined": 41,
-      "kept": 35,
+      "examined": 44,
+      "kept": 36,
       "reasons": {
-        "unconfirmed_or_promo": 2,
-        "reused": 24,
-        "no_attribution": 4
+        "unconfirmed_or_promo": 1,
+        "reused": 35,
+        "no_attribution": 6,
+        "no_second_report": 1
       }
     }
   }

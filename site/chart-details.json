@@ -505,7 +505,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T02:54:33+08:00"
+      "cardCheckedAt": "2026-12-21T06:27:32+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -845,7 +845,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:27+08:00"
+      "cardCheckedAt": "2026-12-21T06:27:32+08:00"
     },
     {
       "id": "hf-6237a9457cfb6f7bb597d14b",
@@ -912,33 +912,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-19T13:36:32+08:00"
-    },
-    {
-      "id": "hf-b64aaba39bc97ec8f4994bb6",
-      "originalTitle": "zamay/Anima-Gem-2.9B",
-      "lastActivityAt": "2026-12-18T14:02:12.000Z",
-      "cardHash": "44c9e963c5050849079a1b82349ebc56d8f9b261f4364dcb324471b7d3efda20",
-      "cardSha": "69772b8d83eabbd87ca5be61390c9bc5ae3b5d8c",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "silvermoong/SilvermoonMix-Anima-Evolved / Gazingstars123/Anima-2.9B"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:30+08:00"
     },
     {
       "id": "hf-76de77eb3fcc79b06fe64d22",
@@ -1809,7 +1782,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T02:54:33+08:00"
+      "cardCheckedAt": "2026-12-21T06:27:32+08:00"
     },
     {
       "id": "hf-eafd05d6836905601c02f48c",
@@ -1833,6 +1806,39 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-21T02:54:33+08:00"
+    },
+    {
+      "id": "hf-2fecf3fefaac10dae98d181a",
+      "originalTitle": "freyavoice/miskal-tr",
+      "lastActivityAt": "2026-12-20T17:11:24.000Z",
+      "cardHash": "5f22d5f7d2efb035ccaf79ba7ffc347c52c784d231f957a6c734013dddd3f916",
+      "cardSha": "7da9ec7ecb1ee1ec5e4140a90951dabf925872c4",
+      "modelFacts": [
+        {
+          "label": "标注语言",
+          "value": "tr"
+        },
+        {
+          "label": "架构标记",
+          "value": "miskal"
+        }
+      ],
+      "profile": {
+        "plain": "转录语音",
+        "sample": "给它一段土耳其语录音，得到转录后的文字内容。",
+        "purpose": "语音转文字",
+        "summary": "该模型用于将土耳其语语音转录为文字，支持本地运行。模型大小为5.9MB，可实现较高的转录准确率。其特色在于使用了特定的解码设置和运行时参数，以提高转录效果。",
+        "difference": "本版本为5.9MB的模型，不包含语言模型，适用于需要较小模型的场景。",
+        "example": "例如：转录一段土耳其语语音，得到文字输出。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "5f22d5f7d2efb035ccaf79ba7ffc347c52c784d231f957a6c734013dddd3f916",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-21T06:29:20+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-21T06:27:32+08:00",
+      "attemptedAt": "2026-12-21T06:27:38+08:00"
     }
   ]
 }
