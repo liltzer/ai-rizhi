@@ -505,7 +505,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T16:07:10+08:00"
+      "cardCheckedAt": "2026-12-21T02:54:33+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1771,8 +1771,22 @@
           "value": "DataifyResearch/Minimax-h3_Singularity_V3 / MiniMaxAI/MiniMax-H3"
         }
       ],
+      "profile": {
+        "plain": "生成图像",
+        "sample": "给它一个描述，比如‘一个夜晚的森林’，得到一张符合描述的图像。",
+        "purpose": "增强图像生成能力",
+        "summary": "该版本是基于MiniMax H3的LoRA模型，用于增强图像生成能力。它通过调整权重和优化训练方式，提升生成图像的质量和细节。该模型适用于ComfyUI平台，支持加载LoRA进行图像生成任务。",
+        "difference": "本版本为LoRA模型，仅修改部分权重和提示优化器，适用于ComfyUI平台，与基础模型共享部分结构。",
+        "example": "例如：使用该模型生成一个夜晚的森林场景，得到高质量的图像。",
+        "requirements": "需要安装ComfyUI平台，加载LoRA模型文件，使用MiniMax H3基础模型。",
+        "start": "通过ComfyUI平台加载LoRA模型文件，进行图像生成任务。",
+        "cardHash": "c23011dc6c59667d15c558b8b11f90eaa98cb1b6a47ac4e8dafcc3b5317aea26",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-21T02:56:21+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T22:35:45+08:00"
+      "cardCheckedAt": "2026-12-21T02:54:33+08:00",
+      "attemptedAt": "2026-12-21T02:54:38+08:00"
     },
     {
       "id": "hf-944acde9544f5f98f771a70d",
@@ -1795,26 +1809,30 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T22:35:45+08:00"
+      "cardCheckedAt": "2026-12-21T02:54:33+08:00"
     },
     {
-      "id": "hf-1ec9901167fa64f00b224d5b",
-      "originalTitle": "Mayradai/ID4.6_Upscale_lora",
-      "lastActivityAt": "2026-12-20T08:23:29.000Z",
-      "cardHash": "4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8",
-      "cardSha": "77b2282c12e0a1102a1b9784c17119142e34b9a1",
+      "id": "hf-eafd05d6836905601c02f48c",
+      "originalTitle": "nurikw3/stt_kk_ru_fastconformer_kazmedspeech",
+      "lastActivityAt": "2026-12-19T20:45:04.000Z",
+      "cardHash": "ffa28f92886dc3cf3e2b5d41e5cd20d872ca8bf4b1b82945845bb10b8462bce4",
+      "cardSha": "be469c1042b2869bce991c179e5ef8cc9e68c771",
       "modelFacts": [
         {
-          "label": "权重格式",
-          "value": "Safetensors"
+          "label": "适配框架",
+          "value": "nemo"
+        },
+        {
+          "label": "标注语言",
+          "value": "kk / ru"
         },
         {
           "label": "基于模型",
-          "value": "ideogram-ai/Ideogram-4.6-dev"
+          "value": "nvidia/stt_kk_ru_fastconformer_hybrid_large"
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T22:35:45+08:00"
+      "cardCheckedAt": "2026-12-21T02:54:33+08:00"
     }
   ]
 }
