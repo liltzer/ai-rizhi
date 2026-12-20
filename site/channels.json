@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-20T06:57:45+08:00",
+  "generatedAt": "2026-12-20T09:50:07+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-20T06:57:28+08:00",
+      "checkedAt": "2026-12-20T09:50:00+08:00",
       "ok": true,
       "count": 32
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-20T06:57:32+08:00",
+      "checkedAt": "2026-12-20T09:50:02+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-20T06:57:32+08:00",
+      "checkedAt": "2026-12-20T09:50:02+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-20T06:57:32+08:00",
+      "checkedAt": "2026-12-20T09:50:02+08:00",
       "ok": true,
-      "count": 33
+      "count": 34
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-20T06:57:45+08:00",
+      "checkedAt": "2026-12-20T09:50:07+08:00",
       "ok": true,
       "count": 7
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-20T06:57:45+08:00",
+      "checkedAt": "2026-12-20T09:50:07+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-20T06:57:45+08:00",
+      "checkedAt": "2026-12-20T09:50:07+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-20T06:57:45+08:00",
+      "checkedAt": "2026-12-20T09:50:07+08:00",
       "ok": true,
       "count": 37
     }
@@ -1662,6 +1662,28 @@
       ]
     },
     {
+      "id": "section-d2595ee8105812c815bbd375",
+      "title": "BioWare倒下令人惋惜！《巫师4》总监：这是行业巨大损失",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "近日，PC Gamer记者Joshua Wolens在华沙采访了《巫师4》游戏总监Sebastian Kalemba，双方谈到了这款备受期待的角色扮演游戏。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T09:43:15+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963695.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T09:50:04+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-662094550ab8e4333269733b",
       "title": "《原子之心：The Cube》Steam页面公开 25分钟深度实机",
       "company": "3DM 单机新闻",
@@ -1832,7 +1854,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T07:52:22+08:00",
+        "checkedAt": "2026-12-20T09:50:07+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -4365,10 +4387,10 @@
       "examined": 52,
       "kept": 30,
       "reasons": {
-        "low_priority": 13,
-        "reused": 23,
+        "low_priority": 14,
+        "reused": 30,
         "no_attribution": 3,
-        "no_second_report": 2,
+        "no_second_report": 1,
         "unconfirmed_or_promo": 3,
         "limit": 1
       }
@@ -4377,17 +4399,17 @@
       "examined": 56,
       "kept": 32,
       "reasons": {
-        "low_priority": 17,
-        "reused": 23,
-        "no_attribution": 7
+        "low_priority": 16,
+        "reused": 32,
+        "no_attribution": 8
       }
     },
     "3DM 单机新闻": {
-      "examined": 39,
-      "kept": 33,
+      "examined": 40,
+      "kept": 34,
       "reasons": {
-        "reused": 28,
         "unconfirmed_or_promo": 2,
+        "reused": 32,
         "no_second_report": 1,
         "no_attribution": 3
       }
