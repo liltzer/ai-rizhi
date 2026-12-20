@@ -1457,29 +1457,6 @@
       "cardCheckedAt": "2026-12-19T13:36:47+08:00"
     },
     {
-      "id": "hf-8f3cd26ed4a2f15c0cf166cd",
-      "originalTitle": "black-forest-labs/FLUX.2-klein-base-9b-fp8",
-      "lastActivityAt": "2026-11-19T14:16:52.000Z",
-      "cardHash": "a0a3ed77d07f5890807169be8226ab69cea57cf1d031625f4c649d07741bb1cc",
-      "cardSha": "5fe9c6fba7d9726cf82304f4986c51144ae5c2d7",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:50+08:00"
-    },
-    {
       "id": "hf-2144ea93173462faab325344",
       "originalTitle": "Pika-Labs/Pika-H3-Flex",
       "lastActivityAt": "2026-11-07T21:24:24.000Z",
@@ -1676,76 +1653,6 @@
       "cardCheckedAt": "2026-12-20T03:51:58+08:00"
     },
     {
-      "id": "hf-1ec9901167fa64f00b224d5b",
-      "originalTitle": "Mayradai/ID4.6_Upscale_lora",
-      "lastActivityAt": "2026-12-19T18:57:21.000Z",
-      "cardHash": "4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8",
-      "cardSha": "8ae7bd88821016db309b0d1ff42e3b02bcb8c984",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "ideogram-ai/Ideogram-4.6-dev"
-        }
-      ],
-      "profile": {
-        "plain": "修复模糊图片",
-        "sample": "给一张模糊的宠物照片，得到清晰的宠物图像",
-        "purpose": "修复低分辨率图片的细节",
-        "summary": "该模型用于修复低分辨率或损坏的图片，提升清晰度和细节。输入是低分辨率图片，输出是高分辨率清晰图像，特色是能恢复被压缩或模糊的细节，但无法恢复真正丢失的细节。",
-        "difference": "本版本是LoRA扩展，基于Ideogram 4.6 dev模型，专门用于修复图片细节，不改变基础模型结构，仅增加特定修复功能。",
-        "example": "例如：给一张模糊的宠物照片，使用该模型修复后得到清晰的宠物图像。",
-        "requirements": "需要安装ComfyUI，将模型文件放入指定目录，使用提供的工作流文件。",
-        "start": "将模型文件放入ComfyUI/models/loras/目录，加载工作流文件，上传图片运行。",
-        "cardHash": "4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T07:10:14+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T07:08:30+08:00",
-      "attemptedAt": "2026-12-20T07:08:35+08:00"
-    },
-    {
-      "id": "hf-73133c49c68166aa36d21225",
-      "originalTitle": "WAS/Minimax-h3_Singularity_v3_lora",
-      "lastActivityAt": "2026-12-20T04:09:26.000Z",
-      "cardHash": "10b4d9c9a7c33cafcbfb17fec3fcedf6f09f4bdb5c13429e2239f87a5052e938",
-      "cardSha": "c93514d61fb1a34340f039c5f2f79c6c802e3e6a",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "基于模型",
-          "value": "DataifyResearch/Minimax-h3_Singularity_V3 / MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "生成高质量视频",
-        "sample": "给它一个视频提示词，得到一个符合描述的视频输出。",
-        "purpose": "视频生成与优化",
-        "summary": "该版本是基于MiniMax H3的LoRA，用于视频生成和优化。它通过调整模型的线性层和提示优化器，提升视频生成的质量和细节。该LoRA基于Int8量化，适用于ComfyUI框架，支持在特定条件下生成高质量视频。",
-        "difference": "本版本为LoRA格式，基于Int8量化，适用于ComfyUI框架，仅调整模型的线性层和提示优化器，不改变基础模型结构。",
-        "example": "例如：使用该LoRA生成一个具有特定动作和场景的视频。",
-        "requirements": "需要安装ComfyUI框架，且模型文件需放置在`ComfyUI/models/loras`目录下。",
-        "start": "将LoRA文件放入`ComfyUI/models/loras`目录，并在ComfyUI中加载LoRA（仅模型）并在强度设置为1.0。",
-        "cardHash": "10b4d9c9a7c33cafcbfb17fec3fcedf6f09f4bdb5c13429e2239f87a5052e938",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T16:08:27+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T16:07:10+08:00",
-      "attemptedAt": "2026-12-20T16:07:15+08:00"
-    },
-    {
       "id": "hf-f36963a04ffb2510726bf30e",
       "originalTitle": "simulacra-inc/chibi-tts",
       "lastActivityAt": "2026-12-20T03:17:50.000Z",
@@ -1808,6 +1715,106 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-20T16:07:10+08:00"
+    },
+    {
+      "id": "hf-bcd7c6f8eac3c3d3533abe0c",
+      "originalTitle": "ragunath-ravi/pocket-tts-tamil-300m-checkpoints",
+      "lastActivityAt": "2026-12-20T06:56:16.000Z",
+      "cardHash": "c04ef006d28660f03520be0680e82d6a920611fdc39fc75d9fc8321e7b81e482",
+      "cardSha": "5db1f0de74bbff0c5d00b14a20f47098d23ec93b",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pocket-tts"
+        },
+        {
+          "label": "标注语言",
+          "value": "ta"
+        }
+      ],
+      "profile": {
+        "purpose": "Tamil 语音生成",
+        "summary": "该模型是基于 Kyutai Pocket TTS 架构训练的 Tamil 语音生成模型，使用 316M 可训练参数，基于约 2000 小时的 Tamil 语音数据。模型支持生成高质量的 Tamil 语音，适用于需要 Tamil 语音生成的场景。模型包含 EMA 导出的模型文件、分词器、训练配置和进度文件。",
+        "difference": "本版本是 Stage 1 教师模型，包含 EMA 导出的模型文件、分词器、训练配置和进度文件，适用于进行进一步的深度蒸馏训练。",
+        "example": "例如：将 Tamil 文本输入模型，生成对应的语音输出",
+        "requirements": "需要安装 pocket_tts 框架，并将 tamil_24l_infer.yaml 配置文件放置在 pocket_tts/config/ 目录下。",
+        "start": "通过指定配置文件和模型文件启动模型进行语音生成。",
+        "cardHash": "c04ef006d28660f03520be0680e82d6a920611fdc39fc75d9fc8321e7b81e482",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T22:37:21+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T22:35:45+08:00",
+      "attemptedAt": "2026-12-20T22:35:51+08:00"
+    },
+    {
+      "id": "hf-73133c49c68166aa36d21225",
+      "originalTitle": "WAS/Minimax-h3_Singularity_v3_lora",
+      "lastActivityAt": "2026-12-20T08:37:59.000Z",
+      "cardHash": "c23011dc6c59667d15c558b8b11f90eaa98cb1b6a47ac4e8dafcc3b5317aea26",
+      "cardSha": "ecc94c1e266895c801c6ac4e3c5facd349afd8fc",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "基于模型",
+          "value": "DataifyResearch/Minimax-h3_Singularity_V3 / MiniMaxAI/MiniMax-H3"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T22:35:45+08:00"
+    },
+    {
+      "id": "hf-944acde9544f5f98f771a70d",
+      "originalTitle": "kentskooking/MiniMax-H3-Motion-LoRAs",
+      "lastActivityAt": "2026-12-19T22:35:16.000Z",
+      "cardHash": "3b50b6a7378518f3fbca62c472984358c8a7a61d0104542e63c810b22b3a6b5d",
+      "cardSha": "b4764e192e16f70790eafb52aa5669ee61925567",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "基于模型",
+          "value": "MiniMaxAI/MiniMax-H3"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T22:35:45+08:00"
+    },
+    {
+      "id": "hf-1ec9901167fa64f00b224d5b",
+      "originalTitle": "Mayradai/ID4.6_Upscale_lora",
+      "lastActivityAt": "2026-12-20T08:23:29.000Z",
+      "cardHash": "4981078ed12f7fad113c83fad66bb8170b6d5087db1bc5caf5cf2655ce8a73c8",
+      "cardSha": "77b2282c12e0a1102a1b9784c17119142e34b9a1",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "ideogram-ai/Ideogram-4.6-dev"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T22:35:45+08:00"
     }
   ]
 }
