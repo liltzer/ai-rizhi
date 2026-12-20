@@ -204,43 +204,6 @@
       "attemptedAt": "2026-12-19T13:37:38+08:00"
     },
     {
-      "id": "hf-26e1dc7ed81e883e00b68842",
-      "originalTitle": "lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
-      "lastActivityAt": "2026-12-18T20:28:53.000Z",
-      "cardHash": "7beb8faea5c572ee9cab64aed2440723e7f45241567337602228a3c1663e3bd6",
-      "cardSha": "65787f963398cee9d0729367f3b7844e1a6efcce",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "ideogram-ai/Ideogram-4.6-dev"
-        }
-      ],
-      "profile": {
-        "plain": "生成图像",
-        "sample": "给定一张照片，生成一张编辑后的图像，比如给人物加帽子。",
-        "purpose": "图像生成与编辑",
-        "summary": "该模型基于Ideogram 4.6 dev，通过3步生成高质量图像，支持图像编辑和文本到图像生成。训练使用了6000个样本，支持三种分辨率，且在ComfyUI上可直接使用。模型使用Safetensors格式，适配diffusers框架。",
-        "difference": "本版本为LoRA适配版，使用diffusers框架，支持ComfyUI加载，训练使用了分布匹配方法，且在三种分辨率上进行了超采样。",
-        "example": "例如：给定一张照片，生成一张编辑后的图像，比如给人物加帽子。",
-        "requirements": "需要安装diffusers和transformers，以及OpenCV用于图像编辑的snapback功能。官方未注明最低运行内存或显存。",
-        "start": "使用diffusers框架，设置num_inference_steps=3，guidance_scale=1.0，加载模型权重和LoRA文件。",
-        "cardHash": "7beb8faea5c572ee9cab64aed2440723e7f45241567337602228a3c1663e3bd6",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:37:51+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:09+08:00",
-      "attemptedAt": "2026-12-19T13:37:43+08:00"
-    },
-    {
       "id": "hf-06c237eb97fc50c9ed1eb061",
       "originalTitle": "argmaxinc/whisperkit-coreml",
       "lastActivityAt": "2026-08-19T16:57:48.000Z",
@@ -542,8 +505,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:16+08:00",
-      "attemptedAt": "2026-12-19T13:39:02+08:00"
+      "cardCheckedAt": "2026-12-20T16:07:10+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -614,33 +576,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-19T18:47:51+08:00",
       "attemptedAt": "2026-12-19T18:48:47+08:00"
-    },
-    {
-      "id": "hf-62974c961e39fb228fac6885",
-      "originalTitle": "FeanorLabs/Kirinki-110M",
-      "lastActivityAt": "2026-12-18T21:09:04.000Z",
-      "cardHash": "b72fbf0686e01c746dfbdf953af779eb139b91a42b3a01087ee5380acea00e63",
-      "cardSha": "88389c943868e346a8588d456ee0163779a4be43",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors / ONNX / PyTorch BIN"
-        },
-        {
-          "label": "适配框架",
-          "value": "coreml"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "nvidia/parakeet-tdt_ctc-110m / google/electra-small-discriminator"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T18:47:51+08:00"
     },
     {
       "id": "hf-084c6554c81edd4300506780",
@@ -1626,33 +1561,6 @@
       "cardCheckedAt": "2026-12-19T13:36:50+08:00"
     },
     {
-      "id": "hf-e5be506fefc7f893f5fc7654",
-      "originalTitle": "prithivMLmods/AnyImage-Heatmap-QwenImage2.1-Adapted-v2.0",
-      "lastActivityAt": "2026-12-18T10:48:10.000Z",
-      "cardHash": "9504063332104e5a9c08867a53ecbbf40bc8e34772e3cbd6a74afca9e0dd147e",
-      "cardSha": "0683e4792143f424d768cb2c459e9e829aa93fa2",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen-Image-2.1"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:52+08:00"
-    },
-    {
       "id": "hf-ba08e383b48333faf26133d4",
       "originalTitle": "Cloudflare/clef-2",
       "lastActivityAt": "2026-12-11T06:42:07.000Z",
@@ -1692,43 +1600,6 @@
       "lastActivityAt": "2024-09-27T15:52:33.000Z",
       "detailStatus": "unavailable",
       "attemptedAt": "2026-12-19T13:36:57+08:00"
-    },
-    {
-      "id": "hf-1aa3312e0bcf3cef481cc376",
-      "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "lastActivityAt": "2026-12-19T09:15:33.000Z",
-      "cardHash": "d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f",
-      "cardSha": "2f2d818a542e31d00203291df69713c8fbbf11bf",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "基于模型",
-          "value": "meta-models/Muse-Glimmer-1.5-30B"
-        }
-      ],
-      "profile": {
-        "plain": "帮助编写代码",
-        "sample": "给它一个错误的代码，得到修复后的代码和测试结果",
-        "purpose": "用于本地开发和调试",
-        "summary": "Muse Glimmer 1.5 是一个30B的视觉模型，支持视频输入和长上下文。它能跨代码库工作，编写修复并运行测试。支持工具调用和多模态输入，适合本地开发和调试。",
-        "difference": "本版本为GGUF格式，支持视频输入和1M+上下文，适配框架为transformers，基于meta-models/Muse-Glimmer-1.5-30B。",
-        "example": "例如：给模型一个包含错误的代码和错误日志，让它找出问题并提供修复方案。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "d4029655bcf7219032becb83f85d8af1dff304d8599f9bc0211de0c6fffb5d3f",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T00:04:34+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T00:01:56+08:00",
-      "attemptedAt": "2026-12-20T00:03:15+08:00"
     },
     {
       "id": "hf-bbae7924bad9b43341c5252d",
@@ -1836,6 +1707,107 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-20T07:08:30+08:00",
       "attemptedAt": "2026-12-20T07:08:35+08:00"
+    },
+    {
+      "id": "hf-73133c49c68166aa36d21225",
+      "originalTitle": "WAS/Minimax-h3_Singularity_v3_lora",
+      "lastActivityAt": "2026-12-20T04:09:26.000Z",
+      "cardHash": "10b4d9c9a7c33cafcbfb17fec3fcedf6f09f4bdb5c13429e2239f87a5052e938",
+      "cardSha": "c93514d61fb1a34340f039c5f2f79c6c802e3e6a",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "基于模型",
+          "value": "DataifyResearch/Minimax-h3_Singularity_V3 / MiniMaxAI/MiniMax-H3"
+        }
+      ],
+      "profile": {
+        "plain": "生成高质量视频",
+        "sample": "给它一个视频提示词，得到一个符合描述的视频输出。",
+        "purpose": "视频生成与优化",
+        "summary": "该版本是基于MiniMax H3的LoRA，用于视频生成和优化。它通过调整模型的线性层和提示优化器，提升视频生成的质量和细节。该LoRA基于Int8量化，适用于ComfyUI框架，支持在特定条件下生成高质量视频。",
+        "difference": "本版本为LoRA格式，基于Int8量化，适用于ComfyUI框架，仅调整模型的线性层和提示优化器，不改变基础模型结构。",
+        "example": "例如：使用该LoRA生成一个具有特定动作和场景的视频。",
+        "requirements": "需要安装ComfyUI框架，且模型文件需放置在`ComfyUI/models/loras`目录下。",
+        "start": "将LoRA文件放入`ComfyUI/models/loras`目录，并在ComfyUI中加载LoRA（仅模型）并在强度设置为1.0。",
+        "cardHash": "10b4d9c9a7c33cafcbfb17fec3fcedf6f09f4bdb5c13429e2239f87a5052e938",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T16:08:27+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T16:07:10+08:00",
+      "attemptedAt": "2026-12-20T16:07:15+08:00"
+    },
+    {
+      "id": "hf-f36963a04ffb2510726bf30e",
+      "originalTitle": "simulacra-inc/chibi-tts",
+      "lastActivityAt": "2026-12-20T03:17:50.000Z",
+      "cardHash": "64746d78cbe4d38d32d6fbbbf8c7fcbe50d743e1ffb7df0b991a2a0379858a41",
+      "cardSha": "f1d97065f3bd87586e2af41aef24e9acc8569c95",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "4.5M"
+        },
+        {
+          "label": "权重格式",
+          "value": "GGUF / Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "chibi-tts"
+        },
+        {
+          "label": "标注语言",
+          "value": "ja"
+        }
+      ],
+      "profile": {
+        "plain": "说话生成声音",
+        "sample": "给它输入日文句子，得到两个不同音色的语音输出。",
+        "purpose": "生成日语音频",
+        "summary": "该模型基于450万参数，能将日文文本转换为24kHz的语音输出，支持两种音色：yamato和mio。模型通过训练数据和语音识别技术生成语音，具有较高的语音生成准确率和自然度。",
+        "difference": "本版本为GGUF格式，需配合chibi-runtime运行，且需要chibi-yomi的检查点和英文词典进行文本处理。",
+        "example": "例如：输入日文句子，生成对应语音。",
+        "requirements": "需要chibi-runtime和chibi-yomi的检查点及英文词典，官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "64746d78cbe4d38d32d6fbbbf8c7fcbe50d743e1ffb7df0b991a2a0379858a41",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-20T16:09:24+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T16:07:10+08:00",
+      "attemptedAt": "2026-12-20T16:08:27+08:00"
+    },
+    {
+      "id": "hf-1aa3312e0bcf3cef481cc376",
+      "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "lastActivityAt": "2026-12-19T23:57:40.000Z",
+      "cardHash": "ae5d366899e9174024f9b78300ffc4f7a44f48a643d85b92ed10cad4bef5e2b2",
+      "cardSha": "ed6648bec6218743a833b54606b4ab8a6fce0d87",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "基于模型",
+          "value": "meta-models/Muse-Glimmer-1.5-30B"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-20T16:07:10+08:00"
     }
   ]
 }

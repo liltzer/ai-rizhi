@@ -1,56 +1,122 @@
 {
-  "generatedAt": "2026-12-20T09:50:07+08:00",
+  "generatedAt": "2026-12-20T15:56:58+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-20T09:50:00+08:00",
+      "checkedAt": "2026-12-20T15:56:34+08:00",
+      "ok": true,
+      "count": 35
+    },
+    {
+      "name": "中国新闻网 · 国际",
+      "checkedAt": "2026-12-20T15:56:37+08:00",
       "ok": true,
       "count": 32
     },
     {
-      "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-20T09:50:02+08:00",
-      "ok": true,
-      "count": 30
-    },
-    {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-20T09:50:02+08:00",
+      "checkedAt": "2026-12-20T15:56:37+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-20T09:50:02+08:00",
+      "checkedAt": "2026-12-20T15:56:37+08:00",
       "ok": true,
-      "count": 34
+      "count": 35
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-20T09:50:07+08:00",
+      "checkedAt": "2026-12-20T15:56:58+08:00",
       "ok": true,
       "count": 7
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-20T09:50:07+08:00",
+      "checkedAt": "2026-12-20T15:56:58+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-20T09:50:07+08:00",
+      "checkedAt": "2026-12-20T15:56:58+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-20T09:50:07+08:00",
+      "checkedAt": "2026-12-20T15:56:58+08:00",
       "ok": true,
       "count": 37
     }
   ],
   "articles": [
+    {
+      "id": "section-a28962f0bf265a146f2558d6",
+      "title": "朱杨柱连续在轨突破200天 神二十四乘组在轨工作顺利",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中国空间站内的“太空出差三人组”，指令长汤洪波，航天员武毅、朱杨柱在轨工作生活已近四周。他们的状态如何？上周都开展了哪些工作？",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T12:06:30+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751905.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:35+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-26916a682ef592f69f844e76",
+      "title": "特朗普称中国台湾让台当局气急败坏，台舆论称特朗普并非口误，他已接受大陆对台立场",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月20日电 (燕新台)当地时间12月18日，美国总统特朗普在海湖庄园表示，“我们不生产芯片，芯片是中国生产的，确切地说是在台湾，是在中国生产的。目前Blackwell(英伟达AI芯片)架构是在中国生产的。”",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T10:37:44+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751852.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:35+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-e5ea43fd56ad38d3a3b73646",
+      "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月20日10时，在澳门回归祖国27周年之际，横琴粤澳深度合作区的实时气象数据在澳门特别行政区政府地球物理气象局官方网站及手机应用程序“澳门天气”上同步上线。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T10:36:54+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751862.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:35+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-8514ec89db33bd53137b1dfb",
       "title": "战略引领，2026年中美元首互动的重要时刻",
@@ -760,6 +826,50 @@
       }
     },
     {
+      "id": "section-e1e427047335e097634b240b",
+      "title": "日本新版“安保三文件”引争议：民众抗议扩军，忧增税挤压民生",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月20日电 据日本《朝日新闻》等日媒报道，日本政府日前通过新版“安保三文件”，随后日本多地民众举行集会，抗议政府扩大军事力量、增加防卫开支，呼吁将更多财政资源用于民生。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T10:49:23+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751867.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:35+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-51521ac50376ee7b443fa367",
+      "title": "法国内政部称7.3万人参与节日假期前的示威游行",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社巴黎12月19日电 (记者 李洋)法国巴黎、马赛、里昂、雷恩等地当地时间19日遭遇节日假期前的示威游行。法国内政部当晚通报，当天共有约7.3万人参加，其中巴黎参与者约为5500人。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T10:35:32+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751836.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:36+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-92c1eb72818d304719503a2d",
       "title": "大量日本民众举行集会反对通过新版“安保三文件”",
       "company": "中国新闻网 · 国际",
@@ -886,13 +996,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:45+08:00",
+        "checkedAt": "2026-12-20T15:56:37+08:00",
         "pageDate": "2026-12-19",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261218/160e6ba2f79f4fe3bb3eb59f56da848e/c.html"
-        }
+        "basis": "attributed"
       }
     },
     {
@@ -912,7 +1018,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:45+08:00",
+        "checkedAt": "2026-12-20T15:56:37+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -934,7 +1040,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:45+08:00",
+        "checkedAt": "2026-12-20T15:56:37+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1444,7 +1550,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:46+08:00",
+        "checkedAt": "2026-12-20T15:56:34+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -1466,7 +1572,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:46+08:00",
+        "checkedAt": "2026-12-20T15:56:35+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -1662,6 +1768,28 @@
       ]
     },
     {
+      "id": "section-8595739a9a3c767841ab72a8",
+      "title": "Xbox两款大作跻身PS5预购前列 独占策略或难再回头",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "据报道，由Xbox游戏工作室开发发行的《极限竞速：地平线6》与《神鬼寓言》重启版，已跻身PS5平台预购热度最高的游戏行列。有分析师表示，在竞争对手的主机上取得亮眼营收后，“微软董事会恐怕不会再走回主机独占的老路”。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T10:10:18+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963700.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:39+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-d2595ee8105812c815bbd375",
       "title": "BioWare倒下令人惋惜！《巫师4》总监：这是行业巨大损失",
       "company": "3DM 单机新闻",
@@ -1744,7 +1872,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:48+08:00",
+        "checkedAt": "2026-12-20T15:56:45+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1766,7 +1894,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:49+08:00",
+        "checkedAt": "2026-12-20T15:56:47+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1788,7 +1916,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:50+08:00",
+        "checkedAt": "2026-12-20T15:56:47+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1810,7 +1938,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:52+08:00",
+        "checkedAt": "2026-12-20T15:56:49+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1832,7 +1960,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:52+08:00",
+        "checkedAt": "2026-12-20T15:56:54+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -2166,7 +2294,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:54+08:00",
+        "checkedAt": "2026-12-20T15:56:53+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2188,7 +2316,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:55+08:00",
+        "checkedAt": "2026-12-20T15:56:58+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2414,28 +2542,6 @@
       }
     },
     {
-      "id": "section-e8f454f39cc715404160add5",
-      "title": "《无名之辈：意义非凡》曝新海报 照见一年苦与乐",
-      "company": "1905 电影网",
-      "category": "电影新闻",
-      "channel": "section",
-      "summary": "",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261217/1769407.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-19T12:57:47+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "film_material"
-      }
-    },
-    {
       "id": "section-dee702d87272675728f7e158",
       "title": "《人逢喜事》定档春节 大鹏携手高叶魏翔李治廷",
       "company": "1905 电影网",
@@ -2458,24 +2564,24 @@
       }
     },
     {
-      "id": "section-f414a5817fc9facc4dec83d8",
-      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "id": "section-e8f454f39cc715404160add5",
+      "title": "《无名之辈：意义非凡》曝新海报 照见一年苦与乐",
       "company": "1905 电影网",
       "category": "电影新闻",
       "channel": "section",
       "summary": "",
-      "eventDate": "2026-12-15",
-      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+          "url": "https://www.1905.com/news/20261217/1769407.shtml"
         }
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-19T12:57:47+08:00",
-        "pageDate": "2026-12-15",
+        "checkedAt": "2026-12-20T15:56:35+08:00",
+        "pageDate": "2026-12-17",
         "basis": "film_material"
       }
     },
@@ -2497,6 +2603,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-19T18:39:54+08:00",
+        "pageDate": "2026-12-15",
+        "basis": "film_material"
+      }
+    },
+    {
+      "id": "section-f414a5817fc9facc4dec83d8",
+      "title": "《恰同学少年》定档12.26 青春之火点燃家国理想",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261215/1769339.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-20T15:56:36+08:00",
         "pageDate": "2026-12-15",
         "basis": "film_material"
       }
@@ -3271,23 +3399,6 @@
       "releaseDate": "2026-12-26"
     },
     {
-      "id": "section-1d12ba57e2628479893e4625",
-      "title": "沙丘3",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
-      "eventDate": "2026-12-20",
-      "publishedAt": "2026-12-20T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258445/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-97eb43d7e77a0fc34b2304db",
       "title": "无名之辈：意义非凡",
       "company": "1905 电影网 · 片单",
@@ -3305,18 +3416,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-31c8dfc3806a62a23d49181a",
-      "title": "愤怒的小鸟3",
+      "id": "section-1d12ba57e2628479893e4625",
+      "title": "沙丘3",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
       "eventDate": "2026-12-20",
       "publishedAt": "2026-12-20T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258893/"
+          "url": "https://www.1905.com/mdb/film/2258445/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -3334,6 +3445,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259447/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-31c8dfc3806a62a23d49181a",
+      "title": "愤怒的小鸟3",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2258893/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4369,7 +4497,7 @@
       "examined": 10,
       "kept": 5,
       "reasons": {
-        "reused": 5,
+        "reused": 3,
         "date": 5
       }
     },
@@ -4377,41 +4505,40 @@
       "examined": 10,
       "kept": 7,
       "reasons": {
-        "reused": 7,
+        "reused": 5,
         "no_attribution": 1,
         "unconfirmed_or_promo": 1,
         "no_second_report": 1
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 52,
-      "kept": 30,
+    "中国新闻网 · 时政": {
+      "examined": 57,
+      "kept": 35,
       "reasons": {
         "low_priority": 14,
-        "reused": 30,
-        "no_attribution": 3,
-        "no_second_report": 1,
-        "unconfirmed_or_promo": 3,
-        "limit": 1
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 56,
-      "kept": 32,
-      "reasons": {
-        "low_priority": 16,
         "reused": 32,
         "no_attribution": 8
       }
     },
+    "中国新闻网 · 国际": {
+      "examined": 55,
+      "kept": 32,
+      "reasons": {
+        "low_priority": 15,
+        "reused": 27,
+        "no_second_report": 3,
+        "no_attribution": 3,
+        "unconfirmed_or_promo": 2
+      }
+    },
     "3DM 单机新闻": {
       "examined": 40,
-      "kept": 34,
+      "kept": 35,
       "reasons": {
-        "unconfirmed_or_promo": 2,
-        "reused": 32,
-        "no_second_report": 1,
-        "no_attribution": 3
+        "reused": 27,
+        "unconfirmed_or_promo": 1,
+        "no_attribution": 3,
+        "no_second_report": 1
       }
     }
   }
