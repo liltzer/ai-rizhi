@@ -130,39 +130,6 @@
       "attemptedAt": "2026-12-19T13:37:25+08:00"
     },
     {
-      "id": "hf-6c8848f9652c40d73ce00e9e",
-      "originalTitle": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "lastActivityAt": "2026-12-18T17:04:27.000Z",
-      "cardHash": "3ad75606089ff050916400eac1c2a64e8225b6a78ad275c6a35dc10770a80136",
-      "cardSha": "8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / fr / de / es / pt / it / ja / ko"
-        }
-      ],
-      "profile": {
-        "plain": "处理长文本和图像",
-        "sample": "给它一个包含图片和文字的文档，得到分析结果和总结",
-        "purpose": "支持文本和图像输入的多功能处理",
-        "summary": "Mistral 5 Nano NemoChonk 95B 预览版支持文本和图像输入，具备100万token上下文窗口，适用于需要处理长文档和复杂任务的场景。该模型在小GPU上运行，适合开发和企业使用，但不适用于高风险决策。",
-        "difference": "本版本为NemoChonk 95B预览版，采用Safetensors格式，支持多语言标注，适用于文本和图像输入，配套文件包含模型实现、量化核和工具解析器。",
-        "example": "例如：处理包含图片和文字的长文档，生成分析和总结",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "3ad75606089ff050916400eac1c2a64e8225b6a78ad275c6a35dc10770a80136",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:37:38+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:05+08:00",
-      "attemptedAt": "2026-12-19T13:37:31+08:00"
-    },
-    {
       "id": "hf-6e4c9e43859ef1f4a4c94128",
       "originalTitle": "autogluon/chronos-2",
       "lastActivityAt": "2026-12-17T18:59:39.000Z",
@@ -1791,43 +1758,6 @@
       "attemptedAt": "2026-12-21T09:39:37+08:00"
     },
     {
-      "id": "hf-eafd05d6836905601c02f48c",
-      "originalTitle": "nurikw3/stt_kk_ru_fastconformer_kazmedspeech",
-      "lastActivityAt": "2026-12-19T20:45:04.000Z",
-      "cardHash": "ffa28f92886dc3cf3e2b5d41e5cd20d872ca8bf4b1b82945845bb10b8462bce4",
-      "cardSha": "be469c1042b2869bce991c179e5ef8cc9e68c771",
-      "modelFacts": [
-        {
-          "label": "适配框架",
-          "value": "nemo"
-        },
-        {
-          "label": "标注语言",
-          "value": "kk / ru"
-        },
-        {
-          "label": "基于模型",
-          "value": "nvidia/stt_kk_ru_fastconformer_hybrid_large"
-        }
-      ],
-      "profile": {
-        "plain": "识别语音",
-        "sample": "给它一段医疗访谈录音，得到转写文本。",
-        "purpose": "医疗语音转写",
-        "summary": "该模型用于医疗场景下的语音识别，支持俄语和哈萨克语的切换识别。它在KazMedSpeech数据集上进行训练，能够准确识别医疗术语，并在测试中表现优异。模型基于FastConformer架构，使用了混合损失函数，支持多种解码策略，如贪婪解码和束搜索结合语言模型。",
-        "difference": "本版本基于NeMo框架，使用了混合损失函数，支持多种解码策略，且包含可选的n-gram语言模型。",
-        "example": "例如：识别一段医疗访谈中的俄语和哈萨克语混合语音，得到准确的转写文本。",
-        "requirements": "需要安装NeMo框架，音频格式为16kHz单声道，输出为小写西里尔字母，不包含标点。",
-        "start": "通过pip安装NeMo框架，使用模型进行语音转写。",
-        "cardHash": "ffa28f92886dc3cf3e2b5d41e5cd20d872ca8bf4b1b82945845bb10b8462bce4",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-21T16:03:51+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T16:00:47+08:00",
-      "attemptedAt": "2026-12-21T16:02:10+08:00"
-    },
-    {
       "id": "hf-2fecf3fefaac10dae98d181a",
       "originalTitle": "freyavoice/miskal-tr",
       "lastActivityAt": "2026-12-20T17:11:24.000Z",
@@ -1859,6 +1789,92 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-21T06:27:32+08:00",
       "attemptedAt": "2026-12-21T06:27:38+08:00"
+    },
+    {
+      "id": "hf-287d02a026d43392c8c1021e",
+      "originalTitle": "TensorForger/Steppe-AyVAE-2D",
+      "lastActivityAt": "2026-12-21T07:22:02.000Z",
+      "cardHash": "466d79c0cce15a30aeaaf9b474e4f9655d7f4c72a0485a7fe7ecde2239f798fd",
+      "cardSha": "a4461b1113070e2aa1d21b0e0f3e07322a8be4aa",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        }
+      ],
+      "profile": {
+        "plain": "放大图片",
+        "sample": "给一张透明PNG图片，得到放大后的清晰图片",
+        "purpose": "图像超分辨率",
+        "summary": "该模型用于将图片的宽度和高度各放大两倍。它直接在潜在空间生成细节，包括透明层的边缘。支持从图片文件或翻译生成器样本开始，无需额外采样。模型生成的图片具有高清晰度，适用于需要放大细节的场景。",
+        "difference": "本版本为500M基础模型，生成残差在对齐输入上进行修正。单次调用推理已蒸馏优化。",
+        "example": "例如：将一张RGB图片放大两倍，得到更清晰的细节。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "466d79c0cce15a30aeaaf9b474e4f9655d7f4c72a0485a7fe7ecde2239f798fd",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-22T02:05:01+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T02:03:05+08:00",
+      "attemptedAt": "2026-12-22T02:03:10+08:00"
+    },
+    {
+      "id": "hf-6c8848f9652c40d73ce00e9e",
+      "originalTitle": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "lastActivityAt": "2026-12-21T09:41:08.000Z",
+      "cardHash": "be54cc52f7d865b7ce6fe4f7aad3e2062e53c7f828327836404587cef1bed436",
+      "cardSha": "001e8a39c5a0559a4da5683056bcc5547f0a2a18",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / fr / de / es / pt / it / ja / ko"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T02:03:05+08:00"
+    },
+    {
+      "id": "hf-e2f356e0ebc23f97c0a224b8",
+      "originalTitle": "TensorForger/AyVAE-2D",
+      "lastActivityAt": "2026-12-21T07:22:02.000Z",
+      "cardHash": "ec007b3495aa765d13b9c8141399115e3caf657a30000558e050c5355a42a176",
+      "cardSha": "7e98b5c01cb1a531032fcfabab90b5a4e44740fd",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T02:03:05+08:00"
+    },
+    {
+      "id": "hf-19ed7f98afc81c72ca1bc002",
+      "originalTitle": "EllipsesMark/Minimax-h3_Singularity_V3",
+      "lastActivityAt": "2026-12-20T07:37:17.000Z",
+      "cardHash": "c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da",
+      "cardSha": "69fb64ebeaf1fab308614a49b524621b1579da65",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T02:03:05+08:00"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T15:50:00+08:00",
+  "updatedAt": "2026-12-22T01:51:37+08:00",
   "sources": [
     {
       "name": "腾讯动漫·连载",
       "url": "https://ac.qq.com/Comic/all/finish/1",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -36,7 +36,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "latest": "更新至599话",
+          "latest": "更新至600话",
           "status": "连载中",
           "tag": "古风 · 系统",
           "id": "press-4d6b025c928ba93944e2",
@@ -153,7 +153,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "latest": "更新至149话",
+          "latest": "更新至150话",
           "status": "连载中",
           "tag": "战斗 · 暗黑",
           "id": "press-50edc61fe58a5689e469",
@@ -170,8 +170,8 @@
     {
       "name": "腾讯动漫·完结",
       "url": "https://ac.qq.com/Comic/all/finish/2",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -336,10 +336,10 @@
     {
       "name": "快看漫画·人气榜",
       "url": "https://www.kuaikanmanhua.com/ranking/9",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
-      "added": 0,
+      "added": 1,
       "items": [
         {
           "status": "状态未标明",
@@ -351,6 +351,18 @@
           "date": "",
           "kind": "恋爱",
           "author": "翘摇（原著）+绿绿绿酱",
+          "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "status": "状态未标明",
+          "tag": "人气榜",
+          "id": "press-921aec65fa3d8441db87",
+          "title": "和逝去的恋人相爱了",
+          "url": "https://www.kuaikanmanhua.com/web/topic/28548",
+          "summary": "安真在约会那天等到的却是恋人的死讯。一段本该结束的关系，就从这天重新开始。",
+          "date": "",
+          "kind": "恋爱",
+          "author": "柠檬贝果（编剧）+金丘（主笔）",
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
@@ -380,30 +392,6 @@
         {
           "status": "状态未标明",
           "tag": "人气榜",
-          "id": "press-72a7f23229cf541c82c3",
-          "title": "完美敌人",
-          "url": "https://www.kuaikanmanhua.com/web/topic/27734",
-          "summary": "女间谍对上军火商，两个人都擅长设局，谁能先看穿对方的底牌？",
-          "date": "",
-          "kind": "悬疑",
-          "author": "安妮薇（原著）+郝一个佳思（主笔）",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "状态未标明",
-          "tag": "人气榜",
-          "id": "press-921aec65fa3d8441db87",
-          "title": "和逝去的恋人相爱了",
-          "url": "https://www.kuaikanmanhua.com/web/topic/28548",
-          "summary": "安真在约会那天等到的却是恋人的死讯。一段本该结束的关系，就从这天重新开始。",
-          "date": "",
-          "kind": "恋爱",
-          "author": "柠檬贝果（编剧）+金丘（主笔）",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "状态未标明",
-          "tag": "人气榜",
           "id": "press-82ed09bf7fd523672a2e",
           "title": "非人哉",
           "url": "https://www.kuaikanmanhua.com/web/topic/531",
@@ -411,6 +399,18 @@
           "date": "",
           "kind": "搞笑",
           "author": "一汪空气",
+          "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "status": "状态未标明",
+          "tag": "人气榜",
+          "id": "press-72a7f23229cf541c82c3",
+          "title": "完美敌人",
+          "url": "https://www.kuaikanmanhua.com/web/topic/27734",
+          "summary": "女间谍对上军火商，两个人都擅长设局，谁能先看穿对方的底牌？",
+          "date": "",
+          "kind": "悬疑",
+          "author": "安妮薇（原著）+郝一个佳思（主笔）",
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
@@ -428,26 +428,14 @@
         {
           "status": "状态未标明",
           "tag": "人气榜",
-          "id": "press-8f03b077e4c580e7abe7",
-          "title": "别惹他的小可怜",
-          "url": "https://www.kuaikanmanhua.com/web/topic/28065",
-          "summary": "成绩出色的唐雨一直被同学欺负。教室里的遭遇把她推到了不得不改变的关口。",
+          "id": "press-b26dc76ebc6bd810d262",
+          "title": "告白",
+          "url": "https://www.kuaikanmanhua.com/web/topic/17212",
+          "summary": "痞帅深情飞行员周京泽x温软坚定医生许随。",
           "date": "",
-          "kind": "校园",
-          "author": "呆字闺中（原著）+猫猫头",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "状态未标明",
-          "tag": "人气榜",
-          "id": "press-51d759ec7b4bfaa7468f",
-          "title": "溯洄春时",
-          "url": "https://www.kuaikanmanhua.com/web/topic/23352",
-          "summary": "栩听不善言辞，在班里屡受排挤。她的高中生活还有没有转机？",
-          "date": "",
-          "kind": "校园",
-          "author": "晗旭L-Mo",
-          "addedAt": "2026-12-17T11:02:31+08:00"
+          "kind": "其他漫画",
+          "author": "应橙（原著）+冰冻文（主笔）+小瞳（编剧）",
+          "addedAt": "2026-12-22T01:51:37+08:00"
         },
         {
           "status": "状态未标明",
@@ -476,30 +464,6 @@
         {
           "status": "状态未标明",
           "tag": "人气榜",
-          "id": "press-09154d19038326623338",
-          "title": "死灵法师！我即是天灾",
-          "url": "https://www.kuaikanmanhua.com/web/topic/18819",
-          "summary": "游戏里的职业和技能成了现实，每个人都得选条路，主角走上了召唤亡灵的那一条。",
-          "date": "",
-          "kind": "冒险",
-          "author": "慢途的猪（原著）+黑鸟社",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "状态未标明",
-          "tag": "人气榜",
-          "id": "press-5fcba6c0de13052b26c5",
-          "title": "寻找恶女的契约丈夫",
-          "url": "https://www.kuaikanmanhua.com/web/topic/25260",
-          "summary": "一场发烧过后，六岁的小女孩发现自己活在小说里，而母亲正是故事里的反派。",
-          "date": "",
-          "kind": "奇幻",
-          "author": "Yoo Yerang+TLB+NUGGET",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "状态未标明",
-          "tag": "人气榜",
           "id": "press-c9b09358c26f308f66e0",
           "title": "登陆未来一万年",
           "url": "https://www.kuaikanmanhua.com/web/topic/17161",
@@ -512,13 +476,13 @@
         {
           "status": "状态未标明",
           "tag": "人气榜",
-          "id": "press-3b84d2c83424e4f28fce",
-          "title": "从哥布林到哥布林神",
-          "url": "https://www.kuaikanmanhua.com/web/topic/23167",
-          "summary": "林天重生后变成了弱小的魔物，他得先活下来，再想办法从最底层一步步往上爬。",
+          "id": "press-8f03b077e4c580e7abe7",
+          "title": "别惹他的小可怜",
+          "url": "https://www.kuaikanmanhua.com/web/topic/28065",
+          "summary": "成绩出色的唐雨一直被同学欺负。教室里的遭遇把她推到了不得不改变的关口。",
           "date": "",
-          "kind": "奇幻",
-          "author": "原点格子漫画",
+          "kind": "校园",
+          "author": "呆字闺中（原著）+猫猫头",
           "addedAt": "2026-12-17T11:02:31+08:00"
         }
       ]
@@ -526,10 +490,10 @@
     {
       "name": "快看漫画·完结榜",
       "url": "https://www.kuaikanmanhua.com/ranking/12",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
-      "added": 0,
+      "added": 1,
       "items": [
         {
           "status": "已完结",
@@ -594,18 +558,6 @@
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-dc3db3b5c9fcf8fcf19c",
-          "title": "朝花惜时",
-          "url": "https://www.kuaikanmanhua.com/web/topic/616",
-          "summary": "同一个高中男生，戴上和摘下眼镜判若两人。哪一面才是他真正的性格？",
-          "date": "",
-          "kind": "校园",
-          "author": "壳小杀／夏天岛+左小翎／夏天岛",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "已完结",
-          "tag": "完结榜",
           "id": "press-b457a4cbe0f113a61d86",
           "title": "吾凰在上",
           "url": "https://www.kuaikanmanhua.com/web/topic/1871",
@@ -613,6 +565,18 @@
           "date": "",
           "kind": "奇幻",
           "author": "嗷小泽",
+          "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "status": "已完结",
+          "tag": "完结榜",
+          "id": "press-dc3db3b5c9fcf8fcf19c",
+          "title": "朝花惜时",
+          "url": "https://www.kuaikanmanhua.com/web/topic/616",
+          "summary": "同一个高中男生，戴上和摘下眼镜判若两人。哪一面才是他真正的性格？",
+          "date": "",
+          "kind": "校园",
+          "author": "壳小杀／夏天岛+左小翎／夏天岛",
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
@@ -630,18 +594,6 @@
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-c7b68bfc2610a293b083",
-          "title": "我男票是锦衣卫",
-          "url": "https://www.kuaikanmanhua.com/web/topic/709",
-          "summary": "当代少女穿越后遇上嘴硬的锦衣卫，隔着几百年的生活习惯，连谈恋爱都得从头学。",
-          "date": "",
-          "kind": "恋爱",
-          "author": "虹君",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "已完结",
-          "tag": "完结榜",
           "id": "press-a1f4d5eca73e34182c57",
           "title": "女巨人也要谈恋爱",
           "url": "https://www.kuaikanmanhua.com/web/topic/835",
@@ -649,6 +601,18 @@
           "date": "",
           "kind": "恋爱",
           "author": "清英",
+          "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "status": "已完结",
+          "tag": "完结榜",
+          "id": "press-c7b68bfc2610a293b083",
+          "title": "我男票是锦衣卫",
+          "url": "https://www.kuaikanmanhua.com/web/topic/709",
+          "summary": "当代少女穿越后遇上嘴硬的锦衣卫，隔着几百年的生活习惯，连谈恋爱都得从头学。",
+          "date": "",
+          "kind": "恋爱",
+          "author": "虹君",
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
@@ -666,18 +630,6 @@
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-256f7d16b596536477cc",
-          "title": "DOLO命运胶囊",
-          "url": "https://www.kuaikanmanhua.com/web/topic/1876",
-          "summary": "外貌和成绩似乎早就给人生排好了座次。一颗神秘的胶囊，有没有可能改变这个结果？",
-          "date": "",
-          "kind": "奇幻",
-          "author": "兔街子（主笔）+快看漫画团队（编剧）",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "已完结",
-          "tag": "完结榜",
           "id": "press-8c1a31d3d4190766375e",
           "title": "阎王不高兴",
           "url": "https://www.kuaikanmanhua.com/web/topic/848",
@@ -685,6 +637,30 @@
           "date": "",
           "kind": "搞笑",
           "author": "使徒子",
+          "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "status": "已完结",
+          "tag": "完结榜",
+          "id": "press-cb44703fe547ff4e1acf",
+          "title": "谷围南亭",
+          "url": "https://www.kuaikanmanhua.com/web/topic/2625",
+          "summary": "高影本想来广州上美院，却误入南亭村一间古怪的旅店，卷进一段尘封的往事。",
+          "date": "",
+          "kind": "悬疑",
+          "author": "墨飞",
+          "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "status": "已完结",
+          "tag": "完结榜",
+          "id": "press-256f7d16b596536477cc",
+          "title": "DOLO命运胶囊",
+          "url": "https://www.kuaikanmanhua.com/web/topic/1876",
+          "summary": "外貌和成绩似乎早就给人生排好了座次。一颗神秘的胶囊，有没有可能改变这个结果？",
+          "date": "",
+          "kind": "奇幻",
+          "author": "兔街子（主笔）+快看漫画团队（编剧）",
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
@@ -714,18 +690,6 @@
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-cb44703fe547ff4e1acf",
-          "title": "谷围南亭",
-          "url": "https://www.kuaikanmanhua.com/web/topic/2625",
-          "summary": "高影本想来广州上美院，却误入南亭村一间古怪的旅店，卷进一段尘封的往事。",
-          "date": "",
-          "kind": "悬疑",
-          "author": "墨飞",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "已完结",
-          "tag": "完结榜",
           "id": "press-b5d493f53b185124b859",
           "title": "你的血很甜",
           "url": "https://www.kuaikanmanhua.com/web/topic/708",
@@ -750,18 +714,6 @@
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-69b4dcdbb29818b7b08e",
-          "title": "雪男",
-          "url": "https://www.kuaikanmanhua.com/web/topic/1005",
-          "summary": "一位穿着白衣的陌生人突然来到家里，他随手就能让冰雪听命于自己。",
-          "date": "",
-          "kind": "奇幻",
-          "author": "胡桃（主笔）+快看漫画团队（编剧）",
-          "addedAt": "2026-12-17T11:02:31+08:00"
-        },
-        {
-          "status": "已完结",
-          "tag": "完结榜",
           "id": "press-b9ff55810c244b008237",
           "title": "贫穷父女",
           "url": "https://www.kuaikanmanhua.com/web/topic/133",
@@ -774,39 +726,39 @@
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-f0576569e8b09639182e",
-          "title": "赤色四叶草",
-          "url": "https://www.kuaikanmanhua.com/web/topic/698",
-          "summary": "传言那个姑娘每次现身都会有人丧命。万一她主动找你搭话，该相信传言吗？",
+          "id": "press-69b4dcdbb29818b7b08e",
+          "title": "雪男",
+          "url": "https://www.kuaikanmanhua.com/web/topic/1005",
+          "summary": "一位穿着白衣的陌生人突然来到家里，他随手就能让冰雪听命于自己。",
           "date": "",
-          "kind": "悬疑",
-          "author": "笑水轩动漫",
+          "kind": "奇幻",
+          "author": "胡桃（主笔）+快看漫画团队（编剧）",
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
           "status": "已完结",
           "tag": "完结榜",
-          "id": "press-4162b40bd4925a64fc4f",
-          "title": "十二点的灰姑娘",
-          "url": "https://www.kuaikanmanhua.com/web/topic/338",
-          "summary": "摄影师瑞拉偶然认识了家境优越的思勋，两个人对恋爱的想法却相差很远。",
+          "id": "press-8d8b84abfdcdf5e68f5f",
+          "title": "恋是樱草色",
+          "url": "https://www.kuaikanmanhua.com/web/topic/749",
+          "summary": "画风唯美清新的校园相遇。",
           "date": "",
-          "kind": "恋爱",
-          "author": "栗子liz",
-          "addedAt": "2026-12-17T11:02:31+08:00"
+          "kind": "校园",
+          "author": "漫阅优品",
+          "addedAt": "2026-12-22T01:51:37+08:00"
         }
       ]
     },
     {
       "name": "咚漫·每周推荐",
       "url": "https://www.dongmanmanhua.cn/",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
       "added": 0,
       "items": [
         {
-          "status": "连载中",
+          "status": "状态未标明",
           "tag": "恋爱",
           "id": "press-e1127ff2e8a0c5644ea3",
           "title": "我们公会的爱豆",
@@ -818,7 +770,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "连载中",
+          "status": "状态未标明",
           "tag": "悬疑",
           "id": "press-bceac72f8c2935d6eeac",
           "title": "如出一辙的女儿",
@@ -830,7 +782,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "连载中",
+          "status": "状态未标明",
           "tag": "奇幻",
           "id": "press-1333606cd8bd46e4e62b",
           "title": "觉醒吧，铲屎官！",
@@ -842,7 +794,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "连载中",
+          "status": "状态未标明",
           "tag": "校园",
           "id": "press-1b4466ab307006674e65",
           "title": "痞子学霸",
@@ -854,7 +806,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "连载中",
+          "status": "状态未标明",
           "tag": "校园",
           "id": "press-6aef80ec1785311b58ba",
           "title": "文科X理科",
@@ -878,7 +830,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "连载中",
+          "status": "状态未标明",
           "tag": "少年",
           "id": "press-371c4774db4160aee0a0",
           "title": "刺身刀制霸英雄学院",
@@ -939,7 +891,7 @@
         },
         {
           "status": "状态未标明",
-          "tag": "校园",
+          "tag": "休刊中",
           "id": "press-ff6e2e688a309d2329b6",
           "title": "狐狸游戏",
           "url": "https://www.dongmanmanhua.cn/CAMPUS/huliyouxi/list?title_no=1927",
@@ -950,7 +902,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "状态未标明",
+          "status": "连载中",
           "tag": "少年",
           "id": "press-9db1f3728d3a8f71bdbc",
           "title": "化身野蛮人在异界生存",
@@ -962,7 +914,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "状态未标明",
+          "status": "连载中",
           "tag": "古风",
           "id": "press-4a99371a484e43a1dac0",
           "title": "怪力乱神",
@@ -986,7 +938,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "状态未标明",
+          "status": "连载中",
           "tag": "恋爱",
           "id": "press-bcbe368a39f90ad6fa5a",
           "title": "重生后我只想要公爵的孩子",
@@ -1010,7 +962,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "status": "状态未标明",
+          "status": "连载中",
           "tag": "少年",
           "id": "press-d3cd3620d9caf2a0718d",
           "title": "我独自满级新手",
@@ -1242,8 +1194,8 @@
     {
       "name": "漫漫·悬疑",
       "url": "https://www.manmanapp.com/comic/category-15.html",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1360,8 +1312,8 @@
     {
       "name": "漫漫·搞笑",
       "url": "https://www.manmanapp.com/comic/category-6.html",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
-      "lastGood": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
+      "lastGood": "2026-12-22T01:51:37+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1586,7 +1538,7 @@
     {
       "name": "看漫画·人气",
       "url": "https://www.kanman.com/sort/",
-      "checkedAt": "2026-12-21T15:50:00+08:00",
+      "checkedAt": "2026-12-22T01:51:37+08:00",
       "lastGood": "2026-12-20T15:57:12+08:00",
       "ok": false,
       "added": 0,
