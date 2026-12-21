@@ -1,56 +1,170 @@
 {
-  "generatedAt": "2026-12-21T09:32:07+08:00",
+  "generatedAt": "2026-12-21T15:49:47+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-21T09:31:57+08:00",
+      "checkedAt": "2026-12-21T15:49:32+08:00",
       "ok": true,
-      "count": 33
+      "count": 38
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-21T09:32:01+08:00",
+      "checkedAt": "2026-12-21T15:49:36+08:00",
       "ok": true,
-      "count": 35
+      "count": 38
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-21T09:32:01+08:00",
+      "checkedAt": "2026-12-21T15:49:36+08:00",
       "ok": true,
       "count": 3
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-21T09:32:01+08:00",
+      "checkedAt": "2026-12-21T15:49:36+08:00",
       "ok": true,
-      "count": 39
+      "count": 43
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-21T09:32:07+08:00",
+      "checkedAt": "2026-12-21T15:49:47+08:00",
       "ok": true,
       "count": 4
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-21T09:32:07+08:00",
+      "checkedAt": "2026-12-21T15:49:47+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-21T09:32:07+08:00",
+      "checkedAt": "2026-12-21T15:49:47+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-21T09:32:07+08:00",
+      "checkedAt": "2026-12-21T15:49:47+08:00",
       "ok": true,
       "count": 38
     }
   ],
   "articles": [
+    {
+      "id": "section-7bc7e5f54a504c3a2ee4b442",
+      "title": "美参议院通过AI芯片出口管制法案 中方：敦促美方尊重市场经济规律",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月21日电 (记者 郭超凯)中国外交部发言人郭嘉昆21日主持例行记者会。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T15:45:27+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752377.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-4f0bb329fbb66a6a6b9fe8a6",
+      "title": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "12月21日，外交部发言人郭嘉昆主持例行记者会。有记者提问：美国参议院通过了新的有关先进人工智能装置出口限制措施的立法，旨在限制中方进一步获得先进科技，请问中方对此有何评论？",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T15:30:08+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752368.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-80d53538cd22353b3a4ffcf2",
+      "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月21日电(记者冯歆然、伍岳)外交部发言人郭嘉昆21日在例行记者会上表示，日本防卫费已经连续14年增长，日本政府修订“安保三文件”，进一步将防卫费增幅提至战后最高水平。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T15:28:11+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752367.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-c89b84c397e1d8cf6c9e1016",
+      "title": "《江西红色基因传承先行区建设发展报告（2026）》发布 系统总结成效",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网南昌12月21日电 (记者 吴鹏泉)“以坚强党性扎实推进全面从严治党”学术研讨会暨《江西红色基因传承先行区建设发展报告(2026)》(简称“蓝皮书”)发布会20日在南昌举行。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T13:50:23+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752325.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-0f0eb24dcbc6a0b6050e360d",
+      "title": "中国成功发射卫星互联网低轨32组卫星",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月21日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月21日8时46分，中国在海南商业航天发射场使用长征八号甲运载火箭，将卫星互联网低轨32组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满…",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T12:03:41+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752295.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:35+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "coverage",
+        "reference": {
+          "title": "IT之家",
+          "url": "https://www.ithome.com/1/044/905.htm"
+        }
+      }
+    },
     {
       "id": "section-5683569eccbb86ee5f0a3fa4",
       "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
@@ -790,6 +904,80 @@
         "version": 1,
         "checkedAt": "2026-12-20T22:23:34+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-0f7b51316c1bbedf98f39f9a",
+      "title": "菲律宾总统马科斯提名参议员索托担任副总统",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社马尼拉12月21日电 (记者 周璟)据菲律宾媒体报道，菲总统马科斯21日提名参议员维森特·索托担任副总统，以填补该职位空缺。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T13:33:14+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752305.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261221/3fbde759042d4d01a3b1334c8da509f3/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-fe88acf804a720e4c50d74ad",
+      "title": "外媒：菲律宾总统马科斯提名参议员索托担任副总统",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月21日电 据路透社报道，当地时间21日，菲律宾总统马科斯提名参议员维森特·索托担任副总统。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T12:27:38+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752304.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261221/3fbde759042d4d01a3b1334c8da509f3/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-e417c80bf9193b9280a7ac5c",
+      "title": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月21日电 近日，日本政府通过内阁决议确定新版“安保三文件”，持续引发日本社会的强烈担忧和反对。多家日本媒体指出，高市政府此举让和平与民生走向崩溃，加剧地区局势紧张，最终危及日本自身。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T12:07:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:35+08:00",
+        "pageDate": "2026-12-21",
         "basis": "attributed"
       }
     },
@@ -1802,6 +1990,116 @@
       ]
     },
     {
+      "id": "section-8d6bee590cc402b825e70f29",
+      "title": "《恶意不息》开启24职业公开测试 Steam本体同时在线再破1.5万",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《奥日》系列开发商Moon Studios打造的动作角色扮演游戏《恶意不息》于12月17日开启了新职业系统的公开测试。公测开始后的周末，游戏本体在Steam上的同时在线玩家数也再次突破了1.5万人。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T15:08:16+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963796.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:39+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-42747eb846056ec606add952",
+      "title": "有没有类似《小丑牌》的卡牌游戏？这6款越玩越上头",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《小丑牌》（Balatro）火了以后，很多人玩通关了还想找「同一种上头」。它好玩的地方其实就两件事：一是规则简单，人人看得懂；二是构筑能把一个小数字一路滚成天文数字，每一局都想再来一把。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T15:00:54+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963794.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:38+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-aa31252a8bead1f4abd59084",
+      "title": "两年间持续更新，《颂钟长鸣》于冬促期间迎来全新史低！",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "概要：随着Steam冬季特卖正式开启，中世纪开放世界生存建造游戏《颂钟长鸣》迎来了自发售以来的新史低折扣。即日起至2027年1月5日，游戏国区售价由108元降至64.8元，限时享受六折优惠。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T14:32:59+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963789.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:40+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-739991299c6be1733bf996bc",
+      "title": "Xbox玩家八年收集上百张游戏光盘 如今几乎全部转为数字版",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Reddit用户Special_Guess7364从小学起就开始收藏Xbox One实体游戏，八年间攒了上百份。最近，他通过微软的Disc to Digital计划，把其中几乎所有游戏都转入了自己的数字游戏库。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T14:14:38+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963783.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:43+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-9aa65f2d27a58fcaec182de6",
+      "title": "Steam年度新作数量首次突破3万款2026年已上线34823款",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "SteamDB的统计显示，2026年Steam已推出34823款游戏，年度新作数量首次突破3万款。今年10月起，Steam新作数量增长明显加快，单是11月就有约6000款游戏上线。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T14:01:10+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963779.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T15:49:44+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-9b1cb8f38fd4645610fabf46",
       "title": "Switch 2日本周销量约8.15万台 去年同期约19.09万台",
       "company": "3DM 单机新闻",
@@ -1868,28 +2166,6 @@
       }
     },
     {
-      "id": "section-d8043cae0d0371eaa15db49c",
-      "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Epic Games更新了使用条款，新规将于2027年1月21日生效，适用于《堡垒之夜》《火箭联盟》和《糖豆人》等游戏。届时，用户不得将从许可产品中取得的代码或内容用于训练生成式人工智能程序。",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T04:48:49+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963725.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-21T06:16:48+08:00",
-        "pageDate": "2026-12-21",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "section-8595739a9a3c767841ab72a8",
       "title": "Xbox两款大作跻身PS5预购前列 独占策略或难再回头",
       "company": "3DM 单机新闻",
@@ -1928,7 +2204,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T09:50:04+08:00",
+        "checkedAt": "2026-12-21T15:49:46+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
       }
@@ -2104,7 +2380,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T09:50:07+08:00",
+        "checkedAt": "2026-12-21T15:49:47+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -2926,6 +3202,142 @@
       ]
     },
     {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-d54dcdc7d4293f86cd946bf3",
+      "title": "循环街区",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259411/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
+    },
+    {
+      "id": "section-70d03bd4ac8169593777abd5",
+      "title": "指尖谋杀",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259414/"
+        }
+      ],
+      "releaseDate": "2026-11-28"
+    },
+    {
+      "id": "section-4a02c2d0a6f366d7169f3f48",
+      "title": "试探",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 侯逍遥 · 主演： 冯绍峰 陈雨锶 李梦 郭月",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2255408/"
+        }
+      ],
+      "releaseDate": "2026-11-21"
+    },
+    {
       "id": "section-6b1aa7d4b00911c6b986c7e7",
       "title": "悲伤逆流成河",
       "company": "1905 电影网 · 热映",
@@ -2960,23 +3372,6 @@
       "releaseDate": "2026-11-27"
     },
     {
-      "id": "section-4a02c2d0a6f366d7169f3f48",
-      "title": "试探",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 侯逍遥 · 主演： 冯绍峰 陈雨锶 李梦 郭月",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2255408/"
-        }
-      ],
-      "releaseDate": "2026-11-21"
-    },
-    {
       "id": "section-741eef8e59e821e32f3b07cd",
       "title": "沙丘2",
       "company": "1905 电影网 · 热映",
@@ -2992,23 +3387,6 @@
         }
       ],
       "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
     },
     {
       "id": "section-9e24c43dedf2fade51332786",
@@ -3215,57 +3593,6 @@
       "releaseDate": "2026-11-27"
     },
     {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-d54dcdc7d4293f86cd946bf3",
-      "title": "循环街区",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259411/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -3283,23 +3610,6 @@
       "releaseDate": "2026-12-04"
     },
     {
-      "id": "section-70d03bd4ac8169593777abd5",
-      "title": "指尖谋杀",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259414/"
-        }
-      ],
-      "releaseDate": "2026-11-28"
-    },
-    {
       "id": "section-b8fb5d45f932e7db50279de1",
       "title": "大漠孤鹰",
       "company": "1905 电影网 · 热映",
@@ -3315,23 +3625,6 @@
         }
       ],
       "releaseDate": "2026-12-18"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -3400,23 +3693,6 @@
         }
       ],
       "releaseDate": "2026-11-28"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-58a578dcf9d3ae333dfa0015",
@@ -3572,23 +3848,6 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-5aaee4320ca13e3b88d1d5ae",
-      "title": "五月天5525大电影：昨日重现",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259432/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-3eb6b96c9ebdf87c36eb2937",
       "title": "骗我一辈子",
       "company": "1905 电影网 · 片单",
@@ -3601,6 +3860,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259434/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-5aaee4320ca13e3b88d1d5ae",
+      "title": "五月天5525大电影：昨日重现",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259432/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4647,33 +4923,36 @@
         "no_second_report": 1
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 59,
-      "kept": 35,
-      "reasons": {
-        "low_priority": 18,
-        "reused": 25,
-        "no_attribution": 3,
-        "no_second_report": 3
-      }
-    },
     "中国新闻网 · 时政": {
-      "examined": 58,
-      "kept": 33,
+      "examined": 63,
+      "kept": 38,
       "reasons": {
-        "low_priority": 17,
-        "reused": 23,
-        "no_attribution": 7,
+        "low_priority": 11,
+        "duplicate": 2,
+        "limit": 7,
+        "reused": 33,
+        "no_attribution": 4,
         "no_second_report": 1
       }
     },
+    "中国新闻网 · 国际": {
+      "examined": 60,
+      "kept": 38,
+      "reasons": {
+        "low_priority": 18,
+        "reused": 35,
+        "no_second_report": 2,
+        "no_attribution": 2
+      }
+    },
     "3DM 单机新闻": {
-      "examined": 44,
-      "kept": 39,
+      "examined": 48,
+      "kept": 43,
       "reasons": {
         "unconfirmed_or_promo": 2,
-        "reused": 31,
-        "no_attribution": 3
+        "reused": 37,
+        "no_attribution": 2,
+        "limit": 1
       }
     }
   }

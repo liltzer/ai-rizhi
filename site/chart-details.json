@@ -673,7 +673,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T09:56:19+08:00"
+      "cardCheckedAt": "2026-12-21T16:00:47+08:00"
     },
     {
       "id": "hf-52dd3f50353e2fc45e31d3b3",
@@ -704,7 +704,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:25+08:00"
+      "cardCheckedAt": "2026-12-21T16:00:47+08:00"
     },
     {
       "id": "hf-c9285636f18e0adb8553caf5",
@@ -845,8 +845,22 @@
           "value": "ml-flito"
         }
       ],
+      "profile": {
+        "plain": "生成3D模型",
+        "sample": "给一张图片，得到一个3D物体模型",
+        "purpose": "基于图像生成高质量3D模型",
+        "summary": "FLiTo模型通过图像监督生成高保真3D模型，输入图像生成3D高斯分布，输出3D网格。模型在MacBook上运行速度较快，支持生成表面光场token并解码为3D结构。与LiTo模型相比，FLiTo在保持高质量的同时提升了生成速度。",
+        "difference": "本版本模型仅包含生成3D高斯分布和解码为网格的流程，未包含背景去除和保存结果的步骤。模型运行时依赖特定框架和预训练模型，如DINOv2和LPIPS训练损失。",
+        "example": "例如：输入一张汽车图片，生成对应的3D汽车模型",
+        "requirements": "需要安装ml-flito框架，依赖DINOv2和LPIPS训练损失，官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "38cefa4a3f5f73c54ea9e3fca342fe816b1638c7e0156375c8fb01dc11e5a18e",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-21T16:02:10+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T09:39:33+08:00"
+      "cardCheckedAt": "2026-12-21T16:00:47+08:00",
+      "attemptedAt": "2026-12-21T16:00:53+08:00"
     },
     {
       "id": "hf-6237a9457cfb6f7bb597d14b",
@@ -1668,29 +1682,6 @@
       "attemptedAt": "2026-12-20T16:08:27+08:00"
     },
     {
-      "id": "hf-1aa3312e0bcf3cef481cc376",
-      "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "lastActivityAt": "2026-12-19T23:57:40.000Z",
-      "cardHash": "ae5d366899e9174024f9b78300ffc4f7a44f48a643d85b92ed10cad4bef5e2b2",
-      "cardSha": "ed6648bec6218743a833b54606b4ab8a6fce0d87",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "基于模型",
-          "value": "meta-models/Muse-Glimmer-1.5-30B"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T16:07:10+08:00"
-    },
-    {
       "id": "hf-bcd7c6f8eac3c3d3533abe0c",
       "originalTitle": "ragunath-ravi/pocket-tts-tamil-300m-checkpoints",
       "lastActivityAt": "2026-12-20T06:56:16.000Z",
@@ -1819,8 +1810,22 @@
           "value": "nvidia/stt_kk_ru_fastconformer_hybrid_large"
         }
       ],
+      "profile": {
+        "plain": "识别语音",
+        "sample": "给它一段医疗访谈录音，得到转写文本。",
+        "purpose": "医疗语音转写",
+        "summary": "该模型用于医疗场景下的语音识别，支持俄语和哈萨克语的切换识别。它在KazMedSpeech数据集上进行训练，能够准确识别医疗术语，并在测试中表现优异。模型基于FastConformer架构，使用了混合损失函数，支持多种解码策略，如贪婪解码和束搜索结合语言模型。",
+        "difference": "本版本基于NeMo框架，使用了混合损失函数，支持多种解码策略，且包含可选的n-gram语言模型。",
+        "example": "例如：识别一段医疗访谈中的俄语和哈萨克语混合语音，得到准确的转写文本。",
+        "requirements": "需要安装NeMo框架，音频格式为16kHz单声道，输出为小写西里尔字母，不包含标点。",
+        "start": "通过pip安装NeMo框架，使用模型进行语音转写。",
+        "cardHash": "ffa28f92886dc3cf3e2b5d41e5cd20d872ca8bf4b1b82945845bb10b8462bce4",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-21T16:03:51+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T09:39:33+08:00"
+      "cardCheckedAt": "2026-12-21T16:00:47+08:00",
+      "attemptedAt": "2026-12-21T16:02:10+08:00"
     },
     {
       "id": "hf-2fecf3fefaac10dae98d181a",
