@@ -505,7 +505,8 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T06:27:32+08:00"
+      "cardCheckedAt": "2026-12-21T09:39:33+08:00",
+      "attemptedAt": "2026-12-21T09:40:45+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -845,7 +846,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T06:27:32+08:00"
+      "cardCheckedAt": "2026-12-21T09:39:33+08:00"
     },
     {
       "id": "hf-6237a9457cfb6f7bb597d14b",
@@ -1781,8 +1782,22 @@
           "value": "MiniMaxAI/MiniMax-H3"
         }
       ],
+      "profile": {
+        "plain": "生成动画",
+        "sample": "给一个角色设定动作，生成连贯的动画视频。",
+        "purpose": "增强动画的动态表现力",
+        "summary": "该版本专为MiniMax H3设计的动画LoRA，能将特定动作动态转移到H3模型上，同时保持其自然光照和细节。支持通过ComfyUI进行动画生成，适用于动画制作和视频生成场景。",
+        "difference": "本版本为动画LoRA，专为MiniMax H3 FL2VA训练，使用Safetensors格式，适配minimax-h3框架，配套ComfyUI工作流。",
+        "example": "例如：给一个角色设定动作，生成连贯的动画视频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "3b50b6a7378518f3fbca62c472984358c8a7a61d0104542e63c810b22b3a6b5d",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-21T09:40:45+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T06:27:32+08:00"
+      "cardCheckedAt": "2026-12-21T09:39:33+08:00",
+      "attemptedAt": "2026-12-21T09:39:37+08:00"
     },
     {
       "id": "hf-eafd05d6836905601c02f48c",
@@ -1805,7 +1820,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T02:54:33+08:00"
+      "cardCheckedAt": "2026-12-21T09:39:33+08:00"
     },
     {
       "id": "hf-2fecf3fefaac10dae98d181a",

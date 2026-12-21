@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-21T06:16:50+08:00",
+  "generatedAt": "2026-12-21T09:32:07+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-21T06:16:39+08:00",
+      "checkedAt": "2026-12-21T09:31:57+08:00",
       "ok": true,
-      "count": 32
+      "count": 33
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-21T06:16:42+08:00",
+      "checkedAt": "2026-12-21T09:32:01+08:00",
       "ok": true,
-      "count": 32
+      "count": 35
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-21T06:16:42+08:00",
+      "checkedAt": "2026-12-21T09:32:01+08:00",
       "ok": true,
       "count": 3
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-21T06:16:42+08:00",
+      "checkedAt": "2026-12-21T09:32:01+08:00",
       "ok": true,
-      "count": 36
+      "count": 39
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-21T06:16:50+08:00",
+      "checkedAt": "2026-12-21T09:32:07+08:00",
       "ok": true,
       "count": 4
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-21T06:16:50+08:00",
+      "checkedAt": "2026-12-21T09:32:07+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-21T06:16:50+08:00",
+      "checkedAt": "2026-12-21T09:32:07+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-21T06:16:50+08:00",
+      "checkedAt": "2026-12-21T09:32:07+08:00",
       "ok": true,
-      "count": 37
+      "count": 38
     }
   ],
   "articles": [
@@ -137,6 +137,32 @@
         "checkedAt": "2026-12-20T22:23:31+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ac9a8f159c2ddbb8867cdc2c",
+      "title": "国家文物局原党组成员、副局长胡冰接受审查调查",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月20日电 据中央纪委国家监委网站消息，国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-20T16:01:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:31:59+08:00",
+        "pageDate": "2026-12-20",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/legal/20261220/d93e6e71f5f440e082f156aa3c022f0f/c.html"
+        }
       }
     },
     {
@@ -406,7 +432,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:30+08:00",
+        "checkedAt": "2026-12-21T09:31:59+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -564,7 +590,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:30+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -608,7 +634,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -630,7 +656,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -652,7 +678,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -674,7 +700,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -696,7 +722,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -718,7 +744,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:01+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -740,7 +766,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:32+08:00",
+        "checkedAt": "2026-12-21T09:32:01+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -764,6 +790,72 @@
         "version": 1,
         "checkedAt": "2026-12-20T22:23:34+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7f62d7073a8fa8732aa02394",
+      "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "航司乘客信息、金融机构支付信息泄露，政府服务网站被迫下线……接连发生的网络安全事件，成为近期全球关注的焦点。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T08:23:39+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:31:58+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-07ef2767c1c074b51464af46",
+      "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "据日本方面20日消息，日本防卫省预计将于明年在冲绳县北大东岛建设并启用新雷达基地。18日，日本政府通过新版“安保三文件”，提出强化太平洋地区防卫能力。2027年度日本防卫省预算案也被曝预算规模或创历史新高。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T07:31:36+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:31:58+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-adcf1e2c9ab543876657f827",
+      "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月21日电 据伊朗伊斯兰共和国通讯社报道，当地时间20日，伊朗政府发言人穆哈杰拉尼表示，为节约能源，伊朗全国政府机构将于22日暂停办公一天。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T06:27:01+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:31:58+08:00",
+        "pageDate": "2026-12-21",
         "basis": "attributed"
       }
     },
@@ -1114,7 +1206,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:30+08:00",
+        "checkedAt": "2026-12-21T09:31:59+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1246,7 +1338,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:30+08:00",
+        "checkedAt": "2026-12-21T09:31:59+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1316,7 +1408,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:31:59+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1338,7 +1430,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1360,7 +1452,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1382,7 +1474,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1404,7 +1496,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:31+08:00",
+        "checkedAt": "2026-12-21T09:32:00+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1708,6 +1800,72 @@
           "url": "https://blog.zh-hant.playstation.com/2026/12/07/20261207-wolv/"
         }
       ]
+    },
+    {
+      "id": "section-9b1cb8f38fd4645610fabf46",
+      "title": "Switch 2日本周销量约8.15万台 去年同期约19.09万台",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《Fami通》估算，截至12月13日的一周，任天堂Switch 2在日本售出81,532台，仍是当周日本最畅销的游戏主机。不过，去年同期Switch 2的周销量达到190,944台，今年同期销量还不到去年的一半。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T09:28:42+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963758.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:32:01+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-dc912a7acda1fdc0862de947",
+      "title": "《刺客信条：黑旗 记忆重置》连续获得多个重磅奖项提名",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "12月18日，以玩家票选为主的Steam大奖公布各奖项最终提名并开启投票，《刺客信条：黑旗 记忆重置》成功入围杰出视觉风格奖;在中国游戏媒体联合主办的年度游戏奖项UGA2026中，本作获得年度回归奖项提名;而在12月10…",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T09:25:40+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963757.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:32:02+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-234329436719461a43396b84",
+      "title": "Xbox Game Pass将于12月31日移除8款游戏，含《最终幻想》",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "2026年12月31日，《房产达人》等8款游戏将退出Xbox Game Pass。这是该服务2026年最后一批下架游戏。外媒GameRant指出，喜欢日式RPG的玩家受这批下架影响尤其大。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T08:42:21+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963753.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-21T09:32:02+08:00",
+        "pageDate": "2026-12-21",
+        "basis": "attributed"
+      }
     },
     {
       "id": "section-d8043cae0d0371eaa15db49c",
@@ -2302,7 +2460,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:41+08:00",
+        "checkedAt": "2026-12-21T09:32:05+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2324,7 +2482,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:43+08:00",
+        "checkedAt": "2026-12-21T09:32:06+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2346,7 +2504,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:43+08:00",
+        "checkedAt": "2026-12-21T09:32:06+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2368,7 +2526,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:45+08:00",
+        "checkedAt": "2026-12-21T09:32:07+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2390,7 +2548,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-20T06:57:45+08:00",
+        "checkedAt": "2026-12-21T09:32:07+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -3669,6 +3827,70 @@
       "releaseDate": "2027-04-17"
     },
     {
+      "id": "section-f4841fd524dc098ef708c12b",
+      "title": "《山花》2026年第12期 | 黑孩：下周的今天等你来",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "在中国作家网阅读小说。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418988-40852646.html"
+        }
+      ]
+    },
+    {
+      "id": "section-7b58186bcf34ff999eed93f8",
+      "title": "何玉茹：李唤儿（节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《人民文学》2026年第11期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c418925-40845913.html"
+        }
+      ]
+    },
+    {
+      "id": "section-0b2b69313c1b987c20e69e38",
+      "title": "琚若冰：月亮山",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《安徽文学》2026年第3期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c419006-40852611.html"
+        }
+      ]
+    },
+    {
+      "id": "section-194148acff4a4ec23dc6a2b3",
+      "title": "李路阳：游兮九河（中篇小说）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《胶东文学》2026年第11期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-21",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c448973-40845930.html"
+        }
+      ]
+    },
+    {
       "id": "section-5827e733dd3ade3919194abb",
       "title": "李治邦：地下穿行的人（中篇小说）",
       "company": "中国作家网 · 小说",
@@ -4426,34 +4648,32 @@
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 58,
-      "kept": 32,
+      "examined": 59,
+      "kept": 35,
       "reasons": {
         "low_priority": 18,
-        "reused": 32,
+        "reused": 25,
         "no_attribution": 3,
-        "no_second_report": 3,
-        "unconfirmed_or_promo": 2
+        "no_second_report": 3
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 55,
-      "kept": 32,
+      "examined": 58,
+      "kept": 33,
       "reasons": {
-        "reused": 30,
-        "low_priority": 13,
-        "no_attribution": 8,
-        "no_second_report": 2
+        "low_priority": 17,
+        "reused": 23,
+        "no_attribution": 7,
+        "no_second_report": 1
       }
     },
     "3DM 单机新闻": {
       "examined": 44,
-      "kept": 36,
+      "kept": 39,
       "reasons": {
-        "unconfirmed_or_promo": 1,
-        "reused": 35,
-        "no_attribution": 6,
-        "no_second_report": 1
+        "unconfirmed_or_promo": 2,
+        "reused": 31,
+        "no_attribution": 3
       }
     }
   }
