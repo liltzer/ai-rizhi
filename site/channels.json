@@ -1,56 +1,144 @@
 {
-  "generatedAt": "2026-12-22T15:00:02+08:00",
+  "generatedAt": "2026-12-22T22:56:11+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-22T14:59:48+08:00",
+      "checkedAt": "2026-12-22T22:55:48+08:00",
       "ok": true,
-      "count": 31
+      "count": 35
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-22T14:59:53+08:00",
+      "checkedAt": "2026-12-22T22:55:52+08:00",
       "ok": true,
-      "count": 38
+      "count": 40
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-22T14:59:53+08:00",
+      "checkedAt": "2026-12-22T22:55:53+08:00",
       "ok": true,
       "count": 6
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-22T14:59:53+08:00",
+      "checkedAt": "2026-12-22T22:55:53+08:00",
       "ok": true,
       "count": 45
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-22T15:00:02+08:00",
+      "checkedAt": "2026-12-22T22:56:11+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-22T15:00:02+08:00",
+      "checkedAt": "2026-12-22T22:56:11+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-22T15:00:02+08:00",
+      "checkedAt": "2026-12-22T22:56:11+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-22T15:00:02+08:00",
+      "checkedAt": "2026-12-22T22:56:11+08:00",
       "ok": true,
       "count": 38
     }
   ],
   "articles": [
+    {
+      "id": "section-8001a541bf9ceaa25b7b2728",
+      "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月22日电 中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T22:21:52+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:55:48+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-824f7665e7f781ee4cfb3a4d",
+      "title": "宁夏立法将草种纳入统一管理 筑牢生态与畜牧安全根基",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网银川12月22日电(记者 于晶)12月22日，记者从宁夏官方获悉，《宁夏回族自治区种子条例》经自治区人大常委会会议表决通过，将于2027年1月1日起施行。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T22:06:13+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753182.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:55:48+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-63f5c047b0f34174be9af276",
+      "title": "中国国家航天局将担任2027年金砖国家航天领域主席机构",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月22日电 据中国国家航天局22日消息，金砖国家航天机构合作会议12月21日以视频方式召开。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T22:02:19+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753165.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:55:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-6e7ddc8d4c7704a638510552",
+      "title": "台湾立起第二座安倍晋三铜像 民进党政客现身宣扬“台日友好”遭岛内痛批",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月22日电(燕新台)据台媒报道，台湾台南市山上区广济宫近日为已故的日本前首相安倍晋三设立铜像，多位民进党籍官员到场，宣称该铜像象征所谓“台日友谊”，遭到岛内舆论痛批。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T21:01:29+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753126.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:55:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-4a8c5a731caa7726f048eba1",
       "title": "福建聚力护航闽企出海 涉外法治保障水平进一步提升",
@@ -178,7 +266,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "checkedAt": "2026-12-22T22:55:51+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -200,7 +288,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "checkedAt": "2026-12-22T22:55:51+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -222,9 +310,13 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "checkedAt": "2026-12-22T22:55:51+08:00",
         "pageDate": "2026-12-21",
-        "basis": "attributed"
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261221/28f615615d3d46409c99389e073281b8/c.html"
+        }
       }
     },
     {
@@ -244,7 +336,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "checkedAt": "2026-12-22T22:55:51+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -266,13 +358,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:35+08:00",
+        "checkedAt": "2026-12-22T22:55:52+08:00",
         "pageDate": "2026-12-21",
-        "basis": "coverage",
-        "reference": {
-          "title": "IT之家",
-          "url": "https://www.ithome.com/1/044/905.htm"
-        }
+        "basis": "attributed"
       }
     },
     {
@@ -760,6 +848,28 @@
       }
     },
     {
+      "id": "section-f07ffb10eb68c6c6c0d077a5",
+      "title": "近四千无人陪伴的未成年非法移民滞留西班牙“飞地”休达",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社北京12月22日电 综合消息：西班牙政府当地时间21日说，在今年7月大规模非法移民涌入该国北非“飞地”休达后，当地至今仍有近4000名无人陪伴的未成年非法移民滞留，情况令人担忧。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T19:33:37+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753025.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:55:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-a4b96f05f88d6a77a3ebf38c",
       "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
       "company": "中国新闻网 · 国际",
@@ -821,6 +931,28 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-22T14:59:50+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-9a59dd27221d3697fb0c4524",
+      "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T08:49:31+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T22:55:50+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1022,7 +1154,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "checkedAt": "2026-12-22T22:55:51+08:00",
         "pageDate": "2026-12-21",
         "basis": "coverage",
         "reference": {
@@ -1048,7 +1180,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:34+08:00",
+        "checkedAt": "2026-12-22T22:55:51+08:00",
         "pageDate": "2026-12-21",
         "basis": "coverage",
         "reference": {
@@ -1074,7 +1206,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:35+08:00",
+        "checkedAt": "2026-12-22T22:55:53+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2232,7 +2364,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:39+08:00",
+        "checkedAt": "2026-12-22T22:56:08+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2254,7 +2386,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:38+08:00",
+        "checkedAt": "2026-12-22T22:56:10+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2298,7 +2430,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:46+08:00",
+        "checkedAt": "2026-12-22T22:56:11+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
       }
@@ -2474,7 +2606,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T15:49:47+08:00",
+        "checkedAt": "2026-12-22T22:56:11+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -5007,7 +5139,7 @@
       "examined": 10,
       "kept": 6,
       "reasons": {
-        "reused": 3,
+        "reused": 6,
         "date": 4
       }
     },
@@ -5022,37 +5154,39 @@
         "no_second_report": 1
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 58,
-      "kept": 38,
+    "中国新闻网 · 时政": {
+      "examined": 61,
+      "kept": 35,
       "reasons": {
-        "low_priority": 11,
-        "reused": 28,
-        "limit": 1,
-        "no_second_report": 3,
+        "low_priority": 9,
+        "duplicate": 1,
+        "limit": 10,
+        "reused": 26,
+        "no_second_report": 2,
+        "no_attribution": 2,
         "unconfirmed_or_promo": 1,
-        "no_attribution": 4
+        "body_mismatch": 1
       }
     },
-    "中国新闻网 · 时政": {
+    "中国新闻网 · 国际": {
       "examined": 60,
-      "kept": 31,
+      "kept": 40,
       "reasons": {
-        "low_priority": 21,
-        "duplicate": 1,
-        "reused": 20,
-        "no_second_report": 5,
-        "no_attribution": 2
+        "low_priority": 11,
+        "reused": 35,
+        "no_second_report": 2,
+        "no_attribution": 5,
+        "unconfirmed_or_promo": 2
       }
     },
     "3DM 单机新闻": {
-      "examined": 52,
+      "examined": 59,
       "kept": 45,
       "reasons": {
-        "unconfirmed_or_promo": 2,
-        "reused": 35,
-        "no_attribution": 3,
-        "limit": 2
+        "unconfirmed_or_promo": 1,
+        "limit": 3,
+        "reused": 41,
+        "no_attribution": 10
       }
     }
   }
