@@ -1,56 +1,122 @@
 {
-  "generatedAt": "2026-12-22T08:25:25+08:00",
+  "generatedAt": "2026-12-22T15:00:02+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-22T08:24:57+08:00",
+      "checkedAt": "2026-12-22T14:59:48+08:00",
       "ok": true,
-      "count": 30
+      "count": 31
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-22T08:25:00+08:00",
+      "checkedAt": "2026-12-22T14:59:53+08:00",
       "ok": true,
-      "count": 35
+      "count": 38
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-22T08:25:01+08:00",
+      "checkedAt": "2026-12-22T14:59:53+08:00",
       "ok": true,
-      "count": 3
+      "count": 6
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-22T08:25:01+08:00",
+      "checkedAt": "2026-12-22T14:59:53+08:00",
       "ok": true,
-      "count": 40
+      "count": 45
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-22T08:25:25+08:00",
+      "checkedAt": "2026-12-22T15:00:02+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-22T08:25:25+08:00",
+      "checkedAt": "2026-12-22T15:00:02+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-22T08:25:25+08:00",
+      "checkedAt": "2026-12-22T15:00:02+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-22T08:25:25+08:00",
+      "checkedAt": "2026-12-22T15:00:02+08:00",
       "ok": true,
       "count": 38
     }
   ],
   "articles": [
+    {
+      "id": "section-4a8c5a731caa7726f048eba1",
+      "title": "福建聚力护航闽企出海 涉外法治保障水平进一步提升",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网福州12月22日电 (郑江洛)福建省委政法委副书记林良灌22日在福州召开的新闻发布会上表示，福建政法机关聚力护航闽企出海，涉外法治保障水平进一步提升。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T14:13:09+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752863.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-8f7c30bf054eb6d312bae4c0",
+      "title": "国家医保局优化创新药价格形成机制 好药更快惠及患者",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "国家医保局21日发布《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》，将实行新上市药品企业自评制度，高价值创新药将享受价格稳定期。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T12:10:34+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-3b3d59bbefdac378bd095864",
+      "title": "王沪宁对越南进行正式友好访问",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月22日电 应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中…",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T11:05:46+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:50+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-1eaafeb1fd6f3a33d04bd85f",
       "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
@@ -276,32 +342,6 @@
       }
     },
     {
-      "id": "section-ac9a8f159c2ddbb8867cdc2c",
-      "title": "国家文物局原党组成员、副局长胡冰接受审查调查",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网12月20日电 据中央纪委国家监委网站消息，国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
-      "eventDate": "2026-12-20",
-      "publishedAt": "2026-12-20T16:01:05+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-21T09:31:59+08:00",
-        "pageDate": "2026-12-20",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/legal/20261220/d93e6e71f5f440e082f156aa3c022f0f/c.html"
-        }
-      }
-    },
-    {
       "id": "section-a28962f0bf265a146f2558d6",
       "title": "朱杨柱连续在轨突破200天 神二十四乘组在轨工作顺利",
       "company": "中国新闻网 · 时政",
@@ -516,7 +556,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:31:59+08:00",
+        "checkedAt": "2026-12-22T14:59:51+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -560,7 +600,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:51+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -582,7 +622,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -604,7 +644,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -626,7 +666,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -648,7 +688,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -670,7 +710,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:53+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -692,29 +732,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:01+08:00",
-        "pageDate": "2026-12-16",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-7b2aeb3f92c30bb8b2860986",
-      "title": "时政微纪录丨2026年中美元首四次会晤的精彩瞬间",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T19:29:32+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749910.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-21T09:32:01+08:00",
+        "checkedAt": "2026-12-22T14:59:53+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -738,6 +756,94 @@
         "version": 1,
         "checkedAt": "2026-12-20T22:23:34+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-a4b96f05f88d6a77a3ebf38c",
+      "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "日本多项最新民调显示，高市内阁的不支持率屡创新高，而支持率已降至组阁以来最低水平。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T11:28:49+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-22050a13a7d48ae6ea0dd550",
+      "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月22日电 综合日媒报道，日本政府近日通过内阁决议确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，对此表达强烈担忧和反对。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T11:13:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-f6a0ad26bb7c596e61a40723",
+      "title": "日政府规划新增自卫队部队及基地 系列动作危害地区安全",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "最近几天，日本政府规划的新增自卫队部队及基地被密集披露。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T10:44:52+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:50+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-101dc61de5ff70fcdd15de20",
+      "title": "美明尼苏达州候任州长克洛布彻宣布参议院席位继任人选",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社华盛顿12月21日电 (记者 沙晗汀)美国明尼苏达州候任州长、联邦参议员克洛布彻当地时间21日宣布，明尼苏达州联邦众议员莫里森(Kelly Morrison)将在明年新一届国会接替她在参议院的席位。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T08:35:08+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752688.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:50+08:00",
+        "pageDate": "2026-12-22",
         "basis": "attributed"
       }
     },
@@ -1320,7 +1426,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:31:59+08:00",
+        "checkedAt": "2026-12-22T14:59:51+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1408,7 +1514,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:31:59+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1430,7 +1536,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:31:59+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1452,7 +1558,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1474,7 +1580,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -1496,31 +1602,75 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
+        "checkedAt": "2026-12-22T14:59:52+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
     },
     {
-      "id": "section-a01d2402b6f60be93a2109c9",
-      "title": "毛宁发布中美元首合照：今年内中美元首第四次会晤 ，“创造了历史”",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
+      "id": "section-ff3fd5f2365b6cbfa71a67d0",
+      "title": "《宇宙機器人》現已加入遊戲目錄陣容，讓我們一同回顧2026年的PlayStation Plus",
+      "company": "PlayStation 官方博客",
+      "category": "主机游戏",
       "channel": "section",
-      "summary": "中新网12月16日电 12月16日，中国外交部发言人毛宁在社交媒体平台上发布国家主席习近平同美国总统特朗普的合照。",
-      "eventDate": "2026-12-16",
-      "publishedAt": "2026-12-16T16:08:19+08:00",
+      "summary": "節日將至，2026年也即將步入尾聲，但還有時間再展開一場冒險。即日起，《宇宙機器人》正式加入PlayStati […]",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T10:06:22+08:00",
       "sources": [
         {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml"
+          "title": "PlayStation 官方博客",
+          "url": "https://blog.zh-hant.playstation.com/2026/12/22/20261222-psplus/"
         }
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:00+08:00",
-        "pageDate": "2026-12-16",
-        "basis": "attributed"
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "publisher"
+      }
+    },
+    {
+      "id": "section-9f14c7265b7319da0ce15e06",
+      "title": "PlayStation Store節日限定優惠將於12月21日開跑",
+      "company": "PlayStation 官方博客",
+      "category": "主机游戏",
+      "channel": "section",
+      "summary": "透過PlayStation Store最新的促銷活動，提前規劃你的假期遊戲清單。於限時期間內*，多款遊戲皆享有 […]",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T09:29:25+08:00",
+      "sources": [
+        {
+          "title": "PlayStation 官方博客",
+          "url": "https://blog.zh-hant.playstation.com/2026/12/22/20261222-sale/"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "publisher"
+      }
+    },
+    {
+      "id": "section-6123524c4f44d50bb141f0c9",
+      "title": "PS Blog 2026年度遊戲大獎：得獎名單",
+      "company": "PlayStation 官方博客",
+      "category": "主机游戏",
+      "channel": "section",
+      "summary": "PlayStation Blog年度遊戲大獎旨在表彰傑出的PlayStation遊戲作品及創作者。正是這些作品 […]",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T09:29:16+08:00",
+      "sources": [
+        {
+          "title": "PlayStation 官方博客",
+          "url": "https://blog.zh-hant.playstation.com/2026/12/22/20261222-goty/"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "publisher"
       }
     },
     {
@@ -1758,6 +1908,160 @@
       ]
     },
     {
+      "id": "section-63fc540998c04a838c37d8c4",
+      "title": "《传送门》首席设计师创立新工作室 首款游戏计划2027年公布",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《传送门》首席设计师金·斯威夫特（Kim Swift）在职场社交平台LinkedIn上宣布成立独立游戏开发公司Larkspur Interactive，并由她担任首席执行官。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T14:29:19+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963906.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:52+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-fc71037586a26e5a342dd5f7",
+      "title": "生活模拟游戏《怪物旅店》将于2027年2月16日在Steam开启抢先体验",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "独立游戏开发团队Sile于2026年12月22日宣布，生活模拟游戏《怪物旅店》将于2027年2月16日在Steam开启抢先体验，支持PC和Mac。抢先体验版将接续试玩版的剧情，开放怪物们居住的城镇，玩家还可以扩建旅店。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T14:16:52+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963903.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:53+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-cf50ea94a9eb62511f8fc31f",
+      "title": "《要塞4》确认支持完整俄语配音 公布延期后的9项主要改进",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Firefly Studios在最新开发报告中确认，策略游戏《要塞4》将提供完整俄语配音。开发团队还公布了Steam抢先体验延期后推进的9项主要改进，涉及城堡建造、部队作战和经济平衡等方面。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T14:12:50+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963901.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:53+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-4e7b4e202f68a8ec896b72b4",
+      "title": "Bungie称《失落星船：马拉松》新增PvE远征后玩家满意度创新高",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Bungie产品负责人兼《失落星船：马拉松》总经理乔什·迪恩在年终回顾中透露，2027年，工作室将把大部分资源和精力投入《命运》宇宙的后续发展。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T13:58:15+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963899.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:55+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-9fa116feff2b26e5592cd1c4",
+      "title": "《THE SIGNAL：塞壬星计划》将于2027年2月4日在Steam开启抢先体验",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Goose Byte工作室公布了《THE SIGNAL：塞壬星计划》的发售日期。这款以剧情为主线的生存制作游戏将于2027年2月4日在Steam开启抢先体验，首批内容涵盖多个地区和多个剧情章节，预计流程约为5至6小时。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T13:36:10+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963894.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:55+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-f7444b5cc5acf2b192177d26",
+      "title": "换了新主机也能和老友组队 《神界：原罪2 终极版》支持跨世代联机",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "拉瑞安工作室本周为《神界：原罪2终极版》加入了跨世代联机功能。Switch玩家现在可以和Switch 2玩家组队冒险，PS4和PS5玩家之间也能联机游玩。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T10:14:10+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963886.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:57+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-e459dbc07964bd6feb7fe1db",
+      "title": "《识质存在》公开日清杯面联动服装 戴安娜头戴巨型“谜之肉”",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "卡普空公开了科幻动作冒险游戏《识质存在》与日清食品旗下杯面品牌“合味道”的联动视频。休和戴安娜都换上了新装，其中戴安娜直接把一整杯合味道穿在了身上，头上还戴着一顶“谜之肉”造型的帽子。这次联动于2026年9月首次公布。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T09:46:24+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963883.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-22T14:59:57+08:00",
+        "pageDate": "2026-12-22",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-fa814c252525adc7186409b5",
       "title": "如龙工作室负责人此前言论引发争议 随后就此发表声明",
       "company": "3DM 单机新闻",
@@ -1775,50 +2079,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-22T08:25:04+08:00",
-        "pageDate": "2026-12-22",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-4e4068bca5b59d8974ae79d5",
-      "title": "《天佑伯明翰》由Devolver发行 2027年3月开启抢先体验",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Devolver Digital宣布，将负责发行Ocean Drive Studio开发的开放世界丧尸生存游戏《天佑伯明翰》。开发团队随后在Steam社区确认，本作仍计划于2027年3月开启Steam抢先体验。",
-      "eventDate": "2026-12-22",
-      "publishedAt": "2026-12-22T05:49:40+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963851.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-22T08:25:09+08:00",
-        "pageDate": "2026-12-22",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-5112b5ee70e363fedd50942e",
-      "title": "外媒称游戏开发门槛降低 部分厂商更重视本地化质量",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "GameDex公司代表裵埈奭（Bae Junsuk）日前在采访中表示，随着人工智能（AI）降低游戏开发门槛，越来越多的新游戏将涌入市场。",
-      "eventDate": "2026-12-22",
-      "publishedAt": "2026-12-22T05:48:05+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963850.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-22T08:25:09+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2478,7 +2738,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:05+08:00",
+        "checkedAt": "2026-12-22T14:59:59+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2500,7 +2760,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:06+08:00",
+        "checkedAt": "2026-12-22T14:59:59+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2522,7 +2782,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:06+08:00",
+        "checkedAt": "2026-12-22T15:00:02+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2544,7 +2804,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:07+08:00",
+        "checkedAt": "2026-12-22T15:00:01+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -2566,7 +2826,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-21T09:32:07+08:00",
+        "checkedAt": "2026-12-22T15:00:02+08:00",
         "pageDate": "2026-12-16",
         "basis": "attributed"
       }
@@ -3537,23 +3797,6 @@
       "releaseDate": "2026-12-26"
     },
     {
-      "id": "section-1d12ba57e2628479893e4625",
-      "title": "沙丘3",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
-      "eventDate": "2026-12-22",
-      "publishedAt": "2026-12-22T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258445/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-97eb43d7e77a0fc34b2304db",
       "title": "无名之辈：意义非凡",
       "company": "1905 电影网 · 片单",
@@ -3571,18 +3814,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-31c8dfc3806a62a23d49181a",
-      "title": "愤怒的小鸟3",
+      "id": "section-1d12ba57e2628479893e4625",
+      "title": "沙丘3",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
       "eventDate": "2026-12-22",
       "publishedAt": "2026-12-22T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258893/"
+          "url": "https://www.1905.com/mdb/film/2258445/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -3600,6 +3843,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259447/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-31c8dfc3806a62a23d49181a",
+      "title": "愤怒的小鸟3",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2258893/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -3892,6 +4152,54 @@
         }
       ],
       "releaseDate": "2027-04-17"
+    },
+    {
+      "id": "section-7087c18463641d65c7f28a8c",
+      "title": "《十月》2026年第5期 | 陈鹏：你好，乞力马扎罗（中篇小说 节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "在中国作家网阅读节选。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418956-40852548.html"
+        }
+      ]
+    },
+    {
+      "id": "section-d2f286e272b7e9490ba3015c",
+      "title": "朱恋淮：如水在眠",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《草原》2026年第10期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418989-40852621.html"
+        }
+      ]
+    },
+    {
+      "id": "section-d6c1abded9ad6fac01b37219",
+      "title": "李明轩：老人游",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《上海文学》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-22",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418962-40852559.html"
+        }
+      ]
     },
     {
       "id": "section-f4841fd524dc098ef708c12b",
@@ -4697,10 +5005,10 @@
   "review": {
     "PlayStation 官方博客": {
       "examined": 10,
-      "kept": 3,
+      "kept": 6,
       "reasons": {
-        "reused": 2,
-        "date": 7
+        "reused": 3,
+        "date": 4
       }
     },
     "1905 电影网": {
@@ -4714,37 +5022,37 @@
         "no_second_report": 1
       }
     },
-    "中国新闻网 · 时政": {
-      "examined": 64,
-      "kept": 30,
+    "中国新闻网 · 国际": {
+      "examined": 58,
+      "kept": 38,
       "reasons": {
-        "low_priority": 13,
-        "reused": 24,
-        "duplicate": 2,
-        "limit": 7,
-        "no_attribution": 9,
-        "unconfirmed_or_promo": 2,
-        "no_second_report": 1
+        "low_priority": 11,
+        "reused": 28,
+        "limit": 1,
+        "no_second_report": 3,
+        "unconfirmed_or_promo": 1,
+        "no_attribution": 4
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 55,
-      "kept": 35,
+    "中国新闻网 · 时政": {
+      "examined": 60,
+      "kept": 31,
       "reasons": {
-        "low_priority": 13,
-        "reused": 23,
-        "unconfirmed_or_promo": 1,
-        "no_attribution": 5,
-        "no_second_report": 1
+        "low_priority": 21,
+        "duplicate": 1,
+        "reused": 20,
+        "no_second_report": 5,
+        "no_attribution": 2
       }
     },
     "3DM 单机新闻": {
-      "examined": 44,
-      "kept": 40,
+      "examined": 52,
+      "kept": 45,
       "reasons": {
         "unconfirmed_or_promo": 2,
-        "reused": 26,
-        "no_attribution": 2
+        "reused": 35,
+        "no_attribution": 3,
+        "limit": 2
       }
     }
   }

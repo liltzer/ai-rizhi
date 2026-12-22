@@ -472,8 +472,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T09:39:33+08:00",
-      "attemptedAt": "2026-12-21T09:40:45+08:00"
+      "cardCheckedAt": "2026-12-22T15:11:55+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1045,29 +1044,6 @@
       "cardCheckedAt": "2026-12-19T13:36:39+08:00"
     },
     {
-      "id": "hf-f091edf27921b81983040d04",
-      "originalTitle": "SOLRICKS/Silent-Acting-MiniMax-H3",
-      "lastActivityAt": "2026-12-17T13:47:10.000Z",
-      "cardHash": "06dbf958353136bd3e9b0c5a21591288c28dabce42bbdbeb04bef1f4c2f8aa8e",
-      "cardSha": "61f440f8b4d256a2822d7beae254bdac7c37fcdf",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:40+08:00"
-    },
-    {
       "id": "hf-6af7d1fe5a81cc6ac0dc884e",
       "originalTitle": "meta-models/Muse-Glimmer-1.5-30B",
       "lastActivityAt": "2026-12-18T21:19:44.000Z",
@@ -1136,41 +1112,6 @@
       "cardCheckedAt": "2026-12-19T13:36:40+08:00"
     },
     {
-      "id": "hf-fc0b095c98bf78d968f7f10d",
-      "originalTitle": "dots-studio/dots.scribe-fp8",
-      "lastActivityAt": "2026-12-17T16:57:38.000Z",
-      "cardHash": "c31736a697a0453221a3d074f5ec7f3b64bbb0c1a4976ba1a6c748b79f8b0097",
-      "cardSha": "f24934f3ec9a952c79c5480ec32e23f4f64221cd",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "31.72B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "zh / en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-Omni-30B-A3B-Instruct"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_omni_moe"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:42+08:00"
-    },
-    {
       "id": "hf-6d0a51e06b2948ed0797ea85",
       "originalTitle": "Lakonik/pi-H3",
       "lastActivityAt": "2026-12-03T00:34:57.000Z",
@@ -1219,41 +1160,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-19T13:36:43+08:00"
-    },
-    {
-      "id": "hf-c274e8dad542b67e1308c14e",
-      "originalTitle": "dots-studio/dots.scribe",
-      "lastActivityAt": "2026-12-17T16:57:37.000Z",
-      "cardHash": "5b52d4979457f59a2fad92b7e58eb25c522a2e1ae5fa365c7581ecd94dc6b717",
-      "cardSha": "bb1f044bdc562e2738e748abdb571dc9ceb57008",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "31.72B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "zh / en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-Omni-30B-A3B-Instruct"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_omni_moe"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:44+08:00"
     },
     {
       "id": "hf-eced078e0f9a80433ffd4729",
@@ -1803,7 +1709,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T08:36:53+08:00"
+      "cardCheckedAt": "2026-12-22T15:11:55+08:00"
     },
     {
       "id": "hf-829fbc76e3f909aa5d5ce2ad",
@@ -1822,7 +1728,44 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T08:36:53+08:00"
+      "cardCheckedAt": "2026-12-22T15:11:55+08:00"
+    },
+    {
+      "id": "hf-88280861f6c8d91a0ffedb10",
+      "originalTitle": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "lastActivityAt": "2026-12-21T22:26:20.000Z",
+      "cardHash": "bbbbfcb70212d28362d703a643153759b06707c1797a9fed4bf8ff9f334f79e4",
+      "cardSha": "50d3ef7c9a9df569ab7ada95cb9bd816bb9279e1",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "gguf"
+        },
+        {
+          "label": "基于模型",
+          "value": "meta-models/Muse-Glimmer-1.5-30B"
+        }
+      ],
+      "profile": {
+        "plain": "用于图像理解",
+        "sample": "给一张图片描述内容，得到图片中的主要物体和场景。",
+        "purpose": "支持图像和视频输入的多模态理解",
+        "summary": "该模型是基于30B参数的多模态Transformer，支持图像和视频输入。通过GSQ和RCO技术实现非均匀量化，生成GGUF格式文件。模型在保持高精度的同时，有效减少存储和计算需求，适用于需要处理图像和文本的场景。",
+        "difference": "本版本基于Muse-Glimmer-1.5-30B模型，采用GSQ和RCO技术进行非均匀量化，生成GGUF格式文件，适用于图像和视频输入。",
+        "example": "例如：输入一张包含人物和场景的图片，模型能够识别并描述其中的主要人物和场景。",
+        "requirements": "需要llama.cpp支持，图像输入需额外支持Muse Glimmer 1.5的视觉模块。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "bbbbfcb70212d28362d703a643153759b06707c1797a9fed4bf8ff9f334f79e4",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-22T15:14:27+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T15:11:55+08:00",
+      "attemptedAt": "2026-12-22T15:12:01+08:00"
     }
   ]
 }
