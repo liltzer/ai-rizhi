@@ -801,35 +801,6 @@
       "cardCheckedAt": "2026-12-19T13:36:26+08:00"
     },
     {
-      "id": "hf-6fcd8693ad3be1541f013843",
-      "originalTitle": "apple/FLiTo",
-      "lastActivityAt": "2026-12-17T07:20:40.000Z",
-      "cardHash": "38cefa4a3f5f73c54ea9e3fca342fe816b1638c7e0156375c8fb01dc11e5a18e",
-      "cardSha": "b84cb6fe868b9724c27b9c832dccd743c9af7d9a",
-      "modelFacts": [
-        {
-          "label": "适配框架",
-          "value": "ml-flito"
-        }
-      ],
-      "profile": {
-        "plain": "生成3D模型",
-        "sample": "给一张图片，得到一个3D物体模型",
-        "purpose": "基于图像生成高质量3D模型",
-        "summary": "FLiTo模型通过图像监督生成高保真3D模型，输入图像生成3D高斯分布，输出3D网格。模型在MacBook上运行速度较快，支持生成表面光场token并解码为3D结构。与LiTo模型相比，FLiTo在保持高质量的同时提升了生成速度。",
-        "difference": "本版本模型仅包含生成3D高斯分布和解码为网格的流程，未包含背景去除和保存结果的步骤。模型运行时依赖特定框架和预训练模型，如DINOv2和LPIPS训练损失。",
-        "example": "例如：输入一张汽车图片，生成对应的3D汽车模型",
-        "requirements": "需要安装ml-flito框架，依赖DINOv2和LPIPS训练损失，官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "38cefa4a3f5f73c54ea9e3fca342fe816b1638c7e0156375c8fb01dc11e5a18e",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-21T16:02:10+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T16:00:47+08:00",
-      "attemptedAt": "2026-12-21T16:00:53+08:00"
-    },
-    {
       "id": "hf-6237a9457cfb6f7bb597d14b",
       "originalTitle": "google-bert/bert-base-uncased",
       "lastActivityAt": "2024-02-19T11:06:12.000Z",
@@ -983,33 +954,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-19T13:36:36+08:00"
-    },
-    {
-      "id": "hf-a268a050c60aeb015563689d",
-      "originalTitle": "SebastianBodza/Kartoffel-TinyVoca-v0.6",
-      "lastActivityAt": "2026-12-17T12:38:32.000Z",
-      "cardHash": "88f0637dfb1c8681e148af02e10abbaa9db9c0557b462b776a3a7a6b68742a98",
-      "cardSha": "b4eecc2dbec76c85449f85801ef22d60a6b60b71",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "13.1M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors / ONNX"
-        },
-        {
-          "label": "适配框架",
-          "value": "pytorch"
-        },
-        {
-          "label": "标注语言",
-          "value": "de"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:34+08:00"
     },
     {
       "id": "hf-430fc547be2a191f6434f526",
@@ -1493,33 +1437,6 @@
       "cardCheckedAt": "2026-12-19T13:36:50+08:00"
     },
     {
-      "id": "hf-ba08e383b48333faf26133d4",
-      "originalTitle": "Cloudflare/clef-2",
-      "lastActivityAt": "2026-12-11T06:42:07.000Z",
-      "cardHash": "5ae4a9e7885b6c9295a24de5e507e45b6fc5a9824c012fa247b707016b34c287",
-      "cardSha": "0fe0dd34811ce7402715d7f37ea48ae3147394df",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "56.82B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen4_moe"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:53+08:00"
-    },
-    {
       "id": "hf-890e922ca87a73924977d71c",
       "originalTitle": "google-t5/t5-small",
       "lastActivityAt": "2023-06-30T02:31:26.000Z",
@@ -1721,43 +1638,6 @@
       "attemptedAt": "2026-12-21T02:54:38+08:00"
     },
     {
-      "id": "hf-944acde9544f5f98f771a70d",
-      "originalTitle": "kentskooking/MiniMax-H3-Motion-LoRAs",
-      "lastActivityAt": "2026-12-19T22:35:16.000Z",
-      "cardHash": "3b50b6a7378518f3fbca62c472984358c8a7a61d0104542e63c810b22b3a6b5d",
-      "cardSha": "b4764e192e16f70790eafb52aa5669ee61925567",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "生成动画",
-        "sample": "给一个角色设定动作，生成连贯的动画视频。",
-        "purpose": "增强动画的动态表现力",
-        "summary": "该版本专为MiniMax H3设计的动画LoRA，能将特定动作动态转移到H3模型上，同时保持其自然光照和细节。支持通过ComfyUI进行动画生成，适用于动画制作和视频生成场景。",
-        "difference": "本版本为动画LoRA，专为MiniMax H3 FL2VA训练，使用Safetensors格式，适配minimax-h3框架，配套ComfyUI工作流。",
-        "example": "例如：给一个角色设定动作，生成连贯的动画视频。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "3b50b6a7378518f3fbca62c472984358c8a7a61d0104542e63c810b22b3a6b5d",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-21T09:40:45+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T09:39:33+08:00",
-      "attemptedAt": "2026-12-21T09:39:37+08:00"
-    },
-    {
       "id": "hf-2fecf3fefaac10dae98d181a",
       "originalTitle": "freyavoice/miskal-tr",
       "lastActivityAt": "2026-12-20T17:11:24.000Z",
@@ -1835,8 +1715,22 @@
           "value": "en / fr / de / es / pt / it / ja / ko"
         }
       ],
+      "profile": {
+        "plain": "处理长文本和图像",
+        "sample": "给它一段英文文章和一张图片，得到文章的摘要和图片的描述",
+        "purpose": "支持文本和图像的多模态处理",
+        "summary": "Mistral 5 Nano NemoChonk 95B 预览版是一款支持文本和图像输入的多模态模型，具备100万token的上下文窗口，适用于需要处理长文档或需要图像理解的任务。该模型在小GPU上运行，适合高并发的生产环境，如聊天机器人、代码生成和多语言翻译。",
+        "difference": "该版本使用Safetensors格式，支持多语言标注，适用于多模态输入和长上下文任务，配套文件包含模型实现、量化核和工具调用解析器。",
+        "example": "例如：处理一篇英文长文档并生成摘要，同时分析文档中的图像内容。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "be54cc52f7d865b7ce6fe4f7aad3e2062e53c7f828327836404587cef1bed436",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-22T08:38:52+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T02:03:05+08:00"
+      "cardCheckedAt": "2026-12-22T08:36:53+08:00",
+      "attemptedAt": "2026-12-22T08:36:59+08:00"
     },
     {
       "id": "hf-e2f356e0ebc23f97c0a224b8",
@@ -1851,7 +1745,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T02:03:05+08:00"
+      "cardCheckedAt": "2026-12-22T08:36:53+08:00"
     },
     {
       "id": "hf-19ed7f98afc81c72ca1bc002",
@@ -1875,6 +1769,60 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-22T02:03:05+08:00"
+    },
+    {
+      "id": "hf-6f30200506c353bee924165b",
+      "originalTitle": "Trelis/streaming-text-to-speech-1",
+      "lastActivityAt": "2026-12-21T20:27:04.000Z",
+      "cardHash": "ab51f23ddaf82ff974c5ea3600072c8b332d3dffa01a0ac2e8b19b0a44ada757",
+      "cardSha": "a4f479151380b5ad6e868bfc5b4b1510c0acb3bb",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "914.6M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / fr / de / es / pt / it"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+        },
+        {
+          "label": "架构标记",
+          "value": "qwen3_tts"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T08:36:53+08:00"
+    },
+    {
+      "id": "hf-829fbc76e3f909aa5d5ce2ad",
+      "originalTitle": "TencentARC/GAE-D128-1B",
+      "lastActivityAt": "2026-12-21T12:33:46.000Z",
+      "cardHash": "a572f275591713a733b67fd83445d89342d64acb9431cec2d0bed60559aa4a1a",
+      "cardSha": "bb15439795f9e85a9c0e213fdbae6ead9cb64cf9",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pytorch"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-22T08:36:53+08:00"
     }
   ]
 }
