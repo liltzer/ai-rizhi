@@ -472,7 +472,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T15:11:55+08:00"
+      "cardCheckedAt": "2026-12-23T04:56:47+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1579,7 +1579,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T23:08:29+08:00"
+      "cardCheckedAt": "2026-12-23T04:56:47+08:00"
     },
     {
       "id": "hf-88280861f6c8d91a0ffedb10",
@@ -1622,8 +1622,8 @@
       "id": "hf-b1fc7b20084eaebb16c9f5b5",
       "originalTitle": "zamay/Anima-Gem-3.8B",
       "lastActivityAt": "2026-12-21T23:13:11.000Z",
-      "cardHash": "ad305c349e888f2b4b60c603a584b2275c088d31dc9066840a2f1d3d3f3342d1",
-      "cardSha": "0b4049a51c7419aa2e65fa6b914699ca47edcd72",
+      "cardHash": "30e3ca21079307635ef6de7477af9cac3833515e593762c10ff3c17d8edc354a",
+      "cardSha": "13b22833ace9b8355d9851f2e8262e396e9ed556",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1639,11 +1639,25 @@
         },
         {
           "label": "基于模型",
-          "value": "lylogummy/Anima-3.8B-v1.1 / zamay/Anima-Gem-2.9B"
+          "value": "lylogummy/Anima-3.8B-v1.1 / aivv73/Anima-Gem-2.9B"
         }
       ],
+      "profile": {
+        "plain": "生成高质量动漫风格图像",
+        "sample": "给它输入‘一个充满未来感的赛博朋克城市’，得到一幅具有鲜明线条和清晰构图的动漫画面。",
+        "purpose": "用于动漫风格图像生成",
+        "summary": "Anima-Gem-3.8B 是一个专为生成高质量动漫风格图像设计的模型，基于52层架构，融合了多种技术组件，包括Qwen3.5-4B和Semantic Connector v2。该模型在多个基准测试中表现优异，能够生成具有清晰线条和构图的动漫图像，特别适合生成多角色场景和纯2D风格图像。",
+        "difference": "本版本为单文件包，包含52层transformer、llm_adapter和Semantic Connector v2，无需额外文件或节点，直接在ComfyUI中使用。",
+        "example": "例如：输入‘一个充满未来感的赛博朋克城市’，生成具有鲜明线条和清晰构图的动漫画面。",
+        "requirements": "需要安装ComfyUI和GumGum10/comfyui-anima-3-8B插件，以及将模型文件放置在指定目录中。",
+        "start": "安装插件后，将Anima-Gem-3.8B-v1.safetensors放入ComfyUI/models/diffusion_models/，并放置其他必要文件到对应目录。",
+        "cardHash": "30e3ca21079307635ef6de7477af9cac3833515e593762c10ff3c17d8edc354a",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-23T04:59:25+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T23:08:29+08:00"
+      "cardCheckedAt": "2026-12-23T04:56:47+08:00",
+      "attemptedAt": "2026-12-23T04:56:51+08:00"
     },
     {
       "id": "hf-6f30200506c353bee924165b",
@@ -1678,7 +1692,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T23:08:29+08:00"
+      "cardCheckedAt": "2026-12-23T04:56:47+08:00"
     }
   ]
 }
