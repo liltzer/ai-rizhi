@@ -472,7 +472,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T23:53:32+08:00"
+      "cardCheckedAt": "2026-12-24T05:21:35+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1783,7 +1783,8 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T23:53:32+08:00"
+      "cardCheckedAt": "2026-12-24T05:21:35+08:00",
+      "attemptedAt": "2026-12-24T05:21:38+08:00"
     },
     {
       "id": "hf-4f7f9cd9696c79577b4a3fe3",
@@ -1801,8 +1802,45 @@
           "value": "muse_glimmer"
         }
       ],
+      "profile": {
+        "plain": "帮助处理任务",
+        "sample": "给它一个任务描述，得到任务的解答和建议",
+        "purpose": "用于助理工作",
+        "summary": "Loyal Puli 30B 是一个基于 Meta Muse Glimmer 30B 的三进制模型，用于本地 AI 和个人助手。它支持工具调用和思考，具有长上下文能力，且文件体积小，适合用于助理工作。模型通过三进制存储权重，使得整体文件更小，但需要特定运行环境。",
+        "difference": "本版本为三进制存储，文件体积小，适合本地运行，但需要特定的运行环境和配套文件。",
+        "example": "例如：使用它来处理需要多次工具调用的任务，如查询天气并根据结果安排行程。",
+        "requirements": "需要 Python 3.12，56 GB 空间，以及 PyTorch、safetensors、Triton 和 Transformers。官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-24T05:23:34+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T23:53:31+08:00"
+      "cardCheckedAt": "2026-12-24T05:21:35+08:00",
+      "attemptedAt": "2026-12-24T05:22:47+08:00"
+    },
+    {
+      "id": "hf-30f783acdeba068531d8cf8c",
+      "originalTitle": "indhic-ai/MiniMax-H3-CrispVAE",
+      "lastActivityAt": "2026-12-23T08:27:25.000Z",
+      "cardHash": "723b4a2c0e102397b5f3f15c05027ab3533a806dc030e634f918b94d78b9eb0a",
+      "cardSha": "990ab232f2ef0739a45425fa474385099c6c7827",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "基于模型",
+          "value": "Efficient-Large-Model/Sol-H3-VAE"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T05:21:35+08:00"
     }
   ]
 }
