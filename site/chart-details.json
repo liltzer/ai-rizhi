@@ -868,33 +868,6 @@
       "cardCheckedAt": "2026-12-19T13:36:36+08:00"
     },
     {
-      "id": "hf-430fc547be2a191f6434f526",
-      "originalTitle": "HikariDawn/CodecOPSD-H3-Ref2VA",
-      "lastActivityAt": "2026-12-14T07:36:09.000Z",
-      "cardHash": "7b106714b23c283c1585f58994d4c816f70cf6e4f722db6f3de5055616b28914",
-      "cardSha": "df3e4c2acc66046f035e621c7152416fe36d07ff",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:34+08:00"
-    },
-    {
       "id": "hf-32959d856996cdd6e5167e1e",
       "originalTitle": "ukisai/Swift-Qwen4-35B-A3B",
       "lastActivityAt": "2026-12-18T12:15:54.000Z",
@@ -1619,47 +1592,6 @@
       "attemptedAt": "2026-12-22T23:08:34+08:00"
     },
     {
-      "id": "hf-b1fc7b20084eaebb16c9f5b5",
-      "originalTitle": "zamay/Anima-Gem-3.8B",
-      "lastActivityAt": "2026-12-21T23:13:11.000Z",
-      "cardHash": "30e3ca21079307635ef6de7477af9cac3833515e593762c10ff3c17d8edc354a",
-      "cardSha": "13b22833ace9b8355d9851f2e8262e396e9ed556",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "lylogummy/Anima-3.8B-v1.1 / aivv73/Anima-Gem-2.9B"
-        }
-      ],
-      "profile": {
-        "plain": "生成高质量动漫风格图像",
-        "sample": "给它输入‘一个充满未来感的赛博朋克城市’，得到一幅具有鲜明线条和清晰构图的动漫画面。",
-        "purpose": "用于动漫风格图像生成",
-        "summary": "Anima-Gem-3.8B 是一个专为生成高质量动漫风格图像设计的模型，基于52层架构，融合了多种技术组件，包括Qwen3.5-4B和Semantic Connector v2。该模型在多个基准测试中表现优异，能够生成具有清晰线条和构图的动漫图像，特别适合生成多角色场景和纯2D风格图像。",
-        "difference": "本版本为单文件包，包含52层transformer、llm_adapter和Semantic Connector v2，无需额外文件或节点，直接在ComfyUI中使用。",
-        "example": "例如：输入‘一个充满未来感的赛博朋克城市’，生成具有鲜明线条和清晰构图的动漫画面。",
-        "requirements": "需要安装ComfyUI和GumGum10/comfyui-anima-3-8B插件，以及将模型文件放置在指定目录中。",
-        "start": "安装插件后，将Anima-Gem-3.8B-v1.safetensors放入ComfyUI/models/diffusion_models/，并放置其他必要文件到对应目录。",
-        "cardHash": "30e3ca21079307635ef6de7477af9cac3833515e593762c10ff3c17d8edc354a",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-23T04:59:25+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T04:56:47+08:00",
-      "attemptedAt": "2026-12-23T04:56:51+08:00"
-    },
-    {
       "id": "hf-6f30200506c353bee924165b",
       "originalTitle": "Trelis/streaming-text-to-speech-1",
       "lastActivityAt": "2026-12-22T11:34:43.000Z",
@@ -1693,6 +1625,130 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-23T04:56:47+08:00"
+    },
+    {
+      "id": "hf-950a7b1a12a000f68f015a00",
+      "originalTitle": "siraxe/h3_doperef_fusion",
+      "lastActivityAt": "2026-12-23T01:12:01.000Z",
+      "cardHash": "80bfc4fd615076b3fc5338576b88e1531268573f8a189a38d1dc78c2d978f7c2",
+      "cardSha": "c5932a3f9cf4db1d9355c317e5ec7e5467a11c35",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "MiniMaxAI/MiniMax-H3"
+        }
+      ],
+      "profile": {
+        "plain": "融合参考图像",
+        "sample": "给它一张人物照片，得到更自然的场景融合效果。",
+        "purpose": "将参考图像与场景融合",
+        "summary": "该模型用于将参考图像与场景融合，提升融合效果和流畅度。输入为参考图像和场景，输出为融合后的图像。其特色在于能更好地融合物体和人物，并跟随参考图像的细节。",
+        "difference": "本版本采用Safetensors格式，适配minimax-h3框架，标注语言为英文，基于MiniMaxAI/MiniMax-H3模型。",
+        "example": "例如：将一张人物照片与场景融合，得到更自然的融合效果。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "80bfc4fd615076b3fc5338576b88e1531268573f8a189a38d1dc78c2d978f7c2",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-23T09:27:13+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T09:26:23+08:00",
+      "attemptedAt": "2026-12-23T09:26:28+08:00"
+    },
+    {
+      "id": "hf-a52726f1eea6c0e446dd132c",
+      "originalTitle": "0ppxnhximxr/SnapRef-Moss-v4",
+      "lastActivityAt": "2026-12-22T14:53:18.000Z",
+      "cardHash": "3e26545ed154730e108a6e67fb697516ae822cad232859e9a1157710e5ceb37c",
+      "cardSha": "6f274820fce56ba6ab8cf9bc03b631057bd6de9f",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "基于模型",
+          "value": "OpenMOSS-Team/MOSS-Image-Base"
+        }
+      ],
+      "profile": {
+        "plain": "用于图像风格迁移",
+        "sample": "给一张人物照片，得到一个风格相似但细节不同的新图像",
+        "purpose": "实现图像风格的连续性与一致性",
+        "summary": "SnapRef Moss v4 是一个用于图像风格迁移的适配器，基于 MOSS-Image Base 模型。它允许用户在不同场景中保持角色一致性，或在多个图像之间切换风格。该适配器支持多种模式，如保持角色、切换角色或仅使用风格。其特色在于能够处理多个参考图像，并根据提示生成连贯的图像序列。",
+        "difference": "本版本采用 Safetensors 格式，适配框架为 diffusion-single-file，基于 OpenMOSS-Team/MOSS-Image-Base 模型，支持 FP32 和 FP8 两种精度模式，适用于 ComfyUI 环境。",
+        "example": "例如：使用 SnapRef Moss v4 适配器，将一张人物照片与另一张风格图结合，生成一个风格一致但细节不同的新图像。",
+        "requirements": "需要 ComfyUI 环境，适配器文件需放置在指定目录，且需确保基础模型 MOSS-Image Base 已正确加载。",
+        "start": "通过 ComfyUI 的节点系统加载适配器，然后拖拽工作流文件到画布中运行。",
+        "cardHash": "3e26545ed154730e108a6e67fb697516ae822cad232859e9a1157710e5ceb37c",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-23T09:28:55+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T09:26:23+08:00",
+      "attemptedAt": "2026-12-23T09:27:13+08:00"
+    },
+    {
+      "id": "hf-5a09c79480f98af32455c118",
+      "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint-Comfy",
+      "lastActivityAt": "2026-12-22T13:09:05.000Z",
+      "cardHash": "b5e7479153c72f3b8f68655ec8c7b514d770ac8a072ebda35e99f39fbbde94db",
+      "cardSha": "541fe431471594402b64d144be6f6612444031c8",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "基于模型",
+          "value": "PrunaAI/P-Q-Image-2.1-Outpaint"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T09:26:23+08:00"
+    },
+    {
+      "id": "hf-06430312c9b04542394d6872",
+      "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint",
+      "lastActivityAt": "2026-12-22T16:51:44.000Z",
+      "cardHash": "e8dd931aa4b4839392631fc73587c56d59bac6ef6a722265dd1b0ed955576521",
+      "cardSha": "e292b13ea282a014378690341719b143bbc6ec9c",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen-Image-2.1"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T09:26:23+08:00"
     }
   ]
 }

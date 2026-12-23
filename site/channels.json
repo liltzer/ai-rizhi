@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-23T04:48:49+08:00",
+  "generatedAt": "2026-12-23T09:15:56+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-23T04:48:30+08:00",
+      "checkedAt": "2026-12-23T09:15:42+08:00",
       "ok": true,
       "count": 28
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-23T04:48:34+08:00",
+      "checkedAt": "2026-12-23T09:15:47+08:00",
       "ok": true,
-      "count": 31
+      "count": 32
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-23T04:48:35+08:00",
+      "checkedAt": "2026-12-23T09:15:47+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-23T04:48:49+08:00",
+      "checkedAt": "2026-12-23T09:15:47+08:00",
       "ok": true,
-      "count": 27
+      "count": 31
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-23T04:48:49+08:00",
+      "checkedAt": "2026-12-23T09:15:56+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-23T04:48:49+08:00",
+      "checkedAt": "2026-12-23T09:15:56+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-23T04:48:49+08:00",
+      "checkedAt": "2026-12-23T09:15:56+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-23T04:48:49+08:00",
+      "checkedAt": "2026-12-23T09:15:56+08:00",
       "ok": true,
       "count": 38
     }
@@ -380,7 +380,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:45+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
       }
@@ -512,7 +512,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -534,7 +534,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -556,7 +556,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -578,7 +578,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:47+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -822,6 +822,72 @@
         "version": 1,
         "checkedAt": "2026-12-20T22:23:34+08:00",
         "pageDate": "2026-12-15",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d4c92d269d8101250fe458a0",
+      "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月23日电 综合报道，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T07:39:07+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:44+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-cb9f1f24f597df585c705d1f",
+      "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月23日电 综合外媒报道，美国企业家马斯克旗下美国太空探索技术公司(SpaceX)“星舰”飞船22日返回位于得克萨斯州的发射基地，最终被发射塔机械臂捕获回收，完成了第16次试飞任务。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T07:35:19+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:43+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-78a7d82d84b43f6d7b4abbce",
+      "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社莫斯科12月22日电 俄罗斯总统普京22日在圣彼得堡举行的欧亚经济联盟最高权力机构欧亚经济委员会最高理事会会议上表示，今年联盟成员国间贸易总额预计将突破1000亿美元大关。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:50:34+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:43+08:00",
+        "pageDate": "2026-12-23",
         "basis": "attributed"
       }
     },
@@ -1254,7 +1320,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:24:59+08:00",
+        "checkedAt": "2026-12-23T09:15:45+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1276,7 +1342,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:45+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -1320,7 +1386,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:45+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1342,7 +1408,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1364,7 +1430,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:00+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1386,7 +1452,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:01+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1408,7 +1474,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:01+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1452,51 +1518,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:01+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-e371b889d6a0db677f9d73af",
-      "title": "菲律宾副总统莎拉遭弹劾 永久取消担任公职资格",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社马尼拉12月17日电(记者 周璟)菲律宾参议院弹劾法庭17日裁定，副总统莎拉·杜特尔特弹劾案罪名成立。根据菲律宾宪法，莎拉被免去副总统职务，并被永久取消担任公职的资格。",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T21:15:10+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750625.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-22T08:25:01+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-139f2ee4fd52f108d53ff5b2",
-      "title": "菲律宾央行连续第五次加息 基准利率升至5.75%",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社马尼拉12月17日电(记者 周璟)菲律宾中央银行17日宣布，将基准利率上调25个基点至5.75%，这是该行连续第五次加息，旨在遏制通胀压力。",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T21:13:34+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-22T08:25:01+08:00",
+        "checkedAt": "2026-12-23T09:15:46+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1694,7 +1716,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T01:51:04+08:00",
+        "checkedAt": "2026-12-23T09:15:45+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       }
@@ -1912,6 +1934,116 @@
       ]
     },
     {
+      "id": "section-876c713ddf93ac1e6b3013d7",
+      "title": "《神鬼寓言》重启版情报汇总 高级版最多可提前五天游玩",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "由Playground Games开发的《神鬼寓言》重启作几经延期，现已定于2027年2月23日登陆PC、Xbox Series X|S和PS5。PC版将通过Steam和Xbox应用发售。这也是该系列首次登陆索尼主机。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T07:44:09+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963988.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:46+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-8810a68538c7f3774327ebb6",
+      "title": "外媒认为Steam抢先体验已成为游戏开发常态",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Steam推出抢先体验计划13年后，这种模式已经成了游戏开发的常规做法。2026年，Mega Crit的《杀戮尖塔2》和Unknown World的《深海迷航2：异星水域》刚进入抢先体验阶段，销量就达到了数百万份。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T06:26:34+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963985.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:48+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-bc1dd5d037d8271e2a1cdd90",
+      "title": "《影之刃零》首发72小时销量超400万份 外媒分析热销原因",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "中国游戏工作室S-Game宣布，旗下动作角色扮演游戏《影之刃零》发售后72小时内销量突破400万份。这款游戏于2026年10月29日在PS5和PC上同步发售，是S-Game首款大型主机游戏。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:58:10+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963977.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:49+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-62a87c929e28fd9628a204ad",
+      "title": "《给他爱6》非官方PC移植项目遭GitHub封锁 团队称将继续开发",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Take-Two再次发起一波DMCA版权投诉，GitHub随后封锁了颇受欢迎的《给他爱6》非官方PC移植项目VODKA及其2400多个关联代码仓库。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:36:33+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963974.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:49+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d4fa75d5b1b4e9d9b2f27158",
+      "title": "《塞尔达传说》真人电影首支预告公开 加侬多夫等角色亮相",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "12月22日晚，任天堂在《塞尔达传说》电影专场直面会上公开了真人电影的首个正式预告，同时揭晓了加侬多夫、英帕等经典角色的扮演者及片中造型。首个预告： 预告展示了海拉鲁辽阔的草原、城堡和村落。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:05:16+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3963971.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T09:15:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-63fc540998c04a838c37d8c4",
       "title": "《传送门》首席设计师创立新工作室 首款游戏计划2027年公布",
       "company": "3DM 单机新闻",
@@ -2082,7 +2214,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:04+08:00",
+        "checkedAt": "2026-12-23T09:15:52+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2324,7 +2456,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:11+08:00",
+        "checkedAt": "2026-12-23T09:15:52+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -2368,7 +2500,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:13+08:00",
+        "checkedAt": "2026-12-23T09:15:53+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -2390,7 +2522,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:17+08:00",
+        "checkedAt": "2026-12-23T09:15:53+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -2412,7 +2544,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:17+08:00",
+        "checkedAt": "2026-12-23T09:15:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -2434,7 +2566,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:19+08:00",
+        "checkedAt": "2026-12-23T09:15:54+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -2456,7 +2588,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:21+08:00",
+        "checkedAt": "2026-12-23T09:15:55+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -2478,29 +2610,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T08:25:21+08:00",
-        "pageDate": "2026-12-17",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-c2cce34a084c56b7de34324f",
-      "title": "《魔法少女的魔女审判》Steam版更新延期至2027年1月至3月",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Acacia于2026年12月17日在X上宣布，《魔法少女的魔女审判》Steam版更新将从原定的2026年内推迟至2027年1月至3月。",
-      "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T15:43:57+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963515.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-22T08:25:23+08:00",
+        "checkedAt": "2026-12-23T09:15:56+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -3054,125 +3164,6 @@
       ]
     },
     {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-d54dcdc7d4293f86cd946bf3",
-      "title": "循环街区",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259411/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-70d03bd4ac8169593777abd5",
-      "title": "指尖谋杀",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259414/"
-        }
-      ],
-      "releaseDate": "2026-11-28"
-    },
-    {
       "id": "section-6b1aa7d4b00911c6b986c7e7",
       "title": "悲伤逆流成河",
       "company": "1905 电影网 · 热映",
@@ -3222,6 +3213,23 @@
         }
       ],
       "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
     },
     {
       "id": "section-9e24c43dedf2fade51332786",
@@ -3428,6 +3436,57 @@
       "releaseDate": "2026-11-27"
     },
     {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-d54dcdc7d4293f86cd946bf3",
+      "title": "循环街区",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259411/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -3445,6 +3504,23 @@
       "releaseDate": "2026-12-04"
     },
     {
+      "id": "section-70d03bd4ac8169593777abd5",
+      "title": "指尖谋杀",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259414/"
+        }
+      ],
+      "releaseDate": "2026-11-28"
+    },
+    {
       "id": "section-b8fb5d45f932e7db50279de1",
       "title": "大漠孤鹰",
       "company": "1905 电影网 · 热映",
@@ -3460,6 +3536,23 @@
         }
       ],
       "releaseDate": "2026-12-18"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -3528,6 +3621,23 @@
         }
       ],
       "releaseDate": "2026-11-28"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-58a578dcf9d3ae333dfa0015",
@@ -3936,6 +4046,70 @@
         }
       ],
       "releaseDate": "2027-04-17"
+    },
+    {
+      "id": "section-f887b121d4c73d97f3a531c4",
+      "title": "默音：木斯塘之月（中篇小说 节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《花城》2026年第6期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c418960-40852551.html"
+        }
+      ]
+    },
+    {
+      "id": "section-5949b3663447c8b727452b8f",
+      "title": "杨沁：蛾儿雪柳",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《当代人》2026年第12期。在中国作家网阅读小说。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1216/c422517-40852649.html"
+        }
+      ]
+    },
+    {
+      "id": "section-9dae4860e41687e8babe06db",
+      "title": "《四川文学》2026年第12期 | 蔡文华：“吃零供”饭",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "在中国作家网阅读小说。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1218/c424967-40853931.html"
+        }
+      ]
+    },
+    {
+      "id": "section-7be0fdf40e73001afaf78896",
+      "title": "肖克凡：时光的折痕（中篇小说 节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《人民文学》2026年第12期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1204/c418925-40845916.html"
+        }
+      ]
     },
     {
       "id": "section-7087c18463641d65c7f28a8c",
@@ -4787,58 +4961,57 @@
     }
   ],
   "review": {
-    "中国新闻网 · 时政": {
-      "examined": 55,
-      "kept": 28,
+    "PlayStation 官方博客": {
+      "examined": 10,
+      "kept": 5,
       "reasons": {
-        "reused": 20,
-        "low_priority": 9,
-        "duplicate": 1,
-        "limit": 9,
-        "no_second_report": 2,
-        "no_attribution": 3,
-        "unconfirmed_or_promo": 2,
-        "body_mismatch": 1
+        "reused": 4,
+        "date": 5
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 58,
-      "kept": 31,
+      "examined": 55,
+      "kept": 32,
       "reasons": {
-        "low_priority": 12,
-        "reused": 23,
-        "limit": 7,
+        "low_priority": 14,
+        "reused": 21,
+        "limit": 2,
         "no_attribution": 4,
-        "no_second_report": 2,
+        "no_second_report": 1,
+        "unconfirmed_or_promo": 2
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 52,
+      "kept": 28,
+      "reasons": {
+        "low_priority": 11,
+        "reused": 23,
+        "duplicate": 1,
+        "body_mismatch": 2,
+        "no_attribution": 5,
+        "no_second_report": 3,
         "unconfirmed_or_promo": 2
       }
     },
     "1905 电影网": {
-      "examined": 10,
+      "examined": 8,
       "kept": 5,
       "reasons": {
-        "date": 3,
+        "reused": 5,
+        "date": 1,
         "no_attribution": 1,
         "unconfirmed_or_promo": 1
       }
     },
     "3DM 单机新闻": {
-      "examined": 49,
-      "kept": 27,
+      "examined": 39,
+      "kept": 31,
       "reasons": {
-        "unconfirmed_or_promo": 1,
-        "reused": 20,
-        "limit": 10,
-        "no_attribution": 11
-      }
-    },
-    "PlayStation 官方博客": {
-      "examined": 10,
-      "kept": 5,
-      "reasons": {
-        "reused": 3,
-        "date": 5,
-        "cached_offline": 1
+        "limit": 3,
+        "reused": 18,
+        "no_attribution": 4,
+        "unconfirmed_or_promo": 1
       }
     }
   }
