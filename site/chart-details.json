@@ -472,7 +472,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T04:56:47+08:00"
+      "cardCheckedAt": "2026-12-23T15:57:46+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1555,43 +1555,6 @@
       "cardCheckedAt": "2026-12-23T04:56:47+08:00"
     },
     {
-      "id": "hf-88280861f6c8d91a0ffedb10",
-      "originalTitle": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "lastActivityAt": "2026-12-22T13:31:39.000Z",
-      "cardHash": "ea4f2d47414c29c7759f34b18cd104fe7aed1307be79e3d9d59d1f5120030068",
-      "cardSha": "d332e319c585a31e6fc90b5631b93f625c5537e7",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "gguf"
-        },
-        {
-          "label": "基于模型",
-          "value": "meta-models/Muse-Glimmer-1.5-30B"
-        }
-      ],
-      "profile": {
-        "plain": "处理图像和文本",
-        "sample": "给它一张图片和一段文字，得到对图片内容的描述和文字的生成。",
-        "purpose": "支持多模态输入的文本生成",
-        "summary": "该模型是基于Muse-Glimmer-1.5-30B的30B参数模型，通过GSQ和RCO技术实现非均匀量化，支持图像和文本输入，适用于多模态任务。模型以GGUF格式提供，适用于需要处理图像和文本的场景。",
-        "difference": "本版本基于Muse-Glimmer-1.5-30B模型，采用GSQ和RCO技术进行非均匀量化，每个张量分配不同的量化类型，以在总大小预算内优化精度。",
-        "example": "例如：输入一张图片和一段描述文本，模型会生成对图片内容的描述和基于文本的生成内容。",
-        "requirements": "需要llama.cpp支持，且需安装Muse Glimmer 1.5的视觉支持。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "ea4f2d47414c29c7759f34b18cd104fe7aed1307be79e3d9d59d1f5120030068",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-22T23:11:05+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T23:08:29+08:00",
-      "attemptedAt": "2026-12-22T23:08:34+08:00"
-    },
-    {
       "id": "hf-6f30200506c353bee924165b",
       "originalTitle": "Trelis/streaming-text-to-speech-1",
       "lastActivityAt": "2026-12-22T11:34:43.000Z",
@@ -1668,43 +1631,6 @@
       "attemptedAt": "2026-12-23T09:26:28+08:00"
     },
     {
-      "id": "hf-a52726f1eea6c0e446dd132c",
-      "originalTitle": "0ppxnhximxr/SnapRef-Moss-v4",
-      "lastActivityAt": "2026-12-22T14:53:18.000Z",
-      "cardHash": "3e26545ed154730e108a6e67fb697516ae822cad232859e9a1157710e5ceb37c",
-      "cardSha": "6f274820fce56ba6ab8cf9bc03b631057bd6de9f",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "基于模型",
-          "value": "OpenMOSS-Team/MOSS-Image-Base"
-        }
-      ],
-      "profile": {
-        "plain": "用于图像风格迁移",
-        "sample": "给一张人物照片，得到一个风格相似但细节不同的新图像",
-        "purpose": "实现图像风格的连续性与一致性",
-        "summary": "SnapRef Moss v4 是一个用于图像风格迁移的适配器，基于 MOSS-Image Base 模型。它允许用户在不同场景中保持角色一致性，或在多个图像之间切换风格。该适配器支持多种模式，如保持角色、切换角色或仅使用风格。其特色在于能够处理多个参考图像，并根据提示生成连贯的图像序列。",
-        "difference": "本版本采用 Safetensors 格式，适配框架为 diffusion-single-file，基于 OpenMOSS-Team/MOSS-Image-Base 模型，支持 FP32 和 FP8 两种精度模式，适用于 ComfyUI 环境。",
-        "example": "例如：使用 SnapRef Moss v4 适配器，将一张人物照片与另一张风格图结合，生成一个风格一致但细节不同的新图像。",
-        "requirements": "需要 ComfyUI 环境，适配器文件需放置在指定目录，且需确保基础模型 MOSS-Image Base 已正确加载。",
-        "start": "通过 ComfyUI 的节点系统加载适配器，然后拖拽工作流文件到画布中运行。",
-        "cardHash": "3e26545ed154730e108a6e67fb697516ae822cad232859e9a1157710e5ceb37c",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-23T09:28:55+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T09:26:23+08:00",
-      "attemptedAt": "2026-12-23T09:27:13+08:00"
-    },
-    {
       "id": "hf-5a09c79480f98af32455c118",
       "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint-Comfy",
       "lastActivityAt": "2026-12-22T13:09:05.000Z",
@@ -1749,6 +1675,89 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-23T09:26:23+08:00"
+    },
+    {
+      "id": "hf-bff5f40b6f176237f421d1a7",
+      "originalTitle": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "lastActivityAt": "2026-12-22T21:07:28.000Z",
+      "cardHash": "b522d3de9a912f5577586d09a3d025325dc47ef22f3f5f48c8a25c2501be860d",
+      "cardSha": "02631ea947c2548e52b520d72a8fe63d43804bf5",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "gguf"
+        },
+        {
+          "label": "基于模型",
+          "value": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      ],
+      "profile": {
+        "plain": "用于文本生成",
+        "sample": "给它一个文本输入，得到生成的文本输出。",
+        "purpose": "文本生成与推理",
+        "summary": "该模型是基于DeepSeek-V4.1-Flash-1214的非均匀量化版本，采用GGUF格式，支持多种量化级别，适用于文本生成和推理任务。模型基于稀疏专家混合模型，具有大参数量和长上下文窗口，适用于需要高精度和大容量的场景。",
+        "difference": "本版本采用非均匀量化，每个张量分配不同的量化类型，基于梯度搜索分配精度，符合总大小预算，文件格式为标准GGUF。",
+        "example": "例如：输入一段文本，模型生成对应的文本输出。",
+        "requirements": "需要llama.cpp版本支持DeepSeek-V4.1，并使用--ple选项。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "b522d3de9a912f5577586d09a3d025325dc47ef22f3f5f48c8a25c2501be860d",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-23T15:59:28+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T15:57:46+08:00",
+      "attemptedAt": "2026-12-23T15:57:50+08:00"
+    },
+    {
+      "id": "hf-a52726f1eea6c0e446dd132c",
+      "originalTitle": "0ppxnhximxr/SnapRef-Moss-v4",
+      "lastActivityAt": "2026-12-23T05:56:17.000Z",
+      "cardHash": "de9f072ce2001c01f06cea8bf90f82eae2ed0f3acadd28418ea95cba9e366ffa",
+      "cardSha": "b831182aa1b56c28ffc287b8c5720cfcd46775cd",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "基于模型",
+          "value": "OpenMOSS-Team/MOSS-Image-Base"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T15:57:46+08:00"
+    },
+    {
+      "id": "hf-c4a5e7a16c212f47f13a6e80",
+      "originalTitle": "adirik/prism-flux2-klein-4B",
+      "lastActivityAt": "2026-12-22T15:37:28.000Z",
+      "cardHash": "c1f59f0cbcd34c649a821dd8a2ebc9c6d051a62101cf7435f79c519ce1dd54f0",
+      "cardSha": "5a67a4db80d298b3ef9d2db0d8d12fa445259118",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffsynth"
+        },
+        {
+          "label": "基于模型",
+          "value": "black-forest-labs/FLUX.2-klein-base-4B"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-23T15:57:46+08:00"
     }
   ]
 }

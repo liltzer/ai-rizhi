@@ -1,56 +1,166 @@
 {
-  "generatedAt": "2026-12-23T09:15:56+08:00",
+  "generatedAt": "2026-12-23T15:48:12+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-23T09:15:42+08:00",
+      "checkedAt": "2026-12-23T15:47:57+08:00",
       "ok": true,
-      "count": 28
+      "count": 33
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-23T09:15:47+08:00",
+      "checkedAt": "2026-12-23T15:48:00+08:00",
       "ok": true,
-      "count": 32
+      "count": 37
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-23T09:15:47+08:00",
+      "checkedAt": "2026-12-23T15:48:01+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-23T09:15:47+08:00",
+      "checkedAt": "2026-12-23T15:48:01+08:00",
       "ok": true,
-      "count": 31
+      "count": 34
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-23T09:15:56+08:00",
+      "checkedAt": "2026-12-23T15:48:12+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-23T09:15:56+08:00",
+      "checkedAt": "2026-12-23T15:48:12+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-23T09:15:56+08:00",
+      "checkedAt": "2026-12-23T15:48:12+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-23T09:15:56+08:00",
+      "checkedAt": "2026-12-23T15:48:12+08:00",
       "ok": true,
       "count": 38
     }
   ],
   "articles": [
+    {
+      "id": "section-2bd398e10bc2939fc9be4580",
+      "title": "李强将出席澜沧江—湄公河合作第五次领导人会议 外交部介绍会议期待",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月23日电 (记者 曾玥)中国外交部发言人23日宣布：澜沧江—湄公河合作第五次领导人会议将于12月27日至29日在广西桂林举行。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T15:40:22+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753518.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:58+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-3a3b5094d9c86da5d15465d1",
+      "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "外交部发言人宣布：",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T15:09:26+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753502.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-38563da20ea0f521179fb2d3",
+      "title": "国台办：两岸的事是家里事，应由家里人商量着办",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 (记者 徐雪莹 朱贺)台湾一项民调结果显示，44.2%的民众支持“台湾应主动争取跟大陆谈判”，超过不同意的比例。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T15:02:24+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753472.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-445513fd76047cdd096c7120",
+      "title": "王沪宁对柬埔寨进行正式友好访问",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问，在金边分别同柬国王西哈莫尼、国会主席昆索达莉、首相洪玛奈会见，同柬人民党主席…",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:47:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753453.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d37fef8af32355c48e92a381",
+      "title": "国台办：两岸服务业优势互补理应合作共赢",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 (徐雪莹 王朝东)台湾商业总会理事长许舒博近日表示，台湾服务业不必跟着科技业抢攻美国，两岸也是布局重心。国务院台办发言人张晗23日在北京应询指出，两岸服务业优势互补，理应合作共赢。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:37:06+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753439.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-8001a541bf9ceaa25b7b2728",
       "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
@@ -200,7 +310,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:47:59+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -222,7 +332,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:48:00+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -644,7 +754,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:51+08:00",
+        "checkedAt": "2026-12-23T15:48:00+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -666,7 +776,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:51+08:00",
+        "checkedAt": "2026-12-23T15:48:00+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -826,6 +936,142 @@
       }
     },
     {
+      "id": "section-258457f1269725ead9c3fc43",
+      "title": "菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网马尼拉12月23日电 菲律宾火山地震研究所22日晚将该国中部坎拉翁火山警戒级别由2级上调至3级，警告火山岩浆活动加剧，岩浆喷发风险上升，可能对火山周边社区构成生命威胁。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:51:11+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753475.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:58+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-1b355b4188bd1082a6716266",
+      "title": "泽连斯基公布乌克兰驻美英法三国大使拟任人选",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月23日电 据路透社报道，乌克兰总统泽连斯基22日表示，在大范围外交人事调整框架下，他拟提名驻挪威大使阿列克西#12539;哈夫里什出任乌克兰驻美大使，此次调整已任命十余名驻外新大使。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:45:36+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:58+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-2cc72b8107d37034a14f8cbe",
+      "title": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网北京12月23日电 利马消息：秘鲁经济和财政部长埃尔默·库巴当地时间22日表示，受厄尔尼诺现象影响，秘鲁今年渔业预计萎缩40.5%，创1972年以来最大跌幅。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:31:31+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:58+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7349fb2dba3d77190f2c14f3",
+      "title": "与特朗普通话后 泽连斯基预计乌克兰将获新一批防空弹药",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月23日电 据路透社22日报道，乌克兰总统泽连斯基表示，在与美国总统特朗普通话后，乌克兰预计将在近期获得新一批关键防空弹药。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:15:48+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-590b773723b3394687f50156",
+      "title": "巴西就1964年军政府时期9名中国公民遭迫害正式道歉",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社圣保罗12月22日电 巴西高等军事法院和司法与公共安全部22日在巴西利亚就9名中国公民于1964年遭军政府逮捕、监禁并于次年被驱逐一事，向9名受害者及其家人正式道歉，并向中国驻巴西大使祝青桥递交道歉文书。(完)",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T13:26:07+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261223/30d16f15cd2e4ab696a37a25176f23c7/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-8a17937d22a6a19fd7207510",
+      "title": "日本反核团体抗议新版“安保三文件” 要求政府立即撤回",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月23日电 近日，日本政府通过新版“安保三文件”，持续引发日本各界的广泛担忧和反对。“禁止原子弹氢弹爆炸日本协议会”(原水协)21日在其官网发表抗议声明，要求政府立即撤回新版“安保三文件”。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T13:17:11+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753407.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:47:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-d4c92d269d8101250fe458a0",
       "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
       "company": "中国新闻网 · 国际",
@@ -860,28 +1106,6 @@
         {
           "title": "中国新闻网 · 国际",
           "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:43+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-78a7d82d84b43f6d7b4abbce",
-      "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社莫斯科12月22日电 俄罗斯总统普京22日在圣彼得堡举行的欧亚经济联盟最高权力机构欧亚经济委员会最高理事会会议上表示，今年联盟成员国间贸易总额预计将突破1000亿美元大关。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T05:50:34+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml"
         }
       ],
       "review": {
@@ -974,7 +1198,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:48:00+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -996,7 +1220,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:48:00+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1018,7 +1242,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:50+08:00",
+        "checkedAt": "2026-12-23T15:48:01+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1062,7 +1286,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:50+08:00",
+        "checkedAt": "2026-12-23T15:48:01+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1496,7 +1720,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:51+08:00",
+        "checkedAt": "2026-12-23T15:48:01+08:00",
         "pageDate": "2026-12-18",
         "basis": "attributed"
       }
@@ -1540,7 +1764,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:52+08:00",
+        "checkedAt": "2026-12-23T15:48:01+08:00",
         "pageDate": "2026-12-17",
         "basis": "attributed"
       }
@@ -1650,7 +1874,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:47:59+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       }
@@ -1672,7 +1896,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:47:59+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       }
@@ -1694,7 +1918,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:49+08:00",
+        "checkedAt": "2026-12-23T15:47:59+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       }
@@ -1934,6 +2158,94 @@
       ]
     },
     {
+      "id": "section-5bd1dd95005c6780793d3fec",
+      "title": "射击游戏《鸽子特工》免费登陆Steam 玩家混入鸽群寻找对手",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "2026年12月12日，G4H在Steam上免费推出了由个人游戏开发者Mr Anderson制作的PC游戏《鸽子特工》。这款游戏不支持日语。《鸽子特工》是一款在线对战射击游戏。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T15:41:31+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964029.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:48:01+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-e76ac9eff631d76f609e2aa3",
+      "title": "喜欢猫又想动动脑子？5款Steam猫咪游戏推荐",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Steam 上的猫咪游戏很多，有的负责可爱，有的负责冒险。这篇只挑一类：有猫，还要稍微动点脑子，下班后玩一会儿不累，想通了又挺有成就感。下面 5 款都支持简体中文，从最轻松的找猫，到要边推理边搭牌组的都有。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T15:20:25+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964031.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:48:03+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-b313b08c439c2b10b94df329",
+      "title": "索尼关税退款案胜诉 Epic限制模型训练 前《命运》设计师谈反馈偏差",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "索尼在一起关税退款诉讼中胜诉，法官裁定PlayStation无须将索尼获得的关税退款转交给玩家。Epic Games也更新了服务条款，限制玩家使用旗下内容训练生成式模型。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T14:13:25+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964017.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:48:04+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-335e471f5fc995d9d7bcf7bd",
+      "title": "玩家实测SteamOS 3.10预览版：RTX 4060无需另装驱动即可运行游戏",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "一名玩家在搭载英伟达GeForce RTX 4060显卡的电脑上测试了SteamOS 3.10预览版。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T11:18:01+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964007.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T15:48:06+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-876c713ddf93ac1e6b3013d7",
       "title": "《神鬼寓言》重启版情报汇总 高级版最多可提前五天游玩",
       "company": "3DM 单机新闻",
@@ -2022,28 +2334,6 @@
       }
     },
     {
-      "id": "section-d4fa75d5b1b4e9d9b2f27158",
-      "title": "《塞尔达传说》真人电影首支预告公开 加侬多夫等角色亮相",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "12月22日晚，任天堂在《塞尔达传说》电影专场直面会上公开了真人电影的首个正式预告，同时揭晓了加侬多夫、英帕等经典角色的扮演者及片中造型。首个预告： 预告展示了海拉鲁辽阔的草原、城堡和村落。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T05:05:16+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963971.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:51+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "section-63fc540998c04a838c37d8c4",
       "title": "《传送门》首席设计师创立新工作室 首款游戏计划2027年公布",
       "company": "3DM 单机新闻",
@@ -2060,7 +2350,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:52+08:00",
+        "checkedAt": "2026-12-23T15:48:06+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2082,7 +2372,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:53+08:00",
+        "checkedAt": "2026-12-23T15:48:09+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2104,7 +2394,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:53+08:00",
+        "checkedAt": "2026-12-23T15:48:08+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2126,7 +2416,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:55+08:00",
+        "checkedAt": "2026-12-23T15:48:10+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2148,7 +2438,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:55+08:00",
+        "checkedAt": "2026-12-23T15:48:10+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2170,7 +2460,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:57+08:00",
+        "checkedAt": "2026-12-23T15:48:11+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2192,7 +2482,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T14:59:57+08:00",
+        "checkedAt": "2026-12-23T15:48:12+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -3164,6 +3454,142 @@
       ]
     },
     {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-4b4e69231f1c65868c3071d1",
+      "title": "偷偷藏不住",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258988/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-d54dcdc7d4293f86cd946bf3",
+      "title": "循环街区",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259411/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
+    },
+    {
+      "id": "section-70d03bd4ac8169593777abd5",
+      "title": "指尖谋杀",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259414/"
+        }
+      ],
+      "releaseDate": "2026-11-28"
+    },
+    {
       "id": "section-6b1aa7d4b00911c6b986c7e7",
       "title": "悲伤逆流成河",
       "company": "1905 电影网 · 热映",
@@ -3215,23 +3641,6 @@
       "releaseDate": "2026-12-04"
     },
     {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
-    },
-    {
       "id": "section-9e24c43dedf2fade51332786",
       "title": "火拼",
       "company": "1905 电影网 · 热映",
@@ -3281,23 +3690,6 @@
         }
       ],
       "releaseDate": "2026-11-28"
-    },
-    {
-      "id": "section-4b4e69231f1c65868c3071d1",
-      "title": "偷偷藏不住",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258988/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-2790f1d13cac1a42e27de5d5",
@@ -3436,57 +3828,6 @@
       "releaseDate": "2026-11-27"
     },
     {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-d54dcdc7d4293f86cd946bf3",
-      "title": "循环街区",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259411/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -3504,23 +3845,6 @@
       "releaseDate": "2026-12-04"
     },
     {
-      "id": "section-70d03bd4ac8169593777abd5",
-      "title": "指尖谋杀",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259414/"
-        }
-      ],
-      "releaseDate": "2026-11-28"
-    },
-    {
       "id": "section-b8fb5d45f932e7db50279de1",
       "title": "大漠孤鹰",
       "company": "1905 电影网 · 热映",
@@ -3536,23 +3860,6 @@
         }
       ],
       "releaseDate": "2026-12-18"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -3621,23 +3928,6 @@
         }
       ],
       "releaseDate": "2026-11-28"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-58a578dcf9d3ae333dfa0015",
@@ -3725,23 +4015,6 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-58195f1181b087edbd9d05e3",
-      "title": "林冲：风雪山神庙",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259447/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-31c8dfc3806a62a23d49181a",
       "title": "愤怒的小鸟3",
       "company": "1905 电影网 · 片单",
@@ -3822,6 +4095,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259434/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-58195f1181b087edbd9d05e3",
+      "title": "林冲：风雪山神庙",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259447/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4965,33 +5255,8 @@
       "examined": 10,
       "kept": 5,
       "reasons": {
-        "reused": 4,
+        "reused": 2,
         "date": 5
-      }
-    },
-    "中国新闻网 · 国际": {
-      "examined": 55,
-      "kept": 32,
-      "reasons": {
-        "low_priority": 14,
-        "reused": 21,
-        "limit": 2,
-        "no_attribution": 4,
-        "no_second_report": 1,
-        "unconfirmed_or_promo": 2
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 52,
-      "kept": 28,
-      "reasons": {
-        "low_priority": 11,
-        "reused": 23,
-        "duplicate": 1,
-        "body_mismatch": 2,
-        "no_attribution": 5,
-        "no_second_report": 3,
-        "unconfirmed_or_promo": 2
       }
     },
     "1905 电影网": {
@@ -5004,14 +5269,36 @@
         "unconfirmed_or_promo": 1
       }
     },
-    "3DM 单机新闻": {
-      "examined": 39,
-      "kept": 31,
+    "中国新闻网 · 时政": {
+      "examined": 58,
+      "kept": 33,
       "reasons": {
+        "low_priority": 11,
+        "limit": 8,
+        "duplicate": 1,
+        "reused": 24,
+        "no_attribution": 5
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 60,
+      "kept": 37,
+      "reasons": {
+        "low_priority": 16,
         "limit": 3,
-        "reused": 18,
-        "no_attribution": 4,
+        "reused": 26,
+        "no_attribution": 1,
+        "no_second_report": 2,
         "unconfirmed_or_promo": 1
+      }
+    },
+    "3DM 单机新闻": {
+      "examined": 38,
+      "kept": 34,
+      "reasons": {
+        "reused": 24,
+        "no_attribution": 3,
+        "limit": 1
       }
     }
   }
