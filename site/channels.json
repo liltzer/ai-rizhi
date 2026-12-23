@@ -1,56 +1,210 @@
 {
-  "generatedAt": "2026-12-23T15:48:12+08:00",
+  "generatedAt": "2026-12-23T23:43:16+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-23T15:47:57+08:00",
+      "checkedAt": "2026-12-23T23:42:49+08:00",
       "ok": true,
-      "count": 33
+      "count": 35
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-23T15:48:00+08:00",
+      "checkedAt": "2026-12-23T23:42:55+08:00",
       "ok": true,
       "count": 37
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-23T15:48:01+08:00",
+      "checkedAt": "2026-12-23T23:42:55+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-23T15:48:01+08:00",
+      "checkedAt": "2026-12-23T23:42:55+08:00",
       "ok": true,
       "count": 34
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-23T15:48:12+08:00",
+      "checkedAt": "2026-12-23T23:43:16+08:00",
       "ok": true,
       "count": 5
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-23T15:48:12+08:00",
+      "checkedAt": "2026-12-23T23:43:16+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-23T15:48:12+08:00",
+      "checkedAt": "2026-12-23T23:43:16+08:00",
       "ok": true,
       "count": 23
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-23T15:48:12+08:00",
+      "checkedAt": "2026-12-23T23:43:16+08:00",
       "ok": true,
       "count": 38
     }
   ],
   "articles": [
+    {
+      "id": "section-0a05c19ce2e3a7ab8bc623ed",
+      "title": "中国发起并举办首次余震预测技术国际大赛",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T22:20:15+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:50+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-5adf3cc55fb58b92f74c696b",
+      "title": "国台办回应特朗普近期涉台表态等热点",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 (徐雪莹 王朝东)国务院台办23日在北京举行例行新闻发布会，发言人张晗就美国总统特朗普近期涉台表态等热点答记者问。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T22:09:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753720.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:50+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-1485dbee89b0f7f2d83d4b41",
+      "title": "太空梦想无国界——记三名中外航天员天外归来首次亮相",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 题：太空梦想无国界——记三名中外航天员天外归来首次亮相",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:53:38+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753788.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d106e86cc2c6053e780c0c03",
+      "title": "中外联合飞行，航天员张志远：真切感受到“同一个世界、同一个梦想”",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月23日电(记者 袁秀月)“在返回的途中，我透过飞船舷窗，再一次眺望宇宙、俯瞰地球，在我心里突然有一种特别奇特的感觉，我感觉我们三人就像是在大漠中涉足远行的丝路商队，遨游的神舟飞船就像是大洋中驶向彼岸的友谊…",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:48:15+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753776.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-0da9461e4ac44358c4270f6e",
+      "title": "中国载人航天工程首位外籍航天员谈首飞感受：亲历这段历史是毕生无上荣光",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月23日电(记者 袁秀月)“航天探索属于全人类，亲历这段历史是我毕生无上荣光。”在12月23日的国新办中外记者见面会上，中国载人航天工程首位外籍航天员穆罕默德·齐尚·阿里这样分享首飞感受。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:47:17+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753775.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-6531dd48e2a094f0de1d26ea",
+      "title": "从太空首次落泪到最珍贵的生日礼物，航天员黎家盈谈到这些信",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 (马帅莎 刘梦青)第一次在太空掉眼泪、在太空收到最珍贵的生日礼物……23日，神舟二十三号飞行任务乘组航天员黎家盈返回地球后首次公开亮相，在北京讲述在轨期间令她印象深刻的来信。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:43:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753750.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:52+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-8f2e1e51fa1159a60441e5e0",
+      "title": "不止樱桃、番茄、小麦，天宫“菜篮子”品种将继续丰富扩大",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月23日电 (马帅莎 刘梦青)中国载人航天工程航天员系统副总指挥卞强23日在北京表示，当前中国空间站“太空菜园”里的各类植物长势稳定、收获丰硕。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:36:28+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753751.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:53+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-2bd398e10bc2939fc9be4580",
       "title": "李强将出席澜沧江—湄公河合作第五次领导人会议 外交部介绍会议期待",
@@ -74,94 +228,6 @@
       }
     },
     {
-      "id": "section-3a3b5094d9c86da5d15465d1",
-      "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "外交部发言人宣布：",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T15:09:26+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753502.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-38563da20ea0f521179fb2d3",
-      "title": "国台办：两岸的事是家里事，应由家里人商量着办",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月23日电 (记者 徐雪莹 朱贺)台湾一项民调结果显示，44.2%的民众支持“台湾应主动争取跟大陆谈判”，超过不同意的比例。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T15:02:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753472.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-445513fd76047cdd096c7120",
-      "title": "王沪宁对柬埔寨进行正式友好访问",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月23日电 应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问，在金边分别同柬国王西哈莫尼、国会主席昆索达莉、首相洪玛奈会见，同柬人民党主席…",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T14:47:16+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753453.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-d37fef8af32355c48e92a381",
-      "title": "国台办：两岸服务业优势互补理应合作共赢",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月23日电 (徐雪莹 王朝东)台湾商业总会理事长许舒博近日表示，台湾服务业不必跟着科技业抢攻美国，两岸也是布局重心。国务院台办发言人张晗23日在北京应询指出，两岸服务业优势互补，理应合作共赢。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T14:37:06+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753439.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "section-8001a541bf9ceaa25b7b2728",
       "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
       "company": "中国新闻网 · 时政",
@@ -178,7 +244,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:48+08:00",
+        "checkedAt": "2026-12-23T23:42:52+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -200,7 +266,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:48+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -222,7 +288,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:49+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -244,7 +310,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:49+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -376,7 +442,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:51+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -398,7 +464,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:51+08:00",
+        "checkedAt": "2026-12-23T23:42:54+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -420,7 +486,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:51+08:00",
+        "checkedAt": "2026-12-23T23:42:54+08:00",
         "pageDate": "2026-12-21",
         "basis": "coverage",
         "reference": {
@@ -446,29 +512,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:51+08:00",
-        "pageDate": "2026-12-21",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-0f0eb24dcbc6a0b6050e360d",
-      "title": "中国成功发射卫星互联网低轨32组卫星",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月21日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月21日8时46分，中国在海南商业航天发射场使用长征八号甲运载火箭，将卫星互联网低轨32组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满…",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T12:03:41+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752295.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-22T22:55:52+08:00",
+        "checkedAt": "2026-12-23T23:42:54+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -936,6 +980,164 @@
       }
     },
     {
+      "id": "section-77270750a2f294254a44484e",
+      "title": "吉尔吉斯斯坦总统选举竞选活动启动 扎帕罗夫等9人参选",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社阿斯塔纳12月23日电 比什凯克消息：吉尔吉斯斯坦中央选举委员会当地时间23日宣布，该国总统选举竞选活动当天正式启动。包括现任总统扎帕罗夫在内的9名候选人获准参选。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:59:54+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753813.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:50+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-b9c5f1df322ab6b974313f7d",
+      "title": "马来西亚国防部长宣布将辞职",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社吉隆坡12月23日电 (记者 刘育英)马来西亚马来民族统一机构(巫统)副主席兼国防部长穆罕默德·哈立德·努尔丁23日宣布，将于24日辞去国防部长职务，他同时明确拒绝接受副总理任命。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T21:58:44+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753790.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:50+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ea32a84203c6684858c90436",
+      "title": "日本新“安保三文件”，为扩军备战猛踩油门",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "日本政府18日召开内阁会议，正式通过新修订的《国家安全保障战略》等“安保三文件”。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T16:48:34+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-430a84f63dae083248726e5c",
+      "title": "维森特·索托出任菲律宾副总统",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社马尼拉12月23日电 (记者 周璟)菲律宾国会参众两院23日分别通过决议，确认参议员维森特·索托出任副总统，接替此前遭弹劾定罪并被免职的莎拉·杜特尔特。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T16:44:30+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753558.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-0f0ccc25b470fe831b5c23a9",
+      "title": "韩国计划将央行等174家机构迁离首都",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社首尔12月23日电 (记者 金旭)韩国政府当地时间23日公布第二轮公共机构向地方迁移的计划。韩国中央银行韩国银行、大韩贸易投资振兴公社在内的174家机构将搬离首尔，迁往韩国地方城市。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T16:43:46+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261223/7b183f18b57541b98872099463d21aba/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-84ff5302f6916de2dcbd3ee3",
+      "title": "韩国公布公共机构迁移计划：174家机构将迁离首尔",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月23日电 据韩联社报道，当地时间23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T16:26:13+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753584.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-e822fa8a790bdde213bcb986",
+      "title": "全球媒体聚焦丨欧媒总编：中欧合作远胜保护主义",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "近日，欧洲媒体《欧盟记者》刊发该集团总编辑科林·史蒂文斯的评论文章，题为《2026年中国经济：韧性、创新与高质量发展新时代》。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T16:17:54+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753550.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:51+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-258457f1269725ead9c3fc43",
       "title": "菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级",
       "company": "中国新闻网 · 国际",
@@ -953,164 +1155,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-23T15:47:58+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-1b355b4188bd1082a6716266",
-      "title": "泽连斯基公布乌克兰驻美英法三国大使拟任人选",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月23日电 据路透社报道，乌克兰总统泽连斯基22日表示，在大范围外交人事调整框架下，他拟提名驻挪威大使阿列克西#12539;哈夫里什出任乌克兰驻美大使，此次调整已任命十余名驻外新大使。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T14:45:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:58+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-2cc72b8107d37034a14f8cbe",
-      "title": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网北京12月23日电 利马消息：秘鲁经济和财政部长埃尔默·库巴当地时间22日表示，受厄尔尼诺现象影响，秘鲁今年渔业预计萎缩40.5%，创1972年以来最大跌幅。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T14:31:31+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:58+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-7349fb2dba3d77190f2c14f3",
-      "title": "与特朗普通话后 泽连斯基预计乌克兰将获新一批防空弹药",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月23日电 据路透社22日报道，乌克兰总统泽连斯基表示，在与美国总统特朗普通话后，乌克兰预计将在近期获得新一批关键防空弹药。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T14:15:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-590b773723b3394687f50156",
-      "title": "巴西就1964年军政府时期9名中国公民遭迫害正式道歉",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社圣保罗12月22日电 巴西高等军事法院和司法与公共安全部22日在巴西利亚就9名中国公民于1964年遭军政府逮捕、监禁并于次年被驱逐一事，向9名受害者及其家人正式道歉，并向中国驻巴西大使祝青桥递交道歉文书。(完)",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T13:26:07+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261223/30d16f15cd2e4ab696a37a25176f23c7/c.html"
-        }
-      }
-    },
-    {
-      "id": "section-8a17937d22a6a19fd7207510",
-      "title": "日本反核团体抗议新版“安保三文件” 要求政府立即撤回",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月23日电 近日，日本政府通过新版“安保三文件”，持续引发日本各界的广泛担忧和反对。“禁止原子弹氢弹爆炸日本协议会”(原水协)21日在其官网发表抗议声明，要求政府立即撤回新版“安保三文件”。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T13:17:11+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753407.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T15:47:59+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-d4c92d269d8101250fe458a0",
-      "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月23日电 综合报道，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T07:39:07+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:44+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-cb9f1f24f597df585c705d1f",
-      "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月23日电 综合外媒报道，美国企业家马斯克旗下美国太空探索技术公司(SpaceX)“星舰”飞船22日返回位于得克萨斯州的发射基地，最终被发射塔机械臂捕获回收，完成了第16次试飞任务。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T07:35:19+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:43+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -1176,7 +1220,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:49+08:00",
+        "checkedAt": "2026-12-23T23:42:52+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1264,7 +1308,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:50+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1426,7 +1470,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:51+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-21",
         "basis": "coverage",
         "reference": {
@@ -1452,7 +1496,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:51+08:00",
+        "checkedAt": "2026-12-23T23:42:53+08:00",
         "pageDate": "2026-12-21",
         "basis": "coverage",
         "reference": {
@@ -1478,7 +1522,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:53+08:00",
+        "checkedAt": "2026-12-23T23:42:54+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2158,6 +2202,72 @@
       ]
     },
     {
+      "id": "section-4b540d5d86c486c0d4466a29",
+      "title": "《独自游戏》Steam试玩版上线 较展会版新增剧情和新手模式",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Drecom旗下独立游戏工作室「Drecom Creators Studio」宣布，《独自游戏》试玩版今天（23日）在Steam平台上线，并确认实力派声优小见川千明将参与配音。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T20:56:42+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964071.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:56+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-491c76bb17dba029f9012ac9",
+      "title": "V更新Proton Experimental 修复Steam Frame游戏问题及《地铁：归来》卡顿",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "V社送上了一份节日小礼物，推出了新版Proton Experimental，供玩家试用。这次更新于12月22日推出，上一次更新是在12月11日。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T20:41:35+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964070.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:59+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-34b2276bbf63980af665b6e8",
+      "title": "《灵魂能力2》民间增强模组发布 三大主机版专属角色齐聚",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "由程序员dcooper牵头的民间团队历时近五年，推出了南梦宫格斗游戏《灵魂能力2》的增强模组《灵魂能力2 Plus》V.1。",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T18:35:15+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964020.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:43:02+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-5bd1dd95005c6780793d3fec",
       "title": "射击游戏《鸽子特工》免费登陆Steam 玩家混入鸽群寻找对手",
       "company": "3DM 单机新闻",
@@ -2263,72 +2373,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-23T09:15:46+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-8810a68538c7f3774327ebb6",
-      "title": "外媒认为Steam抢先体验已成为游戏开发常态",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Steam推出抢先体验计划13年后，这种模式已经成了游戏开发的常规做法。2026年，Mega Crit的《杀戮尖塔2》和Unknown World的《深海迷航2：异星水域》刚进入抢先体验阶段，销量就达到了数百万份。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T06:26:34+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963985.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:48+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-bc1dd5d037d8271e2a1cdd90",
-      "title": "《影之刃零》首发72小时销量超400万份 外媒分析热销原因",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "中国游戏工作室S-Game宣布，旗下动作角色扮演游戏《影之刃零》发售后72小时内销量突破400万份。这款游戏于2026年10月29日在PS5和PC上同步发售，是S-Game首款大型主机游戏。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T05:58:10+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963977.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:49+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-62a87c929e28fd9628a204ad",
-      "title": "《给他爱6》非官方PC移植项目遭GitHub封锁 团队称将继续开发",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Take-Two再次发起一波DMCA版权投诉，GitHub随后封锁了颇受欢迎的《给他爱6》非官方PC移植项目VODKA及其2400多个关联代码仓库。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T05:36:33+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963974.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-23T09:15:49+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2658,7 +2702,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:56:08+08:00",
+        "checkedAt": "2026-12-23T23:43:12+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2680,7 +2724,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:56:10+08:00",
+        "checkedAt": "2026-12-23T23:43:14+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2724,7 +2768,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:56:11+08:00",
+        "checkedAt": "2026-12-23T23:43:13+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
       }
@@ -2768,7 +2812,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:56:11+08:00",
+        "checkedAt": "2026-12-23T23:43:16+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -5255,7 +5299,7 @@
       "examined": 10,
       "kept": 5,
       "reasons": {
-        "reused": 2,
+        "reused": 5,
         "date": 5
       }
     },
@@ -5269,36 +5313,37 @@
         "unconfirmed_or_promo": 1
       }
     },
-    "中国新闻网 · 时政": {
-      "examined": 58,
-      "kept": 33,
-      "reasons": {
-        "low_priority": 11,
-        "limit": 8,
-        "duplicate": 1,
-        "reused": 24,
-        "no_attribution": 5
-      }
-    },
     "中国新闻网 · 国际": {
-      "examined": 60,
+      "examined": 61,
       "kept": 37,
       "reasons": {
-        "low_priority": 16,
-        "limit": 3,
-        "reused": 26,
-        "no_attribution": 1,
-        "no_second_report": 2,
-        "unconfirmed_or_promo": 1
+        "low_priority": 11,
+        "reused": 32,
+        "limit": 10,
+        "no_second_report": 1,
+        "no_attribution": 2
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 63,
+      "kept": 35,
+      "reasons": {
+        "low_priority": 14,
+        "limit": 10,
+        "duplicate": 1,
+        "reused": 24,
+        "no_attribution": 3
       }
     },
     "3DM 单机新闻": {
-      "examined": 38,
+      "examined": 46,
       "kept": 34,
       "reasons": {
-        "reused": 24,
-        "no_attribution": 3,
-        "limit": 1
+        "unconfirmed_or_promo": 1,
+        "limit": 4,
+        "reused": 30,
+        "no_attribution": 6,
+        "no_second_report": 1
       }
     }
   }

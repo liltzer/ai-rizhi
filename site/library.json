@@ -1,8 +1,357 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-23T15:47:56+08:00",
+  "exportedAt": "2026-12-23T23:42:47+08:00",
   "articles": [
+    {
+      "id": "rss-46d3bd0fe4cbf94873347355",
+      "title": "b13663",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T23:42:30+08:00",
+      "summary": "vulkan: use larger mul_mat_vec workgroups for 8-bit and 16-bit weights on AMD RDNA3 ( #35000 ) vulkan: use larger mul_mat_vec workgroups for 8-bit and 16-bit weights on AMD RDNA3 On RDNA3 the larger workgroup speeds up the few-row mat-vecs of Q8_0, F16 and BF16 weights on the dequant path. Other types, the q8_1 path and MUL_MAT_ID keep the single-subgroup workgroup, since there the larger one was slower. Assisted-by: Claude Code Signed-off-by: Van Lee vanlee.araujo@gmail.com retune and expand covered types Signed-off-by: Van Lee vanlee.araujo@gmail.com Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.app Attestations: ht",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13663"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-7597179fc7ccf556714a8c52",
+      "title": "b13664",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T23:11:55+08:00",
+      "summary": "webgpu : fix ADD_ID binding aliasing, mul_mat vec4 alignment and nemo…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13664"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-4398332a1aef07e0039f4501",
+      "title": "b13662",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T23:09:59+08:00",
+      "summary": "HIP/CUDA: global memory argsort for rows wider than the shared memory ( #35468 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85865005 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13662"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-33487cd385367298a3fb6617",
+      "title": "b13661",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T22:49:41+08:00",
+      "summary": "CUDA: split long CUMSUM rows into segments without CUB ( #35545 ) Avoids cumsum one row being run on a signle cu Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85855738 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ub",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13661"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-75884baa93c1700fb6cf21df",
+      "title": "b13660",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T22:28:49+08:00",
+      "summary": "metal : guard the bf16 tensor FA kernels with GGML_METAL_HAS_BF16 ( #35077 ) value_type_4 only exists when GGML_METAL_HAS_BF16 is defined, so with bf16 disabled on a device with the tensor API the fa_tensor library failed to compile and the Metal backend did not initialize. Assisted-by: Claude Co-authored-by: Steven Ma 263473304+stevenmaswim@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85847318 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ub",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13660"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-03875e23e2562af2be4ee8cd",
+      "title": "b13656",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T20:34:56+08:00",
+      "summary": "webgpu: fix CI, destroy the device before the driver cleans up at exit ( #35135 ) webgpu: fix CI, destroy the device before the driver cleans up at exit The device was never destroyed, so it was still alive when the driver cleaned up at exit. Since the NVIDIA 620 driver, programs often crash there after their work is done. Destroy it from an atexit handler. It is registered once the driver is loaded, so it runs before the driver's own cleanup. Apply suggestion from @yomaytk Co-authored-by: Masashi Yoshimura yoshimura.masashi.frbs@gmail.com Co-authored-by: Masashi Yoshimura yoshimura.masashi.frbs@gmail.com Website: https://llama.app Attestatio",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-f26db683f665b867ea22c8f0",
+      "title": "b13655",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T19:47:04+08:00",
+      "summary": "jinja : implement str.isalnum() ( #35654 ) jinja : implement str.isalnum() The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500. ASCII only, like the byte-based string iteration. Assisted-by: Claude jinja : move isalnum check into jinja::string Add string::is_alphanumeric() next to is_uppercase() and is_lowercase(), as asked in review. It uses std::isalpha and std::isdigit instead of comparing character ranges. Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85773858 macOS/iOS: macOS Apple Sili",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-f1f25d341a99710d82d6873f",
+      "title": "b13654",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T19:27:47+08:00",
+      "summary": "imatrix : guard collect_imatrix against ops without sources ( #35666 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85766759 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVIN",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13654"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a7b3b58dee710d171ff85260",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T18:32:35+08:00",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/519067.html"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:39+08:00",
+      "checkedAt": "2026-12-23T23:42:39+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-23T23:42:40+08:00",
+        "pageDate": "2026-12-23",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-7853553ec5ce3286c192b7bb",
+      "title": "n8n@1.123.112",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T18:00:10+08:00",
+      "summary": "1.123.112 (2026-12-23)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.112"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:39+08:00",
+      "checkedAt": "2026-12-23T23:42:39+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-440166e65a60901c6851371c",
+      "title": "b13649",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T17:39:41+08:00",
+      "summary": "metal: fix misaligned matrix loads in mul_mm ( #35659 ) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for MUL_MAT and MUL_MAT_ID. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85714347 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a7fe1e5ccf93baa26609b82b",
+      "title": "n8n@3.7.5",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T17:39:37+08:00",
+      "summary": "3.7.5 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48530 ) ( 2e7694e ) core: Read Azure Blob buffers with a single request ( #48362 ) ( 4202df4 ) core: Show execution data when a sub-workflow uses a team project credential ( #48483 ) ( ef01210 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:39+08:00",
+      "checkedAt": "2026-12-23T23:42:39+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-4625d6206773961958b148e7",
+      "title": "n8n@2.50.19",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T17:31:57+08:00",
+      "summary": "2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: Open the delete dialog for credential resolvers used by ( #48515 ) ( 8ae9490 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:39+08:00",
+      "checkedAt": "2026-12-23T23:42:39+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-774717a70d028217aa60fa19",
+      "title": "n8n@3.8.1",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T17:27:55+08:00",
+      "summary": "3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted with env var ( #48452 ) ( a6562cd )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:39+08:00",
+      "checkedAt": "2026-12-23T23:42:39+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-1ade85afeaaa12fb24f22041",
+      "title": "b13648",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23T17:03:21+08:00",
+      "summary": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices ( #35572 ) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with \"misaligned address\". Run one cublasSgemm per matrix when a pointer or a batch stride is not 16-byte aligned. The same loop handles the single matrix case. Pad the src0 view of test_out_prod by 4 rows so that its leading dimension stays aligned while its data pointer is not, and add two regression cases. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attesta",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648"
+        }
+      ],
+      "collectedAt": "2026-12-23T23:42:38+08:00",
+      "checkedAt": "2026-12-23T23:42:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-c76fcf06f0c40b30e2b453f6",
       "title": "b13644",
@@ -544,7 +893,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:37+08:00",
+        "checkedAt": "2026-12-23T23:42:45+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -677,7 +1026,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:41+08:00",
+        "checkedAt": "2026-12-23T23:42:47+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1057,7 +1406,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:34+08:00",
+        "checkedAt": "2026-12-23T23:42:37+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -3158,7 +3507,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:36+08:00",
+        "checkedAt": "2026-12-23T23:42:39+08:00",
         "pageDate": "2026-12-19",
         "basis": "publisher"
       },
@@ -4041,7 +4390,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:35+08:00",
+        "checkedAt": "2026-12-23T23:42:38+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -4152,7 +4501,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:35+08:00",
+        "checkedAt": "2026-12-23T23:42:38+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -4258,7 +4607,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:34+08:00",
+        "checkedAt": "2026-12-23T23:42:37+08:00",
         "pageDate": "2026-12-18",
         "basis": "author"
       },
@@ -4364,7 +4713,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-22T22:55:34+08:00",
+        "checkedAt": "2026-12-23T23:42:37+08:00",
         "pageDate": "2026-12-18",
         "basis": "author"
       },
@@ -5843,40 +6192,40 @@
       ]
     },
     {
-      "id": "rss-4cebee8e00bfdb0d777c3d23",
+      "id": "rss-624afa75f327c5f9ad8d2e78",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "category": "模型进展",
-      "company": "Google DeepMind",
+      "company": "Google AI",
       "eventDate": "2026-12-17",
-      "publishedAt": "2026-12-17T00:00:35+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "mode": "source",
       "sources": [
         {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+          "title": "Google AI · 原文",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
         }
       ],
-      "collectedAt": "2026-12-23T15:47:42+08:00",
-      "checkedAt": "2026-12-23T15:47:42+08:00",
+      "collectedAt": "2026-12-23T23:42:37+08:00",
+      "checkedAt": "2026-12-23T23:42:37+08:00",
       "sourceType": "official",
       "channel": "news",
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T15:47:42+08:00",
+        "checkedAt": "2026-12-23T23:42:37+08:00",
         "pageDate": "2026-12-17",
         "basis": "publisher"
       },
       "translation": {
-        "title": "Google DeepMind：用Gemini Titanium推进前沿网络防御",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "0a60e00aa723445735b2018f5618f2d58cfb5c9de54ce072de14e8513ba26646",
+        "title": "Google AI推出前沿网络安全模型Gemini Titanium",
+        "summary": "Gemini Titanium是Google AI推出的前沿网络安全模型，具备最先进的网络安全防护性能。",
+        "sourceHash": "844f673a2ff215d58f4e669dfec41e6f68464f22fd09ca487953973ccc669e93",
         "engine": "Qwen3-4B-Q4_K_M",
         "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-23T15:50:19+08:00",
+        "translatedAt": "2026-12-23T23:45:31+08:00",
         "style": "natural-zh",
-        "simple": ""
+        "simple": "Google推出先进网络安全模型"
       }
     },
     {
@@ -38973,21 +39322,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-23T15:47:42+08:00",
-      "finishedAt": "2026-12-23T15:47:56+08:00",
-      "added": 8,
+      "startedAt": "2026-12-23T23:42:37+08:00",
+      "finishedAt": "2026-12-23T23:42:47+08:00",
+      "added": 16,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 8 条。"
+      "message": "检查完成，新增 16 条。"
     },
-    "lastCheckedAt": "2026-12-23T15:47:56+08:00",
-    "lastSuccessfulAt": "2026-12-23T15:47:56+08:00",
+    "lastCheckedAt": "2026-12-23T23:42:47+08:00",
+    "lastSuccessfulAt": "2026-12-23T23:42:47+08:00",
     "latestArticleDate": "2026-12-23",
-    "articles": 1516,
+    "articles": 1531,
     "sources": [
       {
         "name": "AI 超元域",
@@ -38995,7 +39344,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:44+08:00"
+        "checkedAt": "2026-12-23T23:42:40+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -39003,7 +39352,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:44+08:00"
+        "checkedAt": "2026-12-23T23:42:39+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -39011,7 +39360,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:43+08:00"
+        "checkedAt": "2026-12-23T23:42:37+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -39019,7 +39368,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:44+08:00"
+        "checkedAt": "2026-12-23T23:42:39+08:00"
       },
       {
         "name": "Dify 更新",
@@ -39027,7 +39376,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:47+08:00"
+        "checkedAt": "2026-12-23T23:42:41+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -39035,23 +39384,23 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:44+08:00"
+        "checkedAt": "2026-12-23T23:42:39+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "count": 6,
-        "added": 0,
-        "checkedAt": "2026-12-23T15:47:42+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-23T23:42:37+08:00"
       },
       {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "count": 2,
-        "added": 1,
-        "checkedAt": "2026-12-23T15:47:42+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-23T23:42:37+08:00"
       },
       {
         "name": "Hugging Face",
@@ -39059,7 +39408,7 @@
         "ok": true,
         "count": 9,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:42+08:00"
+        "checkedAt": "2026-12-23T23:42:37+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -39067,7 +39416,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:43+08:00"
+        "checkedAt": "2026-12-23T23:42:38+08:00"
       },
       {
         "name": "OpenAI",
@@ -39075,7 +39424,7 @@
         "ok": true,
         "count": 14,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:43+08:00"
+        "checkedAt": "2026-12-23T23:42:38+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -39083,7 +39432,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:44+08:00"
+        "checkedAt": "2026-12-23T23:42:39+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -39091,34 +39440,34 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-23T15:47:45+08:00"
+        "checkedAt": "2026-12-23T23:42:39+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 6,
-        "checkedAt": "2026-12-23T15:47:43+08:00"
+        "added": 10,
+        "checkedAt": "2026-12-23T23:42:38+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 0,
-        "checkedAt": "2026-12-23T15:47:44+08:00"
+        "added": 4,
+        "checkedAt": "2026-12-23T23:42:39+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 16,
+        "count": 17,
         "added": 1,
-        "checkedAt": "2026-12-23T15:47:56+08:00"
+        "checkedAt": "2026-12-23T23:42:47+08:00"
       }
     ],
-    "lastContentAt": "2026-12-23T15:47:56+08:00",
+    "lastContentAt": "2026-12-23T23:42:47+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -39129,32 +39478,32 @@
         "examined": 83,
         "kept": 9,
         "reasons": {
-          "reused": 6,
+          "reused": 7,
           "date": 74
-        }
-      },
-      "Google DeepMind": {
-        "examined": 41,
-        "kept": 2,
-        "reasons": {
-          "reused": 1,
-          "date": 38,
-          "date_mismatch": 1
         }
       },
       "Google AI": {
         "examined": 20,
         "kept": 6,
         "reasons": {
-          "reused": 3,
+          "reused": 5,
           "date": 14
+        }
+      },
+      "Google DeepMind": {
+        "examined": 41,
+        "kept": 2,
+        "reasons": {
+          "reused": 2,
+          "date": 38,
+          "date_mismatch": 1
         }
       },
       "OpenAI": {
         "examined": 247,
         "kept": 14,
         "reasons": {
-          "reused": 10,
+          "reused": 11,
           "date": 226,
           "redated": 4,
           "page_date": 1,
@@ -39166,7 +39515,7 @@
         "examined": 20,
         "kept": 4,
         "reasons": {
-          "reused": 4,
+          "reused": 3,
           "date": 16
         }
       },
@@ -39179,10 +39528,10 @@
         }
       },
       "量子位": {
-        "examined": 23,
-        "kept": 16,
+        "examined": 24,
+        "kept": 17,
         "reasons": {
-          "reused": 8,
+          "reused": 14,
           "no_attribution": 4,
           "unconfirmed_or_promo": 1,
           "no_second_report": 2
@@ -39195,9 +39544,9 @@
       "pending": 0,
       "total": 444,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 5,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-23T15:50:42+08:00",
+      "checkedAt": "2026-12-23T23:45:31+08:00",
       "state": "ready"
     }
   }
