@@ -204,43 +204,6 @@
       "attemptedAt": "2026-12-19T13:37:51+08:00"
     },
     {
-      "id": "hf-f7000e103e2e71daa51837d1",
-      "originalTitle": "StudioYebisu-ship-it/Haas-ja-v1.5-Ternary-4bit",
-      "lastActivityAt": "2026-12-18T11:11:02.000Z",
-      "cardHash": "b523f4ee55f311b3adb887d0e988d4a90b0bcfa21e4b2a0f2cd81fc7fcd4fe36",
-      "cardSha": "fcf26b08e09086a101995644c6d29cfc28cf9563",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "ja"
-        },
-        {
-          "label": "基于模型",
-          "value": "third-intelligence/Haas-ja-v1.5"
-        }
-      ],
-      "profile": {
-        "plain": "语音转文字",
-        "sample": "将一段日语音频转换为准确的文本记录",
-        "purpose": "将语音内容转化为文字记录",
-        "summary": "该模型将日语音频转换为文字，支持三值量化和4bit压缩，适用于需要高精度语音转文字的场景。输入为日语音频，输出为文字，特色是体积小且精度较高。",
-        "difference": "本版本采用三值量化和4bit压缩，文件格式为Safetensors，适用于CPU推理，不包含话者埋入器或定制词汇增强功能。",
-        "example": "例如：将一段日语音频转换为准确的文本记录",
-        "requirements": "需要Python 3.11和虚拟环境，使用PyTorch实现，需至少2.11 GiB内存用于展开权重。",
-        "start": "通过提供的命令获取模型和代码，指定WAV文件进行推理。",
-        "cardHash": "b523f4ee55f311b3adb887d0e988d4a90b0bcfa21e4b2a0f2cd81fc7fcd4fe36",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:38:00+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:08+08:00",
-      "attemptedAt": "2026-12-19T13:37:55+08:00"
-    },
-    {
       "id": "hf-49b740e601cced83e6fc62cb",
       "originalTitle": "cross-encoder/ms-marco-MiniLM-L6-v2",
       "lastActivityAt": "2026-08-09T15:22:24.000Z",
@@ -845,37 +808,6 @@
       "cardCheckedAt": "2026-12-19T13:36:36+08:00"
     },
     {
-      "id": "hf-32959d856996cdd6e5167e1e",
-      "originalTitle": "ukisai/Swift-Qwen4-35B-A3B",
-      "lastActivityAt": "2026-12-18T12:15:54.000Z",
-      "cardHash": "bcc5bf8002fdcd6d5867dad8a531a4c4649d0f90907be25cf6463f3f2063ddae",
-      "cardSha": "1b5a2e9eaf9d57d36a89038e9dfcf17cf603e10f",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "56.82B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen4-35B-A3B"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen4_moe"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:35+08:00"
-    },
-    {
       "id": "hf-9e4c64b9215e8eeb5a4698a8",
       "originalTitle": "BAAI/bge-large-en-v1.5",
       "lastActivityAt": "2024-02-21T02:51:44.000Z",
@@ -1191,53 +1123,6 @@
       "lastActivityAt": "2024-09-27T15:52:33.000Z",
       "detailStatus": "unavailable",
       "attemptedAt": "2026-12-19T13:36:57+08:00"
-    },
-    {
-      "id": "hf-bbae7924bad9b43341c5252d",
-      "originalTitle": "kandinskylab/Kandinsky-ImageSR-2.0-Flash-INT8-ConvRot",
-      "lastActivityAt": "2026-12-18T18:47:37.000Z",
-      "cardHash": "6bdc09e2685ed79158177483eef0d46047da8836148ff2a66cc64015c6889cb5",
-      "cardSha": "b20680de1a5f756a0fa0c4f25683c656460263e2",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "kandinskylab/Kandinsky-ImageSR-2.0-Flash"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T03:51:58+08:00",
-      "attemptedAt": "2026-12-20T03:53:06+08:00"
-    },
-    {
-      "id": "hf-ac0800c0473266396ee9bdf9",
-      "originalTitle": "kandinskylab/Kandinsky-ImageSR-2.0-Flash-GGUF",
-      "lastActivityAt": "2026-12-18T18:47:37.000Z",
-      "cardHash": "102a7cec89c5bb1969adfcebea0952add810b856714bfe00a65f039530672ada",
-      "cardSha": "4c1adf1eac12d9a48734c28583c834aa9fb77a6d",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "kandinskylab/Kandinsky-ImageSR-2.0-Flash"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T09:56:19+08:00"
     },
     {
       "id": "hf-1b667ae1ccff94f7a35dca7c",
@@ -1841,6 +1726,142 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-24T05:21:35+08:00"
+    },
+    {
+      "id": "hf-dace00b49fa71ec9c63b566a",
+      "originalTitle": "twobe3/whisper-large-v3-czech-cz-max",
+      "lastActivityAt": "2026-12-23T16:22:14.000Z",
+      "cardHash": "f7176bbc9ab3a5bbe71558964fe26d5e470bc5a9f4a8509ae24d2903fc4f44dc",
+      "cardSha": "139785bc50151e143287a9963bee7274109ca3d1",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "1.54B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "标注语言",
+          "value": "cs"
+        },
+        {
+          "label": "基于模型",
+          "value": "openai/whisper-large-v3"
+        },
+        {
+          "label": "架构标记",
+          "value": "whisper"
+        }
+      ],
+      "profile": {
+        "purpose": "将 Czech 语音转换为带重音符号的文本",
+        "summary": "该模型专门用于将 Czech 语音转换为带重音符号的文本。它在 343 小时的 Czech 数据上进行训练，能够准确识别并转换语音为文本，且在测试中表现出较低的错误率。模型支持在本地运行，无需联网。",
+        "difference": "该版本是基于 OpenAI 的 Whisper Large v3 模型，适配了 Czech 语言，并使用 Safetensors 格式存储权重，适用于本地部署。",
+        "example": "例如：将一段 Czech 语音录音转换为带重音符号的文本",
+        "requirements": "需要安装 PyTorch 和 transformers 框架，支持 CPU 和 GPU 运行，官方未注明最低运行内存或显存。",
+        "start": "通过命令行运行示例脚本，使用 `ffmpeg` 提取音频片段并调用模型进行转录。",
+        "cardHash": "f7176bbc9ab3a5bbe71558964fe26d5e470bc5a9f4a8509ae24d2903fc4f44dc",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-24T10:02:34+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T10:00:06+08:00",
+      "attemptedAt": "2026-12-24T10:00:12+08:00"
+    },
+    {
+      "id": "hf-9dd8242a592802e2e8357440",
+      "originalTitle": "Trelis/streaming-text-to-speech-2",
+      "lastActivityAt": "2026-12-23T14:46:22.000Z",
+      "cardHash": "b8ab2e85bc0312a9069fc91cf203524d21ce91e6e423fc229156258598010db3",
+      "cardSha": "66df859456e10e4a648222485090067ad0d92774",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "1.93B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / fr / de / es / pt / it"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+        },
+        {
+          "label": "架构标记",
+          "value": "qwen3_tts"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T10:00:06+08:00"
+    },
+    {
+      "id": "hf-680f966cd71423bfb392ac60",
+      "originalTitle": "FermionResearch/Neutrino-2",
+      "lastActivityAt": "2026-12-24T00:55:09.000Z",
+      "cardHash": "3347c03bf7b4002de2ea776e5ec63bea8029fc3dbb0ccf930b2394af5dc11260",
+      "cardSha": "3e753d9616225ccd4faa5f816c7084ca60a66f85",
+      "modelFacts": [
+        {
+          "label": "标注语言",
+          "value": "en / zh / de / es / fr / ja / ru / sw"
+        },
+        {
+          "label": "基于模型",
+          "value": "thinkingmachines/Inkling-2-Mini"
+        },
+        {
+          "label": "架构标记",
+          "value": "neutrino2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T10:00:06+08:00"
+    },
+    {
+      "id": "hf-b7d13f6796a9a375ad060067",
+      "originalTitle": "SakanaAI/longtail-tts",
+      "lastActivityAt": "2026-12-23T10:39:46.000Z",
+      "cardHash": "cf7d27fe4a82d8f8f1b85bf44b6b174fa8d0035e2aa6801ec347bd81a3cdf760",
+      "cardSha": "3b3882787e4ca1bf8ee3d2768d42c7f34fcd37b2",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "1.92B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "ja"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        },
+        {
+          "label": "架构标记",
+          "value": "qwen3_tts"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T10:00:06+08:00"
     }
   ]
 }

@@ -1,8 +1,192 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-24T05:15:11+08:00",
+  "exportedAt": "2026-12-24T09:49:08+08:00",
   "articles": [
+    {
+      "id": "rss-3a27bb489d9e046d17d71b19",
+      "title": "b13678",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T07:51:52+08:00",
+      "summary": "opencl: support PAD_REFLECT_1D ( #35692 ) Keep contiguous F32 reflection padding on OpenCL. Preserve regular PAD when an older external pad.cl lacks the reflection kernel. Assisted-by: Dot Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86098722 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-55cb2a7324336954eee5fea4",
+      "title": "b13677",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T07:35:00+08:00",
+      "summary": "opencl : fix startup with older Android drivers ( #35515 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86091290 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a693afc80e5492e6e8af53e3",
+      "title": "b13679: CUDA: trim unused ncols2 FA instantiations (#35697)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T07:28:45+08:00",
+      "summary": "Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces generated fattn-mma-f16 instantiations by 48 and guards ggml_cuda_flash_attn_ext_mma_f16_switch_ncols2 with if constexpr plus ncols2_max/fallback handling in get_ncols2.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-7b175692c72966adffc5dd28",
+      "title": "b13676",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T07:15:00+08:00",
+      "summary": "vulkan: keep unused FA shared arrays 16-byte aligned ( #35717 ) kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86084082 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-bab926a953c6f6b601e482f7",
+      "title": "b13675",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T06:55:33+08:00",
+      "summary": "jinja : support count argument in string replace ( #35652 ) jinja : support count argument in string replace Assisted-by: Claude Opus 5.6 jinja : keep negative replace count and reserve exact length Assisted-by: Claude Opus 5.6 Co-authored-by: Arnav123-s 215541657+Arnav123-s@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86077046 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-578c17cb985b37706505a0bc",
+      "title": "b13673",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T06:38:16+08:00",
+      "summary": "webgpu: destroy every device at exit ( #35703 ) There is one device per GPU, but only the first one was destroyed before the driver cleans up at exit. Register one exit handler per device. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86069486 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubu",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13673"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-30bc03818e53c29ede23bd90",
+      "title": "b13672",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T06:15:33+08:00",
+      "summary": "webgpu: Fix CI, compute F32 MUL_MAT_ID and small K MUL_MAT in f32 instead of raising the tolerance ( #35668 ) webgpu: compute small K F32 MUL_MAT in f32 The F32 operands were rounded to f16, which loses too much precision when the few products of a small K nearly cancel out, as in the NemoChonk stream mixing. Use the register tile shader with f32 shared memory for K <= 8, and drop the NemoChonk tolerance. webgpu: compute F32 MUL_MAT_ID in f32 The F32 weights and activations were rounded to f16, where the small activations of the NemoChonk experts (about 3e-07) underflow. Use f32 shared memory, as already done for BF16 weights. Website: https:",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13672"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-758dffe08376a73e99259420",
+      "title": "b13671",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T05:58:25+08:00",
+      "summary": "server : move mtmd embeddings to llama_batch_ext directly ( #35273 ) server : move mtmd embeddings to llama_batch_ext directly server : release the previous mtmd batch before encoding the next one Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86052442 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libra",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13671"
+        }
+      ],
+      "collectedAt": "2026-12-24T09:48:58+08:00",
+      "checkedAt": "2026-12-24T09:48:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-992c63de8873369a50afe539",
       "title": "b13669",
@@ -704,7 +888,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:35+08:00",
+        "checkedAt": "2026-12-24T09:49:04+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -1700,7 +1884,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:33+08:00",
+        "checkedAt": "2026-12-24T09:48:57+08:00",
         "pageDate": "2026-12-22",
         "basis": "author"
       },
@@ -1903,7 +2087,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:33+08:00",
+        "checkedAt": "2026-12-24T09:48:57+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -2078,7 +2262,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:39+08:00",
+        "checkedAt": "2026-12-24T09:49:05+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2174,7 +2358,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:39+08:00",
+        "checkedAt": "2026-12-24T09:49:06+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -2335,7 +2519,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:33+08:00",
+        "checkedAt": "2026-12-24T09:48:57+08:00",
         "pageDate": "2026-12-21",
         "basis": "publisher"
       },
@@ -2625,7 +2809,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:40+08:00",
+        "checkedAt": "2026-12-24T09:49:07+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
       }
@@ -2675,7 +2859,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:40+08:00",
+        "checkedAt": "2026-12-24T09:49:08+08:00",
         "pageDate": "2026-12-20",
         "basis": "attributed"
       }
@@ -3645,7 +3829,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:41+08:00",
+        "checkedAt": "2026-12-24T09:49:08+08:00",
         "pageDate": "2026-12-19",
         "basis": "attributed"
       }
@@ -4615,7 +4799,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T09:15:33+08:00",
+        "checkedAt": "2026-12-24T09:48:57+08:00",
         "pageDate": "2026-12-18",
         "basis": "publisher"
       },
@@ -39080,8 +39264,8 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-24T05:15:04+08:00",
-      "finishedAt": "2026-12-24T05:15:11+08:00",
+      "startedAt": "2026-12-24T09:48:57+08:00",
+      "finishedAt": "2026-12-24T09:49:08+08:00",
       "added": 8,
       "sourcesOk": 16,
       "sourcesTotal": 16,
@@ -39091,10 +39275,10 @@
       },
       "message": "检查完成，新增 8 条。"
     },
-    "lastCheckedAt": "2026-12-24T05:15:11+08:00",
-    "lastSuccessfulAt": "2026-12-24T05:15:11+08:00",
+    "lastCheckedAt": "2026-12-24T09:49:08+08:00",
+    "lastSuccessfulAt": "2026-12-24T09:49:08+08:00",
     "latestArticleDate": "2026-12-23",
-    "articles": 1525,
+    "articles": 1533,
     "sources": [
       {
         "name": "AI 超元域",
@@ -39102,7 +39286,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:59+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -39110,15 +39294,15 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:59+08:00"
       },
       {
         "name": "ComfyUI 更新",
         "url": "https://github.com/Comfy-Org/ComfyUI/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 1,
-        "checkedAt": "2026-12-24T05:15:05+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -39126,7 +39310,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:59+08:00"
       },
       {
         "name": "Dify 更新",
@@ -39134,7 +39318,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:08+08:00"
+        "checkedAt": "2026-12-24T09:49:01+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -39142,7 +39326,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "Google AI",
@@ -39150,7 +39334,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:04+08:00"
+        "checkedAt": "2026-12-24T09:48:57+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -39158,7 +39342,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:04+08:00"
+        "checkedAt": "2026-12-24T09:48:57+08:00"
       },
       {
         "name": "Hugging Face",
@@ -39166,7 +39350,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:04+08:00"
+        "checkedAt": "2026-12-24T09:48:57+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -39174,7 +39358,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:05+08:00"
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "OpenAI",
@@ -39182,7 +39366,7 @@
         "ok": true,
         "count": 13,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:05+08:00"
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -39190,7 +39374,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -39198,15 +39382,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:59+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 6,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "added": 8,
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "n8n 更新",
@@ -39214,30 +39398,30 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-24T05:15:06+08:00"
+        "checkedAt": "2026-12-24T09:48:58+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
         "count": 15,
-        "added": 1,
-        "checkedAt": "2026-12-24T05:15:11+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-24T09:49:08+08:00"
       }
     ],
-    "lastContentAt": "2026-12-24T05:15:11+08:00",
+    "lastContentAt": "2026-12-24T09:49:08+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
-      "Google AI": {
-        "examined": 20,
-        "kept": 4,
+      "Google DeepMind": {
+        "examined": 40,
+        "kept": 0,
         "reasons": {
-          "reused": 4,
-          "date": 16
+          "date": 39,
+          "date_mismatch": 1
         }
       },
       "Hugging Face": {
@@ -39248,24 +39432,32 @@
           "date": 76
         }
       },
-      "Google DeepMind": {
-        "examined": 40,
-        "kept": 0,
+      "Google AI": {
+        "examined": 20,
+        "kept": 4,
         "reasons": {
-          "date": 39,
-          "date_mismatch": 1
+          "reused": 3,
+          "date": 16
         }
       },
       "OpenAI": {
         "examined": 237,
         "kept": 13,
         "reasons": {
-          "reused": 8,
+          "reused": 12,
           "date": 216,
           "redated": 4,
           "page_date": 2,
           "title_mismatch": 1,
           "body_mismatch": 1
+        }
+      },
+      "ComfyUI 官方博客": {
+        "examined": 20,
+        "kept": 3,
+        "reasons": {
+          "reused": 3,
+          "date": 17
         }
       },
       "AI 超元域": {
@@ -39276,19 +39468,11 @@
           "date": 9
         }
       },
-      "ComfyUI 官方博客": {
-        "examined": 20,
-        "kept": 3,
-        "reasons": {
-          "reused": 1,
-          "date": 17
-        }
-      },
       "量子位": {
         "examined": 21,
         "kept": 15,
         "reasons": {
-          "reused": 14,
+          "reused": 9,
           "no_attribution": 4,
           "unconfirmed_or_promo": 1,
           "no_second_report": 1
@@ -39301,9 +39485,9 @@
       "pending": 0,
       "total": 431,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 2,
+      "doneThisRun": 1,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-24T05:16:51+08:00",
+      "checkedAt": "2026-12-24T09:51:25+08:00",
       "state": "ready"
     }
   }
