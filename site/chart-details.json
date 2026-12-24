@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T05:21:35+08:00"
+      "cardCheckedAt": "2026-12-24T16:53:25+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1375,29 +1375,6 @@
       "cardCheckedAt": "2026-12-22T08:36:53+08:00"
     },
     {
-      "id": "hf-19ed7f98afc81c72ca1bc002",
-      "originalTitle": "EllipsesMark/Minimax-h3_Singularity_V3",
-      "lastActivityAt": "2026-12-20T07:37:17.000Z",
-      "cardHash": "c1a90d0bb12c717810dd80c23b2a653f5f078070ec0b58b7a86a9d668c23a0da",
-      "cardSha": "69fb64ebeaf1fab308614a49b524621b1579da65",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T02:03:05+08:00"
-    },
-    {
       "id": "hf-829fbc76e3f909aa5d5ce2ad",
       "originalTitle": "TencentARC/GAE-D128-1B",
       "lastActivityAt": "2026-12-21T12:33:46.000Z",
@@ -1599,79 +1576,6 @@
       "cardCheckedAt": "2026-12-23T15:57:46+08:00"
     },
     {
-      "id": "hf-a3264ff0c75258b55ea2b26e",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0",
-      "lastActivityAt": "2026-12-23T13:36:43.000Z",
-      "cardHash": "0319866caf53d339cbebbaa01a7945f2a848d1dacc8fb182c0f55223bddf8693",
-      "cardSha": "4131d9d75e17166eefd0592710e159e069c53584",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "33.12B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频内容",
-        "sample": "给它一个描述，比如‘蒸汽从茶壶升起，低鸣声随着壶盖开始摇晃’，得到一个24fps的视频。",
-        "purpose": "多模态视频生成",
-        "summary": "EverWorld-Omni-1.0 是一个用于多模态视频生成的开源模型，支持文本、初始帧、关键帧对和多模态参考输入，生成视频、对话、音效和音乐。模型参数量为33.12B，使用Safetensors格式，基于MiniMax-H3模型，适配diffusers框架，支持24fps视频输出，音频为32kHz立体声。",
-        "difference": "本版本为统一的多模态视频生成模型，无需切换不同检查点或LoRA，支持四种输入方式，存储了61.73GiB的transformer张量。",
-        "example": "例如：使用文本描述生成一个包含对话和音效的视频。",
-        "requirements": "需要安装EverWorld-Omni SDK，兼容CUDA PyTorch环境，需FFmpeg。官方未注明最低运行内存或显存。",
-        "start": "通过运行命令：everworld-omni --model-id EverWorld/EverWorld-Omni-1.0 --prompt \"Steam rises from a teapot...\" --steps 50 --duration 10 --out \"$HOME/omni-outputs/teapot.mp4\"",
-        "cardHash": "0319866caf53d339cbebbaa01a7945f2a848d1dacc8fb182c0f55223bddf8693",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-23T23:55:50+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T23:53:32+08:00",
-      "attemptedAt": "2026-12-23T23:53:37+08:00"
-    },
-    {
-      "id": "hf-5d7be9faea8eb6f2769d83d6",
-      "originalTitle": "dots-studio/dots.scribe-mini",
-      "lastActivityAt": "2026-12-23T15:18:29.000Z",
-      "cardHash": "b904cc2271794cb86f3e0a051c12a7540fba38b8c795370b58afad808b366d77",
-      "cardSha": "d2dde014354e16e78c0cad3ca496653920262126",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "2.35B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "zh / en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-ASR-1.7B"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_asr"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T05:21:35+08:00",
-      "attemptedAt": "2026-12-24T05:21:38+08:00"
-    },
-    {
       "id": "hf-4f7f9cd9696c79577b4a3fe3",
       "originalTitle": "LoyalAI/Loyal-Puli-30B",
       "lastActivityAt": "2026-12-23T00:37:47.000Z",
@@ -1703,29 +1607,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-24T05:21:35+08:00",
       "attemptedAt": "2026-12-24T05:22:47+08:00"
-    },
-    {
-      "id": "hf-30f783acdeba068531d8cf8c",
-      "originalTitle": "indhic-ai/MiniMax-H3-CrispVAE",
-      "lastActivityAt": "2026-12-23T08:27:25.000Z",
-      "cardHash": "723b4a2c0e102397b5f3f15c05027ab3533a806dc030e634f918b94d78b9eb0a",
-      "cardSha": "990ab232f2ef0739a45425fa474385099c6c7827",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "基于模型",
-          "value": "Efficient-Large-Model/Sol-H3-VAE"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T05:21:35+08:00"
     },
     {
       "id": "hf-dace00b49fa71ec9c63b566a",
@@ -1810,29 +1691,6 @@
       "cardCheckedAt": "2026-12-24T10:00:06+08:00"
     },
     {
-      "id": "hf-680f966cd71423bfb392ac60",
-      "originalTitle": "FermionResearch/Neutrino-2",
-      "lastActivityAt": "2026-12-24T00:55:09.000Z",
-      "cardHash": "3347c03bf7b4002de2ea776e5ec63bea8029fc3dbb0ccf930b2394af5dc11260",
-      "cardSha": "3e753d9616225ccd4faa5f816c7084ca60a66f85",
-      "modelFacts": [
-        {
-          "label": "标注语言",
-          "value": "en / zh / de / es / fr / ja / ru / sw"
-        },
-        {
-          "label": "基于模型",
-          "value": "thinkingmachines/Inkling-2-Mini"
-        },
-        {
-          "label": "架构标记",
-          "value": "neutrino2"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T10:00:06+08:00"
-    },
-    {
       "id": "hf-b7d13f6796a9a375ad060067",
       "originalTitle": "SakanaAI/longtail-tts",
       "lastActivityAt": "2026-12-23T10:39:46.000Z",
@@ -1862,6 +1720,107 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-24T10:00:06+08:00"
+    },
+    {
+      "id": "hf-80aaead785912baaf994e3d6",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "lastActivityAt": "2026-12-24T05:57:59.000Z",
+      "cardHash": "d8e52dbc7b77c16a20ce422a231e5289411f0f5c1f3acd5cfbb532032870ab44",
+      "cardSha": "8b64b2a3d070179a85e5d28a6f8fedac756926cb",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一个视频片段，得到一个带有音频的视频输出。",
+        "purpose": "视频生成与编辑",
+        "summary": "EverWorld-Omni-1.0 是一个用于视频生成的模型，支持多种模式，如文本到视频、第一帧到视频等。它提供不同精度的权重文件，适用于不同硬件配置。模型统一了多个工作流，减少磁盘使用。适用于需要高质量视频生成的场景。",
+        "difference": "本版本为单文件权重，统一了四种模式，适用于ComfyUI框架，支持多种精度和工作流模板。",
+        "example": "例如：使用文本生成一个带有音频的视频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "d8e52dbc7b77c16a20ce422a231e5289411f0f5c1f3acd5cfbb532032870ab44",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-24T16:54:32+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T16:53:25+08:00",
+      "attemptedAt": "2026-12-24T16:53:29+08:00"
+    },
+    {
+      "id": "hf-39cb68f982caa2a28c1d1830",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
+      "lastActivityAt": "2026-12-24T05:33:29.000Z",
+      "cardHash": "87ee933df8bf33f5bdede544cdacc56e8c8b9f8cee62708a2be8a56cf154ac55",
+      "cardSha": "04244bc1a4a15ff70dff67026fe7a56db78d5119",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "33.12B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一个描述，比如‘一只猫在窗边打盹’，得到一段10秒的视频。",
+        "purpose": "视频生成与编辑",
+        "summary": "EverWorld-Omni-1.0-Turbo 是一个用于视频生成的模型，支持文本到视频、图像到视频和多模态输入。它基于33B参数的模型，通过6步采样生成24fps视频和32kHz音频，具有较高的视觉和音频质量。该版本采用Safetensors格式，适配diffusers框架，支持多种输入类型，如文本、图像和多模态信息。",
+        "difference": "本版本基于相同的基础模型，但采用6步采样流程，无需额外LoRA权重，且支持视频和音频的联合生成，输出格式为24fps视频和32kHz立体声。",
+        "example": "例如：输入一段描述，如‘一个女孩在森林中散步’，模型生成一段10秒的视频。",
+        "requirements": "需要安装diffusers框架，使用Safetensors格式的权重文件，且需通过hf auth登录。",
+        "start": "使用命令行输入：hf auth login；然后运行模型。",
+        "cardHash": "87ee933df8bf33f5bdede544cdacc56e8c8b9f8cee62708a2be8a56cf154ac55",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-24T16:56:05+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T16:53:25+08:00",
+      "attemptedAt": "2026-12-24T16:54:32+08:00"
+    },
+    {
+      "id": "hf-cfcdd709ee35bf3e09d2d410",
+      "originalTitle": "lion-ai/wilga-1.5",
+      "lastActivityAt": "2026-12-23T18:20:52.000Z",
+      "cardHash": "b14d5023e76e30ea742f26a15cc24e7f479f4f3734231626f525d1001a350f74",
+      "cardSha": "c661db7166dda606b4bf5dff0b85667b04a1e392",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pytorch"
+        },
+        {
+          "label": "标注语言",
+          "value": "pl / en / es / de"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-24T16:53:25+08:00"
     }
   ]
 }
