@@ -1,8 +1,238 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-25T00:23:08+08:00",
+  "exportedAt": "2026-12-25T05:28:22+08:00",
   "articles": [
+    {
+      "id": "rss-3dd70a7074f779b758ded101",
+      "title": "b13705",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T05:09:31+08:00",
+      "summary": "opencl : add F32 POOL_2D support ( #35763 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86512364 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Lin",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-400293aa76b362c7792596f9",
+      "title": "b13704",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T04:35:20+08:00",
+      "summary": "ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE ( #33543 ) The NEON nrc == 2 path used vmlsq_f32/vmlaq_f32. GCC keeps them as separate fmul + fadd/fsub, Clang fuses them, so NEON results depended on the compiler and did not match the fused SVE path. Use explicit vfmaq_f32/vfmsq_f32 in the same order as the SVE path (isum * scale first, then bias * dmin). NEON now gives the same q4_K result as SVE VL128 and VL256 with both GCC and Clang, and the fused form is more accurate vs fp64 (mean 8.7 vs 10.8 ulp with GCC). NEON builds, --no-repack, pp new/master: Graviton3E 3B Q4_K_M: GCC 1.019-1.028, Clang 1.008-1.013 Gravito",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-04f740186ccda5d0b0682356",
+      "title": "b13703",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T04:18:07+08:00",
+      "summary": "ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and quantize_row_q8_1 ( #35399 ) Switch __riscv_vfncvt_x_f_w_i16m4 to __riscv_vfncvt_x_f_w_i16m4_rm(..., __RISCV_FRM_RMM, vl) so both kernels match the scalar roundf reference regardless of the caller's frm CSR. Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86499305 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-5ed60beb286a02dadcf7a77c",
+      "title": "b13702",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T03:49:39+08:00",
+      "summary": "Build: add Haiku support ( #33168 ) Fix compilation to enable Haiku support. Assisted-by: Claude and GLM Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86491999 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-91ce88f1ed7d54fcb2c43d2d",
+      "title": "b13701",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T03:34:48+08:00",
+      "summary": "mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends ( #35380 ) mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends Assisted-by: Claude Opus 5.5 mtmd: phonon - split long text on \"...\" again, test the sentence splitting The list of sentence ends dropped \"...\", which master splits on: a text whose sentences end in \"...\" became one oversized chunk. The splitting moves out of the pipeline class into mtmd_helper_pockettts_split_chunks() so test-mtmd-impl can run it on a small vocab-only GGUF. The docs say that existing GGUFs must be converted again for the Japa",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-cf7176ffce68f00c65769d1f",
+      "title": "b13700",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T03:19:06+08:00",
+      "summary": "mtmd : use contiguous strides for pixtral im2col dummy kernel ( #35525 ) Assisted-by: Gemini Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86483004 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13700"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-16afd8fc283302f5c1d7290a",
+      "title": "b13699",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T03:07:42+08:00",
+      "summary": "server: add embeddings pool span api ( #34451 ) server: add embeddings pool span api server: do not split the prompt of a pool_groups request With --pooling last on a causal model, the prompt could be split into several batches. The spans of a batch are cleared by the next decode, so the request failed with a 500 when a group ended before the last batch. Require the prompt to fit in one batch, as for mean and cls pooling. Co-authored-by: Pascal admin@serveurperso.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86479249 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI e",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-2bbc72ae8b1e699427dbde63",
+      "title": "b13698",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T02:53:41+08:00",
+      "summary": "llama : skip startup mmap prefetch when MoE experts are host-resident ( #35518 ) llama : skip startup mmap prefetch when MoE experts are host-resident Skip whole-file startup mmap prefetch when GPU offload is active and MoE routed experts ( exps. ) are host-resident (e.g. -cmoe / -ncmoe / -ot), preventing cold experts from being faulted into the page table before llama_moe_cache initializes. Assisted-by: Antigravity llama : match exps.weight for host-resident MoE experts Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86474199 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleidi",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13698"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-989cf7a735afbc0180c2e098",
+      "title": "b13697",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T02:33:34+08:00",
+      "summary": "Vulkan: Use device local memory on DGX and RTX Spark ( #35049 ) use device local memory in vk backend on nv uma Assisted-by: Codex vulkan : limit GPU-only memory preference on NVIDIA UMA to Windows Assisted-by: Codex remove exact match Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86469548 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13697"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-5365e03adb949c6a5a14d6a5",
+      "title": "b13696",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T02:00:24+08:00",
+      "summary": "vulkan : cap large-head scalar attention on the Qualcomm Android driver ( #34727 ) Limit scalar attention to four rows on the proprietary Android driver when either head dimension exceeds 128. Keep the existing eight-row cap on Windows and Turnip. Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86459938 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13696"
+        }
+      ],
+      "collectedAt": "2026-12-25T05:28:16+08:00",
+      "checkedAt": "2026-12-25T05:28:16+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-e122a76c17d923dff2b4c2ce",
       "title": "b13691",
@@ -888,7 +1118,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:07+08:00",
+        "checkedAt": "2026-12-25T05:28:22+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -1456,7 +1686,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:06+08:00",
+        "checkedAt": "2026-12-25T05:28:17+08:00",
         "pageDate": "2026-12-23",
         "basis": "publisher"
       },
@@ -1516,7 +1746,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:04+08:00",
+        "checkedAt": "2026-12-25T05:28:15+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -1718,7 +1948,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:04+08:00",
+        "checkedAt": "2026-12-25T05:28:15+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -2347,7 +2577,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:06+08:00",
+        "checkedAt": "2026-12-25T05:28:17+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -2453,7 +2683,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:04+08:00",
+        "checkedAt": "2026-12-25T05:28:15+08:00",
         "pageDate": "2026-12-22",
         "basis": "author"
       },
@@ -2834,7 +3064,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:05+08:00",
+        "checkedAt": "2026-12-25T05:28:15+08:00",
         "pageDate": "2026-12-21",
         "basis": "publisher"
       },
@@ -2871,7 +3101,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-24T05:15:05+08:00",
+        "checkedAt": "2026-12-25T05:28:16+08:00",
         "pageDate": "2026-12-21",
         "basis": "publisher"
       },
@@ -39566,21 +39796,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-25T00:22:59+08:00",
-      "finishedAt": "2026-12-25T00:23:08+08:00",
-      "added": 7,
+      "startedAt": "2026-12-25T05:28:14+08:00",
+      "finishedAt": "2026-12-25T05:28:22+08:00",
+      "added": 10,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 7 条。"
+      "message": "检查完成，新增 10 条。"
     },
-    "lastCheckedAt": "2026-12-25T00:23:08+08:00",
-    "lastSuccessfulAt": "2026-12-25T00:23:08+08:00",
+    "lastCheckedAt": "2026-12-25T05:28:22+08:00",
+    "lastSuccessfulAt": "2026-12-25T05:28:22+08:00",
     "latestArticleDate": "2026-12-24",
-    "articles": 1547,
+    "articles": 1557,
     "sources": [
       {
         "name": "AI 超元域",
@@ -39588,7 +39818,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:01+08:00"
+        "checkedAt": "2026-12-25T05:28:17+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -39596,7 +39826,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:01+08:00"
+        "checkedAt": "2026-12-25T05:28:17+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -39604,7 +39834,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:00+08:00"
+        "checkedAt": "2026-12-25T05:28:15+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -39612,7 +39842,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:01+08:00"
+        "checkedAt": "2026-12-25T05:28:17+08:00"
       },
       {
         "name": "Dify 更新",
@@ -39620,7 +39850,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:03+08:00"
+        "checkedAt": "2026-12-25T05:28:19+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -39628,7 +39858,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:01+08:00"
+        "checkedAt": "2026-12-25T05:28:16+08:00"
       },
       {
         "name": "Google AI",
@@ -39636,7 +39866,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-25T00:22:59+08:00"
+        "checkedAt": "2026-12-25T05:28:15+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -39644,7 +39874,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T00:22:59+08:00"
+        "checkedAt": "2026-12-25T05:28:16+08:00"
       },
       {
         "name": "Hugging Face",
@@ -39652,7 +39882,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-25T00:22:59+08:00"
+        "checkedAt": "2026-12-25T05:28:15+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -39660,7 +39890,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:00+08:00"
+        "checkedAt": "2026-12-25T05:28:15+08:00"
       },
       {
         "name": "OpenAI",
@@ -39668,7 +39898,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:00+08:00"
+        "checkedAt": "2026-12-25T05:28:16+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -39676,7 +39906,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:01+08:00"
+        "checkedAt": "2026-12-25T05:28:16+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -39684,15 +39914,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:01+08:00"
+        "checkedAt": "2026-12-25T05:28:17+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 6,
-        "checkedAt": "2026-12-25T00:23:00+08:00"
+        "added": 10,
+        "checkedAt": "2026-12-25T05:28:16+08:00"
       },
       {
         "name": "n8n 更新",
@@ -39700,30 +39930,49 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-25T00:23:00+08:00"
+        "checkedAt": "2026-12-25T05:28:16+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
         "count": 16,
-        "added": 1,
-        "checkedAt": "2026-12-25T00:23:08+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-25T05:28:22+08:00"
       }
     ],
-    "lastContentAt": "2026-12-25T00:23:08+08:00",
+    "lastContentAt": "2026-12-25T05:28:22+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
+      "Google AI": {
+        "examined": 20,
+        "kept": 2,
+        "reasons": {
+          "reused": 2,
+          "date": 18
+        }
+      },
       "Hugging Face": {
         "examined": 81,
         "kept": 2,
         "reasons": {
-          "reused": 2,
+          "reused": 1,
           "date": 79
+        }
+      },
+      "OpenAI": {
+        "examined": 237,
+        "kept": 7,
+        "reasons": {
+          "reused": 3,
+          "date": 223,
+          "redated": 4,
+          "page_date": 2,
+          "too_large": 1
         }
       },
       "Google DeepMind": {
@@ -39734,30 +39983,11 @@
           "date_mismatch": 1
         }
       },
-      "Google AI": {
-        "examined": 20,
-        "kept": 2,
-        "reasons": {
-          "reused": 2,
-          "date": 18
-        }
-      },
-      "OpenAI": {
-        "examined": 237,
-        "kept": 7,
-        "reasons": {
-          "reused": 6,
-          "date": 223,
-          "redated": 4,
-          "page_date": 2,
-          "too_large": 1
-        }
-      },
       "ComfyUI 官方博客": {
         "examined": 20,
         "kept": 3,
         "reasons": {
-          "reused": 2,
+          "reused": 1,
           "date": 17
         }
       },
@@ -39773,7 +40003,7 @@
         "examined": 22,
         "kept": 16,
         "reasons": {
-          "reused": 12,
+          "reused": 15,
           "no_attribution": 6
         }
       }
@@ -39784,9 +40014,9 @@
       "pending": 0,
       "total": 427,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 2,
+      "doneThisRun": 3,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-25T00:25:23+08:00",
+      "checkedAt": "2026-12-25T05:30:58+08:00",
       "state": "ready"
     }
   }

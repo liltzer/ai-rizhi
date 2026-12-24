@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T16:53:25+08:00"
+      "cardCheckedAt": "2026-12-25T05:36:33+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1628,7 +1628,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T10:00:06+08:00"
+      "cardCheckedAt": "2026-12-25T05:36:33+08:00"
     },
     {
       "id": "hf-b7d13f6796a9a375ad060067",
@@ -1681,8 +1681,22 @@
           "value": "pl / en / es / de"
         }
       ],
+      "profile": {
+        "plain": "读出文字语音",
+        "sample": "给它一段英文文本，得到一个合成的英文语音",
+        "purpose": "将文本转换为语音",
+        "summary": "Wilga 1.5 可以将文本转换为多种语言的语音，包括波兰语、英语、西班牙语和德语。它使用合成语音，每个语言有不同数量的语音。模型基于Transformer编码器和流匹配网络，生成语音时会随机绘制节奏和旋律。模型支持CPU和GPU运行，但没有浏览器或ONNX版本。",
+        "difference": "该版本使用Safetensors格式，适配PyTorch框架，支持波兰语、英语、西班牙语和德语，每个语言有不同数量的语音。模型是合成语音，不涉及真实人的声音。",
+        "example": "例如：给它一段英文文本，得到一个合成的英文语音",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "b14d5023e76e30ea742f26a15cc24e7f479f4f3734231626f525d1001a350f74",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-25T05:39:15+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T00:34:22+08:00"
+      "cardCheckedAt": "2026-12-25T05:36:33+08:00",
+      "attemptedAt": "2026-12-25T05:37:33+08:00"
     },
     {
       "id": "hf-80aaead785912baaf994e3d6",
@@ -1773,8 +1787,22 @@
           "value": "zh"
         }
       ],
+      "profile": {
+        "plain": "生成诗歌",
+        "sample": "给它一首古诗，得到一首新诗",
+        "purpose": "生成符合中文风格的诗歌",
+        "summary": "该模型基于OpenAI的EIM1报告，用于生成符合中文风格的诗歌。输入为古诗，输出为新诗，具有与原代码相近的log-probabilities，但随机数不同导致结果不同。",
+        "difference": "该版本为PyTorch框架下的Python实现，基于HTML页面的权重解包，未注明最低运行内存或显存。",
+        "example": "例如：输入《静夜思》，得到一首新诗",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-25T05:37:33+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T00:34:22+08:00"
+      "cardCheckedAt": "2026-12-25T05:36:33+08:00",
+      "attemptedAt": "2026-12-25T05:36:39+08:00"
     }
   ]
 }
