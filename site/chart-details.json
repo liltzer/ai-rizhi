@@ -719,33 +719,6 @@
       "cardCheckedAt": "2026-12-19T13:36:32+08:00"
     },
     {
-      "id": "hf-76de77eb3fcc79b06fe64d22",
-      "originalTitle": "Relic-Studios/DWD-UltraFrame",
-      "lastActivityAt": "2026-12-08T18:26:59.000Z",
-      "cardHash": "4fd016978bd658e5b1e4230e57cfbf93acd41220b38a411b2a7439ed3498a129",
-      "cardSha": "d4f51936b78ff73c3509d5bde561562fc192fa4a",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "comfyui"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Comfy-Org/MiniMax-H3 / Lakonik/pi-H3"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:31+08:00"
-    },
-    {
       "id": "hf-3430e7fdb9b42b6c46ac8ff7",
       "originalTitle": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
       "lastActivityAt": "2026-01-28T10:02:26.000Z",
@@ -1576,39 +1549,6 @@
       "cardCheckedAt": "2026-12-23T15:57:46+08:00"
     },
     {
-      "id": "hf-4f7f9cd9696c79577b4a3fe3",
-      "originalTitle": "LoyalAI/Loyal-Puli-30B",
-      "lastActivityAt": "2026-12-23T00:37:47.000Z",
-      "cardHash": "bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441",
-      "cardSha": "4050012f91e3fb088446b4938b4fbb3553564bc0",
-      "modelFacts": [
-        {
-          "label": "基于模型",
-          "value": "meta-models/Muse-Glimmer-30B"
-        },
-        {
-          "label": "架构标记",
-          "value": "muse_glimmer"
-        }
-      ],
-      "profile": {
-        "plain": "帮助处理任务",
-        "sample": "给它一个任务描述，得到任务的解答和建议",
-        "purpose": "用于助理工作",
-        "summary": "Loyal Puli 30B 是一个基于 Meta Muse Glimmer 30B 的三进制模型，用于本地 AI 和个人助手。它支持工具调用和思考，具有长上下文能力，且文件体积小，适合用于助理工作。模型通过三进制存储权重，使得整体文件更小，但需要特定运行环境。",
-        "difference": "本版本为三进制存储，文件体积小，适合本地运行，但需要特定的运行环境和配套文件。",
-        "example": "例如：使用它来处理需要多次工具调用的任务，如查询天气并根据结果安排行程。",
-        "requirements": "需要 Python 3.12，56 GB 空间，以及 PyTorch、safetensors、Triton 和 Transformers。官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "bdabbf40dfbf68a6320190b45977e0046590b151bbe7addca483fdcdb4410441",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-24T05:23:34+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T05:21:35+08:00",
-      "attemptedAt": "2026-12-24T05:22:47+08:00"
-    },
-    {
       "id": "hf-dace00b49fa71ec9c63b566a",
       "originalTitle": "twobe3/whisper-large-v3-czech-cz-max",
       "lastActivityAt": "2026-12-23T16:22:14.000Z",
@@ -1722,84 +1662,6 @@
       "cardCheckedAt": "2026-12-24T10:00:06+08:00"
     },
     {
-      "id": "hf-80aaead785912baaf994e3d6",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
-      "lastActivityAt": "2026-12-24T05:57:59.000Z",
-      "cardHash": "d8e52dbc7b77c16a20ce422a231e5289411f0f5c1f3acd5cfbb532032870ab44",
-      "cardSha": "8b64b2a3d070179a85e5d28a6f8fedac756926cb",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一个视频片段，得到一个带有音频的视频输出。",
-        "purpose": "视频生成与编辑",
-        "summary": "EverWorld-Omni-1.0 是一个用于视频生成的模型，支持多种模式，如文本到视频、第一帧到视频等。它提供不同精度的权重文件，适用于不同硬件配置。模型统一了多个工作流，减少磁盘使用。适用于需要高质量视频生成的场景。",
-        "difference": "本版本为单文件权重，统一了四种模式，适用于ComfyUI框架，支持多种精度和工作流模板。",
-        "example": "例如：使用文本生成一个带有音频的视频。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "d8e52dbc7b77c16a20ce422a231e5289411f0f5c1f3acd5cfbb532032870ab44",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-24T16:54:32+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T16:53:25+08:00",
-      "attemptedAt": "2026-12-24T16:53:29+08:00"
-    },
-    {
-      "id": "hf-39cb68f982caa2a28c1d1830",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
-      "lastActivityAt": "2026-12-24T05:33:29.000Z",
-      "cardHash": "87ee933df8bf33f5bdede544cdacc56e8c8b9f8cee62708a2be8a56cf154ac55",
-      "cardSha": "04244bc1a4a15ff70dff67026fe7a56db78d5119",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "33.12B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一个描述，比如‘一只猫在窗边打盹’，得到一段10秒的视频。",
-        "purpose": "视频生成与编辑",
-        "summary": "EverWorld-Omni-1.0-Turbo 是一个用于视频生成的模型，支持文本到视频、图像到视频和多模态输入。它基于33B参数的模型，通过6步采样生成24fps视频和32kHz音频，具有较高的视觉和音频质量。该版本采用Safetensors格式，适配diffusers框架，支持多种输入类型，如文本、图像和多模态信息。",
-        "difference": "本版本基于相同的基础模型，但采用6步采样流程，无需额外LoRA权重，且支持视频和音频的联合生成，输出格式为24fps视频和32kHz立体声。",
-        "example": "例如：输入一段描述，如‘一个女孩在森林中散步’，模型生成一段10秒的视频。",
-        "requirements": "需要安装diffusers框架，使用Safetensors格式的权重文件，且需通过hf auth登录。",
-        "start": "使用命令行输入：hf auth login；然后运行模型。",
-        "cardHash": "87ee933df8bf33f5bdede544cdacc56e8c8b9f8cee62708a2be8a56cf154ac55",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-24T16:56:05+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T16:53:25+08:00",
-      "attemptedAt": "2026-12-24T16:54:32+08:00"
-    },
-    {
       "id": "hf-cfcdd709ee35bf3e09d2d410",
       "originalTitle": "lion-ai/wilga-1.5",
       "lastActivityAt": "2026-12-23T18:20:52.000Z",
@@ -1820,7 +1682,99 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T16:53:25+08:00"
+      "cardCheckedAt": "2026-12-25T00:34:22+08:00"
+    },
+    {
+      "id": "hf-80aaead785912baaf994e3d6",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "lastActivityAt": "2026-12-24T14:08:34.000Z",
+      "cardHash": "c2e4cc6c35a820d3df452fc8b2915c71295942ec9066992a6cc801f0bb3902c7",
+      "cardSha": "f21bee1474c0006934412ca32238c2dd3d63960e",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一个视频提示词，得到一个生成的视频片段。",
+        "purpose": "视频生成",
+        "summary": "该模型用于视频生成，支持多种工作流，基于MiniMax-H3，使用Safetensors格式，适配ComfyUI框架。模型支持单文件权重，适用于不同工作流，需要配合共享组件使用。",
+        "difference": "本版本为单文件权重，适配ComfyUI框架，基于MiniMax-H3，支持多种工作流，需配合共享组件使用。",
+        "example": "例如：使用视频提示词生成一个视频片段。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "c2e4cc6c35a820d3df452fc8b2915c71295942ec9066992a6cc801f0bb3902c7",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-25T00:35:49+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T00:34:22+08:00",
+      "attemptedAt": "2026-12-25T00:34:27+08:00"
+    },
+    {
+      "id": "hf-39cb68f982caa2a28c1d1830",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
+      "lastActivityAt": "2026-12-24T14:08:25.000Z",
+      "cardHash": "c7353b9260eae2108c965833ac8a34c2c2f551293136dc39b1ecb920248881f5",
+      "cardSha": "1a6361f162b25b5dd8ebda2cf7029b5f8f3a540f",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "33.12B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T00:34:22+08:00",
+      "attemptedAt": "2026-12-25T00:35:49+08:00"
+    },
+    {
+      "id": "hf-a4c84e508107c6ed049c8f84",
+      "originalTitle": "Sauers/daughter-eim1",
+      "lastActivityAt": "2026-12-24T03:01:40.000Z",
+      "cardHash": "a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85",
+      "cardSha": "1b49d8f5743cfd0d6be303f63105ca12a6844371",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "0.6M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pytorch"
+        },
+        {
+          "label": "标注语言",
+          "value": "zh"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T00:34:22+08:00"
     }
   ]
 }

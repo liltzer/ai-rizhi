@@ -1,8 +1,173 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-24T16:43:29+08:00",
+  "exportedAt": "2026-12-25T00:23:08+08:00",
   "articles": [
+    {
+      "id": "rss-e122a76c17d923dff2b4c2ce",
+      "title": "b13691",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T00:22:15+08:00",
+      "summary": "chat : fix union-typed tool arguments in the Muse parser ( #35590 ) Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86425958 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13691"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:00+08:00",
+      "checkedAt": "2026-12-25T00:23:00+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-d4f6142ab18ce1906a27e12f",
+      "title": "b13692",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T23:23:03+08:00",
+      "summary": "vulkan: re-enable FA flip and q_in_regs on AMD proprietary driver 26.…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13692"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:00+08:00",
+      "checkedAt": "2026-12-25T00:23:00+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-712e5b4c6a71d179a3ef7723",
+      "title": "b13690: ggml-webgpu : support in-place split GLU (#35727)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T22:57:41+08:00",
+      "summary": "Assisted-by: GitHub Copilot Co-authored-by: yezhengli-Mr9 16505983+yezhengli-Mr9@users.noreply.github.com",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13690"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:00+08:00",
+      "checkedAt": "2026-12-25T00:23:00+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a536196a368f42b51dc40dc5",
+      "title": "b13689",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T21:26:11+08:00",
+      "summary": "model : set n_rot for plamo2 ( #35789 ) The first layer of PLaMo 2 has no attention heads, so the loader leaves n_rot at 0, RoPE is skipped and the first decode aborts on the unused position input. Set n_rot from the head size next to the key and value lengths, and put the recurrent layer first in the test model so that test-llama-archs covers this layout. Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86365491 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:00+08:00",
+      "checkedAt": "2026-12-25T00:23:00+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-298379ae0079a71bb23facee",
+      "title": "b13688",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T21:10:15+08:00",
+      "summary": "models : add GLM-5.4 text support ( #35707 ) models : add GLM-5.4 text support Assisted-by: Codex glm-loop : place shared layers once and gather selected keys on decode Use the physical layer count for GPU placement and fitting. Keep the second pass on its source device with the same RoPE scaling. Gather packed keys before appending the window for single-token decode and bound the sparse attention mask for batches. Assisted-by: Codex glm-loop : keep the mask path for multi-sequence contexts Switching between gather and mask as sequences enter or leave a batch forces the scheduler to reserve the graph again. Restrict the single-token gather to",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:00+08:00",
+      "checkedAt": "2026-12-25T00:23:00+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-8905c0ab1f8d72e08d0e960b",
+      "title": "b13687",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T20:55:34+08:00",
+      "summary": "vulkan: add Intel Xe2 int8 coopmat matmul support ( #35560 ) vulkan: add Intel B70 int8 cm1 matmul support code improvements code improvements Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86354209 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubun",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:00+08:00",
+      "checkedAt": "2026-12-25T00:23:00+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-9cddf07a7ee186731aee66fe",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "category": "编程与 Agent",
+      "company": "量子位",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T17:07:01+08:00",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/519301.html"
+        }
+      ],
+      "collectedAt": "2026-12-25T00:23:01+08:00",
+      "checkedAt": "2026-12-25T00:23:01+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-25T00:23:04+08:00",
+        "pageDate": "2026-12-24",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "rss-f02821a396cbde5884a6e2e1",
       "title": "b13685: ggml : add HGGC backend (#34899)",
@@ -819,7 +984,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T23:42:40+08:00",
+        "checkedAt": "2026-12-25T00:23:07+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -1526,7 +1691,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T23:42:45+08:00",
+        "checkedAt": "2026-12-25T00:23:08+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1659,7 +1824,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T23:42:47+08:00",
+        "checkedAt": "2026-12-25T00:23:08+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2039,7 +2204,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T23:42:37+08:00",
+        "checkedAt": "2026-12-25T00:23:00+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -4140,7 +4305,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-23T23:42:39+08:00",
+        "checkedAt": "2026-12-25T00:23:01+08:00",
         "pageDate": "2026-12-19",
         "basis": "publisher"
       },
@@ -39394,93 +39559,6 @@
         "style": "natural-zh",
         "simple": ""
       }
-    },
-    {
-      "id": "rss-8772414765b134fe3b8873da",
-      "title": "Google Beam expands with new regions, partners, and customers",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-09-24",
-      "publishedAt": "2026-09-24T02:00:00+08:00",
-      "summary": "We’re expanding Google Beam to five new countries, and partnering with Industrious for an extended network.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "谷歌Beam扩展至五国并新增合作伙伴和客户",
-        "summary": "谷歌扩展Google Beam至五个新国家，并与Industrious合作扩展网络。",
-        "sourceHash": "c9618a10439e3c6b514ecbe6929e8bd5f1f0cd77d814ee05a21332b05aed9acd",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:36:13+08:00",
-        "style": "natural-zh",
-        "simple": "谷歌扩展Beam服务至更多国家并拓展合作伙伴。"
-      }
-    },
-    {
-      "id": "rss-1043d9fe80283e6f409b90e0",
-      "title": "Advancing Private AI Compute with secure, server-side memory",
-      "category": "产品动态",
-      "company": "Google DeepMind",
-      "eventDate": "2026-09-24",
-      "publishedAt": "2026-09-24T00:00:57+08:00",
-      "summary": "Introducing private, server-side memory to Private AI Compute for personal AI.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "通过安全服务器内存推进私有AI计算",
-        "summary": "推出用于个人AI的Private AI Compute的私有服务器内存。",
-        "sourceHash": "fde99435a742012a2bf2484f42da3c0cc63bb5f7af9be9b778186c07b803052c",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:36:13+08:00",
-        "style": "natural-zh",
-        "simple": "Google DeepMind推出安全服务器内存以提升私有AI计算。"
-      }
-    },
-    {
-      "id": "rss-52e46e8371e1f69996c0f8fd",
-      "title": "Two years of OpenAI Academy",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-09-24",
-      "publishedAt": "2026-09-24T00:00:00+08:00",
-      "summary": "Marking two years of OpenAI Academy and bringing AI skills to even more communities.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/two-years-of-openai-academy"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "OpenAI Academy成立两周年",
-        "summary": "庆祝OpenAI Academy成立两周年，将AI技能带给更多社区。",
-        "sourceHash": "2f5cd335fd3e22bbde6a99cadd5ecb1759847191a8f13914be65d4a85f3ede7b",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:36:13+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI Academy成立两周年，扩大AI技能培训。"
-      }
     }
   ],
   "status": {
@@ -39488,21 +39566,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-24T16:43:20+08:00",
-      "finishedAt": "2026-12-24T16:43:29+08:00",
-      "added": 11,
+      "startedAt": "2026-12-25T00:22:59+08:00",
+      "finishedAt": "2026-12-25T00:23:08+08:00",
+      "added": 7,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 11 条。"
+      "message": "检查完成，新增 7 条。"
     },
-    "lastCheckedAt": "2026-12-24T16:43:29+08:00",
-    "lastSuccessfulAt": "2026-12-24T16:43:29+08:00",
+    "lastCheckedAt": "2026-12-25T00:23:08+08:00",
+    "lastSuccessfulAt": "2026-12-25T00:23:08+08:00",
     "latestArticleDate": "2026-12-24",
-    "articles": 1543,
+    "articles": 1547,
     "sources": [
       {
         "name": "AI 超元域",
@@ -39510,7 +39588,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:22+08:00"
+        "checkedAt": "2026-12-25T00:23:01+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -39518,7 +39596,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:22+08:00"
+        "checkedAt": "2026-12-25T00:23:01+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -39526,7 +39604,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:20+08:00"
+        "checkedAt": "2026-12-25T00:23:00+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -39534,7 +39612,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:22+08:00"
+        "checkedAt": "2026-12-25T00:23:01+08:00"
       },
       {
         "name": "Dify 更新",
@@ -39542,7 +39620,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:24+08:00"
+        "checkedAt": "2026-12-25T00:23:03+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -39550,15 +39628,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:22+08:00"
+        "checkedAt": "2026-12-25T00:23:01+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
-        "count": 4,
+        "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:20+08:00"
+        "checkedAt": "2026-12-25T00:22:59+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -39566,31 +39644,31 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:20+08:00"
+        "checkedAt": "2026-12-25T00:22:59+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
-        "count": 7,
+        "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:20+08:00"
+        "checkedAt": "2026-12-25T00:22:59+08:00"
       },
       {
         "name": "Ollama 更新",
         "url": "https://github.com/ollama/ollama/releases.atom",
         "ok": true,
         "count": 4,
-        "added": 1,
-        "checkedAt": "2026-12-24T16:43:21+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-25T00:23:00+08:00"
       },
       {
         "name": "OpenAI",
         "url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "count": 12,
+        "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:21+08:00"
+        "checkedAt": "2026-12-25T00:23:00+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -39598,7 +39676,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:22+08:00"
+        "checkedAt": "2026-12-25T00:23:01+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -39606,34 +39684,34 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-24T16:43:22+08:00"
+        "checkedAt": "2026-12-25T00:23:01+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 5,
-        "checkedAt": "2026-12-24T16:43:21+08:00"
+        "added": 6,
+        "checkedAt": "2026-12-25T00:23:00+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 3,
-        "checkedAt": "2026-12-24T16:43:21+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-25T00:23:00+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 17,
-        "added": 2,
-        "checkedAt": "2026-12-24T16:43:29+08:00"
+        "count": 16,
+        "added": 1,
+        "checkedAt": "2026-12-25T00:23:08+08:00"
       }
     ],
-    "lastContentAt": "2026-12-24T16:43:29+08:00",
+    "lastContentAt": "2026-12-25T00:23:08+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -39641,47 +39719,45 @@
     "collectionMode": "scheduled-workflow",
     "review": {
       "Hugging Face": {
-        "examined": 83,
-        "kept": 7,
+        "examined": 81,
+        "kept": 2,
         "reasons": {
-          "reused": 6,
-          "date": 76
+          "reused": 2,
+          "date": 79
         }
       },
       "Google DeepMind": {
-        "examined": 40,
+        "examined": 39,
         "kept": 0,
         "reasons": {
-          "date": 39,
+          "date": 38,
           "date_mismatch": 1
         }
       },
       "Google AI": {
         "examined": 20,
-        "kept": 4,
+        "kept": 2,
         "reasons": {
-          "reused": 1,
-          "date": 16
+          "reused": 2,
+          "date": 18
         }
       },
       "OpenAI": {
-        "examined": 238,
-        "kept": 12,
+        "examined": 237,
+        "kept": 7,
         "reasons": {
-          "reused": 9,
-          "date": 216,
+          "reused": 6,
+          "date": 223,
           "redated": 4,
-          "page_date": 3,
-          "too_large": 1,
-          "title_mismatch": 1,
-          "body_mismatch": 1
+          "page_date": 2,
+          "too_large": 1
         }
       },
       "ComfyUI 官方博客": {
         "examined": 20,
         "kept": 3,
         "reasons": {
-          "reused": 3,
+          "reused": 2,
           "date": 17
         }
       },
@@ -39695,22 +39771,22 @@
       },
       "量子位": {
         "examined": 22,
-        "kept": 17,
+        "kept": 16,
         "reasons": {
-          "reused": 10,
-          "no_attribution": 5
+          "reused": 12,
+          "no_attribution": 6
         }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 430,
+      "translated": 427,
       "pending": 0,
-      "total": 430,
+      "total": 427,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 1,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-24T16:45:41+08:00",
+      "checkedAt": "2026-12-25T00:25:23+08:00",
       "state": "ready"
     }
   }
