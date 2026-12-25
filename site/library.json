@@ -1,8 +1,100 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-25T05:28:22+08:00",
+  "exportedAt": "2026-12-25T09:43:32+08:00",
   "articles": [
+    {
+      "id": "rss-d09d9a370eaa9a15a3214260",
+      "title": "b13708",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T08:54:35+08:00",
+      "summary": "sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 ( #32486 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86567685 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708"
+        }
+      ],
+      "collectedAt": "2026-12-25T09:43:27+08:00",
+      "checkedAt": "2026-12-25T09:43:27+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-ef6d24433fd1899acf5632c9",
+      "title": "v0.40.26",
+      "category": "本地部署",
+      "company": "Ollama 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T08:38:52+08:00",
+      "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments ( #20595 ) Fixed the macOS install script failing to launch Ollama on some systems ( #16640 ) Clearer docs on cloud model authentication ( #20763 ) New Contributors @BeauDevCode made their first contribution in #16640 Full Changelog",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Ollama 更新 · 原文",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+        }
+      ],
+      "collectedAt": "2026-12-25T09:43:26+08:00",
+      "checkedAt": "2026-12-25T09:43:26+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-1dafe2faebbf30256bd231fc",
+      "title": "b13707",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T07:26:43+08:00",
+      "summary": "server : read videos with vllm-d3 in /v1/systemone ( #35240 ) server : read videos with vllm-d3 in /v1/systemone Assisted-by: Claude Opus 5.5 mtmd : hard-code the vllm-d3 video limits, no new gguf metadata Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86546841 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707"
+        }
+      ],
+      "collectedAt": "2026-12-25T09:43:27+08:00",
+      "checkedAt": "2026-12-25T09:43:27+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-b2a6c9ed43c56ce9b3415447",
+      "title": "b13706",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T06:41:12+08:00",
+      "summary": "opencl: support q8_0 get rows ( #32204 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86536058 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706"
+        }
+      ],
+      "collectedAt": "2026-12-25T09:43:27+08:00",
+      "checkedAt": "2026-12-25T09:43:27+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-3dd70a7074f779b758ded101",
       "title": "b13705",
@@ -39796,21 +39888,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-25T05:28:14+08:00",
-      "finishedAt": "2026-12-25T05:28:22+08:00",
-      "added": 10,
+      "startedAt": "2026-12-25T09:43:25+08:00",
+      "finishedAt": "2026-12-25T09:43:32+08:00",
+      "added": 4,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 10 条。"
+      "message": "检查完成，新增 4 条。"
     },
-    "lastCheckedAt": "2026-12-25T05:28:22+08:00",
-    "lastSuccessfulAt": "2026-12-25T05:28:22+08:00",
+    "lastCheckedAt": "2026-12-25T09:43:32+08:00",
+    "lastSuccessfulAt": "2026-12-25T09:43:32+08:00",
     "latestArticleDate": "2026-12-24",
-    "articles": 1557,
+    "articles": 1561,
     "sources": [
       {
         "name": "AI 超元域",
@@ -39818,7 +39910,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:17+08:00"
+        "checkedAt": "2026-12-25T09:43:28+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -39826,7 +39918,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:17+08:00"
+        "checkedAt": "2026-12-25T09:43:28+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -39834,7 +39926,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:15+08:00"
+        "checkedAt": "2026-12-25T09:43:26+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -39842,7 +39934,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:17+08:00"
+        "checkedAt": "2026-12-25T09:43:28+08:00"
       },
       {
         "name": "Dify 更新",
@@ -39850,7 +39942,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:19+08:00"
+        "checkedAt": "2026-12-25T09:43:30+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -39858,7 +39950,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:16+08:00"
+        "checkedAt": "2026-12-25T09:43:27+08:00"
       },
       {
         "name": "Google AI",
@@ -39866,7 +39958,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:15+08:00"
+        "checkedAt": "2026-12-25T09:43:26+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -39874,7 +39966,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:16+08:00"
+        "checkedAt": "2026-12-25T09:43:26+08:00"
       },
       {
         "name": "Hugging Face",
@@ -39882,15 +39974,15 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:15+08:00"
+        "checkedAt": "2026-12-25T09:43:26+08:00"
       },
       {
         "name": "Ollama 更新",
         "url": "https://github.com/ollama/ollama/releases.atom",
         "ok": true,
         "count": 4,
-        "added": 0,
-        "checkedAt": "2026-12-25T05:28:15+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-25T09:43:26+08:00"
       },
       {
         "name": "OpenAI",
@@ -39898,7 +39990,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:16+08:00"
+        "checkedAt": "2026-12-25T09:43:26+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -39906,7 +39998,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:16+08:00"
+        "checkedAt": "2026-12-25T09:43:28+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -39914,15 +40006,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:17+08:00"
+        "checkedAt": "2026-12-25T09:43:28+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 10,
-        "checkedAt": "2026-12-25T05:28:16+08:00"
+        "added": 3,
+        "checkedAt": "2026-12-25T09:43:27+08:00"
       },
       {
         "name": "n8n 更新",
@@ -39930,7 +40022,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:16+08:00"
+        "checkedAt": "2026-12-25T09:43:27+08:00"
       },
       {
         "name": "量子位",
@@ -39938,41 +40030,22 @@
         "ok": true,
         "count": 16,
         "added": 0,
-        "checkedAt": "2026-12-25T05:28:22+08:00"
+        "checkedAt": "2026-12-25T09:43:32+08:00"
       }
     ],
-    "lastContentAt": "2026-12-25T05:28:22+08:00",
+    "lastContentAt": "2026-12-25T09:43:32+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
-      "Google AI": {
-        "examined": 20,
-        "kept": 2,
-        "reasons": {
-          "reused": 2,
-          "date": 18
-        }
-      },
       "Hugging Face": {
         "examined": 81,
         "kept": 2,
         "reasons": {
-          "reused": 1,
+          "reused": 2,
           "date": 79
-        }
-      },
-      "OpenAI": {
-        "examined": 237,
-        "kept": 7,
-        "reasons": {
-          "reused": 3,
-          "date": 223,
-          "redated": 4,
-          "page_date": 2,
-          "too_large": 1
         }
       },
       "Google DeepMind": {
@@ -39983,11 +40056,30 @@
           "date_mismatch": 1
         }
       },
+      "Google AI": {
+        "examined": 20,
+        "kept": 2,
+        "reasons": {
+          "reused": 2,
+          "date": 18
+        }
+      },
+      "OpenAI": {
+        "examined": 237,
+        "kept": 7,
+        "reasons": {
+          "reused": 7,
+          "date": 223,
+          "redated": 4,
+          "page_date": 2,
+          "too_large": 1
+        }
+      },
       "ComfyUI 官方博客": {
         "examined": 20,
         "kept": 3,
         "reasons": {
-          "reused": 1,
+          "reused": 3,
           "date": 17
         }
       },
@@ -40003,7 +40095,7 @@
         "examined": 22,
         "kept": 16,
         "reasons": {
-          "reused": 15,
+          "reused": 16,
           "no_attribution": 6
         }
       }
@@ -40014,9 +40106,9 @@
       "pending": 0,
       "total": 427,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 3,
+      "doneThisRun": 1,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-25T05:30:58+08:00",
+      "checkedAt": "2026-12-25T09:45:49+08:00",
       "state": "ready"
     }
   }

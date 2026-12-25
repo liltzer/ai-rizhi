@@ -957,25 +957,6 @@
       "cardCheckedAt": "2026-12-19T13:36:46+08:00"
     },
     {
-      "id": "hf-17a90691773e9c2d6cedd4fd",
-      "originalTitle": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-      "lastActivityAt": "2026-12-15T02:03:48.000Z",
-      "cardHash": "733b8571448f34750fd6d2974567af57bfaadf53b2510b847bb13c43d1c4a4c6",
-      "cardSha": "d84dcdef7b153330554f89c54070152486b12b8f",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "基于模型",
-          "value": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:46+08:00"
-    },
-    {
       "id": "hf-433d2be9fa9acf70886f10ff",
       "originalTitle": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
       "lastActivityAt": "2022-12-14T01:58:09.000Z",
@@ -1123,47 +1104,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-20T03:51:58+08:00"
-    },
-    {
-      "id": "hf-f36963a04ffb2510726bf30e",
-      "originalTitle": "simulacra-inc/chibi-tts",
-      "lastActivityAt": "2026-12-20T03:17:50.000Z",
-      "cardHash": "64746d78cbe4d38d32d6fbbbf8c7fcbe50d743e1ffb7df0b991a2a0379858a41",
-      "cardSha": "f1d97065f3bd87586e2af41aef24e9acc8569c95",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "4.5M"
-        },
-        {
-          "label": "权重格式",
-          "value": "GGUF / Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "chibi-tts"
-        },
-        {
-          "label": "标注语言",
-          "value": "ja"
-        }
-      ],
-      "profile": {
-        "plain": "说话生成声音",
-        "sample": "给它输入日文句子，得到两个不同音色的语音输出。",
-        "purpose": "生成日语音频",
-        "summary": "该模型基于450万参数，能将日文文本转换为24kHz的语音输出，支持两种音色：yamato和mio。模型通过训练数据和语音识别技术生成语音，具有较高的语音生成准确率和自然度。",
-        "difference": "本版本为GGUF格式，需配合chibi-runtime运行，且需要chibi-yomi的检查点和英文词典进行文本处理。",
-        "example": "例如：输入日文句子，生成对应语音。",
-        "requirements": "需要chibi-runtime和chibi-yomi的检查点及英文词典，官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "64746d78cbe4d38d32d6fbbbf8c7fcbe50d743e1ffb7df0b991a2a0379858a41",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T16:09:24+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T16:07:10+08:00",
-      "attemptedAt": "2026-12-20T16:08:27+08:00"
     },
     {
       "id": "hf-bcd7c6f8eac3c3d3533abe0c",
@@ -1526,29 +1466,6 @@
       "attemptedAt": "2026-12-23T15:57:50+08:00"
     },
     {
-      "id": "hf-c4a5e7a16c212f47f13a6e80",
-      "originalTitle": "adirik/prism-flux2-klein-4B",
-      "lastActivityAt": "2026-12-22T15:37:28.000Z",
-      "cardHash": "c1f59f0cbcd34c649a821dd8a2ebc9c6d051a62101cf7435f79c519ce1dd54f0",
-      "cardSha": "5a67a4db80d298b3ef9d2db0d8d12fa445259118",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffsynth"
-        },
-        {
-          "label": "基于模型",
-          "value": "black-forest-labs/FLUX.2-klein-base-4B"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T15:57:46+08:00"
-    },
-    {
       "id": "hf-dace00b49fa71ec9c63b566a",
       "originalTitle": "twobe3/whisper-large-v3-czech-cz-max",
       "lastActivityAt": "2026-12-23T16:22:14.000Z",
@@ -1699,71 +1616,6 @@
       "attemptedAt": "2026-12-25T05:37:33+08:00"
     },
     {
-      "id": "hf-80aaead785912baaf994e3d6",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
-      "lastActivityAt": "2026-12-24T14:08:34.000Z",
-      "cardHash": "c2e4cc6c35a820d3df452fc8b2915c71295942ec9066992a6cc801f0bb3902c7",
-      "cardSha": "f21bee1474c0006934412ca32238c2dd3d63960e",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一个视频提示词，得到一个生成的视频片段。",
-        "purpose": "视频生成",
-        "summary": "该模型用于视频生成，支持多种工作流，基于MiniMax-H3，使用Safetensors格式，适配ComfyUI框架。模型支持单文件权重，适用于不同工作流，需要配合共享组件使用。",
-        "difference": "本版本为单文件权重，适配ComfyUI框架，基于MiniMax-H3，支持多种工作流，需配合共享组件使用。",
-        "example": "例如：使用视频提示词生成一个视频片段。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "c2e4cc6c35a820d3df452fc8b2915c71295942ec9066992a6cc801f0bb3902c7",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-25T00:35:49+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T00:34:22+08:00",
-      "attemptedAt": "2026-12-25T00:34:27+08:00"
-    },
-    {
-      "id": "hf-39cb68f982caa2a28c1d1830",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
-      "lastActivityAt": "2026-12-24T14:08:25.000Z",
-      "cardHash": "c7353b9260eae2108c965833ac8a34c2c2f551293136dc39b1ecb920248881f5",
-      "cardSha": "1a6361f162b25b5dd8ebda2cf7029b5f8f3a540f",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "33.12B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T00:34:22+08:00",
-      "attemptedAt": "2026-12-25T00:35:49+08:00"
-    },
-    {
       "id": "hf-a4c84e508107c6ed049c8f84",
       "originalTitle": "Sauers/daughter-eim1",
       "lastActivityAt": "2026-12-24T03:01:40.000Z",
@@ -1803,6 +1655,103 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-25T05:36:33+08:00",
       "attemptedAt": "2026-12-25T05:36:39+08:00"
+    },
+    {
+      "id": "hf-f4f67ca8e33ba329f2b389e8",
+      "originalTitle": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "lastActivityAt": "2026-12-24T14:49:01.000Z",
+      "cardHash": "5d28c14477d2df7396bbc562cdcdb5dfca92deb3a0300202e227a9db91b9dfe9",
+      "cardSha": "e91443894077fb5c48c426c242fe05e277bf9137",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "gguf"
+        },
+        {
+          "label": "基于模型",
+          "value": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T09:54:12+08:00",
+      "attemptedAt": "2026-12-25T09:54:18+08:00"
+    },
+    {
+      "id": "hf-bbb6b295f8003d208dbbcd36",
+      "originalTitle": "AmaLS367/MiniMax-H3-AmaFloat",
+      "lastActivityAt": "2026-12-24T12:52:20.000Z",
+      "cardHash": "2db61d56dd342c6997fc66748cc4298aca13ee94ea3f92e9211a997b1f2eb0ea",
+      "cardSha": "fb9eed4ad4ab2405527331847722a08a1aaec069",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "MiniMaxAI/MiniMax-H3"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T09:54:12+08:00"
+    },
+    {
+      "id": "hf-80aaead785912baaf994e3d6",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "lastActivityAt": "2026-12-24T18:10:07.000Z",
+      "cardHash": "6b858584b0609cd0e1f7da3075e5f3ddba7f5ecb45b5ed34b2c3ef5a386079e6",
+      "cardSha": "b723cd03fdb70e17f5d1d633465b116e0ff1ac7a",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T09:54:12+08:00"
+    },
+    {
+      "id": "hf-39cb68f982caa2a28c1d1830",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
+      "lastActivityAt": "2026-12-24T18:10:12.000Z",
+      "cardHash": "1d2e85d795dcb0f83951db26d9a1d8ebf1fa1bc47436815bd40707acaa495d2f",
+      "cardSha": "c73952f65575234ee6c107b20508a4ed93419599",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "33.12B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-25T09:54:12+08:00"
     }
   ]
 }
