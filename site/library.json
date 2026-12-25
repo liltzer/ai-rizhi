@@ -1,8 +1,54 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-26T00:28:47+08:00",
+  "exportedAt": "2026-12-26T05:32:10+08:00",
   "articles": [
+    {
+      "id": "rss-cc5266521a684529d168cedd",
+      "title": "b13714",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26T05:19:28+08:00",
+      "summary": "opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adr…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714"
+        }
+      ],
+      "collectedAt": "2026-12-26T05:32:05+08:00",
+      "checkedAt": "2026-12-26T05:32:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-92005075c00bdfaabdd1d1cf",
+      "title": "b13713",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26T04:45:57+08:00",
+      "summary": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp ( #35710 ) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua mikejinhua@hotmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86880566 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 li",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713"
+        }
+      ],
+      "collectedAt": "2026-12-26T05:32:05+08:00",
+      "checkedAt": "2026-12-26T05:32:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-4b6112b119236b14fb5381cb",
       "title": "b13712",
@@ -1433,7 +1479,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:22+08:00",
+        "checkedAt": "2026-12-26T05:32:10+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2001,7 +2047,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:17+08:00",
+        "checkedAt": "2026-12-26T05:32:05+08:00",
         "pageDate": "2026-12-23",
         "basis": "publisher"
       },
@@ -2061,7 +2107,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:15+08:00",
+        "checkedAt": "2026-12-26T05:32:04+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -2263,7 +2309,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:15+08:00",
+        "checkedAt": "2026-12-26T05:32:04+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -2892,7 +2938,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:17+08:00",
+        "checkedAt": "2026-12-26T05:32:05+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -2998,7 +3044,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:15+08:00",
+        "checkedAt": "2026-12-26T05:32:04+08:00",
         "pageDate": "2026-12-22",
         "basis": "author"
       },
@@ -3379,7 +3425,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:15+08:00",
+        "checkedAt": "2026-12-26T05:32:04+08:00",
         "pageDate": "2026-12-21",
         "basis": "publisher"
       },
@@ -3416,7 +3462,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T05:28:16+08:00",
+        "checkedAt": "2026-12-26T05:32:04+08:00",
         "pageDate": "2026-12-21",
         "basis": "publisher"
       },
@@ -39943,8 +39989,8 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-26T00:28:36+08:00",
-      "finishedAt": "2026-12-26T00:28:47+08:00",
+      "startedAt": "2026-12-26T05:32:03+08:00",
+      "finishedAt": "2026-12-26T05:32:10+08:00",
       "added": 2,
       "sourcesOk": 16,
       "sourcesTotal": 16,
@@ -39954,10 +40000,10 @@
       },
       "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2026-12-26T00:28:47+08:00",
-    "lastSuccessfulAt": "2026-12-26T00:28:47+08:00",
+    "lastCheckedAt": "2026-12-26T05:32:10+08:00",
+    "lastSuccessfulAt": "2026-12-26T05:32:10+08:00",
     "latestArticleDate": "2026-12-25",
-    "articles": 1564,
+    "articles": 1566,
     "sources": [
       {
         "name": "AI 超元域",
@@ -39965,7 +40011,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:38+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -39973,7 +40019,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:38+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -39981,7 +40027,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:36+08:00"
+        "checkedAt": "2026-12-26T05:32:04+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -39989,7 +40035,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:38+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "Dify 更新",
@@ -39997,7 +40043,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:39+08:00"
+        "checkedAt": "2026-12-26T05:32:07+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40005,7 +40051,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:37+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "Google AI",
@@ -40013,7 +40059,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:36+08:00"
+        "checkedAt": "2026-12-26T05:32:04+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40021,7 +40067,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:36+08:00"
+        "checkedAt": "2026-12-26T05:32:04+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40029,7 +40075,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:36+08:00"
+        "checkedAt": "2026-12-26T05:32:04+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40037,7 +40083,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:36+08:00"
+        "checkedAt": "2026-12-26T05:32:04+08:00"
       },
       {
         "name": "OpenAI",
@@ -40045,7 +40091,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:36+08:00"
+        "checkedAt": "2026-12-26T05:32:04+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40053,7 +40099,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:38+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40061,7 +40107,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:38+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "llama.cpp 更新",
@@ -40069,7 +40115,7 @@
         "ok": true,
         "count": 10,
         "added": 2,
-        "checkedAt": "2026-12-26T00:28:37+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40077,7 +40123,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:37+08:00"
+        "checkedAt": "2026-12-26T05:32:05+08:00"
       },
       {
         "name": "量子位",
@@ -40085,21 +40131,29 @@
         "ok": true,
         "count": 17,
         "added": 0,
-        "checkedAt": "2026-12-26T00:28:47+08:00"
+        "checkedAt": "2026-12-26T05:32:10+08:00"
       }
     ],
-    "lastContentAt": "2026-12-26T00:28:47+08:00",
+    "lastContentAt": "2026-12-26T05:32:10+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
+      "Google AI": {
+        "examined": 20,
+        "kept": 1,
+        "reasons": {
+          "reused": 1,
+          "date": 19
+        }
+      },
       "Hugging Face": {
         "examined": 81,
         "kept": 2,
         "reasons": {
-          "reused": 2,
+          "reused": 1,
           "date": 79
         }
       },
@@ -40111,19 +40165,11 @@
           "date_mismatch": 1
         }
       },
-      "Google AI": {
-        "examined": 20,
-        "kept": 1,
-        "reasons": {
-          "reused": 1,
-          "date": 19
-        }
-      },
       "OpenAI": {
         "examined": 235,
         "kept": 7,
         "reasons": {
-          "reused": 6,
+          "reused": 3,
           "date": 221,
           "redated": 4,
           "page_date": 2,
@@ -40134,7 +40180,6 @@
         "examined": 20,
         "kept": 2,
         "reasons": {
-          "reused": 2,
           "date": 18
         }
       },
@@ -40150,7 +40195,7 @@
         "examined": 23,
         "kept": 17,
         "reasons": {
-          "reused": 13,
+          "reused": 16,
           "unconfirmed_or_promo": 1,
           "no_attribution": 5
         }
@@ -40162,9 +40207,9 @@
       "pending": 0,
       "total": 424,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 4,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-26T00:32:16+08:00",
+      "checkedAt": "2026-12-26T05:34:38+08:00",
       "state": "ready"
     }
   }

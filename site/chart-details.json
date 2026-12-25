@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T00:38:49+08:00"
+      "cardCheckedAt": "2026-12-26T05:38:53+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1741,8 +1741,8 @@
       "id": "hf-b9bec0405921819a4816ebfd",
       "originalTitle": "inclusionAI/Ling-3.3-flash",
       "lastActivityAt": "2026-12-25T15:46:46.000Z",
-      "cardHash": "0360406909bf5c5ff13544fdb5fdc4491654b5834b9b9294e101d7765809070c",
-      "cardSha": "aaf81e013d1c797266449f1968fc11ba182a7f31",
+      "cardHash": "758e42738d79b04a0bb34579a9cadede267d546e24459888ff0964d1dd688975",
+      "cardSha": "dc830a57e4d00d675978946b7a48f33115a6af6c",
       "modelFacts": [
         {
           "label": "仓库参数统计",
@@ -1762,7 +1762,58 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T00:38:49+08:00"
+      "cardCheckedAt": "2026-12-26T05:38:53+08:00",
+      "attemptedAt": "2026-12-26T05:38:58+08:00"
+    },
+    {
+      "id": "hf-80aaead785912baaf994e3d6",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "lastActivityAt": "2026-12-25T15:10:20.000Z",
+      "cardHash": "b2da12a11ae1065ae95150c1ac7a41e428f1663726115fc3cf683b581d2eb2ea",
+      "cardSha": "73187f0d4471b076a17e82c16d0fbeab9e67fcb0",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T05:38:53+08:00"
+    },
+    {
+      "id": "hf-39cb68f982caa2a28c1d1830",
+      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
+      "lastActivityAt": "2026-12-25T15:10:33.000Z",
+      "cardHash": "217a24ada259020b0a64c04569199840d0a04a1112533a4d4977f625f20d7131",
+      "cardSha": "7661f4d3140deb1793a6a2b96760609017ebcb98",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "33.12B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "基于模型",
+          "value": "EverWorld/EverWorld-Omni-1.0"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T05:38:53+08:00"
     }
   ]
 }
