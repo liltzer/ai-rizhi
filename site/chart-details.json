@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T17:05:12+08:00"
+      "cardCheckedAt": "2026-12-26T00:38:49+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1681,11 +1681,31 @@
       "attemptedAt": "2026-12-25T09:54:18+08:00"
     },
     {
+      "id": "hf-8cd63dc75b6c29f13907eedc",
+      "originalTitle": "LoyalAI/Loyal-Puli-1.5-30B",
+      "lastActivityAt": "2026-12-24T15:29:08.000Z",
+      "cardHash": "e088b8c54e4e8213f84ea3dfb52c50555c29dd6f3fb65d3b90e22ef4ea6cdeec",
+      "cardSha": "0a1513241ed08e53fcc3e6695f7bb0b69249c4a4",
+      "modelFacts": [
+        {
+          "label": "基于模型",
+          "value": "meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "label": "架构标记",
+          "value": "muse_glimmer"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T00:38:49+08:00",
+      "attemptedAt": "2026-12-26T00:38:53+08:00"
+    },
+    {
       "id": "hf-bbb6b295f8003d208dbbcd36",
       "originalTitle": "AmaLS367/MiniMax-H3-AmaFloat",
-      "lastActivityAt": "2026-12-24T12:52:20.000Z",
-      "cardHash": "2db61d56dd342c6997fc66748cc4298aca13ee94ea3f92e9211a997b1f2eb0ea",
-      "cardSha": "fb9eed4ad4ab2405527331847722a08a1aaec069",
+      "lastActivityAt": "2026-12-25T14:13:14.000Z",
+      "cardHash": "9a9800edbbbc3e1c8462dd6d8940be6e9e9626afeea6479a45ac94c033c2f45a",
+      "cardSha": "298bcb670fa0cd06555a3b44eb624829f267afea",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1702,84 +1722,47 @@
       ],
       "profile": {
         "plain": "生成视频",
-        "sample": "用这个模型生成一个关于红狐在雪地里奔跑的视频，包含声音。",
+        "sample": "用这个模型生成一个关于红色狐狸在雪地里奔跑的视频，包含声音。",
         "purpose": "视频生成",
-        "summary": "该模型基于MiniMax H3，使用AmaFloat技术压缩权重，可在ComfyUI或Diffusers中运行，生成带有声音的视频。输入为详细描述，输出为视频文件，支持跨模态生成。",
-        "difference": "本版本采用Safetensors格式，适配diffusers框架，配套文件包括文本编码器和VAE，需特定环境和依赖。",
-        "example": "例如：生成一个红狐在雪地中奔跑的视频，包含声音。",
-        "requirements": "需要NVIDIA GPU驱动550以上，Linux或Windows系统，CUDA构建的PyTorch，以及AmaFloat轮子。",
-        "start": "通过安装AmaFloat节点并配置模型文件，使用ComfyUI或Diffusers框架启动模型。",
-        "cardHash": "2db61d56dd342c6997fc66748cc4298aca13ee94ea3f92e9211a997b1f2eb0ea",
+        "summary": "该模型基于MiniMax H3，支持在ComfyUI或Diffusers中生成带有声音的视频。模型使用Safetensors格式，适配diffusers框架，适用于需要视频生成的场景。模型通过AmaFloat技术压缩权重，减少显存占用，适合在高性能GPU上运行。",
+        "difference": "本版本采用Safetensors格式，适配diffusers框架，支持在ComfyUI或Diffusers中使用，需配合特定的文本编码器和VAE模型。",
+        "example": "例如：生成一个红色狐狸在雪地中奔跑的视频，包含声音。",
+        "requirements": "需要NVIDIA GPU且驱动版本为550或更高，支持diffusers框架，需安装AmaFloat节点，模型文件需放置在指定目录。",
+        "start": "通过ComfyUI安装AmaFloat节点，将模型文件放入指定目录，并替换加载模型节点。",
+        "cardHash": "9a9800edbbbc3e1c8462dd6d8940be6e9e9626afeea6479a45ac94c033c2f45a",
         "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-25T17:06:23+08:00"
+        "generatedAt": "2026-12-26T00:40:29+08:00"
       },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T17:05:12+08:00",
-      "attemptedAt": "2026-12-25T17:05:16+08:00"
+      "cardCheckedAt": "2026-12-26T00:38:49+08:00",
+      "attemptedAt": "2026-12-26T00:39:47+08:00"
     },
     {
-      "id": "hf-80aaead785912baaf994e3d6",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
-      "lastActivityAt": "2026-12-25T04:31:30.000Z",
-      "cardHash": "40e5e62ce0fc48ff399f7ecf01d137c1fdcb4c3223eef61fe404e9d5ea229e19",
-      "cardSha": "f989fe8cf7950162fb525876cc8bf2f71a1daad8",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一张图片和一段音频，得到一个有声音的视频",
-        "purpose": "视频生成与编辑",
-        "summary": "该模型用于生成带有声音的视频，支持多种创作方式。输入包括图片、视频和音频参考，输出为高质量视频。模型支持多种精度格式，适用于不同工作流。",
-        "difference": "本版本为INT8格式，适用于ComfyUI框架，支持单文件权重，兼容多种工作流。",
-        "example": "例如：用一张图片和一段音频生成一个有声音的视频",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "40e5e62ce0fc48ff399f7ecf01d137c1fdcb4c3223eef61fe404e9d5ea229e19",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-25T17:07:18+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T17:05:12+08:00",
-      "attemptedAt": "2026-12-25T17:06:23+08:00"
-    },
-    {
-      "id": "hf-39cb68f982caa2a28c1d1830",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
-      "lastActivityAt": "2026-12-25T04:31:27.000Z",
-      "cardHash": "e1be3eadb9bf64f70f3748ea880d7362bcee5a19a328db0846c0ad8222eabe2d",
-      "cardSha": "ed3cbe7e3083ed8a92892841bc1b9664e7c110b9",
+      "id": "hf-b9bec0405921819a4816ebfd",
+      "originalTitle": "inclusionAI/Ling-3.3-flash",
+      "lastActivityAt": "2026-12-25T15:46:46.000Z",
+      "cardHash": "0360406909bf5c5ff13544fdb5fdc4491654b5834b9b9294e101d7765809070c",
+      "cardSha": "aaf81e013d1c797266449f1968fc11ba182a7f31",
       "modelFacts": [
         {
           "label": "仓库参数统计",
-          "value": "33.12B"
+          "value": "564.47B"
         },
         {
           "label": "权重格式",
           "value": "Safetensors"
         },
         {
-          "label": "适配框架",
-          "value": "diffusers"
+          "label": "标注语言",
+          "value": "en / zh"
         },
         {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
+          "label": "架构标记",
+          "value": "bailing_moe_v3_vl"
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T17:05:12+08:00"
+      "cardCheckedAt": "2026-12-26T00:38:49+08:00"
     }
   ]
 }

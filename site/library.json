@@ -1,8 +1,54 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-25T16:54:20+08:00",
+  "exportedAt": "2026-12-26T00:28:47+08:00",
   "articles": [
+    {
+      "id": "rss-4b6112b119236b14fb5381cb",
+      "title": "b13712",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26T00:09:59+08:00",
+      "summary": "opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86815079 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712"
+        }
+      ],
+      "collectedAt": "2026-12-26T00:28:37+08:00",
+      "checkedAt": "2026-12-26T00:28:37+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-490e80f2135cde6dad6d191f",
+      "title": "b13711",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25T22:47:07+08:00",
+      "summary": "gemma4: keep per-layer input embeddings contiguous for multi-device s…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711"
+        }
+      ],
+      "collectedAt": "2026-12-26T00:28:37+08:00",
+      "checkedAt": "2026-12-26T00:28:37+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-1b0bba24314f2d9a40062d6e",
       "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -662,7 +708,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T00:23:04+08:00",
+        "checkedAt": "2026-12-26T00:28:44+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1483,7 +1529,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T00:23:07+08:00",
+        "checkedAt": "2026-12-26T00:28:44+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2190,7 +2236,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T00:23:08+08:00",
+        "checkedAt": "2026-12-26T00:28:45+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2323,7 +2369,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T00:23:08+08:00",
+        "checkedAt": "2026-12-26T00:28:46+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2703,7 +2749,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-25T00:23:00+08:00",
+        "checkedAt": "2026-12-26T00:28:36+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -39890,93 +39936,6 @@
         "style": "natural-zh",
         "simple": "Proaction 使用 Codex 提高销售业绩并节省大量时间。"
       }
-    },
-    {
-      "id": "rss-3971cab2d7d4566fcc70a8f7",
-      "title": "Lowe’s answers millions of home improvement questions with OpenAI",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-09-25",
-      "publishedAt": "2026-09-25T15:00:00+08:00",
-      "summary": "Lowe’s uses OpenAI models to power Mylow and Mylow Companion, helping customers and associates answer 25M+ questions and move home improvement projects forward.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/lowes"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Lowe’s 用 OpenAI 模型解答百万级家居问题",
-        "summary": "Lowe’s 利用 OpenAI 模型驱动 Mylow 和 Mylow Companion，帮助客户和员工解答2500万+问题，推动家居项目进展。",
-        "sourceHash": "630e67891897a897b692150cfc94431c7ea24803acf2bb4e18070fb69b8cff45",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:52:57+08:00",
-        "style": "natural-zh",
-        "simple": "Lowe’s 用 OpenAI 模型帮助客户解决家居问题。"
-      }
-    },
-    {
-      "id": "rss-6c85667bb456be979ea054b8",
-      "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-09-25",
-      "publishedAt": "2026-09-25T08:00:00+08:00",
-      "summary": "Wayfair uses OpenAI models to improve ecommerce support and product catalog accuracy, automating ticket triage and enhancing millions of product attributes at scale.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/wayfair"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Wayfair 用 OpenAI 提升电商客服准确度和响应速度",
-        "summary": "Wayfair 利用 OpenAI 模型提升电商客服准确度和响应速度，自动化工单分类，并提升数百万个产品属性的准确性。",
-        "sourceHash": "b7b55f6d7d4ec496db875b8f922dd563990944d66ddb467c27d51c53ade5903b",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:36:08+08:00",
-        "style": "natural-zh",
-        "simple": "Wayfair 用 OpenAI 提高电商客服效率和产品信息准确性。"
-      }
-    },
-    {
-      "id": "rss-6add3dd62456569f19427e45",
-      "title": "Introducing Gemini 3.8 Live with Live Avatar",
-      "category": "模型进展",
-      "company": "Google DeepMind",
-      "eventDate": "2026-09-25",
-      "publishedAt": "2026-09-25T00:20:39+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Google DeepMind 推出 Gemini 3.8 搭配实时虚拟形象",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "3653e42f5bcee826cc291d29a98f671aede0fa51fbab5c29100ed74661e22f18",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:45:27+08:00",
-        "style": "natural-zh",
-        "simple": ""
-      }
     }
   ],
   "status": {
@@ -39984,21 +39943,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-25T16:54:04+08:00",
-      "finishedAt": "2026-12-25T16:54:20+08:00",
-      "added": 7,
+      "startedAt": "2026-12-26T00:28:36+08:00",
+      "finishedAt": "2026-12-26T00:28:47+08:00",
+      "added": 2,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 7 条。"
+      "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2026-12-25T16:54:20+08:00",
-    "lastSuccessfulAt": "2026-12-25T16:54:20+08:00",
+    "lastCheckedAt": "2026-12-26T00:28:47+08:00",
+    "lastSuccessfulAt": "2026-12-26T00:28:47+08:00",
     "latestArticleDate": "2026-12-25",
-    "articles": 1565,
+    "articles": 1564,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40006,15 +39965,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:06+08:00"
+        "checkedAt": "2026-12-26T00:28:38+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
         "url": "https://blog.comfy.org/feed",
         "ok": true,
-        "count": 3,
+        "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:06+08:00"
+        "checkedAt": "2026-12-26T00:28:38+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40022,7 +39981,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:05+08:00"
+        "checkedAt": "2026-12-26T00:28:36+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -40030,15 +39989,15 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:06+08:00"
+        "checkedAt": "2026-12-26T00:28:38+08:00"
       },
       {
         "name": "Dify 更新",
         "url": "https://github.com/langgenius/dify/releases.atom",
         "ok": true,
         "count": 5,
-        "added": 1,
-        "checkedAt": "2026-12-25T16:54:08+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-26T00:28:39+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40046,15 +40005,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:06+08:00"
+        "checkedAt": "2026-12-26T00:28:37+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:04+08:00"
+        "checkedAt": "2026-12-26T00:28:36+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40062,7 +40021,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:04+08:00"
+        "checkedAt": "2026-12-26T00:28:36+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40070,7 +40029,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:04+08:00"
+        "checkedAt": "2026-12-26T00:28:36+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40078,7 +40037,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:05+08:00"
+        "checkedAt": "2026-12-26T00:28:36+08:00"
       },
       {
         "name": "OpenAI",
@@ -40086,7 +40045,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:05+08:00"
+        "checkedAt": "2026-12-26T00:28:36+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40094,7 +40053,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:06+08:00"
+        "checkedAt": "2026-12-26T00:28:38+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40102,7 +40061,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:06+08:00"
+        "checkedAt": "2026-12-26T00:28:38+08:00"
       },
       {
         "name": "llama.cpp 更新",
@@ -40110,7 +40069,7 @@
         "ok": true,
         "count": 10,
         "added": 2,
-        "checkedAt": "2026-12-25T16:54:05+08:00"
+        "checkedAt": "2026-12-26T00:28:37+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40118,18 +40077,18 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-25T16:54:05+08:00"
+        "checkedAt": "2026-12-26T00:28:37+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
         "count": 17,
-        "added": 4,
-        "checkedAt": "2026-12-25T16:54:20+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-26T00:28:47+08:00"
       }
     ],
-    "lastContentAt": "2026-12-25T16:54:20+08:00",
+    "lastContentAt": "2026-12-26T00:28:47+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -40140,31 +40099,32 @@
         "examined": 81,
         "kept": 2,
         "reasons": {
-          "reused": 1,
+          "reused": 2,
           "date": 79
         }
       },
       "Google DeepMind": {
-        "examined": 39,
+        "examined": 38,
         "kept": 0,
         "reasons": {
-          "date": 38,
+          "date": 37,
           "date_mismatch": 1
         }
       },
       "Google AI": {
         "examined": 20,
-        "kept": 2,
+        "kept": 1,
         "reasons": {
-          "date": 18
+          "reused": 1,
+          "date": 19
         }
       },
       "OpenAI": {
-        "examined": 237,
+        "examined": 235,
         "kept": 7,
         "reasons": {
-          "reused": 5,
-          "date": 223,
+          "reused": 6,
+          "date": 221,
           "redated": 4,
           "page_date": 2,
           "too_large": 1
@@ -40172,10 +40132,10 @@
       },
       "ComfyUI 官方博客": {
         "examined": 20,
-        "kept": 3,
+        "kept": 2,
         "reasons": {
-          "reused": 3,
-          "date": 17
+          "reused": 2,
+          "date": 18
         }
       },
       "AI 超元域": {
@@ -40187,11 +40147,10 @@
         }
       },
       "量子位": {
-        "examined": 26,
+        "examined": 23,
         "kept": 17,
         "reasons": {
-          "reused": 5,
-          "limit": 3,
+          "reused": 13,
           "unconfirmed_or_promo": 1,
           "no_attribution": 5
         }
@@ -40199,13 +40158,13 @@
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 427,
+      "translated": 424,
       "pending": 0,
-      "total": 427,
+      "total": 424,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 1,
+      "doneThisRun": 4,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-25T16:57:00+08:00",
+      "checkedAt": "2026-12-26T00:32:16+08:00",
       "state": "ready"
     }
   }
