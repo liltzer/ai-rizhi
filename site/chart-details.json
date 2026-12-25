@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T05:36:33+08:00"
+      "cardCheckedAt": "2026-12-25T17:05:12+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1700,15 +1700,29 @@
           "value": "MiniMaxAI/MiniMax-H3"
         }
       ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "用这个模型生成一个关于红狐在雪地里奔跑的视频，包含声音。",
+        "purpose": "视频生成",
+        "summary": "该模型基于MiniMax H3，使用AmaFloat技术压缩权重，可在ComfyUI或Diffusers中运行，生成带有声音的视频。输入为详细描述，输出为视频文件，支持跨模态生成。",
+        "difference": "本版本采用Safetensors格式，适配diffusers框架，配套文件包括文本编码器和VAE，需特定环境和依赖。",
+        "example": "例如：生成一个红狐在雪地中奔跑的视频，包含声音。",
+        "requirements": "需要NVIDIA GPU驱动550以上，Linux或Windows系统，CUDA构建的PyTorch，以及AmaFloat轮子。",
+        "start": "通过安装AmaFloat节点并配置模型文件，使用ComfyUI或Diffusers框架启动模型。",
+        "cardHash": "2db61d56dd342c6997fc66748cc4298aca13ee94ea3f92e9211a997b1f2eb0ea",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-25T17:06:23+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T09:54:12+08:00"
+      "cardCheckedAt": "2026-12-25T17:05:12+08:00",
+      "attemptedAt": "2026-12-25T17:05:16+08:00"
     },
     {
       "id": "hf-80aaead785912baaf994e3d6",
       "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
-      "lastActivityAt": "2026-12-24T18:10:07.000Z",
-      "cardHash": "6b858584b0609cd0e1f7da3075e5f3ddba7f5ecb45b5ed34b2c3ef5a386079e6",
-      "cardSha": "b723cd03fdb70e17f5d1d633465b116e0ff1ac7a",
+      "lastActivityAt": "2026-12-25T04:31:30.000Z",
+      "cardHash": "40e5e62ce0fc48ff399f7ecf01d137c1fdcb4c3223eef61fe404e9d5ea229e19",
+      "cardSha": "f989fe8cf7950162fb525876cc8bf2f71a1daad8",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1723,15 +1737,29 @@
           "value": "EverWorld/EverWorld-Omni-1.0"
         }
       ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一张图片和一段音频，得到一个有声音的视频",
+        "purpose": "视频生成与编辑",
+        "summary": "该模型用于生成带有声音的视频，支持多种创作方式。输入包括图片、视频和音频参考，输出为高质量视频。模型支持多种精度格式，适用于不同工作流。",
+        "difference": "本版本为INT8格式，适用于ComfyUI框架，支持单文件权重，兼容多种工作流。",
+        "example": "例如：用一张图片和一段音频生成一个有声音的视频",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "40e5e62ce0fc48ff399f7ecf01d137c1fdcb4c3223eef61fe404e9d5ea229e19",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-25T17:07:18+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T09:54:12+08:00"
+      "cardCheckedAt": "2026-12-25T17:05:12+08:00",
+      "attemptedAt": "2026-12-25T17:06:23+08:00"
     },
     {
       "id": "hf-39cb68f982caa2a28c1d1830",
       "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
-      "lastActivityAt": "2026-12-24T18:10:12.000Z",
-      "cardHash": "1d2e85d795dcb0f83951db26d9a1d8ebf1fa1bc47436815bd40707acaa495d2f",
-      "cardSha": "c73952f65575234ee6c107b20508a4ed93419599",
+      "lastActivityAt": "2026-12-25T04:31:27.000Z",
+      "cardHash": "e1be3eadb9bf64f70f3748ea880d7362bcee5a19a328db0846c0ad8222eabe2d",
+      "cardSha": "ed3cbe7e3083ed8a92892841bc1b9664e7c110b9",
       "modelFacts": [
         {
           "label": "仓库参数统计",
@@ -1751,7 +1779,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T09:54:12+08:00"
+      "cardCheckedAt": "2026-12-25T17:05:12+08:00"
     }
   ]
 }

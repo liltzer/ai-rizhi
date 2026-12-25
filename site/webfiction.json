@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T09:43:54+08:00",
+  "updatedAt": "2026-12-25T16:55:23+08:00",
   "sources": [
     {
       "name": "纵横·月点击",
       "url": "https://book.zongheng.com/store/c0/c0/b0/u6/p1/v9/s9/t0/u0/i1/ALL.html",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
       "lastGood": "2026-12-25T09:43:54+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -439,13 +439,14 @@
           "author": "六如和尚",
           "addedAt": "2026-12-19T04:28:58+08:00"
         }
-      ]
+      ],
+      "error": "TimeoutError"
     },
     {
       "name": "晋江·完结高分",
       "url": "https://www.jjwxc.net/topten.php?orderstr=20",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -922,10 +923,10 @@
     {
       "name": "QQ阅读·男生热门",
       "url": "https://book.qq.com/book-rank",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
-      "added": 1,
+      "added": 3,
       "items": [
         {
           "latest": "第141章",
@@ -954,9 +955,9 @@
           "addedAt": "2026-12-20T06:57:52+08:00"
         },
         {
-          "latest": "第140章 证得星辰之魄（七千票加更）",
+          "latest": "第141章 传奇",
           "status": "连载中",
-          "length": "47.4万字",
+          "length": "47.8万字",
           "id": "press-6affdcb35dc81a723f4b",
           "title": "道临寰宇",
           "url": "https://book.qq.com/book-detail/61326049",
@@ -980,6 +981,19 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
+          "latest": "第135章 离开的倒计时！",
+          "status": "连载中",
+          "length": "32.8万字",
+          "id": "press-c04e47c98c8abb2eacc6",
+          "title": "美漫：从变种开始崛起",
+          "url": "https://book.qq.com/book-detail/61594466",
+          "summary": "米森一来到新世界就发现，自己成了变种人，这里还专门有个机构抓捕变种人。",
+          "date": "2026-11-02",
+          "kind": "同人",
+          "author": "树上金叶子",
+          "addedAt": "2026-12-23T15:48:18+08:00"
+        },
+        {
           "latest": "第119章 白起：初闻祖龙名",
           "status": "连载中",
           "length": "26.7万字",
@@ -991,19 +1005,6 @@
           "kind": "同人",
           "author": "许你一世谪仙",
           "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
-          "latest": "第132章 叫做艾克斯的同学！",
-          "status": "连载中",
-          "length": "31.9万字",
-          "id": "press-c04e47c98c8abb2eacc6",
-          "title": "美漫：从变种开始崛起",
-          "url": "https://book.qq.com/book-detail/61594466",
-          "summary": "米森一来到新世界就发现，自己成了变种人，这里还专门有个机构抓捕变种人。",
-          "date": "2026-11-02",
-          "kind": "同人",
-          "author": "树上金叶子",
-          "addedAt": "2026-12-23T15:48:18+08:00"
         },
         {
           "latest": "第117章 柔中带刚，美中带夯（第三更）",
@@ -1019,17 +1020,30 @@
           "addedAt": "2026-12-21T09:32:14+08:00"
         },
         {
-          "latest": "第44章 两名帝王级的争抢，风暴汇聚，托我登云？",
+          "latest": "第127章 刺杀",
           "status": "连载中",
-          "length": "9.4万字",
-          "id": "press-1bd1e9c8f0d3040c4d4f",
-          "title": "御兽：扮演铁男，掷骰狂人心之钢",
-          "url": "https://book.qq.com/book-detail/62060458",
-          "summary": "「李浪穿越到一片御兽世界，成为校花伴生御兽-铁皮人。」",
-          "date": "2026-12-04",
-          "kind": "异术",
-          "author": "爱咬胡萝卜",
-          "addedAt": "2026-12-24T05:15:34+08:00"
+          "length": "32.3万字",
+          "id": "press-36fa5fa3ab3d8499adce",
+          "title": "诡秘：星之巨龙",
+          "url": "https://book.qq.com/book-detail/61161103",
+          "summary": "「洛恩穿越了，并且落地即成为“天文爱好者”途径，序列1“星之巨龙”。」",
+          "date": "2026-10-26",
+          "kind": "同人",
+          "author": "今天想吃红烧肉",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
+          "latest": "第142章 对你来说什么最重要？",
+          "status": "连载中",
+          "length": "37.1万字",
+          "id": "press-fc21c2d95c7987aa5661",
+          "title": "没人相信我曾拯救世界",
+          "url": "https://book.qq.com/book-detail/61384319",
+          "summary": "「直到有一天，他发现自己的人生活成了个笑话，毫无意义。」",
+          "date": "2026-10-19",
+          "kind": "都市",
+          "author": "衍坤",
+          "addedAt": "2026-12-22T01:51:27+08:00"
         },
         {
           "latest": "第176章 罗德突破宇宙之主！（万字）",
@@ -1045,43 +1059,17 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第141章 包子的味道很复杂",
+          "latest": "第44章 两名帝王级的争抢，风暴汇聚，托我登云？",
           "status": "连载中",
-          "length": "36.8万字",
-          "id": "press-fc21c2d95c7987aa5661",
-          "title": "没人相信我曾拯救世界",
-          "url": "https://book.qq.com/book-detail/61384319",
-          "summary": "「直到有一天，他发现自己的人生活成了个笑话，毫无意义。」",
-          "date": "2026-10-19",
-          "kind": "都市",
-          "author": "衍坤",
-          "addedAt": "2026-12-22T01:51:27+08:00"
-        },
-        {
-          "latest": "第102章 实战考核，对战万年魂兽，",
-          "status": "连载中",
-          "length": "40万字",
-          "id": "press-e857501702c58e01b1aa",
-          "title": "斗罗绝世之火麟蚀日",
-          "url": "https://book.qq.com/book-detail/61405163",
-          "summary": "凤凰蛋炒饭创作的同人小说，入选 QQ 阅读男生热门榜。",
-          "date": "2026-10-20",
-          "kind": "同人",
-          "author": "凤凰蛋炒饭",
-          "addedAt": "2026-12-18T16:43:25+08:00"
-        },
-        {
-          "latest": "第127章 刺杀",
-          "status": "连载中",
-          "length": "32.3万字",
-          "id": "press-36fa5fa3ab3d8499adce",
-          "title": "诡秘：星之巨龙",
-          "url": "https://book.qq.com/book-detail/61161103",
-          "summary": "「洛恩穿越了，并且落地即成为“天文爱好者”途径，序列1“星之巨龙”。」",
-          "date": "2026-10-26",
-          "kind": "同人",
-          "author": "今天想吃红烧肉",
-          "addedAt": "2026-12-17T10:42:20+08:00"
+          "length": "9.4万字",
+          "id": "press-1bd1e9c8f0d3040c4d4f",
+          "title": "御兽：扮演铁男，掷骰狂人心之钢",
+          "url": "https://book.qq.com/book-detail/62060458",
+          "summary": "「李浪穿越到一片御兽世界，成为校花伴生御兽-铁皮人。」",
+          "date": "2026-12-04",
+          "kind": "异术",
+          "author": "爱咬胡萝卜",
+          "addedAt": "2026-12-24T05:15:34+08:00"
         },
         {
           "latest": "第100章",
@@ -1097,19 +1085,6 @@
           "addedAt": "2026-12-23T23:43:26+08:00"
         },
         {
-          "latest": "第144章 史上最快的复出！绝望是会窒息的痛！沟槽小奶油！",
-          "status": "连载中",
-          "length": "68.1万字",
-          "id": "press-5a57ef9e1332f36a4e84",
-          "title": "LOL：你乐队主唱，来打职业？",
-          "url": "https://book.qq.com/book-detail/61435508",
-          "summary": "舞台上的乐队主唱，到了职业赛场能不能靠中路操作抢走风头？",
-          "date": "2026-10-22",
-          "kind": "游戏电竞",
-          "author": "天一亮就忘",
-          "addedAt": "2026-12-24T16:43:59+08:00"
-        },
-        {
           "latest": "第64章 一把不炸，登顶纵横王权！",
           "status": "连载中",
           "length": "13.9万字",
@@ -1121,6 +1096,19 @@
           "kind": "异界",
           "author": "三天九字",
           "addedAt": "2026-12-20T06:57:52+08:00"
+        },
+        {
+          "latest": "第113章 榊原小妹的豪脑发力了，欣到你了吗？",
+          "status": "连载中",
+          "length": "26.3万字",
+          "id": "press-76b8703bc42c98d09548",
+          "title": "人气至上，老实智斗很枯燥吧！",
+          "url": "https://book.qq.com/book-detail/61660227",
+          "summary": "荒木川想帮同学好好学习，对手却把他当成了操纵全班的幕后高手。",
+          "date": "2026-11-06",
+          "kind": "同人",
+          "author": "不要风言乱雨",
+          "addedAt": "2026-12-20T22:23:56+08:00"
         },
         {
           "latest": "第16章 我的国，不许尔等越过！",
@@ -1136,64 +1124,77 @@
           "addedAt": "2026-12-25T00:23:45+08:00"
         },
         {
-          "latest": "第141章 案发",
+          "latest": "第144章 史上最快的复出！绝望是会窒息的痛！沟槽小奶油！",
           "status": "连载中",
-          "length": "46.3万字",
-          "id": "press-3bd859d52e94b193e91a",
-          "title": "魔头升职记",
-          "url": "https://book.qq.com/book-detail/61383583",
-          "summary": "「某三甲医院大外科主任医生王越穿越八百年后的星火市，成为一位预备役妖魔。」",
-          "date": "2026-10-19",
-          "kind": "现修",
-          "author": "开荒",
-          "addedAt": "2026-12-25T00:23:45+08:00"
+          "length": "68.1万字",
+          "id": "press-5a57ef9e1332f36a4e84",
+          "title": "LOL：你乐队主唱，来打职业？",
+          "url": "https://book.qq.com/book-detail/61435508",
+          "summary": "舞台上的乐队主唱，到了职业赛场能不能靠中路操作抢走风头？",
+          "date": "2026-10-22",
+          "kind": "游戏电竞",
+          "author": "天一亮就忘",
+          "addedAt": "2026-12-24T16:43:59+08:00"
         },
         {
-          "latest": "请一天假",
+          "latest": "第178章 五年",
           "status": "连载中",
-          "length": "31.9万字",
-          "id": "press-f94f32f98b948da66d04",
-          "title": "斗罗龙王：剑蕴九秘，摄神惊仙",
-          "url": "https://book.qq.com/book-detail/61277773",
-          "summary": "叶天原本只想绕开既定剧情，六岁时觉醒的一把剑却带来了另一部书里的九道秘术。",
-          "date": "2026-10-18",
+          "length": "39.4万字",
+          "id": "press-0f091f9a6e9581046f63",
+          "title": "火影：左眼数值高右眼高机制",
+          "url": "https://book.qq.com/book-detail/61279504",
+          "summary": "「穿越火影，成为宇智波斑的弟弟宇智波泉间。」",
+          "date": "2026-10-26",
           "kind": "同人",
-          "author": "牢玖们",
-          "addedAt": "2026-12-17T10:42:20+08:00"
+          "author": "暴力更新",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         },
         {
-          "latest": "第144章 诶！我呢？？",
+          "latest": "第102章 实战考核，对战万年魂兽，",
           "status": "连载中",
-          "length": "31.7万字",
-          "id": "press-ee8fb5c7d51530570435",
-          "title": "什么叫靠贴牌国货成了东京首富",
-          "url": "https://book.qq.com/book-detail/61596274",
-          "summary": "「日本互联网，就要崛起了！」",
-          "date": "2026-11-02",
-          "kind": "商场",
-          "author": "阳耀日",
-          "addedAt": "2026-12-25T09:43:54+08:00"
-        },
-        {
-          "latest": "第113章 榊原小妹的豪脑发力了，欣到你了吗？",
-          "status": "连载中",
-          "length": "26.3万字",
-          "id": "press-76b8703bc42c98d09548",
-          "title": "人气至上，老实智斗很枯燥吧！",
-          "url": "https://book.qq.com/book-detail/61660227",
-          "summary": "荒木川想帮同学好好学习，对手却把他当成了操纵全班的幕后高手。",
-          "date": "2026-11-06",
+          "length": "40万字",
+          "id": "press-e857501702c58e01b1aa",
+          "title": "斗罗绝世之火麟蚀日",
+          "url": "https://book.qq.com/book-detail/61405163",
+          "summary": "凤凰蛋炒饭创作的同人小说，入选 QQ 阅读男生热门榜。",
+          "date": "2026-10-20",
           "kind": "同人",
-          "author": "不要风言乱雨",
-          "addedAt": "2026-12-20T22:23:56+08:00"
+          "author": "凤凰蛋炒饭",
+          "addedAt": "2026-12-18T16:43:25+08:00"
+        },
+        {
+          "latest": "第147章 老板，帮我纹一只许愿鬼（4.2k）",
+          "status": "连载中",
+          "length": "34.6万字",
+          "id": "press-577caedf21ee612ab61c",
+          "title": "神秘复苏，开局收束诸天！",
+          "url": "https://book.qq.com/book-detail/61539960",
+          "summary": "「穿越到五浊恶世，人间如狱的神秘复苏世界。」",
+          "date": "2026-10-29",
+          "kind": "诸天穿越",
+          "author": "小小女妖",
+          "addedAt": "2026-12-25T16:55:23+08:00"
+        },
+        {
+          "latest": "第144章",
+          "status": "连载中",
+          "length": "44.8万字",
+          "id": "press-45f47ab05a87c8dd484b",
+          "title": "奥特：我是雷奥尼克斯牢玩家",
+          "url": "https://book.qq.com/book-detail/61578084",
+          "summary": "「众所周知雷奥尼斯是个抽卡游戏。」",
+          "date": "2026-11-01",
+          "kind": "无限流",
+          "author": "发光叶",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         }
       ]
     },
     {
       "name": "17K·男生月点击",
       "url": "https://www.17k.com/all/book/2_0_0_0_0_3_0_0_1.html",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1324,15 +1325,15 @@
           "addedAt": "2026-12-17T11:02:04+08:00"
         },
         {
-          "latest": "第7943章 事闹大！",
+          "latest": "第7945章 越闹越大！",
           "status": "连载中",
-          "length": "18245858字",
+          "length": "18252031字",
           "tag": "东方玄幻",
           "id": "press-ebe58860567a6c12030a",
           "title": "万古第一神",
           "url": "https://www.17k.com/book/3006464.html",
           "summary": "他家的宠物，竟然都是传说中的太古混沌巨兽！",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "玄幻",
           "author": "风青阳",
           "addedAt": "2026-12-17T11:02:04+08:00"
@@ -1533,9 +1534,9 @@
           "addedAt": "2026-12-17T11:02:04+08:00"
         },
         {
-          "latest": "第八百二十六章 虎落平阳被犬欺",
+          "latest": "第八百二十七章 物是人非",
           "status": "连载中",
-          "length": "1758044字",
+          "length": "1760065字",
           "tag": "都市生活",
           "id": "press-0df7ddc0c7160e1a78d4",
           "title": "东北风云：黑血漫过松花江",
@@ -1621,8 +1622,8 @@
     {
       "name": "红袖·点击榜",
       "url": "https://www.hongxiu.com/category/f1_f1_f1_f1_f1_f1_17_1",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1701,7 +1702,7 @@
         },
         {
           "status": "连载中",
-          "length": "449.58万字",
+          "length": "449.98万字",
           "id": "press-0070c70e083d7af42c80",
           "title": "宋檀记事",
           "url": "https://www.hongxiu.com/book/23668280201484904",
@@ -1821,7 +1822,7 @@
         },
         {
           "status": "连载中",
-          "length": "856万字",
+          "length": "856.41万字",
           "id": "press-7959bbae8f6bfb158c5c",
           "title": "穿越星际妻荣夫贵",
           "url": "https://www.hongxiu.com/book/11133189103355103",
@@ -1872,8 +1873,8 @@
     {
       "name": "潇湘·完结榜",
       "url": "https://www.xxsy.net/rank/finish",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2142,114 +2143,127 @@
     {
       "name": "书旗·编辑精选",
       "url": "https://www.shuqi.com/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T05:28:44+08:00",
-      "ok": false,
-      "added": 0,
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
+      "ok": true,
+      "added": 7,
       "items": [
         {
           "status": "已完结",
-          "length": "1892026字",
-          "tag": "影视同人",
-          "id": "press-2b53d1b1f9ea6d4fc6d7",
-          "title": "铁血长津湖：杀敌就变强",
-          "url": "https://www.shuqi.com/book/8707810.html",
-          "summary": "因救人而身受重伤的军校生乔林，意外被系统传送到电影《长津湖》中的世界。",
+          "length": "2570744字",
+          "tag": "穿越重生",
+          "id": "press-f3d17eb688d06997e791",
+          "title": "娇憨贵妃靠摆烂宠冠后宫",
+          "url": "https://www.shuqi.com/book/8872135.html",
+          "summary": "刚入宫就因家世失宠，江云娆乐得清闲，直到皇后突然点名让她去见皇帝。",
           "date": "",
-          "kind": "同人",
-          "author": "失辞旧梦",
-          "addedAt": "2026-12-25T05:28:44+08:00"
+          "kind": "古代言情",
+          "author": "瑶遥领先",
+          "addedAt": "2026-12-24T09:49:40+08:00"
         },
         {
           "status": "已完结",
-          "length": "2077768字",
-          "tag": "都市异能",
-          "id": "press-8a4ef4235affae5e1f8a",
-          "title": "天师下山：双胞胎姐妹太宠我了",
-          "url": "https://www.shuqi.com/book/8664000.html",
-          "summary": "道爷我天赋异禀，上可知天文，下可知地理，只是略微出手，便让双胞胎姐妹尽折腰。",
+          "length": "1451403字",
+          "tag": "娱乐明星",
+          "id": "press-bd9a6cb64e6d7ac9bc68",
+          "title": "解散后，一首海阔天空火遍全网！",
+          "url": "https://www.shuqi.com/book/8878805.html",
+          "summary": "林毅穿越平行世界，和青梅竹马成立翱翔组合。",
           "date": "",
           "kind": "都市",
-          "author": "青丰",
-          "addedAt": "2026-12-25T05:28:44+08:00"
+          "author": "大力出奇迹a",
+          "addedAt": "2026-12-24T16:43:59+08:00"
         },
         {
           "status": "已完结",
-          "length": "1560350字",
-          "tag": "经商种田",
-          "id": "press-7d2e6686db28dcc41612",
-          "title": "逃荒路上，带着千亿物资养首辅",
-          "url": "https://www.shuqi.com/book/8723529.html",
-          "summary": "赵灵秋意外穿越到古代，获得一个双腿残疾的病娇夫君不说，还要带着这群老弱病残去逃荒！",
+          "length": "833165字",
+          "tag": "豪门总裁",
+          "id": "press-3dd5aa6ffd1e4d292439",
+          "title": "惨遭退婚后，大小姐惊艳全世界了",
+          "url": "https://www.shuqi.com/book/8871949.html",
+          "summary": "唐家失踪多年的亲生女儿回来了，又丑又土，第一天就被退婚，丢尽脸面。",
           "date": "",
-          "kind": "古代言情",
-          "author": "奶香逗逗",
-          "addedAt": "2026-12-25T05:28:44+08:00"
+          "kind": "现代言情",
+          "author": "锦小兜兜",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         },
         {
           "status": "已完结",
-          "length": "1305179字",
-          "tag": "古典架空",
-          "id": "press-0985c4ee2bf7ccba4910",
-          "title": "侯府来了个表姑娘",
-          "url": "https://www.shuqi.com/book/8682031.html",
-          "summary": "十年一梦，一梦黄粱，她从没想过一觉睡醒会回到一切开始的地方。",
-          "date": "",
-          "kind": "古代言情",
-          "author": "姑苏羡",
-          "addedAt": "2026-12-25T05:28:44+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "1237762字",
+          "length": "803777字",
           "tag": "宫斗宅斗",
-          "id": "press-054cae50ccccd1dd2344",
-          "title": "春闺娇",
-          "url": "https://www.shuqi.com/book/8662432.html",
-          "summary": "婆婆：儿子可以不要，儿媳就是我的亲女儿。",
+          "id": "press-5457e8041a68948e61af",
+          "title": "宠妾灭妻？渣男而已，让给你！",
+          "url": "https://www.shuqi.com/book/8865563.html",
+          "summary": "“盈盈，我欠你的，终于能补给你了。”",
           "date": "",
           "kind": "古代言情",
-          "author": "晓贝",
-          "addedAt": "2026-12-25T05:28:44+08:00"
+          "author": "紫衣渡江",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         },
         {
           "status": "已完结",
-          "length": "3532203字",
-          "tag": "西方奇幻",
-          "id": "press-594f4946cbb5d459fb43",
-          "title": "全民领主：我能融合万物",
-          "url": "https://www.shuqi.com/book/8662645.html",
-          "summary": "开局一个木屋，一个水晶，一个天赋，资源全靠自己开发。",
+          "length": "1497973字",
+          "tag": "玄幻女强",
+          "id": "press-084b002c97174d7e3cc0",
+          "title": "全宗门摆烂，小师妹躺最平却赢麻了",
+          "url": "https://www.shuqi.com/book/8872031.html",
+          "summary": "一朝穿越成书中炮灰女配，时镜选择离开，只身加入摆烂小宗门。",
           "date": "",
-          "kind": "玄幻",
-          "author": "皮皮侠",
-          "addedAt": "2026-12-25T05:28:44+08:00"
+          "kind": "玄幻言情",
+          "author": "香菜配葱花",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         },
         {
           "status": "已完结",
-          "length": "2042789字",
-          "tag": "都市异能",
-          "id": "press-6f0867a7a06dae338761",
-          "title": "科技：熊孩子毁我高考，我反手上交核聚变",
-          "url": "https://www.shuqi.com/book/8704744.html",
-          "summary": "前世身为科研人员的陆语，在重获新生后，却被亲戚家的熊孩子毁掉了档案！",
+          "length": "1889290字",
+          "tag": "游戏异界",
+          "id": "press-9ad46d172b03b1ac1fba",
+          "title": "全民：技能万倍增幅，你说你是辅助？",
+          "url": "https://www.shuqi.com/book/8878823.html",
+          "summary": "穿越到游戏降临现实，全民转职的世界！",
           "date": "",
-          "kind": "都市",
-          "author": "林檎响叮当",
+          "kind": "游戏",
+          "author": "小豆芽子",
+          "addedAt": "2026-12-25T16:55:23+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "2225045字",
+          "tag": "重生年代",
+          "id": "press-08054321749bbd9a243f",
+          "title": "八零：别惹糙汉的绿茶小娇妻",
+          "url": "https://www.shuqi.com/book/8873148.html",
+          "summary": "江莹莹穿到了八零年代，凭借茶言茶言绑定绿茶系统。",
+          "date": "",
+          "kind": "现代言情",
+          "author": "浪里小白蛇",
           "addedAt": "2026-12-25T05:28:44+08:00"
         },
         {
           "status": "已完结",
-          "length": "1440650字",
+          "length": "1021654字",
           "tag": "末世危机",
-          "id": "press-fcb865411d0f148fc110",
-          "title": "末世重生，我嘎嘎囤货养大佬",
-          "url": "https://www.shuqi.com/book/8709870.html",
-          "summary": "重活一辈子，姜瑶发誓要不择手段活着！",
+          "id": "press-d89f6e63c7412b1e8c5b",
+          "title": "末世重生，我开挂囤货带全家躺赢",
+          "url": "https://www.shuqi.com/book/8872073.html",
+          "summary": "岛国核污水排放，海洋生物异变，天灾出现，末世降临。",
           "date": "",
           "kind": "科幻",
-          "author": "辣眼的流苏",
-          "addedAt": "2026-12-25T05:28:44+08:00"
+          "author": "柠檬好甜啊",
+          "addedAt": "2026-12-25T16:55:23+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "1627124字",
+          "tag": "穿越重生",
+          "id": "press-df736a5482f91f0dc132",
+          "title": "娘娘死遁后，疯批暴君哭红了眼",
+          "url": "https://www.shuqi.com/book/8870118.html",
+          "summary": "叶晚棠刚穿过来，便成了侍奉在暴君身边的细作，还被绑定了刷暴君好感度系统。",
+          "date": "",
+          "kind": "古代言情",
+          "author": "帅气的阿朱",
+          "addedAt": "2026-12-22T22:56:17+08:00"
         },
         {
           "status": "已完结",
@@ -2279,6 +2293,19 @@
         },
         {
           "status": "已完结",
+          "length": "3054514字",
+          "tag": "都市异能",
+          "id": "press-4a56059609da73563248",
+          "title": "科技：为了上大学，上交可控核聚变",
+          "url": "https://www.shuqi.com/book/8612461.html",
+          "summary": "姜凡为了上龙科大，上交了可控核聚变部分公式及数据。",
+          "date": "",
+          "kind": "都市",
+          "author": "古藤",
+          "addedAt": "2026-12-17T11:02:04+08:00"
+        },
+        {
+          "status": "已完结",
           "length": "4166067字",
           "tag": "现代修真",
           "id": "press-009fb786f2f42bb26298",
@@ -2288,58 +2315,6 @@
           "date": "",
           "kind": "仙侠",
           "author": "皮皮侠",
-          "addedAt": "2026-12-17T11:02:04+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "5311235字",
-          "tag": "都市异能",
-          "id": "press-8b50842989659e69bce2",
-          "title": "全民转职：我召唤的御兽全是巨型的！",
-          "url": "https://www.shuqi.com/book/8782386.html",
-          "summary": "全民转职时代开启，诸天位面入侵蓝星，职业者成为了人族的捍卫者和主宰。",
-          "date": "",
-          "kind": "都市",
-          "author": "牧秋",
-          "addedAt": "2026-12-17T11:02:04+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "1451403字",
-          "tag": "娱乐明星",
-          "id": "press-bd9a6cb64e6d7ac9bc68",
-          "title": "解散后，一首海阔天空火遍全网！",
-          "url": "https://www.shuqi.com/book/8878805.html",
-          "summary": "林毅穿越平行世界，和青梅竹马成立翱翔组合。",
-          "date": "",
-          "kind": "都市",
-          "author": "大力出奇迹a",
-          "addedAt": "2026-12-24T16:43:59+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "3742268字",
-          "tag": "娱乐明星",
-          "id": "press-850903f19374e88d9b64",
-          "title": "音乐节救场，拿个冠军不过分吧",
-          "url": "https://www.shuqi.com/book/8819003.html",
-          "summary": "音乐节喊我救场，我拿个冠军不过分吧？",
-          "date": "",
-          "kind": "都市",
-          "author": "耳东岐",
-          "addedAt": "2026-12-17T15:09:24+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "3269116字",
-          "tag": "游戏异界",
-          "id": "press-99e3fbd214e259dee471",
-          "title": "末世游戏降临，我提前氪金十亿！",
-          "url": "https://www.shuqi.com/book/8819476.html",
-          "summary": "陈晗知道游戏《末日黎明》即将变成现实，抢在充值通道关闭前开始囤物资。",
-          "date": "",
-          "kind": "游戏",
-          "author": "榴莲食客",
           "addedAt": "2026-12-17T11:02:04+08:00"
         },
         {
@@ -2357,59 +2332,72 @@
         },
         {
           "status": "已完结",
-          "length": "3054514字",
-          "tag": "都市异能",
-          "id": "press-4a56059609da73563248",
-          "title": "科技：为了上大学，上交可控核聚变",
-          "url": "https://www.shuqi.com/book/8612461.html",
-          "summary": "姜凡为了上龙科大，上交了可控核聚变部分公式及数据。",
+          "length": "3269116字",
+          "tag": "游戏异界",
+          "id": "press-99e3fbd214e259dee471",
+          "title": "末世游戏降临，我提前氪金十亿！",
+          "url": "https://www.shuqi.com/book/8819476.html",
+          "summary": "陈晗知道游戏《末日黎明》即将变成现实，抢在充值通道关闭前开始囤物资。",
           "date": "",
-          "kind": "都市",
-          "author": "古藤",
+          "kind": "游戏",
+          "author": "榴莲食客",
           "addedAt": "2026-12-17T11:02:04+08:00"
         },
         {
           "status": "已完结",
-          "length": "1503804字",
-          "tag": "经商种田",
-          "id": "press-88a2056ff0873d79ff84",
-          "title": "农门糙汉：娘子身软体娇",
-          "url": "https://www.shuqi.com/book/8790111.html",
-          "summary": "柳杏儿被送去给陈虎抵债，村里人都怕他，她却敢当街拧他的耳朵。",
+          "length": "5311235字",
+          "tag": "都市异能",
+          "id": "press-8b50842989659e69bce2",
+          "title": "全民转职：我召唤的御兽全是巨型的！",
+          "url": "https://www.shuqi.com/book/8782386.html",
+          "summary": "全民转职时代开启，诸天位面入侵蓝星，职业者成为了人族的捍卫者和主宰。",
           "date": "",
-          "kind": "古代言情",
-          "author": "火柴",
-          "addedAt": "2026-12-20T06:57:52+08:00"
+          "kind": "都市",
+          "author": "牧秋",
+          "addedAt": "2026-12-17T11:02:04+08:00"
         },
         {
           "status": "已完结",
-          "length": "2570744字",
-          "tag": "穿越重生",
-          "id": "press-f3d17eb688d06997e791",
-          "title": "娇憨贵妃靠摆烂宠冠后宫",
-          "url": "https://www.shuqi.com/book/8872135.html",
-          "summary": "刚入宫就因家世失宠，江云娆乐得清闲，直到皇后突然点名让她去见皇帝。",
+          "length": "3742268字",
+          "tag": "娱乐明星",
+          "id": "press-850903f19374e88d9b64",
+          "title": "音乐节救场，拿个冠军不过分吧",
+          "url": "https://www.shuqi.com/book/8819003.html",
+          "summary": "音乐节喊我救场，我拿个冠军不过分吧？",
           "date": "",
-          "kind": "古代言情",
-          "author": "瑶遥领先",
+          "kind": "都市",
+          "author": "耳东岐",
+          "addedAt": "2026-12-17T15:09:24+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "4354278字",
+          "tag": "都市异能",
+          "id": "press-41418c0f02b08214293a",
+          "title": "御兽：只有我能看见隐藏进化路线",
+          "url": "https://www.shuqi.com/book/8875162.html",
+          "summary": "御兽师，肩负起拯救人类文明的重任。",
+          "date": "",
+          "kind": "都市",
+          "author": "桂花本尊",
+          "addedAt": "2026-12-25T16:55:23+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "1063097字",
+          "tag": "豪门总裁",
+          "id": "press-022a38e94816ea79343a",
+          "title": "被全家偷听心声后，真千金打假极品",
+          "url": "https://www.shuqi.com/book/8932249.html",
+          "summary": "张晚晚重生了665次，都没能彻底改变一家人的炮灰命运。",
+          "date": "",
+          "kind": "现代言情",
+          "author": "川川川川",
           "addedAt": "2026-12-24T09:49:40+08:00"
         },
         {
-          "status": "已完结",
-          "length": "2225045字",
-          "tag": "重生年代",
-          "id": "press-08054321749bbd9a243f",
-          "title": "八零：别惹糙汉的绿茶小娇妻",
-          "url": "https://www.shuqi.com/book/8873148.html",
-          "summary": "江莹莹穿到了八零年代，凭借茶言茶言绑定绿茶系统。",
-          "date": "",
-          "kind": "现代言情",
-          "author": "浪里小白蛇",
-          "addedAt": "2026-12-25T05:28:44+08:00"
-        },
-        {
           "status": "连载中",
-          "length": "6318584字",
+          "length": "6318585字",
           "tag": "重生年代",
           "id": "press-c68efe49edf01c7ca563",
           "title": "七零宠婚，嫁给第一硬汉",
@@ -2418,19 +2406,6 @@
           "date": "",
           "kind": "现代言情",
           "author": "紫云飞",
-          "addedAt": "2026-12-24T09:49:40+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "2183727字",
-          "tag": "豪门总裁",
-          "id": "press-b2524e8a2b6441f08ce9",
-          "title": "真千金在恋综摆摊直播算命",
-          "url": "https://www.shuqi.com/book/8941484.html",
-          "summary": "玄学大佬姜以烟穿进一款直播恋综，穿成同名同姓的黑红女明星。",
-          "date": "",
-          "kind": "现代言情",
-          "author": "不闻礼乐",
           "addedAt": "2026-12-24T09:49:40+08:00"
         },
         {
@@ -2448,16 +2423,16 @@
         },
         {
           "status": "已完结",
-          "length": "1063097字",
-          "tag": "豪门总裁",
-          "id": "press-022a38e94816ea79343a",
-          "title": "被全家偷听心声后，真千金打假极品",
-          "url": "https://www.shuqi.com/book/8932249.html",
-          "summary": "张晚晚重生了665次，都没能彻底改变一家人的炮灰命运。",
+          "length": "1503804字",
+          "tag": "经商种田",
+          "id": "press-88a2056ff0873d79ff84",
+          "title": "农门糙汉：娘子身软体娇",
+          "url": "https://www.shuqi.com/book/8790111.html",
+          "summary": "柳杏儿被送去给陈虎抵债，村里人都怕他，她却敢当街拧他的耳朵。",
           "date": "",
-          "kind": "现代言情",
-          "author": "川川川川",
-          "addedAt": "2026-12-24T09:49:40+08:00"
+          "kind": "古代言情",
+          "author": "火柴",
+          "addedAt": "2026-12-20T06:57:52+08:00"
         },
         {
           "status": "已完结",
@@ -2474,16 +2449,29 @@
         },
         {
           "status": "已完结",
-          "length": "1627124字",
-          "tag": "穿越重生",
-          "id": "press-df736a5482f91f0dc132",
-          "title": "娘娘死遁后，疯批暴君哭红了眼",
-          "url": "https://www.shuqi.com/book/8870118.html",
-          "summary": "叶晚棠刚穿过来，便成了侍奉在暴君身边的细作，还被绑定了刷暴君好感度系统。",
+          "length": "2183727字",
+          "tag": "豪门总裁",
+          "id": "press-b2524e8a2b6441f08ce9",
+          "title": "真千金在恋综摆摊直播算命",
+          "url": "https://www.shuqi.com/book/8941484.html",
+          "summary": "玄学大佬姜以烟穿进一款直播恋综，穿成同名同姓的黑红女明星。",
+          "date": "",
+          "kind": "现代言情",
+          "author": "不闻礼乐",
+          "addedAt": "2026-12-24T09:49:40+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "775177字",
+          "tag": "宫斗宅斗",
+          "id": "press-79a0aa7663fab83c7267",
+          "title": "主母有喜",
+          "url": "https://www.shuqi.com/book/8933698.html",
+          "summary": "上一世，假千金姜挽费尽心机抢走姜梨的嫡女身份，嫁入永宁侯府，成为谢氏宗妇。",
           "date": "",
           "kind": "古代言情",
-          "author": "帅气的阿朱",
-          "addedAt": "2026-12-22T22:56:17+08:00"
+          "author": "柚甯",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         },
         {
           "status": "已完结",
@@ -2498,14 +2486,13 @@
           "author": "黄油椰卷卷",
           "addedAt": "2026-12-24T09:49:40+08:00"
         }
-      ],
-      "error": "URLError"
+      ]
     },
     {
       "name": "七猫·男生大热",
       "url": "https://www.qimao.com/paihang/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2538,9 +2525,9 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第4022章 阵法比试",
+          "latest": "第4024章 我也知道他们要布置什么样的阵法",
           "status": "连载中",
-          "length": "1098.9万字",
+          "length": "1099.36万字",
           "tag": "东方玄幻",
           "id": "press-d8e99ad01237df500e3c",
           "title": "鸿蒙霸体诀",
@@ -2580,31 +2567,17 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第807章 尖叫",
+          "latest": "第808章 无所措从",
           "status": "连载中",
-          "length": "173.68万字",
+          "length": "173.88万字",
           "tag": "商战职场",
           "id": "press-4cccbe460b3ec724ed9d",
           "title": "桃花劫",
           "url": "https://www.qimao.com/shuku/2028957/",
           "summary": "人这一生，应该在适当的时候，癫一下。",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "都市",
           "author": "推窗望岳",
-          "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
-          "latest": "第438章 集齐全部材料！",
-          "status": "连载中",
-          "length": "92.11万字",
-          "tag": "幻想修真",
-          "id": "press-d4534f6575541bdaf6eb",
-          "title": "聚宝仙炉",
-          "url": "https://www.qimao.com/shuku/12452187/",
-          "summary": "陆凡把半颗丹药放进补天炉，拿出来却是整颗。他想试试，残缺的功法能不能也这样补全。",
-          "date": "2026-12-24",
-          "kind": "武侠仙侠",
-          "author": "我没偷懒",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
@@ -2622,9 +2595,23 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第487章 什么拓跋公主，那是二嫂子",
+          "latest": "第438章 集齐全部材料！",
           "status": "连载中",
-          "length": "102.38万字",
+          "length": "92.11万字",
+          "tag": "幻想修真",
+          "id": "press-d4534f6575541bdaf6eb",
+          "title": "聚宝仙炉",
+          "url": "https://www.qimao.com/shuku/12452187/",
+          "summary": "陆凡把半颗丹药放进补天炉，拿出来却是整颗。他想试试，残缺的功法能不能也这样补全。",
+          "date": "2026-12-24",
+          "kind": "武侠仙侠",
+          "author": "我没偷懒",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
+          "latest": "第488章 不是援蜀，是灭蜀",
+          "status": "连载中",
+          "length": "102.59万字",
           "tag": "架空历史",
           "id": "press-9237264490c0335a2d46",
           "title": "让你当个替身，你咋君临天下",
@@ -2633,20 +2620,6 @@
           "date": "2026-12-25",
           "kind": "历史",
           "author": "骑着蜗牛追奔驰",
-          "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
-          "latest": "第3222章 还能怎么办，干死他！",
-          "status": "连载中",
-          "length": "833万字",
-          "tag": "东方玄幻",
-          "id": "press-e047909a41d6e517a74b",
-          "title": "葬神棺",
-          "url": "https://www.qimao.com/shuku/1761978/",
-          "summary": "千万年后，一名少年被活埋，与葬他的棺材融合在一起，自此，送葬少年名震八荒。",
-          "date": "2026-12-24",
-          "kind": "玄幻奇幻",
-          "author": "浮生一诺",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
@@ -2692,6 +2665,20 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
+          "latest": "第3222章 还能怎么办，干死他！",
+          "status": "连载中",
+          "length": "833万字",
+          "tag": "东方玄幻",
+          "id": "press-e047909a41d6e517a74b",
+          "title": "葬神棺",
+          "url": "https://www.qimao.com/shuku/1761978/",
+          "summary": "千万年后，一名少年被活埋，与葬他的棺材融合在一起，自此，送葬少年名震八荒。",
+          "date": "2026-12-24",
+          "kind": "玄幻奇幻",
+          "author": "浮生一诺",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
           "latest": "第3704章 前路在何方？（大结局）",
           "status": "已完结",
           "length": "1007.28万字",
@@ -2734,20 +2721,6 @@
           "addedAt": "2026-12-20T15:57:05+08:00"
         },
         {
-          "latest": "第3863章 另一个世界（大结局）",
-          "status": "已完结",
-          "length": "864.16万字",
-          "tag": "东方玄幻",
-          "id": "press-a7ca789dedf17fd42ba4",
-          "title": "荒古武神",
-          "url": "https://www.qimao.com/shuku/216404/",
-          "summary": "武灵被夺，修为尽失，荒古秘境却在此时为他打开了一扇门。",
-          "date": "2026-04-22",
-          "kind": "玄幻奇幻",
-          "author": "化十",
-          "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
           "latest": "第963章 叶家倾巢而出，剑宗全力驰援！",
           "status": "连载中",
           "length": "313.46万字",
@@ -2759,6 +2732,20 @@
           "date": "2026-12-25",
           "kind": "玄幻奇幻",
           "author": "仗剑修真",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
+          "latest": "第3863章 另一个世界（大结局）",
+          "status": "已完结",
+          "length": "864.16万字",
+          "tag": "东方玄幻",
+          "id": "press-a7ca789dedf17fd42ba4",
+          "title": "荒古武神",
+          "url": "https://www.qimao.com/shuku/216404/",
+          "summary": "武灵被夺，修为尽失，荒古秘境却在此时为他打开了一扇门。",
+          "date": "2026-04-22",
+          "kind": "玄幻奇幻",
+          "author": "化十",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
@@ -2794,8 +2781,8 @@
     {
       "name": "七猫·女生大热",
       "url": "https://www.qimao.com/paihang/girl/hot/date/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2814,20 +2801,6 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第2909章 又有一尸",
-          "status": "连载中",
-          "length": "592.87万字",
-          "tag": "宫闱宅斗",
-          "id": "press-3213f156486cb646b83b",
-          "title": "皇叔借点功德，王妃把符画猛了",
-          "url": "https://www.qimao.com/shuku/1803283/",
-          "summary": "婚约被抢后，她躲进皇叔的马车，发现他命在旦夕，自己恰好有办法救人。",
-          "date": "2026-12-24",
-          "kind": "古代言情",
-          "author": "安卿心",
-          "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
           "latest": "第178章 秦霄-偏锋",
           "status": "连载中",
           "length": "985.67万字",
@@ -2839,6 +2812,20 @@
           "date": "2026-12-25",
           "kind": "现代言情",
           "author": "明婳",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
+          "latest": "第2909章 又有一尸",
+          "status": "连载中",
+          "length": "592.87万字",
+          "tag": "宫闱宅斗",
+          "id": "press-3213f156486cb646b83b",
+          "title": "皇叔借点功德，王妃把符画猛了",
+          "url": "https://www.qimao.com/shuku/1803283/",
+          "summary": "婚约被抢后，她躲进皇叔的马车，发现他命在旦夕，自己恰好有办法救人。",
+          "date": "2026-12-24",
+          "kind": "古代言情",
+          "author": "安卿心",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
@@ -2856,15 +2843,15 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第447章 捉奸在床",
+          "latest": "第448章 老当益壮",
           "status": "连载中",
-          "length": "94.72万字",
+          "length": "94.94万字",
           "tag": "总裁豪门",
           "id": "press-882dacc186cb3bdaaad9",
           "title": "离婚夜，被顶级大佬困在臂弯里越界",
           "url": "https://www.qimao.com/shuku/11891991/",
           "summary": "许青芜陪丈夫求医三年，才发现他和心理医生之间还藏着另一个秘密。",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "现代言情",
           "author": "星星向荣",
           "addedAt": "2026-12-17T10:42:20+08:00"
@@ -2954,20 +2941,6 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第283章 我说的对吗？神秘的异世朋友",
-          "status": "连载中",
-          "length": "64.37万字",
-          "tag": "古代情缘",
-          "id": "press-8913759d3335e3c2f853",
-          "title": "嫡姐惨死？她抬棺杀疯京城！",
-          "url": "https://www.qimao.com/shuku/13021647/",
-          "summary": "姐姐去世后，祖母却不准她入土。宋南枝要替姐姐讨个说法。",
-          "date": "2026-12-24",
-          "kind": "古代言情",
-          "author": "青黛",
-          "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
           "latest": "第2671章 母后又一直在旁边撺掇（600月票加更）",
           "status": "连载中",
           "length": "535.33万字",
@@ -2982,17 +2955,31 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第290章 不厚道",
+          "latest": "第283章 我说的对吗？神秘的异世朋友",
           "status": "连载中",
-          "length": "74.03万字",
-          "tag": "权谋天下",
-          "id": "press-9c60efeff802e06b9f07",
-          "title": "长庚引",
-          "url": "https://www.qimao.com/shuku/12090615/",
-          "summary": "青梅竹马离她而去，徐知砚决定自己争权，再也不让别人替她做主。",
+          "length": "64.37万字",
+          "tag": "古代情缘",
+          "id": "press-8913759d3335e3c2f853",
+          "title": "嫡姐惨死？她抬棺杀疯京城！",
+          "url": "https://www.qimao.com/shuku/13021647/",
+          "summary": "姐姐去世后，祖母却不准她入土。宋南枝要替姐姐讨个说法。",
           "date": "2026-12-24",
           "kind": "古代言情",
-          "author": "阿也pro",
+          "author": "青黛",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
+          "latest": "第562章 回忆",
+          "status": "连载中",
+          "length": "117.52万字",
+          "tag": "年代重生",
+          "id": "press-7a0a24705a17b825975e",
+          "title": "领证日换嫁首长，随军后我连生两胎",
+          "url": "https://www.qimao.com/shuku/11835048/",
+          "summary": "苏悦重生了，重生在和渣男领证当天。",
+          "date": "2026-12-25",
+          "kind": "现代言情",
+          "author": "钱小二",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
@@ -3010,6 +2997,20 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
+          "latest": "第290章 不厚道",
+          "status": "连载中",
+          "length": "74.03万字",
+          "tag": "权谋天下",
+          "id": "press-9c60efeff802e06b9f07",
+          "title": "长庚引",
+          "url": "https://www.qimao.com/shuku/12090615/",
+          "summary": "青梅竹马离她而去，徐知砚决定自己争权，再也不让别人替她做主。",
+          "date": "2026-12-24",
+          "kind": "古代言情",
+          "author": "阿也pro",
+          "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
           "latest": "第588章 掳走阮念念！",
           "status": "连载中",
           "length": "150.8万字",
@@ -3021,20 +3022,6 @@
           "date": "2026-12-25",
           "kind": "现代言情",
           "author": "墨墨卿卿",
-          "addedAt": "2026-12-17T10:42:20+08:00"
-        },
-        {
-          "latest": "第562章 回忆",
-          "status": "连载中",
-          "length": "117.52万字",
-          "tag": "年代重生",
-          "id": "press-7a0a24705a17b825975e",
-          "title": "领证日换嫁首长，随军后我连生两胎",
-          "url": "https://www.qimao.com/shuku/11835048/",
-          "summary": "苏悦重生了，重生在和渣男领证当天。",
-          "date": "2026-12-25",
-          "kind": "现代言情",
-          "author": "钱小二",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
@@ -3084,10 +3071,10 @@
     {
       "name": "七猫·完结榜",
       "url": "https://www.qimao.com/paihang/boy/over/date/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
-      "added": 0,
+      "added": 1,
       "items": [
         {
           "latest": "第2996章 往后余生，逍遥无拘",
@@ -3286,20 +3273,6 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第1308章 不枉此生",
-          "status": "已完结",
-          "length": "268.91万字",
-          "tag": "架空历史",
-          "id": "press-bb772fe8e4417b26fe2b",
-          "title": "帝国皇太子，老子不干了！",
-          "url": "https://www.qimao.com/shuku/1801623/",
-          "summary": "穿越大乾当太子，却摊上个偏心父皇，只爱那嫔妃生的皇子！",
-          "date": "2025-10-01",
-          "kind": "历史",
-          "author": "灰色小猫",
-          "addedAt": "2026-12-21T15:49:53+08:00"
-        },
-        {
           "latest": "第3785章 不负这一生（大结局）",
           "status": "已完结",
           "length": "1438.43万字",
@@ -3314,18 +3287,18 @@
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
-          "latest": "第1257章 番外三：星辰大海",
-          "status": "已完结",
-          "length": "304.01万字",
-          "tag": "架空历史",
-          "id": "press-9d0fd8319916540128ed",
-          "title": "打到北极圈了，你让我继承皇位？",
-          "url": "https://www.qimao.com/shuku/1864493/",
-          "summary": "李彻穿越大庆王朝，成为皇帝最不受宠的皇子。",
-          "date": "2026-03-31",
-          "kind": "历史",
-          "author": "橡皮泥",
-          "addedAt": "2026-12-17T10:42:20+08:00"
+          "latest": "第1412章 殿主也会杀你！",
+          "status": "连载中",
+          "length": "290.08万字",
+          "tag": "东方玄幻",
+          "id": "press-2aada1ef620fed13284d",
+          "title": "混元书",
+          "url": "https://www.qimao.com/shuku/2066841/",
+          "summary": "书中自有颜如玉，书中更有造化缘！",
+          "date": "2026-12-25",
+          "kind": "玄幻奇幻",
+          "author": "枫如江画",
+          "addedAt": "2026-12-25T16:55:23+08:00"
         },
         {
           "latest": "第1179章 或许我可以给你答案（全书完）",
@@ -3342,18 +3315,32 @@
           "addedAt": "2026-12-22T15:00:08+08:00"
         },
         {
-          "latest": "第1491章 大婚（大结局）",
+          "latest": "第1257章 番外三：星辰大海",
           "status": "已完结",
-          "length": "309.56万字",
-          "tag": "都市高武",
-          "id": "press-61d5148a03c22436c874",
-          "title": "我在都市修了个野仙",
-          "url": "https://www.qimao.com/shuku/2078908/",
-          "summary": "林子东以为学会修仙就能逍遥自在，没想到最难过的还是感情关。",
-          "date": "2026-11-30",
-          "kind": "都市",
-          "author": "大温柔",
+          "length": "304.01万字",
+          "tag": "架空历史",
+          "id": "press-9d0fd8319916540128ed",
+          "title": "打到北极圈了，你让我继承皇位？",
+          "url": "https://www.qimao.com/shuku/1864493/",
+          "summary": "李彻穿越大庆王朝，成为皇帝最不受宠的皇子。",
+          "date": "2026-03-31",
+          "kind": "历史",
+          "author": "橡皮泥",
           "addedAt": "2026-12-17T10:42:20+08:00"
+        },
+        {
+          "latest": "第1308章 不枉此生",
+          "status": "已完结",
+          "length": "268.91万字",
+          "tag": "架空历史",
+          "id": "press-bb772fe8e4417b26fe2b",
+          "title": "帝国皇太子，老子不干了！",
+          "url": "https://www.qimao.com/shuku/1801623/",
+          "summary": "穿越大乾当太子，却摊上个偏心父皇，只爱那嫔妃生的皇子！",
+          "date": "2025-10-01",
+          "kind": "历史",
+          "author": "灰色小猫",
+          "addedAt": "2026-12-21T15:49:53+08:00"
         },
         {
           "latest": "第2210章 星耀终结",
@@ -3374,10 +3361,10 @@
     {
       "name": "七猫·悬疑奇闻",
       "url": "https://www.qimao.com/shuku/a-204-a-a-a-a-a-click-1/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
-      "added": 1,
+      "added": 0,
       "items": [
         {
           "status": "连载中",
@@ -3485,19 +3472,6 @@
         },
         {
           "status": "已完结",
-          "length": "230.6万字",
-          "tag": "恐怖灵异",
-          "id": "press-13488059e28bd02b8472",
-          "title": "阴阳秘事",
-          "url": "https://www.qimao.com/shuku/1647876/",
-          "summary": "我天生阴命，五岁那年，除了我，家人全部被杀。",
-          "date": "2023-10-31",
-          "kind": "悬疑奇闻",
-          "author": "蒜蓉粉丝虾",
-          "addedAt": "2026-12-17T10:43:11+08:00"
-        },
-        {
-          "status": "已完结",
           "length": "226.54万字",
           "tag": "奇门秘术",
           "id": "press-71d7960b9fa35515dfeb",
@@ -3507,6 +3481,19 @@
           "date": "2022-09-04",
           "kind": "悬疑奇闻",
           "author": "罗樵森",
+          "addedAt": "2026-12-17T10:43:11+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "230.6万字",
+          "tag": "恐怖灵异",
+          "id": "press-13488059e28bd02b8472",
+          "title": "阴阳秘事",
+          "url": "https://www.qimao.com/shuku/1647876/",
+          "summary": "我天生阴命，五岁那年，除了我，家人全部被杀。",
+          "date": "2023-10-31",
+          "kind": "悬疑奇闻",
+          "author": "蒜蓉粉丝虾",
           "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
@@ -3579,10 +3566,10 @@
     {
       "name": "七猫·科幻",
       "url": "https://www.qimao.com/shuku/a-64-a-a-a-a-a-click-1/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
-      "added": 3,
+      "added": 2,
       "items": [
         {
           "status": "已完结",
@@ -3638,19 +3625,6 @@
         },
         {
           "status": "已完结",
-          "length": "327.53万字",
-          "tag": "末世危机",
-          "id": "press-9ffdfde7e7e704b24a6e",
-          "title": "机械末世：我的机甲有亿点强",
-          "url": "https://www.qimao.com/shuku/1841267/",
-          "summary": "张唯回到机械降临前七天，第一件事是买辆重卡，准备把它改造成机甲。",
-          "date": "2026-04-01",
-          "kind": "科幻",
-          "author": "小晨",
-          "addedAt": "2026-12-17T10:43:11+08:00"
-        },
-        {
-          "status": "已完结",
           "length": "102.94万字",
           "tag": "末世危机",
           "id": "press-cb78c27a9cb78a6653f1",
@@ -3663,14 +3637,27 @@
           "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
+          "status": "已完结",
+          "length": "327.53万字",
+          "tag": "末世危机",
+          "id": "press-9ffdfde7e7e704b24a6e",
+          "title": "机械末世：我的机甲有亿点强",
+          "url": "https://www.qimao.com/shuku/1841267/",
+          "summary": "张唯回到机械降临前七天，第一件事是买辆重卡，准备把它改造成机甲。",
+          "date": "2026-04-01",
+          "kind": "科幻",
+          "author": "小晨",
+          "addedAt": "2026-12-17T10:43:11+08:00"
+        },
+        {
           "status": "连载中",
-          "length": "33.9万字",
+          "length": "34.32万字",
           "tag": "末世危机",
           "id": "press-aa8ba8b60a8c8c663374",
           "title": "海洋求生：我的天赋无限增加！",
           "url": "https://www.qimao.com/shuku/13678836/",
           "summary": "全班被扔进海洋求生，只有林辰一个男生，还被诬陷驱逐。",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "科幻",
           "author": "竹笋炒肉",
           "addedAt": "2026-12-17T10:42:20+08:00"
@@ -3690,19 +3677,6 @@
         },
         {
           "status": "已完结",
-          "length": "163.26万字",
-          "tag": "末世危机",
-          "id": "press-15ed0831f17842bdff57",
-          "title": "黑雾末世：无限物资从收服女神开始",
-          "url": "https://www.qimao.com/shuku/1967281/",
-          "summary": "黑雾把所有人困在屋里，别人连喝水都成问题，江澈却有用不完的物资。",
-          "date": "2026-04-06",
-          "kind": "科幻",
-          "author": "柠檬不酸不好吃",
-          "addedAt": "2026-12-17T10:43:11+08:00"
-        },
-        {
-          "status": "已完结",
           "length": "212.61万字",
           "tag": "末世危机",
           "id": "press-eac27df0a8390de6b268",
@@ -3716,16 +3690,16 @@
         },
         {
           "status": "已完结",
-          "length": "328.33万字",
+          "length": "163.26万字",
           "tag": "末世危机",
-          "id": "press-1ab44ef433a36d8c0c51",
-          "title": "神魔游戏场",
-          "url": "https://www.qimao.com/shuku/216877/",
-          "summary": "血雾降临，世界数据化，蓝星遽遭深渊入侵，全人类沦为玩家，供诸天神魔消遣玩乐。",
-          "date": "2024-03-01",
+          "id": "press-15ed0831f17842bdff57",
+          "title": "黑雾末世：无限物资从收服女神开始",
+          "url": "https://www.qimao.com/shuku/1967281/",
+          "summary": "黑雾把所有人困在屋里，别人连喝水都成问题，江澈却有用不完的物资。",
+          "date": "2026-04-06",
           "kind": "科幻",
-          "author": "墨来疯",
-          "addedAt": "2026-12-21T02:47:30+08:00"
+          "author": "柠檬不酸不好吃",
+          "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
           "status": "已完结",
@@ -3742,6 +3716,45 @@
         },
         {
           "status": "已完结",
+          "length": "328.33万字",
+          "tag": "末世危机",
+          "id": "press-1ab44ef433a36d8c0c51",
+          "title": "神魔游戏场",
+          "url": "https://www.qimao.com/shuku/216877/",
+          "summary": "血雾降临，世界数据化，蓝星遽遭深渊入侵，全人类沦为玩家，供诸天神魔消遣玩乐。",
+          "date": "2024-03-01",
+          "kind": "科幻",
+          "author": "墨来疯",
+          "addedAt": "2026-12-21T02:47:30+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "533.08万字",
+          "tag": "末世危机",
+          "id": "press-7c6543ee32cf8b188d76",
+          "title": "恐怖复苏之全球武装怪胎",
+          "url": "https://www.qimao.com/shuku/206343/",
+          "summary": "恐怖复苏，被称作『怪胎』的妖物横行世界。",
+          "date": "2024-05-29",
+          "kind": "科幻",
+          "author": "老郭在此",
+          "addedAt": "2026-12-25T16:55:23+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "620.67万字",
+          "tag": "末世危机",
+          "id": "press-fc53ceecae16998a9fa5",
+          "title": "九狼图",
+          "url": "https://www.qimao.com/shuku/216055/",
+          "summary": "轻生死，持仗义，有酒有肉话传奇。",
+          "date": "2023-08-31",
+          "kind": "科幻",
+          "author": "纯银耳坠",
+          "addedAt": "2026-12-25T16:55:23+08:00"
+        },
+        {
+          "status": "已完结",
           "length": "185.14万字",
           "tag": "末世危机",
           "id": "press-3247418314775488ccc5",
@@ -3752,42 +3765,16 @@
           "kind": "科幻",
           "author": "不吃苹果不健康",
           "addedAt": "2026-12-25T09:43:54+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "154.23万字",
-          "tag": "未来幻想",
-          "id": "press-09072f32b614928510a4",
-          "title": "直播之我在北极当守冰人",
-          "url": "https://www.qimao.com/shuku/1647358/",
-          "summary": "霍鱼独守北极 249 号科考站，除了直播观众，连北极狼都能给他送礼。",
-          "date": "2023-03-03",
-          "kind": "科幻",
-          "author": "橡皮泥",
-          "addedAt": "2026-12-25T09:43:54+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "339.42万字",
-          "tag": "星际机甲",
-          "id": "press-17d91a751f71b0d44d9f",
-          "title": "兽域无疆",
-          "url": "https://www.qimao.com/shuku/215266/",
-          "summary": "当食物成为终极问题的时候，活下去，才是勇气！",
-          "date": "2024-08-30",
-          "kind": "科幻",
-          "author": "玄九熙",
-          "addedAt": "2026-12-25T09:43:54+08:00"
         }
       ]
     },
     {
       "name": "七猫·游戏竞技",
       "url": "https://www.qimao.com/shuku/a-200-a-a-a-a-a-click-1/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
-      "added": 1,
+      "added": 0,
       "items": [
         {
           "status": "已完结",
@@ -3800,45 +3787,6 @@
           "date": "2026-09-10",
           "kind": "游戏竞技",
           "author": "有西瓜味的风",
-          "addedAt": "2026-12-17T10:43:11+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "100.14万字",
-          "tag": "网游电竞",
-          "id": "press-2f380175468fbad5cbd5",
-          "title": "网游破坏女神",
-          "url": "https://www.qimao.com/shuku/215487/",
-          "summary": "公元2134年，地球面临毁灭，人类搭乘飞梭前往亿万光年之外的新家园。",
-          "date": "2022-02-15",
-          "kind": "游戏竞技",
-          "author": "橙子酱",
-          "addedAt": "2026-12-17T10:43:11+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "154.58万字",
-          "tag": "网游电竞",
-          "id": "press-9a6a4e78bbe479728a5b",
-          "title": "网游大神被宠成生活玩家",
-          "url": "https://www.qimao.com/shuku/215631/",
-          "summary": "身为顶级黑客，陶夭夭竟被宠成了生活玩家。",
-          "date": "2022-04-30",
-          "kind": "游戏竞技",
-          "author": "深海为霖狂",
-          "addedAt": "2026-12-17T10:43:11+08:00"
-        },
-        {
-          "status": "已完结",
-          "length": "53.03万字",
-          "tag": "网游电竞",
-          "id": "press-2bd16a5cee50930b223d",
-          "title": "夺冠，从买下摆烂战队开始",
-          "url": "https://www.qimao.com/shuku/1696479/",
-          "summary": "冠军成绩在颁奖现场被取消，她决定买下一支次级战队，查清当年出了什么事。",
-          "date": "2023-09-30",
-          "kind": "游戏竞技",
-          "author": "杨七彩",
           "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
@@ -3856,15 +3804,41 @@
         },
         {
           "status": "已完结",
-          "length": "82.74万字",
+          "length": "34.7万字",
           "tag": "网游电竞",
-          "id": "press-5e53f6166867a25dec93",
-          "title": "退役后大神成了我男友",
-          "url": "https://www.qimao.com/shuku/220006/",
-          "summary": "陈凉初中的时候见到简姜，他就知道简末这个兄弟他交定了。",
-          "date": "2022-06-30",
+          "id": "press-7e2627812d8be85dcf3d",
+          "title": "他站在荣耀之巅",
+          "url": "https://www.qimao.com/shuku/1709580/",
+          "summary": "姜卷看了无数场比赛，最放不下的是一位被称作「无冕之王」的选手。",
+          "date": "2023-09-29",
           "kind": "游戏竞技",
-          "author": "月落MOON",
+          "author": "上离",
+          "addedAt": "2026-12-17T10:43:11+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "53.03万字",
+          "tag": "网游电竞",
+          "id": "press-2bd16a5cee50930b223d",
+          "title": "夺冠，从买下摆烂战队开始",
+          "url": "https://www.qimao.com/shuku/1696479/",
+          "summary": "冠军成绩在颁奖现场被取消，她决定买下一支次级战队，查清当年出了什么事。",
+          "date": "2023-09-30",
+          "kind": "游戏竞技",
+          "author": "杨七彩",
+          "addedAt": "2026-12-17T10:43:11+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "13.26万字",
+          "tag": "网游电竞",
+          "id": "press-1bd45f3025b19a4a3616",
+          "title": "[崩铁]景猫猫值得被所有人宠爱",
+          "url": "https://www.qimao.com/shuku/1781474/",
+          "summary": "罗浮深受爱戴的神策将军景元，一招重生变成一只雪白的猫。",
+          "date": "2024-03-02",
+          "kind": "游戏竞技",
+          "author": "余阜",
           "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
@@ -3895,28 +3869,41 @@
         },
         {
           "status": "已完结",
-          "length": "34.7万字",
+          "length": "82.74万字",
           "tag": "网游电竞",
-          "id": "press-7e2627812d8be85dcf3d",
-          "title": "他站在荣耀之巅",
-          "url": "https://www.qimao.com/shuku/1709580/",
-          "summary": "姜卷看了无数场比赛，最放不下的是一位被称作「无冕之王」的选手。",
-          "date": "2023-09-29",
+          "id": "press-5e53f6166867a25dec93",
+          "title": "退役后大神成了我男友",
+          "url": "https://www.qimao.com/shuku/220006/",
+          "summary": "陈凉初中的时候见到简姜，他就知道简末这个兄弟他交定了。",
+          "date": "2022-06-30",
           "kind": "游戏竞技",
-          "author": "上离",
+          "author": "月落MOON",
           "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
           "status": "已完结",
-          "length": "13.26万字",
+          "length": "100.14万字",
           "tag": "网游电竞",
-          "id": "press-1bd45f3025b19a4a3616",
-          "title": "[崩铁]景猫猫值得被所有人宠爱",
-          "url": "https://www.qimao.com/shuku/1781474/",
-          "summary": "罗浮深受爱戴的神策将军景元，一招重生变成一只雪白的猫。",
-          "date": "2024-03-02",
+          "id": "press-2f380175468fbad5cbd5",
+          "title": "网游破坏女神",
+          "url": "https://www.qimao.com/shuku/215487/",
+          "summary": "公元2134年，地球面临毁灭，人类搭乘飞梭前往亿万光年之外的新家园。",
+          "date": "2022-02-15",
           "kind": "游戏竞技",
-          "author": "余阜",
+          "author": "橙子酱",
+          "addedAt": "2026-12-17T10:43:11+08:00"
+        },
+        {
+          "status": "已完结",
+          "length": "154.58万字",
+          "tag": "网游电竞",
+          "id": "press-9a6a4e78bbe479728a5b",
+          "title": "网游大神被宠成生活玩家",
+          "url": "https://www.qimao.com/shuku/215631/",
+          "summary": "身为顶级黑客，陶夭夭竟被宠成了生活玩家。",
+          "date": "2022-04-30",
+          "kind": "游戏竞技",
+          "author": "深海为霖狂",
           "addedAt": "2026-12-17T10:43:11+08:00"
         },
         {
@@ -3989,10 +3976,10 @@
     {
       "name": "七猫·武侠仙侠",
       "url": "https://www.qimao.com/shuku/a-205-a-a-a-a-a-click-1/",
-      "checkedAt": "2026-12-25T09:43:54+08:00",
-      "lastGood": "2026-12-25T09:43:54+08:00",
+      "checkedAt": "2026-12-25T16:55:23+08:00",
+      "lastGood": "2026-12-25T16:55:23+08:00",
       "ok": true,
-      "added": 1,
+      "added": 0,
       "items": [
         {
           "status": "连载中",
@@ -4022,7 +4009,7 @@
         },
         {
           "status": "连载中",
-          "length": "640.01万字",
+          "length": "640.22万字",
           "tag": "幻想修真",
           "id": "press-67dc85ecf7db56c1e47b",
           "title": "凡尘飞仙",
@@ -4035,13 +4022,13 @@
         },
         {
           "status": "连载中",
-          "length": "83.3万字",
+          "length": "83.71万字",
           "tag": "幻想修真",
           "id": "press-7f235a4be89ae016fc6d",
           "title": "元初宝镜",
           "url": "https://www.qimao.com/shuku/12572490/",
           "summary": "五灵根废材苏阳，爱妻一朝觉醒天灵根，拜入大宗，当众与他斩断情缘。",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "武侠仙侠",
           "author": "甜甜的果冻",
           "addedAt": "2026-12-17T22:35:54+08:00"
@@ -4100,20 +4087,20 @@
         },
         {
           "status": "连载中",
-          "length": "107.16万字",
+          "length": "107.65万字",
           "tag": "幻想修真",
           "id": "press-d07dd3b07b9f2d4da5e3",
           "title": "贱籍仵作，从摸尸开始炼成武神",
           "url": "https://www.qimao.com/shuku/12791520/",
           "summary": "沈砚穿越成了青溪县的仵作，每次验尸，竟然都能得到一份额外的奖励。",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "武侠仙侠",
           "author": "弄潮",
           "addedAt": "2026-12-17T10:42:20+08:00"
         },
         {
           "status": "连载中",
-          "length": "216.03万字",
+          "length": "216.07万字",
           "tag": "幻想修真",
           "id": "press-64307aaf166ce31e5a1c",
           "title": "长生：让你延续香火，没让你量产仙帝！",
@@ -4152,13 +4139,13 @@
         },
         {
           "status": "连载中",
-          "length": "50.35万字",
+          "length": "50.55万字",
           "tag": "幻想修真",
           "id": "press-d13c557d88e3699be1cc",
           "title": "成仙",
           "url": "https://www.qimao.com/shuku/13343910/",
           "summary": "父皇以帝王颜面换来仙门举荐帖，送他入青阳宗求仙。",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "kind": "武侠仙侠",
           "author": "有木",
           "addedAt": "2026-12-22T22:56:17+08:00"
