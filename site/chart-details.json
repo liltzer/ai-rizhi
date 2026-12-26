@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T05:38:53+08:00"
+      "cardCheckedAt": "2026-12-26T09:51:54+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1106,41 +1106,6 @@
       "cardCheckedAt": "2026-12-20T03:51:58+08:00"
     },
     {
-      "id": "hf-bcd7c6f8eac3c3d3533abe0c",
-      "originalTitle": "ragunath-ravi/pocket-tts-tamil-300m-checkpoints",
-      "lastActivityAt": "2026-12-20T06:56:16.000Z",
-      "cardHash": "c04ef006d28660f03520be0680e82d6a920611fdc39fc75d9fc8321e7b81e482",
-      "cardSha": "5db1f0de74bbff0c5d00b14a20f47098d23ec93b",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "pocket-tts"
-        },
-        {
-          "label": "标注语言",
-          "value": "ta"
-        }
-      ],
-      "profile": {
-        "purpose": "Tamil 语音生成",
-        "summary": "该模型是基于 Kyutai Pocket TTS 架构训练的 Tamil 语音生成模型，使用 316M 可训练参数，基于约 2000 小时的 Tamil 语音数据。模型支持生成高质量的 Tamil 语音，适用于需要 Tamil 语音生成的场景。模型包含 EMA 导出的模型文件、分词器、训练配置和进度文件。",
-        "difference": "本版本是 Stage 1 教师模型，包含 EMA 导出的模型文件、分词器、训练配置和进度文件，适用于进行进一步的深度蒸馏训练。",
-        "example": "例如：将 Tamil 文本输入模型，生成对应的语音输出",
-        "requirements": "需要安装 pocket_tts 框架，并将 tamil_24l_infer.yaml 配置文件放置在 pocket_tts/config/ 目录下。",
-        "start": "通过指定配置文件和模型文件启动模型进行语音生成。",
-        "cardHash": "c04ef006d28660f03520be0680e82d6a920611fdc39fc75d9fc8321e7b81e482",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T22:37:21+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T22:35:45+08:00",
-      "attemptedAt": "2026-12-20T22:35:51+08:00"
-    },
-    {
       "id": "hf-73133c49c68166aa36d21225",
       "originalTitle": "WAS/Minimax-h3_Singularity_v3_lora",
       "lastActivityAt": "2026-12-20T08:37:59.000Z",
@@ -1738,34 +1703,6 @@
       "attemptedAt": "2026-12-26T00:39:47+08:00"
     },
     {
-      "id": "hf-b9bec0405921819a4816ebfd",
-      "originalTitle": "inclusionAI/Ling-3.3-flash",
-      "lastActivityAt": "2026-12-25T15:46:46.000Z",
-      "cardHash": "758e42738d79b04a0bb34579a9cadede267d546e24459888ff0964d1dd688975",
-      "cardSha": "dc830a57e4d00d675978946b7a48f33115a6af6c",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "564.47B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        },
-        {
-          "label": "架构标记",
-          "value": "bailing_moe_v3_vl"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T05:38:53+08:00",
-      "attemptedAt": "2026-12-26T05:38:58+08:00"
-    },
-    {
       "id": "hf-80aaead785912baaf994e3d6",
       "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
       "lastActivityAt": "2026-12-25T15:10:20.000Z",
@@ -1814,6 +1751,105 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-26T05:38:53+08:00"
+    },
+    {
+      "id": "hf-ce696f11603c6ebf1387bee4",
+      "originalTitle": "hynt/Qwen3-ASR-Enhanced-0.6B",
+      "lastActivityAt": "2026-12-25T10:42:02.000Z",
+      "cardHash": "680446d14b1ce907dc0454f45da3e42ae2663f6fedbc4a31fd3574237845fc33",
+      "cardSha": "f2f54a142dff8a6103c320365e594280c7fe2bfa",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "782.4M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "vi / en / zh / ja / ko / th / id / hi"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen3-ASR-0.6B"
+        },
+        {
+          "label": "架构标记",
+          "value": "qwen3_asr"
+        }
+      ],
+      "profile": {
+        "plain": "听懂不同语言的语音",
+        "sample": "给它一段越南语语音，得到准确的文本转写",
+        "purpose": "提升多语言语音识别能力",
+        "summary": "该模型是基于Qwen3-ASR-0.6B的增强版本，专门优化了越南语的语音识别效果，同时保持其他29种语言的识别质量。模型在越南语上显著提升了识别准确率，减少了幻觉输出，并在其他语言上也保持了良好的表现。模型使用相同的架构和提示格式，与基础模型兼容。",
+        "difference": "本版本基于Qwen3-ASR-0.6B进行微调，专注于提升越南语的语音识别效果，同时保持其他29种语言的识别质量。模型使用Safetensors格式的权重，并且支持多种语言的标注。",
+        "example": "例如：给模型一段越南语语音，得到更准确的文本转写",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "680446d14b1ce907dc0454f45da3e42ae2663f6fedbc4a31fd3574237845fc33",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-26T09:53:33+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T09:51:54+08:00",
+      "attemptedAt": "2026-12-26T09:51:59+08:00"
+    },
+    {
+      "id": "hf-12e444d15bda4f07ce594b36",
+      "originalTitle": "amx-community/TinyASR-GGUF",
+      "lastActivityAt": "2026-12-24T22:45:01.000Z",
+      "cardHash": "b3ee7986de8870ba412bd5b4a37fbe98128237b14b5a943f93503deb1d7e3a87",
+      "cardSha": "f0ddcd8e1518d351279ef7716f91a8d82cf9bb84",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "audio.cpp"
+        },
+        {
+          "label": "标注语言",
+          "value": "ar / az / cs / de / en / es / fa / fr"
+        },
+        {
+          "label": "基于模型",
+          "value": "TelegramMessenger/TinyASR"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T09:51:54+08:00"
+    },
+    {
+      "id": "hf-b9bec0405921819a4816ebfd",
+      "originalTitle": "inclusionAI/Ling-3.3-flash",
+      "lastActivityAt": "2026-12-25T16:51:22.000Z",
+      "cardHash": "758e42738d79b04a0bb34579a9cadede267d546e24459888ff0964d1dd688975",
+      "cardSha": "dc830a57e4d00d675978946b7a48f33115a6af6c",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "564.47B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        },
+        {
+          "label": "架构标记",
+          "value": "bailing_moe_v3_vl"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T09:51:54+08:00"
     }
   ]
 }
