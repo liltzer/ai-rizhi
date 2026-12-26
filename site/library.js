@@ -174,7 +174,8 @@
   const finder = get('shelf-search');
   finder.oninput = () => {
     get('search').value = finder.value;
-    render('books', finder.value.trim().toLowerCase());
+    if (room === 'short') get('search').dispatchEvent(new Event('input'));
+    else render('books', finder.value.trim().toLowerCase());
   };
   function reset() {
     room = 'short';
@@ -206,11 +207,11 @@
     window.RizhiReader?.shelf(active ? room : '', q);
     get('reading').dataset.room = active ? room : '';
     panel.hidden = !active || room === 'short';
-    finder.hidden = panel.hidden;
+    finder.hidden = !active;
     if (!finder.hidden) {
       if (finder.value !== get('search').value) finder.value = get('search').value;
       finder.placeholder =
-        room === 'comics'
+        room === 'short' ? '搜故事标题或关键词' : room === 'comics'
           ? '搜漫画、作者或题材'
           : room === 'novels'
             ? '搜书名、作者或题材'

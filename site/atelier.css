@@ -245,150 +245,6 @@ body .header-actions .theme-menu {
 #reading {
   scroll-margin-top: 6px;
 }
-#reading .toolbar {
-  position: fixed;
-  left: var(--desk-left);
-  top: var(--desk-h);
-  bottom: 0;
-  z-index: 20;
-  width: var(--rail-width);
-  padding: 6px 16px 20px;
-  margin: 0;
-  border: 0;
-  border-right: 1px solid var(--rule);
-  backdrop-filter: none;
-  box-shadow: none;
-  background: var(--surface);
-  display: flex;
-  flex-direction: column;
-  overflow: auto;
-  scrollbar-width: none;
-  border-radius: 0;
-}
-#reading .toolbar .tabs {
-  display: flex;
-  flex: 0 0 auto;
-  flex-flow: column;
-  align-items: stretch;
-  justify-content: flex-start;
-  gap: 3px;
-  width: 100%;
-  overflow: visible;
-  background: none;
-  padding: 0;
-  margin: 0;
-  border: none;
-  box-shadow: none;
-}
-#reading .toolbar .tabs [data-view] {
-  display: flex;
-  order: 0;
-  align-items: center;
-  justify-content: flex-start;
-  position: relative;
-  gap: 13px;
-  height: clamp(37px, 4.6vh, 46px);
-  min-height: 36px;
-  border: none;
-  color: var(--soft-ink);
-  background: transparent;
-  padding: 0 13px;
-  box-shadow: none;
-  transform: none;
-  font-size: 14px;
-  line-height: 1.3;
-  letter-spacing: 0.01em;
-  font-weight: 520;
-  text-decoration: none;
-  border-radius: 11px;
-}
-#reading .toolbar .tabs [data-view]::after,
-#reading .toolbar .tabs [data-view]::before {
-  display: none;
-}
-#reading .toolbar .tabs [data-view] svg {
-  order: -1;
-  width: 19px;
-  height: 19px;
-  opacity: 0.83;
-}
-#reading .toolbar .tabs [data-view] span {
-  margin-left: auto;
-  padding: 0 4px;
-  border-radius: 6px;
-  font: 550 11px/18px var(--desk-font);
-  font-variant-numeric: tabular-nums;
-  color: var(--muted);
-  background: var(--surface-soft);
-}
-#reading .toolbar .tabs [data-view]:hover {
-  color: var(--accent);
-  background: var(--surface-soft);
-}
-#reading .toolbar .tabs [data-view].active {
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-weight: 670;
-}
-#reading .toolbar .tabs [data-view].active svg {
-  opacity: 1;
-  stroke-width: 2;
-}
-#reading .toolbar .tabs [data-view].active span {
-  background: var(--surface);
-  color: var(--accent);
-}
-#reading .toolbar .tabs .nav-group-title {
-  margin: clamp(9px, 2vh, 24px) 0 6px;
-  padding: 0 13px;
-  font: 570 11px/1.5 var(--desk-font);
-  letter-spacing: 0.12em;
-  color: var(--muted);
-}
-#reading .toolbar .tabs .nav-group-title:first-child {
-  margin-top: 4px;
-}
-#reading .toolbar .dock-direct {
-  display: flex;
-  gap: 4px;
-  margin-left: 39px;
-}
-#reading .toolbar .dock-direct button {
-  font-size: 12.5px;
-  color: var(--muted);
-  font-weight: 520;
-  min-height: 28px;
-  height: 28px;
-  flex: 0 0 auto;
-  border-radius: 6px;
-  padding: 1px 7px;
-}
-#reading .toolbar .dock-direct button:hover {
-  color: var(--accent);
-  background: var(--accent-soft);
-}
-#reading .toolbar .dock-direct button::after {
-  display: none;
-}
-#reading .toolbar .desk-dock {
-  margin-top: auto;
-  min-height: min-content;
-  padding-top: 20px;
-}
-#reading .toolbar .resume-reading {
-  display: grid;
-  grid-template-columns: 17px 1fr;
-  text-align: left;
-  justify-content: start;
-  align-items: center;
-  gap: 3px 6px;
-  background: var(--surface-soft);
-  color: var(--ink);
-  border-radius: 14px;
-  padding: 14px;
-  width: 100%;
-  border: 0;
-}
 .resume-reading :is(small, span) {
   font-size: 12px;
   font-weight: 500;
@@ -1383,16 +1239,6 @@ body .top .logo .logo-icon svg {
   background: var(--surface-soft);
   color: var(--accent);
 }
-#reading .toolbar .dock-direct button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  position: static;
-  background: none;
-  border: 0;
-  min-width: 0;
-  box-shadow: none;
-}
 #reading #library-nav #press-health {
   flex: none;
 }
@@ -1403,14 +1249,6 @@ body #notice:empty {
   :root {
     --rail-width: 177px;
     --gutter: 24px;
-  }
-  #reading .toolbar {
-    padding-inline: 11px;
-  }
-  #reading .toolbar .tabs [data-view] {
-    font-size: 13px;
-    gap: 10px;
-    padding-inline: 11px;
   }
   body .top .logo {
     font-size: 20px;
@@ -1437,25 +1275,6 @@ body #notice:empty {
   #reading #articles:not([data-density='list']) .news-card:not([data-edition]):not(.resource-card) {
     padding: 18px;
     gap: 8px;
-  }
-}
-@media (max-height: 780px) and (min-width: 1101px) {
-  #reading .toolbar {
-    padding-block: 0 8px;
-  }
-  #reading .toolbar .tabs {
-    gap: 1px;
-  }
-  #reading .toolbar .tabs [data-view] {
-    height: clamp(32px, 4.95vh, 40px);
-    min-height: 32px;
-  }
-  #reading .toolbar .tabs .nav-group-title {
-    margin-block: 11px 4px;
-  }
-  #reading .toolbar .dock-direct button {
-    height: 24px;
-    min-height: 24px;
   }
 }
 @media (max-width: 1100px) {
@@ -1498,52 +1317,6 @@ body #notice:empty {
   body .top .header-actions :is(#sync, #themes, .open-reading) {
     padding: 0 10px;
     font-size: 13px;
-  }
-  #reading .toolbar {
-    inset: auto;
-    top: calc(var(--desk-h) - 1px);
-    position: sticky;
-    z-index: 11;
-    padding: 6px;
-    margin: 0 0 18px;
-    width: 100%;
-    border: 1px solid var(--rule);
-    background: var(--surface);
-    box-shadow: 0 4px 22px #12192a08;
-    border-radius: 15px;
-    overflow: visible;
-  }
-  #reading .toolbar .tabs {
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 3px;
-  }
-  #reading .toolbar .tabs [data-view] {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    border: 0;
-    min-width: 0;
-    flex-wrap: nowrap;
-    font-size: 14px;
-    white-space: nowrap;
-    height: 36px;
-    min-height: 34px;
-    padding: 4px 2px;
-  }
-  #reading .toolbar .tabs [data-view] svg {
-    width: 15px;
-    height: 15px;
-  }
-  #reading .toolbar .tabs [data-view] span {
-    margin: 0;
-    line-height: 17px;
-    font-size: 10px;
-    padding: 0 3px;
-  }
-  #reading .toolbar :is(.desk-dock, .dock-direct, .nav-group-title) {
-    display: none;
   }
   body main .cover.starlit {
     height: 295px;
@@ -1614,9 +1387,6 @@ body #notice:empty {
   #reading .columns > .rail {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-auto-flow: row;
-  }
-  #reading .toolbar .tabs [data-view] span {
-    display: none;
   }
   body .top .header-actions :is(#themes, .open-reading) span,
   #open-finder kbd {
@@ -1705,12 +1475,6 @@ body #notice:empty {
   }
   body main .cover.starlit #quote-by {
     font-size: 11.5px;
-  }
-  #reading .toolbar .tabs [data-view] {
-    font-size: 13px;
-  }
-  #reading .toolbar .tabs [data-view] svg {
-    display: none;
   }
   #reading #library-nav {
     justify-content: space-between;
@@ -1871,24 +1635,6 @@ body #notice:empty {
     line-height: 1.55;
     margin: 10px 2px;
     padding: 0;
-  }
-  #reading .toolbar {
-    padding: 5px;
-    border-radius: 14px;
-    margin: 0 0 15px;
-  }
-  #reading .toolbar .tabs {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1px;
-  }
-  #reading .toolbar .tabs [data-view] {
-    font-size: 13px;
-    font-weight: 540;
-    letter-spacing: 0;
-    padding: 6px 0;
-    border-radius: 8px;
-    height: 34px;
-    min-height: 34px;
   }
   #reading .feed #digest-tabs {
     display: flex;
@@ -2162,9 +1908,6 @@ body #notice:empty {
   #reading .feed #library-nav button {
     font-size: 11.5px;
   }
-  #reading .toolbar .tabs [data-view] {
-    font-size: 12px;
-  }
   body main .cover.starlit #quote-text {
     font-size: 15px;
   }
@@ -2401,13 +2144,6 @@ body #notice:empty {
   border-radius: 12px;
   background: #43498b;
 }
-#reading #articles .desk-plate canvas {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 46%;
-  transition: transform 0.6s;
-}
 #reading #articles .news-card.lead-story:hover canvas {
   transform: scale(1.04);
 }
@@ -2453,9 +2189,6 @@ body #notice:empty {
     height: clamp(95px, 28vw, 158px);
     width: 100%;
     margin-bottom: 15px;
-  }
-  #reading #articles .desk-plate canvas {
-    object-position: 50% 48%;
   }
 }
 @media (min-width: 937px) {

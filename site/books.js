@@ -199,8 +199,11 @@
     const host = by('story-open');
     const top = host.closest('.story-teaser');
     top.dataset.genre = a.category;
+    const illustration = node('span', 'column-art');
+    illustration.dataset.subject = 'story';
+    illustration.setAttribute('aria-hidden','true');
     host.replaceChildren(
-      cover(a),
+      illustration,
       node('small', '', credit(a) + '　/　' + duration(a)),
       node('strong', '', a.title),
       node('span', 'teaser-line', '原文摘录　' + a.summary),

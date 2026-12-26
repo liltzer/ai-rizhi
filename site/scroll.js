@@ -5,10 +5,11 @@
  const wheel=document.createElement('div');wheel.id='wheel-feedback';wheel.setAttribute('aria-hidden','true');wheel.innerHTML='<span class="wheel-dial"><i></i></span><b>0%</b><small>滚动探索</small>';document.body.append(wheel);
  let wheelTurn=0,wheelTimer=null;
  addEventListener('wheel',event=>{if(event.ctrlKey||document.querySelector('dialog[open]')||Math.abs(event.deltaY)<=Math.abs(event.deltaX))return;const delta=event.deltaY*(event.deltaMode===1?16:1);wheelTurn+=Math.sign(delta)*Math.min(72,Math.max(12,Math.abs(delta)*.35));wheel.style.setProperty('--wheel-angle',wheelTurn+'deg');wheel.querySelector('small').textContent=delta>0?'向下探索':'向上回看';wheel.classList.add('wheeling');clearTimeout(wheelTimer);wheelTimer=setTimeout(()=>wheel.classList.remove('wheeling'),700);schedule();},{passive:true});
- let frame=null;
+ let frame=null, previousY=0, upward=false;
  function update(){frame=null;const page=document.scrollingElement||document.documentElement,y=window.scrollY||page.scrollTop||0,max=Math.max(0,page.scrollHeight-innerHeight),ratio=max?Math.max(0,Math.min(1,y/max)):0;
   for(const dialog of document.querySelectorAll('dialog[open]')){const range=Math.max(0,dialog.scrollHeight-dialog.clientHeight);dialog.style.setProperty('--dialog-progress',range?Math.max(0,Math.min(1,dialog.scrollTop/range)):0);}
-  fill.style.transform=`scaleX(${ratio})`;wheel.querySelector('b').textContent=Math.round(ratio*100)+'%';wheel.style.setProperty('--wheel-progress',ratio*360+'deg');wheel.hidden=!!document.querySelector('dialog[open]')||max===0;percent.textContent='阅读 '+Math.round(ratio*100)+'%';tools.hidden=y<280||!max;
+  fill.style.transform=`scaleX(${ratio})`;wheel.querySelector('b').textContent=Math.round(ratio*100)+'%';wheel.style.setProperty('--wheel-progress',ratio*360+'deg');wheel.hidden=!!document.querySelector('dialog[open]')||max===0;percent.textContent='阅读 '+Math.round(ratio*100)+'%';if(Math.abs(y-previousY)>3){upward=y<previousY;previousY=y;}
+  tools.hidden=!max||(innerWidth<=760 ? (y<innerHeight || (!upward && max-y>6)) : y<Math.max(280,innerHeight*.65));
   root.style.setProperty('--scroll-turn',root.dataset.motion==='rich'?Math.min(11,y/35)+'deg':'0deg');
  }
  function schedule(){if(frame===null)frame=requestAnimationFrame(update);}

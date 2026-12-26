@@ -211,8 +211,9 @@ window.RizhiShowcase = (() => {
         window.RizhiFolio.launch(a, 'spot-more') || btn('查看简介　↗', () => api.openArticle(a), 'spot-more');
       const desc = el('p', a.summary);
       text.append(small, title, desc, read);
-      const pic = illustration(a, true);
-      box.style.setProperty('--hue', pic.style.getPropertyValue('--hue'));
+      const pic = el('div', null, 'spot-painting');
+      pic.setAttribute('aria-hidden', 'true');
+      box.dataset.subject = key;
       index.textContent = String(at + 1).padStart(2, '0') + ' / ' + list.length;
       stage.replaceChildren(pic, text);
       if (step && !reduced() && text.animate) {

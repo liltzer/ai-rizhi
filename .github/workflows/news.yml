@@ -35,7 +35,7 @@ jobs:
           if [ "$(git rev-parse --verify HEAD^ 2>/dev/null)" = "$PREVIOUS" ] &&
              git diff --quiet "$PREVIOUS" HEAD -- . ':(exclude)site/*.css' ':(exclude)site/*.js' ':(exclude)site/index.html' ':(exclude).github/workflows/news.yml' \
                ':(exclude)site/comics.json' ':(exclude)site/webfiction.json' ':(exclude)site/serials.json' \
-               ':(exclude)site/editions/**' ':(exclude)scripts/qimao_feeds.py' ':(exclude)scripts/edition_cache.py' \
+               ':(exclude)site/editions/**' ':(exclude)site/press-art/**' ':(exclude)UI-ASSETS.md' ':(exclude)scripts/qimao_feeds.py' ':(exclude)scripts/edition_cache.py' \
                ':(exclude)scripts/build_editions.py' ':(exclude)scripts/open_comics.py' ':(exclude)scripts/open_tales.py' \
                ':(exclude)scripts/sync_reading.py' ':(exclude)scripts/more_novels.py' ':(exclude)scripts/comic_feeds.py' ':(exclude)scripts/extra_comics.py' \
                ':(exclude)site/folio.json' ':(exclude)site/charts.json' ':(exclude)site/chart-details.json' ':(exclude)site/discovery.json' \

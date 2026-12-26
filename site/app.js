@@ -637,6 +637,10 @@ $('#density').onclick = (e) => {
 };
 function filterDigest(pool) {
   const root = $('#digest-tabs');
+  // The front page already has channel navigation. Keep its narrower weekly
+  // filters with language and topics. AI subtopics stay visible in that channel.
+  if (view === 'all' && root.parentElement !== $('#filters')) $('#filters .filter-bar').before(root);
+  if (view !== 'all' && root.parentElement === $('#filters')) $('#saved-adult').before(root);
   root.hidden = !['all', 'ai'].includes(view);
   if (root.hidden) return pool;
   const lane = (a) => {
@@ -845,7 +849,8 @@ function render() {
   if (view === 'books') pool = books.showShelf(pool, sectionFilter, q);
   $('#articles').dataset.view = view;
   $('#filters summary').textContent =
-    (cat === '全部' ? '筛选主题' : cat) + ' · ' + (language === 'zh' ? '中文优先' : '原文');
+    (cat === '全部' ? view === 'all' && digest !== '全部' ? digest : '筛选主题' : cat) +
+    ' · ' + (language === 'zh' ? '中文优先' : '原文');
   $('#save-count').textContent = saved.size;
   $('#count').textContent =
     pool.length +
@@ -1078,7 +1083,7 @@ function render() {
     });
     if (i === 0 && !q && !a.isResource && !books.story(a) && !a.releaseDate && ['all','ai','films','games','world'].includes(view)) {
       card.classList.add('lead-story');
-      window.RizhiDesk?.feature(card, text.title);
+      window.RizhiDesk?.feature(card);
     }
     list.append(card);
   });

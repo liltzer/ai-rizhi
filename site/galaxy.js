@@ -195,10 +195,10 @@
       my = ty * power;
 
     const mobile = matchMediaSmall.matches;
-    const radius = mobile ? min(356, width * 0.76) : min(width * 0.46, height * 1.32);
+    const radius = mobile ? min(388, width * 0.77) : min(width * 0.46, height * 1.32);
     const orbit = (turn * TAU) / channels;
-    const cx = width * (mobile ? 0.5 : 0.605) - mx * radius * 0.031;
-    const cy = height * (mobile ? 0.303 : 0.406) - my * radius * 0.036;
+    const cx = width * (mobile ? 0.68 : 0.686) - mx * radius * 0.031;
+    const cy = height * (mobile ? 0.27 : 0.384) - my * radius * 0.036;
     const roll = (mobile ? -0.31 : -0.236) + sin(clock * 0.17) * 0.028 + my * 0.049 + sin(orbit) * 0.095;
     const pitch = Math.max(0.229, 0.404 + my * 0.168 + sin(clock * 0.205) * 0.044 + 0.085 * sin(orbit * 2));
     const spin = clock * 0.037 + orbit + mx * 0.162;

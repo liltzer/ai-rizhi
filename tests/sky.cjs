@@ -350,7 +350,27 @@ async function restoreContext(page) {
           await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
           await page.waitForTimeout(200);
           await checkButtons(ticks);
-          await checkButtons(page.locator('.tabs [data-view]'));
+          const topTabs = page.locator('.tabs [data-view]');
+          assert.equal(await topTabs.count(), views.length);
+          const line = await topTabs.evaluateAll(
+            (nodes) => new Set(nodes.map((b) => b.getBoundingClientRect().top)).size,
+          );
+          assert.equal(line, 1, 'primary navigation is one swipeable row');
+          for (const tab of await topTabs.all()) {
+            await tab.evaluate((b) =>
+              b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'instant' }),
+            );
+            await checkButtons(tab);
+          }
+          await page.click('.all-sections');
+          const sections = page.locator('#journal-sections [data-section-key]:visible');
+          assert.deepEqual(
+            await sections.evaluateAll((nodes) => nodes.map((n) => n.dataset.sectionKey)),
+            views,
+          );
+          await checkButtons(sections);
+          await page.keyboard.press('Escape');
+          assert.equal(await page.locator('#journal-sections').isVisible(), false);
           await page.click('#sky-directory');
           const links = page.locator('#sky-links [data-explore]:visible');
           assert.equal(await links.count(), views.length);

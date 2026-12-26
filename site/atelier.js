@@ -31,7 +31,6 @@
     keyboard: 'M3 5h18v14H3ZM6 9h.1m4 0h.1m4 0h.1m4 0h.1M8 12h.1m4 0h.1m4 0h.1M9 15h6',
   };
   const shortcuts = { novels: '小说', comics: '漫画', short: '短篇', press: '书刊', classics: '经典' };
-  const groupLabels = { all: '每日阅读', discover: '探索与实践', archive: '个人书房' };
   const tabs = $('.tabs'),
     local = $('#search'),
     reading = $('#reading');
@@ -46,33 +45,95 @@
     }
     reading.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
-  for (const tab of tabs.querySelectorAll('[data-view]')) {
+  const labels = {
+    all: '今日',
+    ai: 'AI 资讯',
+    world: '要闻',
+    games: '游戏',
+    films: '电影',
+    books: '故事馆',
+    discover: '开源',
+    tools: '工具',
+    income: '变现',
+    contests: '比赛',
+    archive: '往期',
+    saved: '收藏',
+  };
+  const side = $('.toolbar');
+  const dock = create('aside', 'desk-dock');
+  // Preserve the same buttons for direct navigation, keyboard users and the galaxy.
+  const sectionButtons = [...tabs.querySelectorAll('[data-view]')];
+  for (const tab of sectionButtons) {
     const name = tab.dataset.view;
     nav[name] = tab.firstChild.textContent.trim();
-    if (groupLabels[name]) {
-      const line = create('div', 'nav-group-title', groupLabels[name]);
-      line.setAttribute('aria-hidden', 'true');
-      tabs.insertBefore(line, tab);
-    }
-    tab.append(icon(artwork[name]));
+    tab.setAttribute('aria-label', nav[name]);
+    tab.title = nav[name];
+    tab.firstChild.textContent = labels[name];
     tab.addEventListener('click', (e) => {
-      if (!e.isTrusted || !matchMedia('(min-width:1101px)').matches) return;
+      if (!e.isTrusted) return;
       requestAnimationFrame(() => reading.scrollIntoView({ behavior: 'instant', block: 'start' }));
     });
   }
-  const side = $('.toolbar');
-  const dock = create('aside', 'desk-dock');
-  const direct = create('div', 'dock-direct');
-  for (const key of ['novels', 'comics']) direct.append(button('', shortcuts[key], () => go(key)));
-  nav.books = '故事馆';
-  const navBooks = $('.tabs [data-view=books]');
-  navBooks.after(direct);
-  side.append(dock);
-  const brand = $('.logo-icon');
-  brand.innerHTML =
-    '<svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" fill="none"><rect width="44" height="44" rx="14" fill="currentColor"/><circle cx="30" cy="12" r="3" fill="#ffdd88"/><path d="M9 12q8 0 13 5v17q-5-5-13-5z" fill="#fff"/><path d="M35 16q-6 0-10.5 4v14Q29 30 35 30z" fill="#fff" opacity=".68"/><path d="M25 9v6M22 12h6" stroke="white" stroke-width="1.6" stroke-linecap="round"/></svg>';
-  const brandText = $('.logo span:last-child small');
-  if (brandText) brandText.textContent = 'DAILY JOURNAL';
+  const overflow = action('M4 6h16M4 12h16M4 18h16', '全部栏目', () => setOpen(menu.hidden), 'all-sections');
+  overflow.setAttribute('aria-controls', 'journal-sections');
+  overflow.setAttribute('aria-expanded', 'false');
+  const menu = create('div', 'sections-popover');
+  menu.id = 'journal-sections';
+  menu.hidden = true;
+  const choicesMenu = create('div', 'sections-grid');
+  for (const [name, title] of Object.entries(nav)) {
+    const open = button('', title, () => visit(name));
+    open.dataset.sectionKey = name;
+    open.prepend(icon(artwork[name]));
+    choicesMenu.append(open);
+  }
+  const shortcutsBar = create('div', 'sections-shortcuts');
+  for (const name of Object.keys(shortcuts))
+    shortcutsBar.append(button('', shortcuts[name], () => visit(name)));
+  menu.append(choicesMenu, shortcutsBar, dock);
+  side.append(overflow, menu);
+  function visit(name) {
+    setOpen(false);
+    overflow.focus({ preventScroll: true });
+    go(name);
+  }
+  function setOpen(show) {
+    menu.hidden = !show;
+    overflow.setAttribute('aria-expanded', String(show));
+    if (show) {
+      refreshDock();
+      choicesMenu.querySelector('[aria-current="page"]')?.focus({ preventScroll: true });
+    }
+  }
+  document.addEventListener('click', (e) => {
+    if (!menu.hidden && !menu.contains(e.target) && !overflow.contains(e.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !menu.hidden) {
+      setOpen(false);
+      overflow.focus({ preventScroll: true });
+    }
+  });
+  side.addEventListener('focusout', (e) => {
+    if (!menu.hidden && e.relatedTarget && !side.contains(e.relatedTarget)) setOpen(false);
+  });
+  function centerActive() {
+    const selected = tabs.querySelector('.active');
+    if (!selected) return;
+    for (const b of choicesMenu.children) {
+      if (b.dataset.sectionKey === selected.dataset.view) b.setAttribute('aria-current', 'page');
+      else b.removeAttribute('aria-current');
+    }
+    if (tabs.scrollWidth <= tabs.clientWidth + 1) return;
+    const left = selected.offsetLeft - tabs.offsetLeft;
+    const start = sectionButtons
+      .filter((b) => b.offsetLeft - tabs.offsetLeft <= left - tabs.clientWidth * 0.28)
+      .pop();
+    tabs.scrollLeft = start ? start.offsetLeft - tabs.offsetLeft : 0;
+  }
+  document.addEventListener('rizhi:view', centerActive);
+  new ResizeObserver(centerActive).observe(tabs);
+  centerActive();
   const searchWrap = create('div', 'desk-search');
   const original = $('.search');
   original.before(searchWrap);
@@ -81,7 +142,7 @@
   local.autocomplete = 'off';
   const compact = matchMedia('(max-width:690px)');
   const searchLabel = () => {
-    local.placeholder = compact.matches ? '搜本栏' : '搜索本栏内容';
+    local.placeholder = compact.matches ? '搜本栏' : '搜索本栏';
     local.setAttribute('aria-label', '搜索本栏，按回车查全站');
   };
   compact.addEventListener('change', searchLabel);
@@ -175,7 +236,7 @@
     item,
     category: item.kind === 'comic' ? '漫画' : '小说',
     heading: item.title,
-    byline: item.author + ' · ' + item.genre + ' · ' + item.count + ' ' + item.unit,
+    byline: item.author + ' · ' + item.genre + ' · ' + item.count + '\u00a0' + item.unit,
     badge: '沉浸读',
     fields: packed([item.title, item.author, item.genre, item.summary, item.source].join(' ')),
     name: packed(item.title),
@@ -223,7 +284,7 @@
     }
     return native.concat(extra, memo);
   }
-  function offer(text, subtitle, type, launch, badge = '') {
+  function offer(text, subtitle, type, launch, badge = '', edition) {
     const b = button('find-result', '', () => {
       const term = q.value.trim();
       if (term && term.length <= 60) {
@@ -235,7 +296,23 @@
     });
     const content = create('span', 'find-copy');
     content.append(create('strong', '', text), create('small', '', subtitle));
-    b.append(create('span', 'result-tag', type), content);
+    if (edition) {
+      const cover = create('span', 'find-cover');
+      cover.dataset.edition = edition.id;
+      cover.setAttribute('aria-hidden', 'true');
+      if (edition.cover) {
+        const image = new Image();
+        image.alt = '';
+        image.loading = 'lazy';
+        image.src = './editions/' + edition.cover;
+        cover.append(image);
+      }
+      b.append(cover);
+      content.lastChild.prepend(type + ' · ');
+    } else {
+      b.append(create('span', 'result-tag', type));
+    }
+    b.append(content);
     if (badge) b.append(create('span', 'find-badge', badge));
     b.append(icon('next'));
     choices.push(b);
@@ -257,7 +334,14 @@
           panel.close();
           go(name);
         });
-        b.prepend(icon(artwork[name] || 'book'));
+        b.dataset.destination = name;
+        const picture = { novels: 'novels', comics: 'comics', discover: 'discover', short: 'story' }[name];
+        if (picture) {
+          const art = create('span', 'column-art');
+          art.dataset.subject = picture;
+          art.setAttribute('aria-hidden', 'true');
+          b.prepend(art);
+        } else b.prepend(icon(artwork[name] || 'book'));
         links.append(b);
       }
       results.append(links);
@@ -292,12 +376,13 @@
             b.kind === 'story' ? '故事' : b.kind === 'novel' ? '小说' : '漫画',
             () => window.RizhiReader.load(b.id),
             '接着读',
+            native.find((n) => n.item.id === b.id)?.item,
           );
       else
         for (const b of ['moon', 'pepper', 'nine', 'xkcd']
           .map((id) => native.find((n) => n.item.id === id))
           .filter(Boolean))
-          offer(b.heading, b.byline, b.category, () => b.open(), b.badge);
+          offer(b.heading, b.byline, b.category, () => b.open(), b.badge, b.item);
     } else {
       const ranked = [];
       const source = scope === '书架' ? native : items;
@@ -351,6 +436,7 @@
           entry.category,
           () => entry.open(chapter),
           chapter !== undefined ? '读这篇' : entry.badge,
+          entry.item,
         );
       }
       if (ranked.length > limit)
@@ -442,116 +528,15 @@
       findAll(local.value);
     }
   });
-  // Draw a small editorial engraving for the lead article. It stays distinct
-  // from source photography. A story gets the same composition when revisited.
-  function feature(card, seed) {
-    if (!card || card.querySelector('.desk-plate') || card.closest('[data-density=list]')) return;
-    const plate = create('div', 'desk-plate'),
-      canvas = create('canvas');
+  // Illustrations denote sections, never photographs of the reported event.
+  function feature(card) {
+    if (!card || card.querySelector('.desk-plate')) return;
+    const plate = create('div', 'desk-plate column-art');
     plate.setAttribute('aria-hidden', 'true');
-    plate.append(canvas);
+    plate.dataset.subject = card.dataset.channel || 'ai';
     card.prepend(plate);
-    const channel = card.dataset.channel;
-    const colors = {
-      ai: ['#353678', '#766eda', '#b29cf1', '#f3d3d9', '#fff2c1', '#242961', '#b9d9ff'],
-      games: ['#203155', '#16626e', '#5bb69d', '#fcd98f', '#fcffe5', '#153b57', '#bfeebf'],
-      films: ['#542c56', '#ad545c', '#ed8e72', '#fee1a4', '#fff2bf', '#4a3452', '#ffb5a2'],
-      world: ['#252956', '#337d9f', '#84bec5', '#f8e1c7', '#fff5dd', '#254364', '#9ee3d4'],
-    }[channel] || ['#24397a', '#5761b2', '#97a7e6', '#ffc9b7', '#fff3c3', '#292e6c', '#8ee1ea'];
-    let k = 17;
-    for (const c of String(seed)) k = (k * 37 + c.charCodeAt(0)) >>> 0;
-    const rand = () => (k = (Math.imul(1664525, k) + 1013904223) >>> 0) / 4294967296;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) {
-      plate.remove();
-      return;
-    }
-    const W = (canvas.width = 700),
-      H = (canvas.height = 640);
-    const { PI, sin, cos } = Math;
-    const sky = ctx.createLinearGradient(0, 0, 120, H * 0.76);
-    for (let i = 0; i < 4; i++) sky.addColorStop(i / 3, colors[i]);
-    ctx.fillStyle = sky;
-    ctx.fillRect(0, 0, W, H);
-    const x = W * (0.42 + 0.2 * rand()),
-      y = H * (0.32 + 0.085 * rand()),
-      r = 75 + rand() * 26;
-    function disc(px, py, r, c, fill = true) {
-      ctx.beginPath();
-      ctx.arc(px, py, r, 0, PI * 2);
-      if (fill) {
-        ctx.fillStyle = c;
-        ctx.fill();
-      } else {
-        ctx.strokeStyle = c;
-        ctx.stroke();
-      }
-    }
-    const halo = ctx.createRadialGradient(x, y, r * 0.62, x, y, r * 2.2);
-    halo.addColorStop(0, '#ffdda587');
-    halo.addColorStop(1, '#ffdda500');
-    disc(x, y, r * 2.2, halo);
-    for (let i = 0; i < 90; i++) disc(rand() * W, rand() * H * 0.53, rand() * 1.5 + 0.5, '#ffffff9b');
-    ctx.lineWidth = 1;
-    for (let i = 1; i <= 3; i++) disc(x, y, r + i * i * 8, '#fffad34a', false);
-    const sun = ctx.createLinearGradient(x, y - r, x, y + r);
-    sun.addColorStop(0, '#fffbe4');
-    sun.addColorStop(1, colors[4]);
-    disc(x, y, r, sun);
-    ctx.save();
-    ctx.translate(x, y);
-    ctx.rotate(-0.38);
-    ctx.strokeStyle = '#fff7cf98';
-    ctx.lineWidth = 1.4;
-    ctx.beginPath();
-    ctx.ellipse(0, 0, 226, 45, 0, -0.46, PI + 0.48);
-    ctx.stroke();
-    disc(226 * cos(0.89), 45 * sin(0.89), 6, '#fffcda');
-    ctx.restore();
-    const phase = rand() * PI * 2,
-      base = H * 0.5;
-    function path(i, t) {
-      const d = i * 1.17 + phase;
-      ctx.beginPath();
-      for (let px = -4; px <= W + 4; px += 4) {
-        const u = px / W;
-        const v =
-          base +
-          i * 55 +
-          t +
-          65 * sin(4.8 * u + d + t * 0.006) +
-          17 * cos(9.3 * u - d) +
-          10 * sin(13 * u + i * 2.4 + t * 0.018) +
-          4 * cos(37 * u - d);
-        if (px === -4) ctx.moveTo(px, v);
-        else ctx.lineTo(px, v);
-      }
-    }
-    for (let l = 0; l < 6; l++) {
-      path(l, 0);
-      ctx.lineTo(W, H + 100);
-      ctx.lineTo(0, H + 100);
-      ctx.closePath();
-      ctx.fillStyle = [colors[1] + '65', colors[1] + 'ac', colors[1], colors[0] + 'e6', colors[0], colors[5]][
-        l
-      ];
-      ctx.fill();
-      ctx.save();
-      ctx.clip();
-      ctx.lineWidth = 1.2;
-      for (let a = 0; a < 32; a++) {
-        path(l, a * 5 + a * a * 0.066);
-        ctx.strokeStyle = a === 0 ? '#ffefd6ac' : colors[6] + (a % 5 === 0 ? '8c' : '4b');
-        ctx.stroke();
-      }
-      ctx.restore();
-    }
-    for (let i = 0; i < 2200; i++) {
-      ctx.fillStyle = rand() > 0.5 ? '#fff2' : '#12183320';
-      ctx.fillRect(rand() * W, rand() * H, 1.5, 1.5);
-    }
   }
   window.RizhiDesk = { findAll, refreshDock, feature };
   const lead = $('#articles .lead-story');
-  if (lead) feature(lead, lead.querySelector('.article-title')?.textContent);
+  if (lead) feature(lead);
 })();

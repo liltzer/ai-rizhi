@@ -78,7 +78,14 @@
     slate: ['雨夜', '#223042', '#d5e0ea', '#99c7f6'],
     ink: ['墨黑', '#151618', '#d2d1cb', '#dec39a'],
   };
-  const turns = { slide: '平移', flip: '仿真', fade: '淡入', snap: '无动画', scroll: '连续滚动' };
+  const turns = { slide: '平移', flip: '仿真', fade: '淡入', snap: '无动画', scroll: '滚动' };
+  const turnPaths = {
+    slide: 'M3 4h7v16H3zM14 4h7v5m0 6v5h-7m-1-8h9m-3-3 3 3-3 3',
+    flip: 'M5 3h14v10l-7 8H5ZM12 21v-8h7M8 7h6M8 10h3',
+    fade: 'M3 7h11v14H3zM8 3h11v13m-8-6v8M8 10v8M6 10v8',
+    snap: 'M5 3h14v18H5zM8 8h8m-8 4h8m-8 4h5',
+    scroll: 'M3 4h12v16H3Zm4 4h4m-4 4h4m-4 4h4M20 4v16m-2-3 2 3 2-3',
+  };
   const defaults = {
     paper: 'cream',
     custom: '#f6ecd7',
@@ -90,6 +97,7 @@
     zoom: 100,
     fit: 'page',
     spread: 'single',
+    scenery: 'inkwash',
     allowMotion: false,
   };
   let cfg,
@@ -117,9 +125,11 @@
   const head = node('header', 'rd-head'),
     title = node('div', 'rd-caption'),
     label = node('strong'),
-    sub = node('span');
+    sub = node('span', 'rd-subtitle');
   label.id = 'ink-title';
-  title.append(label, sub);
+  const tip = node('span', 'rd-tip');
+  tip.hidden = true;
+  title.append(label, sub, tip);
   const quit = action('back', '退出阅读', close, 'rd-exit', '返回');
   const contents = action('toc', '目录与书签', () => panel('toc'), 'rd-contents', '目录');
   const prefs = action('tune', '翻页、纸色与排版', () => panel('prefs'), 'rd-prefs', '设置');
@@ -171,6 +181,7 @@
   document.body.append(dlg);
   function tell(text, delay = 1800) {
     clearTimeout(toastTimer);
+    tip.hidden = true;
     notice.textContent = text;
     notice.hidden = false;
     toastTimer = setTimeout(() => {
@@ -181,7 +192,7 @@
     dlg.addEventListener(
       event,
       () => {
-        notice.hidden = true;
+        notice.hidden = tip.hidden = true;
       },
       { capture: true, passive: true },
     );
@@ -189,10 +200,12 @@
     const saved = get(comic ? '-comic' : '-text', {});
     const a = {
       ...defaults,
+      paper: getComputedStyle(document.documentElement).colorScheme === 'dark' ? 'ink' : defaults.paper,
       ...(comic ? { paper: 'ink', mode: matchMedia('(max-width: 660px)').matches ? 'scroll' : 'slide' } : {}),
       ...saved,
     };
     a.allowMotion = a.allowMotion === true;
+    if (a.scenery !== 'plain') a.scenery = 'inkwash';
     if (a.spread !== 'double') a.spread = 'single';
     if (!Object.hasOwn(turns, a.mode)) a.mode = 'slide';
     if (a.paper !== 'custom' && !Object.hasOwn(papers, a.paper)) a.paper = 'cream';
@@ -217,6 +230,8 @@
         : papers[cfg.paper];
     Object.assign(dlg.dataset, {
       font: cfg.font,
+      scenery: cfg.scenery,
+      paper: cfg.paper,
       mode: cfg.mode,
       fit: cfg.fit,
       kind: comic ? 'comic' : 'text',
@@ -409,7 +424,12 @@
     view.focus({ preventScroll: true });
     if (options.panel) panel(options.panel);
     else if (!get('-help', false)) {
-      tell('点两侧翻页，点中间收起工具栏', 2200);
+      tip.textContent = cfg.mode === 'scroll' ? '上下滚动阅读' : '点两侧翻页';
+      tip.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        tip.hidden = true;
+      }, 2600);
       set('-help', true);
     }
   }
@@ -465,6 +485,15 @@
         ),
         node('h1', '', ch.title),
       );
+      const pieces = ch.title.split('　');
+      if (pieces.length > 1 && pieces.length <= 4 && pieces.every((s) => s && s.length <= 13)) {
+        const title = heading.querySelector('h1');
+        title.replaceChildren();
+        for (const [index, piece] of pieces.entries()) {
+          if (index) title.append('　');
+          title.append(node('span', 'rd-clause', piece));
+        }
+      }
       body.append(heading);
       const fragment = document.createDocumentFragment();
       for (const part of ch.text.split(/\n+/)) {
@@ -1192,8 +1221,46 @@
     apply();
     if (reflow) layout(ratio, location);
   }
+  // Preview on a scaled leaf. It shares the chosen palette, never the book's scroll position.
+  function demoTurn(sample) {
+    const leaf = sample.querySelector('.rd-demo-front');
+    for (const animation of leaf.getAnimations()) animation.cancel();
+    const label = sample.querySelector('small');
+    label.textContent = noMotion() ? '系统已减少动效' : cfg.mode === 'snap' ? '立即换页' : '点此试看';
+    if (noMotion()) return;
+    const next = {
+      flip: { transform: 'perspective(480px) rotateY(-110deg)', filter: 'brightness(.77)' },
+      fade: { opacity: 0 },
+      slide: { transform: 'translateX(-102%)' },
+      scroll: { transform: 'translateY(-102%)' },
+      snap: { opacity: 0 },
+    }[cfg.mode];
+    leaf.animate(
+      [
+        { opacity: 1, transform: 'none', offset: 0 },
+        { ...next, offset: 0.67 },
+        { ...next, offset: 1 },
+      ],
+      {
+        duration: cfg.mode === 'snap' ? 440 : 930,
+        easing: cfg.mode === 'snap' ? 'steps(1,end)' : 'ease-out',
+      },
+    );
+  }
   function showPrefs() {
     const heading = (text) => pane.append(node('h3', '', text));
+    const sample = button('rd-sample', '', () => demoTurn(sample), '预览当前翻页效果');
+    const leaf = node('span', 'rd-demo');
+    leaf.setAttribute('aria-hidden', 'true');
+    for (const [name, caption] of [
+      ['back', '二'],
+      ['front', '一'],
+    ]) {
+      const sheet = node('span', 'rd-demo-' + name);
+      sheet.append(node('i', '', caption));
+      leaf.append(sheet);
+    }
+    sample.append(leaf, node('small', '', noMotion() ? '系统已减少动效' : '点此试看'));
     function options(key, choices, reflow = true) {
       const row = node('div', 'rd-options rd-' + key);
       const select = () => {
@@ -1202,15 +1269,23 @@
       };
       for (const [value, text] of Object.entries(choices)) {
         const b = button('rd-option', text, () => {
-          if (cfg[key] === value) return;
+          if (cfg[key] === value) {
+            if (key === 'mode') demoTurn(sample);
+            return;
+          }
           // Capture the old layout before changing between page and continuous mode.
           const pos = reflow ? anchor() : null;
           cfg[key] = value;
           select();
           savePrefs(false);
           if (reflow) layout(ratio, pos);
+          if (key === 'mode') demoTurn(sample);
         });
         b.dataset.value = value;
+        if (key === 'mode') {
+          b.prepend(icon(turnPaths[value]));
+          b.title = value === 'scroll' ? '连续滚动' : text + '翻页';
+        }
         row.append(b);
       }
       select();
@@ -1236,6 +1311,8 @@
       pane.append(group);
     }
     heading('翻页方式');
+    pane.lastChild.classList.add('rd-sample-title');
+    pane.lastChild.append(sample);
     options('mode', turns);
     pane.append(
       node('p', 'rd-help', '点两侧或左右滑动翻页，点中间收起工具栏。电脑上也可从两侧拖动或滚动滚轮。'),
@@ -1248,6 +1325,7 @@
       allow.onchange = () => {
         cfg.allowMotion = allow.checked;
         savePrefs(false);
+        demoTurn(sample);
       };
       label.append(allow, '系统已减少动态效果，仍播放翻页动画');
       pane.append(label);
@@ -1262,6 +1340,7 @@
     for (const [key, [title, color, fg]] of Object.entries(papers)) {
       const b = button('rd-swatch', '', () => selectColor(key), title);
       b.dataset.paper = key;
+      b.append(node('span', '', key === 'cream' ? '米色' : title));
       b.style.backgroundColor = color;
       b.style.color = fg;
       colors.append(b);
@@ -1277,7 +1356,7 @@
       selectColor('custom');
     };
     custom.dataset.paper = 'custom';
-    custom.append(color);
+    custom.append(color, node('span', '', '自定'));
     custom.title = '自定义颜色';
     colors.append(custom);
     pane.append(colors);
@@ -1291,6 +1370,9 @@
       const spreadTitle = node('h3', 'rd-spread-label', '宽屏排版');
       pane.append(spreadTitle);
       options('spread', { single: '单页', double: '双页' });
+      const sceneryLabel = node('h3', 'rd-scenery-label', '书页背景');
+      pane.append(sceneryLabel);
+      options('scenery', { inkwash: '水墨山景', plain: '纯色' }, false);
       heading('正文字体');
       options('font', { serif: '宋体', sans: '黑体', kai: '楷体' });
       slider('size', '字号', 15, 36, 1, ' px');
@@ -1315,6 +1397,7 @@
       load(item.id, chapter === undefined ? {} : { index: chapter, ratio: 0 }),
     );
     b.dataset.edition = item.id;
+    b.classList.toggle('has-progress', Boolean(positions[item.id]));
     const art = node('span', 'shelf-cover');
     if (item.cover) {
       const img = node('img');
@@ -1330,7 +1413,12 @@
       count = item.count + ' ' + item.unit;
     text.append(
       node('strong', '', item.title),
-      node('small', '', chapter === undefined ? item.genre + ' · ' + count : item.titles[chapter]),
+      node(
+        'small',
+        '',
+        chapter === undefined ? item.author.replace(/（.+?）$/, '').split(' 著 /')[0] : item.titles[chapter],
+      ),
+      node('span', 'shelf-genre', item.genre + ' · ' + count),
       node(
         'span',
         'shelf-read',
@@ -1409,8 +1497,8 @@
     const heading = node('div', 'native-title'),
       section = node('div', 'native-intro');
     section.append(
-      node('h2', '', q ? '可直接阅读' : kind === 'classic' ? '长篇连读' : '沉浸书架'),
-      node('span', '', '可选翻页和' + (comic ? '背景色' : '字体纸色')),
+      node('h2', '', q ? '可直接阅读' : kind === 'classic' ? '长篇连读' : comic ? '漫画连读' : '站内书架'),
+      node('span', '', matches.length + (comic ? ' 部 · 可整页翻阅或连续滚动' : ' 本 · 点击封面开始阅读')),
     );
     const file = button('shelf-import', '打开本地' + (comic ? '漫画' : '书籍'), () =>
       window.RizhiLocal?.pick(comic),

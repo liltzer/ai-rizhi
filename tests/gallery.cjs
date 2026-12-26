@@ -39,10 +39,15 @@ const base = process.argv[2] || 'http://127.0.0.1:8786/';
       };
       const fit = async () =>
         assert.ok(
-          await page.evaluate(() =>
-            [document.documentElement, ...document.querySelectorAll('dialog[open],.tabs,#wall-topics')].every(
-              (el) => el.scrollWidth <= el.clientWidth + 2,
-            ),
+          await page.evaluate(
+            () =>
+              [
+                document.documentElement,
+                ...document.querySelectorAll('dialog[open],.top .toolbar,#wall-topics'),
+              ].every((el) => el.scrollWidth <= el.clientWidth + 2) &&
+              [...document.querySelectorAll('.top .tabs')].every(
+                (el) => el.scrollWidth <= el.clientWidth + 2 || getComputedStyle(el).overflowX === 'auto',
+              ),
           ),
           'Layout at ' + width,
         );

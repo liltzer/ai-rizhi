@@ -1,0 +1,2184 @@
+/* 日知 · 纸刊。导航只有一份，手机上允许横向滚动。 */
+html:root {
+  --rail-width: 0px;
+  --desk-left: 0px;
+  --desk-h: 74px;
+  --gutter: clamp(24px, 4.65vw, 92px);
+  --inset: max(var(--gutter), calc((100vw - 1320px) / 2));
+  --print: 'Songti SC', 'Source Han Serif SC', 'Noto Serif SC', 'STSong', 'SimSun', serif;
+  --folio: Georgia, 'Times New Roman', serif;
+  --desk-radius: 10px;
+  --desk-shadow: none;
+  --vermilion: #d44e29;
+  --fine-rule: color-mix(in srgb, var(--ink) 15%, transparent);
+  scroll-padding-top: var(--desk-h);
+}
+:root[data-theme='day'] {
+  --bg: #faf9f5;
+  --surface: #fffefa;
+  --surface-soft: #f0eee7;
+  --ink: #19232b;
+  --muted: #686c6e;
+  --line: #e3e0d7;
+  --accent: #b64120;
+  --accent-soft: #f7e8dc;
+}
+:root[data-theme='night'] {
+  --bg: #101918;
+  --surface: #172322;
+  --surface-soft: #202e2d;
+  --ink: #f5ecda;
+  --muted: #afb9b4;
+  --line: #334240;
+  --accent: #ffaf7d;
+  --accent-soft: #3e2d26;
+  --vermilion: #f98858;
+}
+body.journal :is(.top, main) {
+  margin: 0;
+  padding-inline: var(--inset);
+  width: 100%;
+  max-width: none;
+}
+body.journal .top {
+  display: flex;
+  position: sticky;
+  inset: auto;
+  top: 0;
+  z-index: 35;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(15px, 1.5vw, 30px);
+  height: var(--desk-h);
+  background: var(--bg);
+  isolation: isolate;
+  box-shadow: 0 1px 0 var(--fine-rule);
+  padding-block: 0;
+  overflow: visible;
+}
+body.journal .top .logo {
+  flex: none;
+  width: auto;
+  position: static;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 900 25px/1.06 var(--print);
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+body.journal .top .logo .logo-icon {
+  width: 41px;
+  height: 40px;
+  display: block;
+  color: var(--vermilion);
+  flex: none;
+  padding: 0;
+}
+.journal .logo .logo-icon svg {
+  width: 100%;
+  height: 100%;
+}
+body.journal .top .logo small {
+  display: block;
+  color: var(--ink);
+  font: 700 8px/1.1 var(--desk-font);
+  letter-spacing: 0.16em;
+  margin-top: 4px;
+}
+.journal .top .toolbar {
+  position: relative;
+  inset: auto;
+  flex-flow: row nowrap;
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto;
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  gap: 6px;
+  overflow: visible;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.journal .top .toolbar .tabs {
+  display: flex;
+  flex: 1;
+  flex-wrap: nowrap;
+  min-width: 0;
+  align-items: stretch;
+  justify-content: space-between;
+  height: 100%;
+  gap: clamp(9px, 0.88vw, 20px);
+  margin: 0;
+  padding: 0 4px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+.journal .top .tabs::-webkit-scrollbar {
+  display: none;
+}
+.journal .top .tabs button[data-view] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: 0.01em;
+  line-height: 1.45;
+  min-width: 0;
+  min-height: 0;
+  padding: 0 2px;
+  margin: 0;
+  white-space: nowrap;
+  height: 100%;
+  color: var(--soft-ink);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  transition: color 0.18s;
+  outline-offset: -2px;
+}
+.journal .top .tabs button[data-view] span:not(.click-wave) {
+  display: none;
+}
+.journal .top .tabs button[data-view]:is(:hover, .active) {
+  color: var(--accent);
+  background: none;
+  font-weight: 680;
+}
+.journal .top .tabs button[data-view]:after {
+  content: '';
+  display: block;
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  border-radius: 2px 2px 0 0;
+  background: currentColor;
+  transform: scaleX(0);
+  transition: transform 0.2s;
+}
+.journal .top .tabs button[data-view].active:after {
+  transform: scaleX(1);
+}
+.journal .top .all-sections {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: var(--ink);
+  border: 0;
+  background: transparent;
+  padding: 0;
+  border-radius: 50%;
+}
+.journal .all-sections svg {
+  width: 20px;
+  height: 20px;
+}
+.journal .top .all-sections:is(:hover, [aria-expanded='true']) {
+  background: var(--surface-soft);
+}
+.journal .sections-popover {
+  position: absolute;
+  top: calc(100% - 4px);
+  right: 0;
+  z-index: 8;
+  width: min(420px, 100% + 24px);
+  max-height: calc(100dvh - var(--desk-h) - 18px);
+  overflow: auto;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 18px 60px #16100a26;
+  padding: 16px;
+}
+.journal .sections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+.journal .sections-popover button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 10px;
+  background: none;
+  border: none;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 560;
+  border-radius: 7px;
+  justify-content: flex-start;
+}
+.journal .sections-popover button:is(:hover, [aria-current]) {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.journal .sections-popover svg {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+}
+.journal .sections-shortcuts {
+  display: flex;
+  justify-content: space-between;
+  gap: 3px;
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+}
+.journal .sections-shortcuts button {
+  color: var(--muted);
+  font-size: 13px;
+}
+.journal .sections-popover .resume-reading {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  background: var(--surface-soft);
+  width: 100%;
+  text-align: left;
+}
+body.journal .top .desk-search {
+  display: flex;
+  order: 0;
+  flex: 0 1 228px;
+  min-width: 190px;
+  max-width: 25%;
+  height: 38px;
+  border-radius: 22px;
+  padding: 3px 4px 3px 13px;
+  gap: 3px;
+  margin: 0;
+  background: var(--surface-soft);
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+body.journal .top .desk-search:focus-within {
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  border-color: var(--accent);
+}
+body.journal .top .search input {
+  font-size: 13px;
+}
+body.journal .top .search {
+  gap: 6px;
+}
+body.journal #open-finder {
+  border-radius: 18px;
+  font-size: 12px;
+  line-height: 1.2;
+  height: 29px;
+  background: var(--surface);
+  gap: 5px;
+  padding: 0 10px;
+}
+body.journal #open-finder kbd {
+  font-size: 10px;
+  color: var(--muted);
+}
+body.journal .top .header-actions {
+  flex: none;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  margin: 0;
+}
+body.journal .top .header-actions :is(#sync, #themes, .open-reading) {
+  padding: 0;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+  gap: 0;
+}
+body.journal .top .header-actions :is(#sync, #themes, .open-reading) svg {
+  width: 19px;
+  height: 19px;
+}
+body.journal .top .header-actions :is(#themes, .open-reading) span:not(.click-wave) {
+  display: none;
+}
+body.journal .top .header-actions #themes {
+  font-size: 17px;
+}
+body.journal .top .header-actions #sync {
+  font-size: 0;
+  background: var(--ink);
+  color: var(--bg);
+  margin-left: 3px;
+}
+body.journal .top .header-actions :is(#sync, #themes, .open-reading):hover,
+body.journal #open-finder:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+body.journal .top .header-actions .theme-menu {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 18px 64px #16100a24;
+}
+body.journal #reading {
+  scroll-margin-top: 0;
+  margin-top: 0;
+  padding-top: 16px;
+}
+.journal #reading .columns {
+  min-width: 0;
+}
+@media (max-width: 1199px) {
+  html:root {
+    --desk-h: 106px;
+    --gutter: clamp(18px, 4vw, 42px);
+  }
+  body.journal .top {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-rows: 62px 44px;
+    gap: 0 18px;
+  }
+  body.journal .top .desk-search {
+    justify-self: end;
+    min-width: 0;
+    width: min(386px, 100%);
+    max-width: none;
+  }
+  .journal .top .toolbar {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .journal .top .toolbar .tabs {
+    gap: clamp(13px, 2.2vw, 29px);
+    padding: 0;
+  }
+  .journal .top .tabs button[data-view] {
+    font-size: 14px;
+  }
+  body.journal .top .logo {
+    font-size: 22px;
+  }
+  body.journal .top .logo .logo-icon {
+    width: 35px;
+    height: 35px;
+  }
+}
+@media (max-width: 700px) {
+  html:root {
+    --desk-h: 98px;
+    --gutter: clamp(14px, 4.6vw, 24px);
+  }
+  body.journal .top {
+    grid-template-rows: 56px 42px;
+    column-gap: 10px;
+  }
+  body.journal .top .logo {
+    font-size: 21px;
+    gap: 5px;
+    letter-spacing: 0.05em;
+  }
+  body.journal .top .logo .logo-icon {
+    width: 30px;
+    height: 30px;
+  }
+  body.journal .top .logo small {
+    display: none;
+  }
+  body.journal .top .header-actions {
+    gap: 0;
+  }
+  body.journal .top .header-actions :is(#sync, #themes, .open-reading) {
+    width: 32px;
+    height: 32px;
+  }
+  body.journal .top .header-actions #sync {
+    margin: 0;
+  }
+  body.journal .top .desk-search {
+    padding: 2px 3px 2px 9px;
+    height: 34px;
+  }
+  body.journal #open-finder {
+    height: 27px;
+    padding: 0 8px;
+    font-size: 11px;
+  }
+  body.journal #open-finder kbd {
+    display: none;
+  }
+  body.journal .top .search input {
+    font-size: 16px;
+  }
+  body.journal .top .search input::placeholder {
+    font-size: 12px;
+  }
+  body.journal .top .search span,
+  body.journal .top .search svg {
+    width: 15px;
+    height: 15px;
+  }
+  body.journal .top .toolbar .tabs {
+    gap: 17px;
+  }
+  body.journal .top .toolbar {
+    gap: 0;
+  }
+  .journal .top .all-sections {
+    border-radius: 0;
+    width: 32px;
+    box-shadow: -8px 0 10px -4px var(--bg);
+  }
+  .journal .sections-popover {
+    width: 100%;
+    padding: 10px;
+  }
+  .journal .sections-popover button {
+    font-size: 13px;
+    padding: 11px 4px;
+    gap: 5px;
+  }
+}
+@media (max-width: 379px) {
+  body.journal .top {
+    column-gap: 6px;
+  }
+  body.journal .top .logo {
+    font-size: 19px;
+    gap: 4px;
+  }
+  body.journal .top .logo .logo-icon {
+    width: 24px;
+  }
+  body.journal .top .search span {
+    display: none;
+  }
+  body.journal .top .header-actions :is(#sync, #themes, .open-reading) {
+    width: 29px;
+    height: 31px;
+  }
+  body.journal .top .header-actions #themes svg {
+    display: block;
+  }
+  .journal #reading[data-section='books'] #library-nav #press-health {
+    font-size: 10px;
+    letter-spacing: -0.05em;
+  }
+  .journal #reading[data-section='books'] #library-nav [data-room] {
+    letter-spacing: -0.02em;
+    overflow: clip;
+  }
+  .journal .sections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Wide, uncropped, live sky. HUD stays inside the editorial margins. */
+.journal #horizon {
+  display: none;
+}
+.journal .starlit #horizon {
+  display: block;
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 64%;
+  pointer-events: none;
+  z-index: 1;
+}
+body.journal main .cover.starlit {
+  margin: 0 calc(-1 * var(--inset));
+  width: auto;
+  height: clamp(354px, 27vw, 470px);
+  border-radius: 0;
+  isolation: isolate;
+  border: none;
+  box-shadow: none;
+}
+body.journal main .cover.starlit:after {
+  background:
+    linear-gradient(90deg, #050f20be 0%, #07142689 28%, transparent 62%),
+    linear-gradient(0deg, #030a19ba, transparent 24%, transparent 80%, #050c1a52);
+}
+body.journal main .cover.starlit .calendar-date {
+  left: var(--inset);
+  top: 8%;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+}
+body.journal main .cover.starlit #day-no {
+  font: normal 46px/1 var(--folio);
+  font-variant-numeric: lining-nums;
+  letter-spacing: -0.04em;
+  color: #ffe2bb;
+}
+body.journal main .cover.starlit .calendar-date div {
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  padding-left: 13px;
+  border-color: #f7ddae66;
+}
+body.journal main .cover.starlit .calendar-date b {
+  font: 500 13px/1.2 var(--desk-font);
+  letter-spacing: 0.14em;
+}
+body.journal main .cover.starlit .calendar-date small {
+  font: 500 11px/1.2 var(--desk-font);
+  letter-spacing: 0.08em;
+}
+body.journal main .cover.starlit .cover-tools {
+  right: var(--inset);
+  top: 8%;
+  gap: 6px;
+}
+body.journal main .cover.starlit .cover-tools > button,
+body.journal main .starlit #sky-directory {
+  border-radius: 22px;
+  background: #08172938;
+  backdrop-filter: blur(8px);
+  border: 1px solid #fff3;
+  color: #fff;
+  font-size: 12px;
+  height: 34px;
+}
+body.journal main .cover.starlit .cover-tools > button:hover,
+body.journal main .starlit #sky-directory:hover {
+  background: #e2ecff30;
+}
+body.journal main .cover.starlit .verse {
+  bottom: 9%;
+  left: var(--inset);
+  text-align: left;
+  max-width: 44%;
+  width: min(44%, 640px);
+  color: #fffaf0;
+  z-index: 2;
+}
+body.journal main .cover.starlit #quote-text {
+  font: 600 clamp(27px, 2.57vw, 46px)/1.5 var(--print);
+  letter-spacing: 0.065em;
+  white-space: pre-line;
+  color: #fffaf1;
+  text-wrap: balance;
+  margin: 0 0 12px;
+  text-shadow: 0 1px 14px #060b1d8c;
+}
+body.journal main .cover.starlit .verse-info {
+  justify-items: start;
+  gap: 20px;
+}
+body.journal main .cover.starlit #quote-by {
+  display: flex;
+  align-items: center;
+  font: 450 14px/1.45 var(--print);
+  letter-spacing: 0.09em;
+  color: #ffdfb4;
+}
+body.journal main .cover.starlit #quote-by:before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+  margin-right: 13px;
+}
+body.journal main .cover.starlit .verse-controls {
+  margin-left: -7px;
+  gap: 0;
+}
+body.journal main .cover.starlit .verse-controls :is(select, button) {
+  color: #e6edf6;
+  font: 450 12px/1.25 var(--desk-font);
+  padding: 0 9px;
+  border: none;
+  background-color: transparent;
+}
+body.journal main .cover.starlit .verse-controls :is(select, button):hover {
+  background-color: #fefaf217;
+}
+body.journal main .cover.starlit .sky-rail {
+  transform: none;
+  left: auto;
+  right: var(--inset);
+  bottom: 7%;
+  top: auto;
+  width: min(44%, 510px);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: center;
+}
+body.journal main .cover.starlit .sky-rail .sky-scale {
+  display: grid;
+  order: 2;
+  grid-template-columns: repeat(12, 1fr);
+  margin: 0;
+  padding: 0;
+  width: min(100%, 350px);
+  border: 0;
+  gap: 0;
+}
+body.journal main .cover.starlit .sky-rail .sky-scale button {
+  position: relative;
+  width: 100%;
+  height: 29px;
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+  opacity: 1;
+  border-radius: 15px;
+}
+body.journal main .cover.starlit .sky-rail .sky-scale button:after {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  opacity: 1;
+  width: 60%;
+  height: 2px;
+  background: #f1f4ff69;
+  border-radius: 3px;
+  transition:
+    height 0.16s,
+    background 0.16s;
+}
+body.journal main .cover.starlit .sky-rail .sky-scale button:is(.selected, :hover):after {
+  background: #ffe0aa;
+  height: 4px;
+  box-shadow: 0 0 8px #f39243a8;
+}
+body.journal main .cover.starlit .sky-row {
+  width: 100%;
+  height: 44px;
+  gap: 3px;
+}
+body.journal main .cover.starlit #sky-channels {
+  height: 44px;
+  mask-image: linear-gradient(to right, transparent, #000 20% 80%, transparent);
+}
+body.journal main .cover.starlit #sky-channels button {
+  height: 44px;
+  top: 0;
+  font-size: clamp(13px, 1.2vw, 17px);
+  font-weight: 480;
+  letter-spacing: 0.03em;
+  color: #ebe9e4;
+}
+body.journal main .cover.starlit #sky-channels button[aria-current='true'] {
+  font-weight: 650;
+  color: #fff;
+  font-size: clamp(14px, 1.32vw, 19px);
+}
+body.journal main .cover.starlit .sky-caption {
+  display: none;
+}
+body.journal main .cover.starlit #sky-links {
+  z-index: 6;
+  background: #0c182af5;
+}
+body.journal main #notice:not([hidden]) {
+  margin: 0;
+  padding: 12px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+@media (min-width: 971px) and (max-width: 1080px) {
+  body.journal main .cover.starlit .sky-rail {
+    width: 48%;
+  }
+}
+@media (max-width: 805px) {
+  body.journal main .cover.starlit {
+    height: 340px;
+  }
+  body.journal main .cover.starlit .sky-rail {
+    width: 43%;
+    bottom: 20px;
+  }
+  body.journal main .cover.starlit .verse {
+    width: 52%;
+    max-width: 52%;
+    bottom: 24px;
+  }
+  body.journal main .cover.starlit #quote-text {
+    font-size: 24px;
+  }
+  body.journal main .cover.starlit .verse-info {
+    gap: 12px;
+  }
+  body.journal main .cover.starlit :is(.calendar-date, .cover-tools) {
+    top: 18px;
+  }
+  body.journal main .cover.starlit #day-no {
+    font-size: 36px;
+  }
+  body.journal main .cover.starlit .sky-row {
+    grid-template-columns: 32px minmax(0, 1fr) 32px;
+  }
+}
+@media (max-width: 660px) {
+  body.journal main .cover.starlit {
+    height: 350px;
+  }
+  body.journal main .cover.starlit:after {
+    background:
+      linear-gradient(90deg, #051022a6, transparent 90%),
+      linear-gradient(0deg, #020a17b0, transparent 26%, transparent 83%, #050c1a4d);
+  }
+  body.journal main .cover.starlit .sky-rail {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: 6px;
+    width: min(92%, 405px);
+  }
+  body.journal main .cover.starlit .verse {
+    width: 90%;
+    max-width: none;
+    bottom: 90px;
+  }
+  body.journal main .cover.starlit #quote-text {
+    font-size: clamp(20px, 5.7vw, 26px);
+    margin-bottom: 8px;
+    letter-spacing: 0.04em;
+  }
+  body.journal main .cover.starlit #quote-by {
+    font-size: 12px;
+  }
+  body.journal main .cover.starlit #quote-by:before {
+    width: 18px;
+    margin-right: 9px;
+  }
+  body.journal main .cover.starlit .verse-info {
+    gap: 10px;
+  }
+  body.journal main .cover.starlit .verse-controls :is(button, select) {
+    font-size: 11px;
+    height: 30px;
+    padding: 0 7px;
+  }
+  body.journal main .cover.starlit .cover-tools {
+    gap: 4px;
+  }
+  body.journal main .cover.starlit .cover-tools :is(#sky-pause, #explore-enter, #sky-directory) {
+    width: 30px;
+    height: 30px;
+  }
+  body.journal main .cover.starlit .cover-tools #sky-switch {
+    height: 30px;
+    padding: 0 9px;
+    font-size: 11px;
+  }
+  body.journal main .cover.starlit #sky-links {
+    width: min(330px, calc(100vw - 46px));
+    right: 0;
+  }
+  body.journal main .cover.starlit #day-no {
+    font-size: 33px;
+  }
+  body.journal main .cover.starlit .calendar-date {
+    gap: 8px;
+  }
+  body.journal main .cover.starlit .calendar-date div {
+    padding-left: 8px;
+    gap: 3px;
+  }
+  body.journal main .cover.starlit .calendar-date small {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+  body.journal main .cover.starlit .calendar-date b {
+    font-size: 11px;
+  }
+  body.journal main .cover.starlit .sky-rail .sky-scale button {
+    height: 24px;
+  }
+  body.journal main #notice:not([hidden]) {
+    font-size: 11px;
+    padding-top: 9px;
+  }
+}
+@media (max-width: 380px) {
+  .journal #reading[data-section='books'] .feed #section-filters button[data-genre] {
+    min-width: 0;
+    font-size: 12px;
+    letter-spacing: 0;
+    padding-inline: 4px;
+  }
+  body.journal main .cover.starlit .calendar-date small {
+    display: none;
+  }
+  body.journal main .cover.starlit #sky-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+body.journal .top #sync svg {
+  flex: none;
+}
+body.journal .top .toolbar .tabs {
+  margin: 0;
+  flex-direction: row;
+  width: 0;
+}
+@media (max-width: 800px) {
+  .journal .top .toolbar .tabs {
+    mask-image: linear-gradient(90deg, black calc(100% - 18px), transparent);
+  }
+}
+/* The illustrated library. Every illustration is cropped by its own 3:4 panel in a single local atlas. */
+.journal #reading[data-section='books'] .columns {
+  margin-top: 0;
+}
+.journal #reading[data-section='books'] #library-nav {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0 0 24px;
+  padding: 4px 0 15px;
+  gap: 8px;
+}
+.journal #reading #library-nav [data-room] {
+  border: 0;
+  border-radius: 30px;
+  background: none;
+  color: var(--muted);
+  padding: 0 15px;
+  min-height: 40px;
+  font-size: 15px;
+  gap: 8px;
+}
+.journal #reading #library-nav [data-room]:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.journal #reading #library-nav [data-room][aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.journal #reading[data-section='books'] #library-nav #shelf-search {
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background-color: var(--surface);
+  padding-inline: 18px;
+  width: clamp(186px, 20vw, 316px);
+  font-size: 14px;
+  min-height: 38px;
+}
+.journal #reading #native-shelf {
+  margin: 0 0 19px;
+  padding: 0;
+  min-width: 0;
+  --gap: clamp(16px, 2.1vw, 33px);
+  --num: 7;
+}
+.journal #reading #native-shelf .native-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 18px;
+  flex-wrap: wrap;
+}
+.journal #reading #native-shelf .native-intro {
+  display: flex;
+  gap: 16px;
+  margin-right: auto;
+  align-items: baseline;
+  min-width: 0;
+}
+.journal #reading #native-shelf .native-title h2,
+.journal #reading .library-caption h2 {
+  font: 750 clamp(23px, 2.02vw, 32px)/1.35 var(--print);
+  color: var(--ink);
+  letter-spacing: 0.045em;
+  margin: 0;
+}
+.journal #native-shelf .native-title .native-intro span {
+  font: 450 13px/1.6 var(--desk-font);
+  color: var(--muted);
+}
+.journal #reading #native-shelf :is(.shelf-import, .shelf-platform) {
+  border: 0;
+  gap: 6px;
+  padding: 8px 5px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.journal #reading #native-shelf :is(.shelf-import, .shelf-platform):hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.journal #reading #native-shelf .shelf-arrows {
+  gap: 8px;
+}
+.journal #reading #native-shelf .shelf-arrows button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--fine-rule);
+  background: none;
+  color: var(--ink);
+}
+.journal #reading #native-shelf .shelf-arrows button:enabled:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+.journal #reading #native-shelf .shelf-track {
+  gap: var(--gap);
+  margin: 0 -3px;
+  padding: 7px 3px 13px;
+  scroll-padding: 3px;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+.journal #reading #native-shelf .shelf-track:hover {
+  scrollbar-color: var(--line) transparent;
+}
+.journal #reading #native-shelf[data-kind='novel'] .shelf-track .shelf-item {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 calc((100% + var(--gap)) / var(--num) - var(--gap));
+  gap: 15px;
+  align-items: stretch;
+  justify-content: flex-start;
+  border-radius: 0;
+  color: var(--ink);
+  min-width: 0;
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  position: relative;
+  transform: none;
+}
+.journal #reading #native-shelf[data-kind='novel'] .shelf-cover {
+  width: 100%;
+  aspect-ratio: 3/4;
+  display: block;
+  border-radius: 2px 6px 6px 2px;
+  box-shadow:
+    1px 1px 0 #2716086b,
+    3px 5px 9px #311e141c,
+    0 14px 22px -14px #2013084a;
+  isolation: isolate;
+  position: relative;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.journal #reading #native-shelf[data-kind='novel'] .shelf-cover:after {
+  width: 10%;
+  background: linear-gradient(
+    90deg,
+    #f6eddd50,
+    #0c13184a 18%,
+    transparent 42%,
+    #12141949 51%,
+    #fff2 67%,
+    transparent
+  );
+}
+.journal #reading #native-shelf[data-kind='novel'] .shelf-cover:before {
+  position: absolute;
+  inset: -1.3%;
+  opacity: 1;
+  mask-image: none;
+  content: '';
+  background-image: url('./press-art/covers.webp');
+  background-size: 400% 300%;
+  background-position: var(--plate-x, 0%) var(--plate-y, 0%);
+  background-repeat: no-repeat;
+}
+:is(#native-shelf, #desk-finder) [data-edition='micro'] {
+  --plate-x: 33.33333%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='nine'] {
+  --plate-x: 66.66667%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='sanxia'] {
+  --plate-x: 100%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='xiyou'] {
+  --plate-y: 50%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='stone'] {
+  --plate-x: 33.33333%;
+  --plate-y: 50%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='di'] {
+  --plate-x: 66.66667%;
+  --plate-y: 50%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='jing'] {
+  --plate-x: 100%;
+  --plate-y: 50%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='sanguo'] {
+  --plate-y: 100%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='fengshen'] {
+  --plate-x: 33.33333%;
+  --plate-y: 100%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='laocan'] {
+  --plate-x: 66.66667%;
+  --plate-y: 100%;
+}
+:is(#native-shelf, #desk-finder) [data-edition='volume-聊斋志异'] {
+  --plate-x: 100%;
+  --plate-y: 100%;
+}
+.journal #reading #native-shelf[data-kind='novel'] [data-edition='volume-呐喊'] .shelf-cover:before,
+.journal #desk-finder .find-cover[data-edition='volume-呐喊']:before {
+  background:
+    linear-gradient(18deg, #14151d 26%, transparent 26.5%),
+    repeating-conic-gradient(from 12deg at 28% 78%, #231d21 0deg 3deg, #bf3624 3.2deg 11deg);
+}
+.journal #reading #native-shelf[data-kind='novel'] [data-edition='volume-笑林广记'] .shelf-cover:before,
+.journal #desk-finder .find-cover[data-edition='volume-笑林广记']:before {
+  background:
+    radial-gradient(ellipse at 76% 70%, #ca4433 0 14%, transparent 14.5%),
+    repeating-radial-gradient(ellipse at 30% 24%, #28554d 0 5px, #e3c9a7 5.5px 6px, #234d43 6.5px 10px);
+}
+.journal #reading #native-shelf[data-kind='novel'] .shelf-cover .book-ink {
+  position: absolute;
+  left: 12%;
+  top: 7%;
+  font: 800 clamp(14px, 12cqw, 25px)/1.15 var(--print);
+  letter-spacing: 0.11em;
+  color: #271c13;
+  padding: 0.44em 0.15em 0.38em 0.17em;
+  background: #fff4dcef;
+  outline: 1px solid #4028166b;
+  outline-offset: -3px;
+  box-shadow: 0 1px 4px #10121742;
+  white-space: nowrap;
+}
+.journal #reading #native-shelf .shelf-cover i {
+  font: 600 clamp(7px, 5.5cqw, 11px)/1 var(--print);
+  right: 6%;
+  bottom: 5%;
+  padding: 0.24em 0.2em;
+}
+.journal #reading #native-shelf .shelf-cover .shelf-spine {
+  border: 0;
+  box-shadow: inset 0 0 1px 1px #fff3;
+  inset: 0;
+}
+.journal #reading #native-shelf .shelf-tile-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+}
+.journal #reading #native-shelf .shelf-tile-copy strong {
+  font: 700 clamp(16px, 1.28vw, 20px)/1.34 var(--print);
+  color: var(--ink);
+  letter-spacing: 0.03em;
+}
+.journal #reading #native-shelf .shelf-tile-copy :is(small, .shelf-genre) {
+  font: 450 13px/1.55 var(--desk-font);
+  color: var(--muted);
+}
+.journal #reading #native-shelf .shelf-tile-copy small {
+  white-space: nowrap;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.journal #reading #native-shelf[data-kind='novel'] .shelf-item:not(.has-progress) .shelf-read,
+.journal #reading #native-shelf[data-kind='novel'] .shelf-item.has-progress .shelf-genre {
+  display: none;
+}
+.journal #reading #native-shelf .shelf-tile-copy .shelf-read {
+  margin-top: 0;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.journal #reading #native-shelf .shelf-item:is(:hover, :focus-visible) strong {
+  color: var(--accent);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion='off'])
+    .journal
+    #reading
+    #native-shelf[data-kind='novel']
+    .shelf-item:hover
+    .shelf-cover {
+    transform: translateY(-6px) perspective(640px) rotateY(-7deg);
+    box-shadow: 0 12px 20px -7px #1b161655;
+  }
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-track .shelf-item {
+  flex: 0 0 calc((100% - var(--gap)) / 2);
+  width: auto;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 52% 1fr;
+  gap: clamp(16px, 2vw, 32px);
+  padding: 0 20px 0 0;
+  border-radius: 12px;
+  box-shadow: none;
+  border: none;
+  background: #122b2d;
+  color: #fffef6;
+  align-items: center;
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-track .shelf-item[data-edition='xkcd'] {
+  background: #2f3953;
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-tile-copy :is(strong, small, .shelf-genre) {
+  color: inherit;
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-tile-copy .shelf-read {
+  margin-top: 14px;
+  color: #ffdfab;
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-tile-copy strong {
+  font-size: clamp(18px, 1.62vw, 25px);
+  margin: 0 0 5px;
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-cover {
+  width: 100%;
+  height: clamp(192px, 16vw, 255px);
+  aspect-ratio: auto;
+  box-shadow: none;
+  border-radius: 0;
+  background: white;
+}
+.journal #reading #native-shelf[data-kind='comic'] .shelf-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+}
+.journal #reading #native-shelf [data-edition='xkcd'] .shelf-cover img {
+  object-fit: contain;
+  padding: 8%;
+}
+@media (max-width: 1150px) {
+  .journal #reading #native-shelf {
+    --num: 6;
+  }
+}
+@media (max-width: 930px) {
+  .journal #reading #native-shelf {
+    --num: 5;
+  }
+  .journal #reading #native-shelf[data-kind='comic'] .shelf-track .shelf-item {
+    grid-template-columns: 46% 1fr;
+    gap: 13px;
+    padding-right: 10px;
+  }
+  .journal #reading[data-section='books'] #library-nav [data-room] {
+    font-size: 14px;
+    padding: 0 11px;
+  }
+}
+@media (max-width: 780px) {
+  .journal #reading #native-shelf {
+    --num: 4;
+  }
+  .journal #reading #native-shelf .native-intro span {
+    display: none;
+  }
+  .journal #reading #native-shelf[data-kind='comic'] .shelf-track .shelf-item {
+    flex-basis: 78%;
+    grid-template-columns: 50% 1fr;
+  }
+  .journal #reading #native-shelf[data-kind='comic'] .shelf-cover {
+    height: 185px;
+  }
+}
+@media (max-width: 700px) {
+  .journal #reading[data-section='books'] #library-nav {
+    gap: 6px 4px;
+    padding: 0 0 11px;
+    margin: 0 0 17px;
+  }
+  .journal #reading[data-section='books'] #library-nav [data-room] {
+    font-size: 13px;
+    min-height: 34px;
+    padding: 0 8px;
+  }
+  .journal #reading[data-section='books'] #library-nav [data-room] svg {
+    display: none;
+  }
+  .journal #reading[data-section='books'] #library-nav #shelf-search {
+    width: 100%;
+    min-width: 0;
+    min-height: 36px;
+    padding-inline: 12px;
+    font-size: 16px;
+  }
+  .journal #reading #native-shelf {
+    --num: 3.5;
+    --gap: 17px;
+    margin-bottom: 6px;
+  }
+  .journal #reading #native-shelf .native-title {
+    gap: 6px;
+    margin-bottom: 6px;
+  }
+  .journal #reading #native-shelf :is(.shelf-import, .shelf-platform) {
+    font-size: 12px;
+    padding: 6px 2px;
+  }
+  .journal #reading #native-shelf .shelf-arrows {
+    display: none;
+  }
+  .journal #reading #native-shelf :is(.native-intro h2, .shelf-item .shelf-tile-copy strong) {
+    letter-spacing: 0;
+  }
+  .journal #reading #native-shelf .native-title h2 {
+    font-size: 21px;
+  }
+  .journal #reading #native-shelf .shelf-tile-copy {
+    gap: 2px;
+  }
+  .journal #reading #native-shelf .shelf-tile-copy :is(.shelf-genre, small, .shelf-read) {
+    font-size: 12px;
+  }
+  .journal #reading #native-shelf[data-kind='novel'] .shelf-track .shelf-item {
+    gap: 10px;
+  }
+}
+@media (max-width: 540px) {
+  .journal #reading #native-shelf {
+    --num: 2.65;
+    --gap: 16px;
+  }
+  .journal #reading #native-shelf[data-kind='comic'] .shelf-track .shelf-item {
+    flex-basis: 92%;
+    grid-template-columns: 47% 1fr;
+  }
+  .journal #reading #native-shelf[data-kind='comic'] .shelf-cover {
+    height: 165px;
+  }
+}
+@media (max-width: 380px) {
+  .journal #reading[data-section='books'] .feed #section-filters button[data-genre] {
+    min-width: 0;
+    font-size: 12px;
+    letter-spacing: 0;
+    padding-inline: 4px;
+  }
+  .journal #reading #native-shelf {
+    --num: 2.42;
+    --gap: 14px;
+  }
+  .journal #reading #native-shelf .native-title h2 {
+    font-size: 19px;
+  }
+  .journal #reading[data-section='books'] #library-nav [data-room] {
+    font-size: 12px;
+    padding: 0 2px;
+  }
+  .journal #reading #native-shelf :is(.shelf-import, .shelf-platform) {
+    font-size: 11px;
+  }
+  .journal #reading #native-shelf[data-kind='comic'] .shelf-tile-copy strong {
+    font-size: 16px;
+  }
+}
+
+/* Category paintings; they are not presented as the cover of a particular book. */
+.journal #reading #library-panel .spotlight {
+  --hue: #082322;
+  background: var(--hue);
+  height: clamp(215px, 19vw, 276px);
+  min-height: 215px;
+  border-radius: 10px;
+  margin: 0 0 29px;
+  container-type: size;
+}
+.journal #reading #library-panel .spotlight[data-subject='comics'] {
+  --hue: #100f1f;
+}
+.journal #reading #library-panel .spotlight .spot-stage {
+  min-height: 0;
+  overflow: hidden;
+}
+.journal .spot-stage .spot-painting {
+  position: absolute;
+  inset: auto -1% auto auto;
+  width: max(102%, 308cqh);
+  aspect-ratio: 3.02;
+  top: 50%;
+  translate: calc(0.4 * var(--light-x, 0px)) -50%;
+  transition: translate 0.25s ease-out;
+  background: url('./press-art/reading.webp') 50% 0 / 100% auto no-repeat;
+}
+.journal .spotlight[data-subject='comics'] .spot-painting {
+  background-position: 50% 100%;
+}
+.journal #reading #library-panel .spot-stage:after {
+  background: linear-gradient(90deg, #040c1570 0%, #040c1560 35%, transparent 68%);
+  pointer-events: none;
+}
+.journal #reading #library-panel .spot-text {
+  width: 46%;
+  left: 3.4%;
+  text-shadow: 0 1px 8px #04060d9e;
+  grid-template-columns: minmax(0, 1fr);
+}
+.journal #reading #library-panel .spot-text .spot-open {
+  font: 700 clamp(24px, 2.3vw, 36px)/1.38 var(--print);
+}
+.journal #reading #library-panel .spot-text .spot-more {
+  border-radius: 22px;
+  font-size: 13px;
+  padding: 9px 19px;
+  text-shadow: none;
+}
+.journal .spot-pages {
+  background: #04081569;
+  border: 1px solid #fff4;
+  backdrop-filter: blur(12px);
+}
+
+@media (max-width: 735px) {
+  .journal #reading #library-panel .spotlight {
+    height: 207px;
+    min-height: 0;
+    margin-bottom: 21px;
+  }
+  .journal #reading #library-panel .spot-text {
+    width: 76%;
+    padding: 17px 0 14px;
+    left: 5%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 7px;
+  }
+  .journal #reading #library-panel .spot-text span {
+    font-size: 11px;
+  }
+  .journal #reading #library-panel .spot-text .spot-open {
+    font-size: 22px;
+    max-width: 100%;
+    width: 100%;
+  }
+  .journal #reading #library-panel .spot-text p {
+    display: -webkit-box;
+    font-size: 12px;
+    line-height: 1.55;
+    -webkit-line-clamp: 2;
+  }
+  .journal #reading #library-panel .spot-text .spot-more {
+    font-size: 12px;
+    min-height: 32px;
+    padding: 6px 14px;
+  }
+  .journal #reading #library-panel .spot-pages {
+    bottom: 14px;
+    right: 4%;
+  }
+  .journal #reading #library-panel .spot-painting {
+    right: -10%;
+  }
+  .journal #reading #library-panel .spotlight[data-subject='comics'] .spot-painting {
+    right: -20%;
+  }
+  .journal #reading #library-panel .spot-stage:after {
+    background:
+      linear-gradient(90deg, #040d1be6 0%, #040d1b80 50%, transparent 95%),
+      linear-gradient(0deg, #010611a1, transparent 70%);
+  }
+}
+
+/* Editorial columns */
+.journal #reading > .columns {
+  margin-top: 4px;
+  column-gap: clamp(24px, 3vw, 58px);
+}
+.journal #reading .feed .list-label {
+  margin: 12px 0 21px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--fine-rule);
+  gap: 13px;
+}
+.journal #reading .feed .list-label #list-title {
+  font: 800 clamp(24px, 2.1vw, 32px)/1.34 var(--print);
+  letter-spacing: 0.04em;
+}
+.journal #reading .feed .list-label #count {
+  font: 450 13px/1.4 var(--desk-font);
+  color: var(--muted);
+}
+.journal #reading[data-section='all'] .feed {
+  position: relative;
+}
+.journal #reading[data-section='all'] .feed .list-label {
+  margin-top: 0;
+  min-height: 52px;
+}
+.journal #reading[data-section='all'] .feed:has(#digest-tabs) #filters:not([open]) {
+  position: absolute;
+  top: 0;
+  right: 93px;
+  margin: 0;
+  width: fit-content;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  z-index: 2;
+}
+.journal #reading[data-section='all'] .feed #filters[open] {
+  background: var(--surface-soft);
+  padding: 15px 18px;
+  margin: 0 0 19px;
+  border-radius: 10px;
+}
+.journal #reading[data-section='all'] #filters #digest-tabs {
+  padding: 10px 0;
+  margin: 5px 0;
+  border-bottom: 1px solid var(--line);
+  float: none;
+}
+.journal #reading[data-section='all'] .feed:has(#filters:not([open])) .list-label {
+  padding-right: 230px;
+}
+.journal #reading[data-section='all'] .feed:has(#filters:not([open])) .list-label #density {
+  position: absolute;
+  right: 0;
+  top: 1px;
+}
+.journal #reading :is(#density, .density) {
+  background: transparent;
+  box-shadow: none;
+}
+.journal #reading .feed #digest-tabs button,
+.journal #reading .feed :is(#section-filters, .categories) button {
+  border-radius: 22px;
+  background: transparent;
+  font-size: 14px;
+}
+.journal #reading .feed #digest-tabs button[aria-pressed='true'],
+.journal #reading .feed :is(#section-filters, .categories) button:is(.active, [aria-pressed='true']) {
+  background: var(--ink);
+  color: var(--bg);
+}
+.journal
+  #reading
+  #articles.article-grid:not([data-density='list']):not([data-view='books']):not([data-view='discover']):not(
+    [data-view='contests']
+  ):not([data-view='income']) {
+  gap: 22px clamp(19px, 2.1vw, 38px);
+}
+.journal
+  #reading
+  #articles:not([data-density='list'])
+  .news-card:not([data-edition]):not(.resource-card):not(.guide-card) {
+  padding: 0 0 20px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  box-shadow: none;
+  transform: none;
+  min-width: 0;
+}
+.journal #reading #articles .news-card:not([data-edition]):not(.resource-card) .card-top {
+  margin: 0 0 10px;
+  gap: 9px;
+}
+.journal #reading #articles .news-card:not([data-edition]):not(.resource-card) .card-top .category {
+  padding: 0;
+  background: none;
+  color: var(--accent);
+  font-size: 12px;
+  border-radius: 0;
+  font-weight: 650;
+}
+.journal #reading #articles .news-card:not([data-edition]):not(.resource-card) .card-top .meta {
+  border-left: 1px solid var(--fine-rule);
+  padding-left: 9px;
+  gap: 8px;
+  font-size: 12px;
+}
+.journal
+  #reading
+  #articles:not([data-density='list'])
+  .news-card:not([data-edition]):not(.resource-card)
+  .article-title {
+  font: 750 clamp(18px, 1.43vw, 22px)/1.55 var(--print);
+  letter-spacing: 0.01em;
+  margin-bottom: 8px;
+}
+.journal
+  #reading
+  #articles:not([data-density='list'])
+  .news-card:not([data-edition]):not(.resource-card)
+  .card-summary {
+  color: var(--soft-ink);
+  font-size: 14px;
+  line-height: 1.9;
+  letter-spacing: 0.012em;
+  margin: 0 0 12px;
+}
+.journal #reading #articles .news-card:not([data-edition]):not(.resource-card) .card-bottom {
+  border: none;
+  padding-top: 7px;
+}
+.journal #reading #articles .news-card:hover .article-title {
+  color: var(--accent);
+}
+.journal #reading #articles .news-card .save {
+  border-radius: 50%;
+}
+.journal #reading #articles .news-card .save[aria-pressed='true'] {
+  color: var(--accent);
+}
+.journal
+  #reading
+  #articles:not([data-density='list'])
+  .news-card.lead-story:not([data-edition]):not(.resource-card):has(.desk-plate) {
+  padding: 4px 0 23px calc(44% + 30px);
+  min-height: clamp(234px, 19.8vw, 316px);
+  container-type: normal;
+}
+.journal
+  #reading
+  #articles:not([data-density='list'])
+  .news-card.lead-story:not([data-edition]):not(.resource-card)
+  .article-title {
+  font: 800 clamp(23px, 1.94vw, 31px)/1.51 var(--print);
+  letter-spacing: 0.015em;
+  margin-bottom: 11px;
+}
+.journal #reading #articles:not([data-density='list']) .news-card.lead-story .card-summary {
+  font-size: 15px;
+}
+.journal #reading #articles .desk-plate {
+  position: absolute;
+  inset: 0 auto 23px 0;
+  width: 44%;
+  height: auto;
+  margin: 0;
+  border-radius: 8px;
+  display: block;
+  background: var(--surface-soft);
+  overflow: hidden;
+}
+.journal #reading #articles[data-density='list'] .desk-plate {
+  display: none;
+}
+.journal .column-art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: size;
+  background: var(--surface-soft);
+}
+.journal .column-art[data-subject='world'] {
+  --cx: 50%;
+}
+.journal .column-art[data-subject='games'] {
+  --cx: 100%;
+}
+.journal .column-art[data-subject='films'] {
+  --cy: 50%;
+}
+.journal .column-art[data-subject='story'] {
+  --cy: 50%;
+  --cx: 50%;
+}
+.journal .column-art[data-subject='discover'] {
+  --cy: 50%;
+  --cx: 100%;
+}
+.journal .column-art[data-subject='tools'] {
+  --cy: 100%;
+}
+.journal .column-art[data-subject='income'] {
+  --cy: 100%;
+  --cx: 50%;
+}
+.journal .column-art[data-subject='contests'] {
+  --cy: 100%;
+  --cx: 100%;
+}
+.journal .column-art:before {
+  content: '';
+  position: absolute;
+  width: max(102%, 153cqh);
+  aspect-ratio: 3/2;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  pointer-events: none;
+  background: url('./press-art/columns.webp') var(--cx, 0%) var(--cy, 0%) / 300% 300% no-repeat;
+  transition: transform 0.55s;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion='off'])
+    .journal
+    :is(.lead-story, #story-open, .find-links button):hover
+    .column-art:before {
+    transform: scale(1.045);
+  }
+}
+.journal #reading .rail {
+  gap: 30px;
+}
+.journal #reading .rail :is(.story-teaser, .resource-guide, .interests) {
+  background: none;
+  box-shadow: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  color: var(--ink);
+}
+.journal #reading .rail .rail-heading,
+.journal #reading .rail .story-teaser .rail-heading {
+  border-bottom: 1px solid var(--fine-rule);
+  font: 750 21px/1.4 var(--print);
+  letter-spacing: 0.035em;
+  min-height: 52px;
+  margin: 0 0 21px;
+  padding: 0 0 15px;
+  color: var(--ink);
+  gap: 12px;
+}
+.journal #reading .rail .story-teaser .rail-heading button {
+  font: 500 12px/1.6 var(--desk-font);
+  background: none;
+  color: var(--muted);
+  padding: 4px 0;
+}
+.journal #reading .rail .story-teaser .rail-heading button:hover {
+  color: var(--accent);
+}
+.journal #reading #story-open {
+  padding: 0;
+  gap: 9px;
+  color: var(--ink);
+  width: 100%;
+}
+.journal #reading #story-open .column-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.12;
+  max-height: none;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 0 0 5px;
+}
+.journal #reading #story-open :is(small, .teaser-line) {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+.journal #reading #story-open .teaser-line {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--soft-ink);
+}
+.journal #reading #story-open strong {
+  font: 750 23px/1.4 var(--print);
+  color: var(--ink);
+}
+.journal #reading #story-open b {
+  color: var(--accent);
+  font: 580 13px/1.6 var(--desk-font);
+}
+.journal #reading .story-teaser .shelf-links {
+  border-top: 1px solid var(--line);
+  gap: 18px;
+  padding: 13px 0 0;
+  margin: 16px 0 0;
+}
+.journal #reading .story-teaser .shelf-links :is(#web-novels-link, #web-comics-link) {
+  color: var(--ink);
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  font-size: 17px;
+  gap: 5px;
+}
+.journal #reading .story-teaser .shelf-links span {
+  color: var(--accent);
+  font-size: 13px;
+}
+.journal #reading .rail .discovery button {
+  padding-inline: 0;
+}
+@media (max-width: 930px) and (min-width: 701px) {
+  .journal
+    #reading
+    #articles:not([data-density='list'])
+    .news-card.lead-story:not([data-edition]):not(.resource-card):has(.desk-plate) {
+    padding-left: calc(42% + 20px);
+  }
+  .journal #reading #articles .desk-plate {
+    width: 42%;
+  }
+}
+@media (max-width: 700px) {
+  .journal #reading > .columns {
+    margin-top: 0;
+  }
+  .journal #reading .feed .list-label {
+    margin-bottom: 15px;
+    min-height: 43px;
+    padding-bottom: 11px;
+    gap: 7px;
+  }
+  .journal #reading .feed .list-label #list-title {
+    font-size: 22px;
+    letter-spacing: 0;
+  }
+  .journal #reading .feed .list-label #count {
+    font-size: 12px;
+  }
+  .journal #reading[data-section='all'] .feed:has(#filters:not([open])) .list-label {
+    padding-right: 134px;
+    min-height: 44px;
+  }
+  .journal #reading[data-section='all'] .feed:has(#filters:not([open])) .list-label #density {
+    top: -1px;
+  }
+  .journal #reading[data-section='all'] .feed:has(#digest-tabs) #filters:not([open]) {
+    right: 84px;
+    height: 32px;
+  }
+  .journal #reading[data-section='all'] #filters:not([open]) summary {
+    font-size: 0;
+    cursor: pointer;
+    padding-inline: 4px;
+  }
+  .journal #reading[data-section='all'] #filters:not([open]) summary:after {
+    content: '筛选';
+    font-size: 13px;
+  }
+  .journal #reading[data-section='all'] #filters[open] {
+    padding: 10px 12px;
+  }
+  .journal
+    #reading
+    #articles:not([data-density='list'])
+    .news-card.lead-story:not([data-edition]):not(.resource-card):has(.desk-plate) {
+    padding: 0 0 16px;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .journal #reading #articles .desk-plate {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    aspect-ratio: 2.04;
+    height: auto;
+    flex: none;
+    margin: 0 0 12px;
+  }
+  .journal
+    #reading
+    #articles:not([data-density='list'])
+    .news-card.lead-story:not([data-edition]):not(.resource-card)
+    .article-title {
+    font-size: 22px;
+    line-height: 1.46;
+  }
+  .journal #reading #articles .news-card:not([data-edition]):not(.resource-card) .card-top {
+    margin-bottom: 8px;
+  }
+  .journal
+    #reading
+    #articles.article-grid:not([data-density='list']):not([data-view='books']):not(
+      [data-view='discover']
+    ):not([data-view='contests']):not([data-view='income']) {
+    gap: 16px;
+  }
+  .journal #reading .feed #digest-tabs button,
+  .journal #reading .feed :is(#section-filters, .categories) button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 385px) {
+  .journal #reading[data-section='all'] .list-label #count {
+    display: none;
+  }
+}
+
+/* 全站检索与书架共用封面，找书时可以直接认图。 */
+.journal #desk-finder[open] {
+  border: 0;
+  border-radius: 16px;
+  background: var(--bg);
+  width: min(734px, calc(100% - 28px));
+  max-height: min(830px, 84dvh);
+  top: min(8dvh, 92px);
+}
+.journal #desk-finder::backdrop {
+  background: #09152685;
+  backdrop-filter: blur(9px);
+}
+.journal #desk-finder .find-top {
+  padding: 18px 22px 9px;
+}
+.journal #desk-finder .find-close {
+  border-radius: 50%;
+}
+.journal #desk-finder .find-tabs {
+  padding: 0 22px;
+  gap: clamp(8px, 4vw, 34px);
+  border-color: var(--fine-rule);
+}
+.journal #desk-finder .find-tabs button {
+  padding: 8px 0 11px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+}
+.journal #desk-finder .find-tabs [aria-pressed='true'] {
+  border-color: currentColor;
+  color: var(--accent);
+}
+.journal #desk-finder .find-status,
+.journal #desk-finder .find-label {
+  font-weight: 570;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+.journal #desk-finder .find-links {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 9px;
+  background: none;
+}
+.journal #desk-finder .find-links button {
+  grid-column: span 4;
+  justify-content: center;
+  background: none;
+  border-radius: 6px;
+}
+.journal #desk-finder .find-links button:has(.column-art) {
+  grid-column: span 3;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 75px;
+  padding: 11px 13px;
+  color: white;
+  text-shadow: 0 1px 2px #03091388;
+  font: 650 17px/1.35 var(--print);
+  justify-content: start;
+  align-items: end;
+  text-align: left;
+  background: #17263e;
+}
+.journal #desk-finder .find-links button:not(:has(.column-art)):is(:hover, :focus-visible) {
+  background: var(--surface-soft);
+}
+.journal #desk-finder .find-links .column-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: transparent;
+}
+.journal #desk-finder .find-links .column-art:is([data-subject='novels'], [data-subject='comics']):before {
+  background: url('./press-art/reading.webp') 50% 0 / 100% auto no-repeat;
+  width: max(102%, 310cqh);
+  aspect-ratio: 3.02;
+  left: 65%;
+}
+.journal #desk-finder .find-links .column-art[data-subject='comics']:before {
+  background-position: 50% 100%;
+}
+.journal #desk-finder .find-links .column-art:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(28deg, #041326da 8%, transparent 85%);
+}
+.journal #desk-finder .find-result {
+  padding: 8px 12px;
+  border-radius: 7px;
+  min-height: 60px;
+}
+.journal #desk-finder .find-result .find-cover {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  flex: 0 0 37px;
+  aspect-ratio: 2/3;
+  border-radius: 2px 4px 4px 2px;
+  box-shadow: 0 2px 5px #08071321;
+  background: var(--surface);
+}
+.journal #desk-finder .find-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.journal #desk-finder .find-cover:where(:not(:has(img))):before {
+  position: absolute;
+  inset: -2%;
+  content: '';
+  background-image: url('./press-art/covers.webp');
+  background-size: 400% 300%;
+  background-position: var(--plate-x, 0%) var(--plate-y, 0%);
+  background-repeat: no-repeat;
+}
+.journal #desk-finder .find-result:has(.find-cover) strong {
+  font: 650 17px/1.5 var(--print);
+}
+.journal #desk-finder .find-copy {
+  gap: 2px;
+}
+.journal #desk-finder .find-copy small {
+  font-size: 12px;
+}
+.journal #desk-finder .find-help {
+  border-top: 1px solid var(--fine-rule);
+  background: none;
+}
+@media (max-width: 680px) {
+  .journal #desk-finder[open] {
+    width: calc(100% - 16px);
+    max-height: calc(100dvh - 28px);
+    top: 14px;
+  }
+  .journal #desk-finder .find-top {
+    padding: 9px 11px 6px;
+  }
+  .journal #desk-finder .find-tabs {
+    padding: 0 8px;
+    gap: 0;
+  }
+  .journal #desk-finder .find-links {
+    gap: 6px;
+    padding: 2px 5px;
+  }
+  .journal #desk-finder .find-links button {
+    padding: 6px 2px;
+  }
+  .journal #desk-finder .find-links button:has(.column-art) {
+    grid-column: span 6;
+    min-height: 56px;
+    padding: 9px 10px;
+    font-size: 16px;
+  }
+  .journal #desk-finder .find-result {
+    padding: 7px 6px;
+    gap: 11px;
+  }
+  .journal #desk-finder .find-result .find-cover {
+    flex-basis: 31px;
+  }
+  .journal #desk-finder .find-result:has(.find-cover) strong {
+    font-size: 16px;
+  }
+}
+
+/* 榜单和原站目录保留来源，但不再给每一项套一个框。 */
+.journal #reading #library-panel .web-grid:not(.web-list) {
+  gap: 0 clamp(22px, 2.6vw, 47px);
+}
+.journal #reading #library-panel .web-grid:not(.web-list) .web-card {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  border-top: 1px solid var(--fine-rule);
+  grid-template-columns: clamp(84px, 6.7vw, 110px) minmax(0, 1fr);
+  grid-template-rows: auto minmax(1.6em, 1fr) auto auto;
+  gap: 9px 19px;
+  padding: 23px 0 19px;
+}
+.journal #reading .web-grid:not(.web-list) .web-card .web-meta {
+  align-self: start;
+}
+.journal #reading .web-grid:not(.web-list) .web-card .web-cover {
+  box-shadow: 2px 4px 9px #09132124;
+  aspect-ratio: 0.74;
+}
+.journal #reading .web-grid:not(.web-list) .web-card .web-cover strong {
+  font-family: var(--print);
+}
+.journal #reading #library-panel .web-grid:not(.web-list) .web-card p {
+  font-size: 14px;
+  line-height: 1.78;
+  color: var(--soft-ink);
+  margin: 6px 0 2px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.journal #reading #library-panel .web-grid:not(.web-list) .web-card .web-foot {
+  border: none;
+  padding-top: 0;
+  min-height: 34px;
+  font-size: 12px;
+}
+.journal #reading #library-panel .web-grid:not(.web-list) .web-title {
+  font: 650 21px/1.45 var(--print);
+}
+.journal #reading #library-panel .web-card:is(:hover, :focus-within) .web-title {
+  color: var(--accent);
+}
+.journal #reading #library-panel .web-controls :is(select, button),
+.journal #reading #library-panel .folio-tabs,
+.journal #reading #library-panel .folio-tabs button,
+.journal #reading #library-panel .web-genre,
+.journal #reading #library-panel .web-foot button {
+  border-radius: 30px;
+}
+.journal #reading #library-panel .web-controls select {
+  padding-inline: 15px 27px;
+  font-size: 13px;
+}
+.journal #reading #library-panel .web-genres .web-genre[aria-pressed='true'] {
+  color: var(--bg);
+  background: var(--ink);
+}
+.journal #reading #library-panel .web-genres {
+  padding: 0;
+  gap: 3px;
+}
+.journal #reading #library-panel .web-note {
+  margin-bottom: 11px;
+}
+.journal #reading #library-panel .web-caption h2 {
+  font: 680 26px/1.45 var(--print);
+}
+.journal #reading #library-panel .web-caption {
+  margin-top: 12px;
+  scroll-margin-top: calc(var(--desk-h) + 12px);
+}
+.journal #reading[data-room='short'] #library-nav #press-health {
+  grid-column: 5;
+}
+.journal #scroll-tools:not([hidden]) {
+  border-radius: 28px;
+  background: var(--surface);
+  box-shadow: 0 6px 24px #17181d12;
+}
+.journal #scroll-tools #back-top {
+  border-radius: 50%;
+  padding: 0;
+  width: 36px;
+  height: 36px;
+  font-size: 0;
+  display: grid;
+  place-items: center;
+  border: 0;
+}
+.journal #scroll-tools #back-top:before {
+  content: '↑';
+  font: 400 19px/1 var(--desk-font);
+}
+@media (max-width: 760px) {
+  .journal #reading #library-panel .web-grid:not(.web-list) .web-card {
+    padding: 18px 0 15px;
+    gap: 6px 15px;
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+  .journal #reading #library-panel .web-grid:not(.web-list) .web-title {
+    font-size: 19px;
+  }
+  .journal #reading #library-panel .web-caption h2 {
+    font-size: 21px;
+  }
+  .journal #reading #library-panel .web-controls select {
+    padding-inline: 10px 24px;
+  }
+  .journal #scroll-tools:not([hidden]) {
+    padding: 0;
+  }
+  .journal #scroll-tools #reading-percent {
+    display: none;
+  }
+}
+
+/* 经典连读的操作栏保持在窗口底部，长文加载、缩放时按钮不跟正文跳。 */
+body.journal #volume[open] {
+  animation: none;
+  overflow-anchor: none;
+}
+body.journal #volume #volume-page .chapter-body {
+  padding-bottom: 0;
+}
+body.journal #volume-page .chapter-body h2 {
+  font-family: var(--print);
+  letter-spacing: 0.05em;
+}
+body.journal #volume .chapter-turn {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: var(--surface);
+  border-top: 1px solid var(--fine-rule);
+  gap: 6px;
+  padding: 10px 0 max(10px, env(safe-area-inset-bottom));
+  isolation: isolate;
+}
+body.journal #volume .chapter-turn :is(button, a) {
+  border-radius: 40px;
+  overflow: hidden;
+  position: relative;
+  touch-action: manipulation;
+}
+body.journal #volume .chapter-turn button:disabled {
+  opacity: 0.42;
+}
+body.journal :is(#volume, .story-dialog) .dialog-top button {
+  border-radius: 28px;
+}
+body.journal #volume #volume-heading .read-expanded {
+  background: var(--ink);
+  color: var(--bg);
+}
+body.journal #reading[data-section='books'] #library-nav button[data-room] {
+  overflow: clip;
+}
+@media (max-width: 480px) {
+  body.journal #volume #volume-page .chapter-body {
+    padding-inline: 16px;
+  }
+  body.journal #volume .chapter-turn :is(button, a) {
+    font-size: 13px;
+    min-height: 38px;
+    padding: 7px 11px;
+  }
+}
