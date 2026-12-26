@@ -435,7 +435,8 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T23:22:58+08:00"
+      "cardCheckedAt": "2026-12-27T03:47:24+08:00",
+      "attemptedAt": "2026-12-27T03:47:28+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1873,7 +1874,57 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T23:22:58+08:00"
+      "cardCheckedAt": "2026-12-27T03:47:24+08:00"
+    },
+    {
+      "id": "hf-12e444d15bda4f07ce594b36",
+      "originalTitle": "amx-community/TinyASR-GGUF",
+      "lastActivityAt": "2026-12-26T10:26:50.000Z",
+      "cardHash": "1a86ce836de7c27431673850b27c6a91504805df6d69f0d5fa2bb8c0775936c1",
+      "cardSha": "eb67b527357d1bf5b5c3713836cfeb913faf03fd",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "audio.cpp"
+        },
+        {
+          "label": "标注语言",
+          "value": "ar / az / cs / de / en / es / fa / fr"
+        },
+        {
+          "label": "基于模型",
+          "value": "TelegramMessenger/TinyASR"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T03:47:24+08:00"
+    },
+    {
+      "id": "hf-1aa3312e0bcf3cef481cc376",
+      "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "lastActivityAt": "2026-12-21T00:34:32.000Z",
+      "cardHash": "8711a27248ab384647213867745d68f192c4397bbf1ff6fe9bef6283553d1fc5",
+      "cardSha": "3fd47b689ebdc2e160b537717cae869a85e1811a",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "基于模型",
+          "value": "meta-models/Muse-Glimmer-1.5-30B"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T03:47:24+08:00"
     }
   ]
 }

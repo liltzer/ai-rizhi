@@ -1,8 +1,54 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-26T23:14:21+08:00",
+  "exportedAt": "2026-12-27T03:40:18+08:00",
   "articles": [
+    {
+      "id": "rss-bf152e0f66e2b4df6eb4610c",
+      "title": "b13723",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T02:55:49+08:00",
+      "summary": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET ( #35618 ) The state update of a token is s' = g s + k delta, where delta needs sum(g s k), and the attention output is sum(q s'). The shader reduced the two sums one after the other. Since sum(q s') = sum(g s q) + delta sum(k q), all sums can go through one vec3 reduction before delta is known. This also avoids a perf issue in the NVIDIA compiler. The coopmat shaders are not changed. They do not support KDA, so Kimi-Linear uses this shader for prefill too. KDA prefill, op time before -> after: RTX 5090, 16 heads, 256 tokens: 150 -> 90 us RTX 5090, 4 heads, 1024 tokens: 591 -> 34",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723"
+        }
+      ],
+      "collectedAt": "2026-12-27T03:40:11+08:00",
+      "checkedAt": "2026-12-27T03:40:11+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-b8291cd36851a3015379f77c",
+      "title": "b13722",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T01:32:42+08:00",
+      "summary": "models(granite): skip residual scale = 1.0f ( #35790 ) models(granite): skip residual scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com models(granite-switch): skip residual scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com models(granite): skip embedding scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87160834 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722"
+        }
+      ],
+      "collectedAt": "2026-12-27T03:40:11+08:00",
+      "checkedAt": "2026-12-27T03:40:11+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-96eb1a7c274ad05086691161",
       "title": "b13721",
@@ -942,7 +988,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:44+08:00",
+        "checkedAt": "2026-12-27T03:40:16+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1763,7 +1809,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:44+08:00",
+        "checkedAt": "2026-12-27T03:40:17+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2470,7 +2516,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:45+08:00",
+        "checkedAt": "2026-12-27T03:40:17+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2603,7 +2649,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:46+08:00",
+        "checkedAt": "2026-12-27T03:40:18+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2983,7 +3029,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:36+08:00",
+        "checkedAt": "2026-12-27T03:40:10+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -40087,35 +40133,6 @@
       "mode": "explained",
       "collectedAt": "2026-10-31T14:51:14+08:00",
       "checkedAt": "2026-10-31T14:51:14+08:00"
-    },
-    {
-      "id": "rss-9de028fbe46cac8b155a7c08",
-      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-09-26",
-      "publishedAt": "2026-09-26T03:00:00+08:00",
-      "summary": "With Codex, GPT-Live-1, and GPT-6 Astra, Proaction builds, operates, and sells modern fleet management faster.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/proaction"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Proaction 用 Codex 提升销售业绩并节省时间",
-        "summary": "通过 Codex、GPT-Live-1 和 GPT-6 Astra，Proaction 更快地构建、运营和销售现代车队管理解决方案。",
-        "sourceHash": "bb0acc61be6fbbb87dbf24104bca4c832c31b66c376c4a5ffc29a799f01d0909",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:36:04+08:00",
-        "style": "natural-zh",
-        "simple": "Proaction 使用 Codex 提高销售业绩并节省大量时间。"
-      }
     }
   ],
   "status": {
@@ -40123,8 +40140,8 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-26T23:14:01+08:00",
-      "finishedAt": "2026-12-26T23:14:21+08:00",
+      "startedAt": "2026-12-27T03:40:10+08:00",
+      "finishedAt": "2026-12-27T03:40:18+08:00",
       "added": 2,
       "sourcesOk": 16,
       "sourcesTotal": 16,
@@ -40134,10 +40151,10 @@
       },
       "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2026-12-26T23:14:21+08:00",
-    "lastSuccessfulAt": "2026-12-26T23:14:21+08:00",
+    "lastCheckedAt": "2026-12-27T03:40:18+08:00",
+    "lastSuccessfulAt": "2026-12-27T03:40:18+08:00",
     "latestArticleDate": "2026-12-26",
-    "articles": 1572,
+    "articles": 1573,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40145,7 +40162,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:04+08:00"
+        "checkedAt": "2026-12-27T03:40:12+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -40153,7 +40170,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:03+08:00"
+        "checkedAt": "2026-12-27T03:40:12+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40161,7 +40178,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:02+08:00"
+        "checkedAt": "2026-12-27T03:40:10+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -40169,7 +40186,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:03+08:00"
+        "checkedAt": "2026-12-27T03:40:12+08:00"
       },
       {
         "name": "Dify 更新",
@@ -40177,7 +40194,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:05+08:00"
+        "checkedAt": "2026-12-27T03:40:14+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40185,7 +40202,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:03+08:00"
+        "checkedAt": "2026-12-27T03:40:11+08:00"
       },
       {
         "name": "Google AI",
@@ -40193,7 +40210,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:01+08:00"
+        "checkedAt": "2026-12-27T03:40:10+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40201,7 +40218,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:02+08:00"
+        "checkedAt": "2026-12-27T03:40:10+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40209,7 +40226,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:01+08:00"
+        "checkedAt": "2026-12-27T03:40:10+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40217,7 +40234,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:02+08:00"
+        "checkedAt": "2026-12-27T03:40:11+08:00"
       },
       {
         "name": "OpenAI",
@@ -40225,7 +40242,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:02+08:00"
+        "checkedAt": "2026-12-27T03:40:10+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40233,7 +40250,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:03+08:00"
+        "checkedAt": "2026-12-27T03:40:12+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40241,7 +40258,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:03+08:00"
+        "checkedAt": "2026-12-27T03:40:12+08:00"
       },
       {
         "name": "llama.cpp 更新",
@@ -40249,7 +40266,7 @@
         "ok": true,
         "count": 10,
         "added": 2,
-        "checkedAt": "2026-12-26T23:14:03+08:00"
+        "checkedAt": "2026-12-27T03:40:11+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40257,7 +40274,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:02+08:00"
+        "checkedAt": "2026-12-27T03:40:11+08:00"
       },
       {
         "name": "量子位",
@@ -40265,10 +40282,10 @@
         "ok": true,
         "count": 16,
         "added": 0,
-        "checkedAt": "2026-12-26T23:14:21+08:00"
+        "checkedAt": "2026-12-27T03:40:18+08:00"
       }
     ],
-    "lastContentAt": "2026-12-26T23:14:21+08:00",
+    "lastContentAt": "2026-12-27T03:40:18+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -40279,7 +40296,7 @@
         "examined": 81,
         "kept": 2,
         "reasons": {
-          "reused": 1,
+          "reused": 2,
           "date": 79
         }
       },
@@ -40287,7 +40304,19 @@
         "examined": 20,
         "kept": 1,
         "reasons": {
+          "reused": 1,
           "date": 19
+        }
+      },
+      "OpenAI": {
+        "examined": 234,
+        "kept": 7,
+        "reasons": {
+          "reused": 6,
+          "date": 220,
+          "redated": 4,
+          "page_date": 2,
+          "too_large": 1
         }
       },
       "Google DeepMind": {
@@ -40296,17 +40325,6 @@
         "reasons": {
           "date": 37,
           "date_mismatch": 1
-        }
-      },
-      "OpenAI": {
-        "examined": 235,
-        "kept": 7,
-        "reasons": {
-          "reused": 5,
-          "date": 221,
-          "redated": 4,
-          "page_date": 2,
-          "too_large": 1
         }
       },
       "ComfyUI 官方博客": {
@@ -40321,16 +40339,14 @@
         "examined": 10,
         "kept": 0,
         "reasons": {
-          "unconfirmed_or_promo": 1,
-          "date": 9
+          "date": 10
         }
       },
       "量子位": {
-        "examined": 26,
+        "examined": 24,
         "kept": 16,
         "reasons": {
-          "reused": 6,
-          "limit": 2,
+          "reused": 12,
           "no_attribution": 7,
           "unconfirmed_or_promo": 1
         }
@@ -40338,13 +40354,13 @@
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 424,
+      "translated": 423,
       "pending": 0,
-      "total": 424,
+      "total": 423,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 1,
+      "doneThisRun": 4,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-26T23:16:27+08:00",
+      "checkedAt": "2026-12-27T03:43:17+08:00",
       "state": "ready"
     }
   }

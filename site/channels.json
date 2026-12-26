@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-26T23:14:54+08:00",
+  "generatedAt": "2026-12-27T03:40:35+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-26T23:14:23+08:00",
+      "checkedAt": "2026-12-27T03:40:20+08:00",
       "ok": true,
-      "count": 33
+      "count": 28
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-26T23:14:30+08:00",
+      "checkedAt": "2026-12-27T03:40:23+08:00",
       "ok": true,
-      "count": 33
+      "count": 32
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-26T23:14:30+08:00",
+      "checkedAt": "2026-12-27T03:40:23+08:00",
       "ok": true,
       "count": 3
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-26T23:14:30+08:00",
+      "checkedAt": "2026-12-27T03:40:23+08:00",
       "ok": true,
-      "count": 37
+      "count": 36
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-26T23:14:54+08:00",
+      "checkedAt": "2026-12-27T03:40:35+08:00",
       "ok": true,
       "count": 1
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-26T23:14:54+08:00",
+      "checkedAt": "2026-12-27T03:40:35+08:00",
       "ok": true,
       "count": 31
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-26T23:14:54+08:00",
+      "checkedAt": "2026-12-27T03:40:35+08:00",
       "ok": true,
       "count": 26
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-26T23:14:54+08:00",
+      "checkedAt": "2026-12-27T03:40:35+08:00",
       "ok": true,
       "count": 31
     }
@@ -204,7 +204,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:53+08:00",
+        "checkedAt": "2026-12-27T03:40:21+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -226,7 +226,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:54+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -384,7 +384,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -406,7 +406,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -428,7 +428,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -494,7 +494,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -516,7 +516,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -538,7 +538,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -560,7 +560,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -582,29 +582,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
-        "pageDate": "2026-12-23",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-6531dd48e2a094f0de1d26ea",
-      "title": "从太空首次落泪到最珍贵的生日礼物，航天员黎家盈谈到这些信",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月23日电 (马帅莎 刘梦青)第一次在太空掉眼泪、在太空收到最珍贵的生日礼物……23日，神舟二十三号飞行任务乘组航天员黎家盈返回地球后首次公开亮相，在北京讲述在轨期间令她印象深刻的来信。",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T21:43:05+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753750.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -1180,7 +1158,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:53+08:00",
+        "checkedAt": "2026-12-27T03:40:20+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -1202,7 +1180,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:53+08:00",
+        "checkedAt": "2026-12-27T03:40:21+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -1360,35 +1338,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:54+08:00",
+        "checkedAt": "2026-12-27T03:40:21+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-3d47f93730d0478643b804fd",
-      "title": "巴西就1964年军政府时期迫害9名中国公民正式道歉",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社北京12月24日电 巴西利亚消息：巴西高等军事法院和司法与公共安全部当地时间22日在巴西首都巴西利亚就9名中国公民于1964年遭军政府逮捕、监禁并于次年被驱逐一事，向9名受害者及其家人正式道歉，并向中国驻巴西大使祝…",
-      "eventDate": "2026-12-24",
-      "publishedAt": "2026-12-24T20:53:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754362.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
-        "pageDate": "2026-12-24",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261223/30d16f15cd2e4ab696a37a25176f23c7/c.html"
-        }
       }
     },
     {
@@ -1408,7 +1360,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1430,7 +1382,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1452,7 +1404,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:55+08:00",
+        "checkedAt": "2026-12-27T03:40:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1474,7 +1426,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1540,7 +1492,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -1562,7 +1514,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:56+08:00",
+        "checkedAt": "2026-12-27T03:40:23+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2308,6 +2260,28 @@
       ]
     },
     {
+      "id": "section-5eba38f8b410a3132882061b",
+      "title": "PS5SX3 1.0发布：越狱PS5可直接读取PS3光盘并支持奖杯系统、在线游戏和4K渲染",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "自制软件开发者Sword发布了PS5SX3 1.0。这是RPCS3的非官方移植版，能直接在已越狱的PS5主机上运行PS3游戏。它支持光盘、4K渲染、在线联机和FSR 3帧生成，不过运行表现仍因游戏而异。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T02:50:12+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964273.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T03:40:23+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-1a03ac3ef2169c57845d186d",
       "title": "《漫威争锋》NS2配件套装 游戏发售前现身零售渠道",
       "company": "3DM 单机新闻",
@@ -2368,7 +2342,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:59+08:00",
+        "checkedAt": "2026-12-27T03:40:26+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2390,7 +2364,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:28:58+08:00",
+        "checkedAt": "2026-12-27T03:40:27+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2412,7 +2386,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:00+08:00",
+        "checkedAt": "2026-12-27T03:40:27+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2434,7 +2408,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:02+08:00",
+        "checkedAt": "2026-12-27T03:40:29+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2456,7 +2430,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:04+08:00",
+        "checkedAt": "2026-12-27T03:40:29+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2478,7 +2452,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:06+08:00",
+        "checkedAt": "2026-12-27T03:40:30+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2544,7 +2518,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:08+08:00",
+        "checkedAt": "2026-12-27T03:40:30+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2566,7 +2540,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:12+08:00",
+        "checkedAt": "2026-12-27T03:40:31+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2588,7 +2562,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:10+08:00",
+        "checkedAt": "2026-12-27T03:40:32+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2610,7 +2584,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:12+08:00",
+        "checkedAt": "2026-12-27T03:40:32+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2720,7 +2694,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:14+08:00",
+        "checkedAt": "2026-12-27T03:40:33+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2742,7 +2716,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:19+08:00",
+        "checkedAt": "2026-12-27T03:40:33+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2764,7 +2738,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T00:29:17+08:00",
+        "checkedAt": "2026-12-27T03:40:35+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -3073,28 +3047,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-26T05:32:22+08:00",
-        "pageDate": "2026-12-21",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-8d6bee590cc402b825e70f29",
-      "title": "《恶意不息》开启24职业公开测试 Steam本体同时在线再破1.5万",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "《奥日》系列开发商Moon Studios打造的动作角色扮演游戏《恶意不息》于12月17日开启了新职业系统的公开测试。公测开始后的周末，游戏本体在Steam上的同时在线玩家数也再次突破了1.5万人。",
-      "eventDate": "2026-12-21",
-      "publishedAt": "2026-12-21T15:08:16+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3963796.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-26T00:29:20+08:00",
         "pageDate": "2026-12-21",
         "basis": "attributed"
       }
@@ -3846,14 +3798,150 @@
       ]
     },
     {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-4b4e69231f1c65868c3071d1",
+      "title": "偷偷藏不住",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258988/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-d54dcdc7d4293f86cd946bf3",
+      "title": "循环街区",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259411/"
+        }
+      ],
+      "releaseDate": "2026-11-27"
+    },
+    {
+      "id": "section-70d03bd4ac8169593777abd5",
+      "title": "指尖谋杀",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259414/"
+        }
+      ],
+      "releaseDate": "2026-11-28"
+    },
+    {
       "id": "section-6b1aa7d4b00911c6b986c7e7",
       "title": "悲伤逆流成河",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 落落 · 主演： 赵英博 任敏 辛云来 章若楠",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -3869,8 +3957,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 丹尼斯·维伦纽瓦 · 主演： 提莫西·查拉梅 丽贝卡·弗格森 奥斯卡·伊萨克 杰森·莫玛",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -3886,8 +3974,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 丹尼斯·维伦纽瓦 · 主演： 提莫西·查拉梅 赞达亚 丽贝卡·弗格森 哈维尔·巴登",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -3897,31 +3985,14 @@
       "releaseDate": "2026-12-04"
     },
     {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
-    },
-    {
       "id": "section-9e24c43dedf2fade51332786",
       "title": "火拼",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 吴家伟 · 主演： 方中信 吕良伟 安志杰 张文杰",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -3937,8 +4008,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 谭华 · 主演： 张子贤 黄璐 王昊泽 刘洋",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -3954,8 +4025,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 阿年 · 主演： 李梦 宇文秋实 赵燕国彰 韩童生",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -3965,31 +4036,14 @@
       "releaseDate": "2026-11-28"
     },
     {
-      "id": "section-4b4e69231f1c65868c3071d1",
-      "title": "偷偷藏不住",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258988/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
       "id": "section-ba5bdb10710e32a21f2336e4",
       "title": "时间里的爱人",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 约翰·克劳利 · 主演： 安德鲁·加菲尔德 弗洛伦丝·皮尤 伊芙·希德 艾米·摩根",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4005,8 +4059,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 弗恩·维拉桑托恩 杰森·汉德 · 主演： 海莉·斯坦菲尔德 拉什达·琼斯 朱迪·福斯特 沃尔顿·戈金斯",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4022,8 +4076,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安东·鲍德里 · 主演： 西蒙·阿布卡瑞安",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4039,8 +4093,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安东·鲍德里 · 主演： 西蒙·阿布卡瑞安",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4056,8 +4110,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 黄绮玲 · 主演： 张艾嘉 钟镇涛 袁澧林 李相炫",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4073,8 +4127,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 袁俊平 · 主演： 柯军",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4090,8 +4144,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 · 主演： 奥利维娅·科尔曼 亚历山大·斯卡斯加德 彼特·丁拉基 伊丽莎白·德比茨基",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4107,8 +4161,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 韩志 · 主演： 范逸臣 屈菁菁 李乃文 鄂靖文",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4118,65 +4172,14 @@
       "releaseDate": "2026-11-27"
     },
     {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-d54dcdc7d4293f86cd946bf3",
-      "title": "循环街区",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郑雷 · 主演： 邓家佳 李沐风 赵小东 唐小然",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259411/"
-        }
-      ],
-      "releaseDate": "2026-11-27"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 贝丝·德阿拉霍 · 主演： 查宁·塔图姆 嘉玛·陈 梅森·里夫斯",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4186,31 +4189,14 @@
       "releaseDate": "2026-12-04"
     },
     {
-      "id": "section-70d03bd4ac8169593777abd5",
-      "title": "指尖谋杀",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 郭容非 · 主演： 周依然 梁靖康 周放 曾梦雪",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259414/"
-        }
-      ],
-      "releaseDate": "2026-11-28"
-    },
-    {
       "id": "section-b8fb5d45f932e7db50279de1",
       "title": "大漠孤鹰",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 吴俊贤 · 主演： 萧浩冉 张皓承 再米热·艾海提 阿依夏",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4220,31 +4206,14 @@
       "releaseDate": "2026-12-18"
     },
     {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
       "id": "section-ce5a53c1d1be1b73559c65b8",
       "title": "灰耳朵也是勇士",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 李康",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4260,8 +4229,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 张忠华 · 主演： 郭富城 韩童生 夏力薪 林威",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4277,8 +4246,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安格尔·戈麦斯·埃尔南德斯 · 主演： 玛蒂尔达·鲁茨",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4294,8 +4263,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 阿迪尔·埃尔·阿比 比拉勒·法拉赫 · 主演： 艾哈迈德·埃兹 卡里姆·阿卜杜勒·阿齐兹 莫妮卡·贝鲁奇 吉安卡罗·埃斯波西托",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4305,31 +4274,14 @@
       "releaseDate": "2026-11-28"
     },
     {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
       "id": "section-58a578dcf9d3ae333dfa0015",
       "title": "沧海琴声",
       "company": "1905 电影网 · 热映",
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 韩蕴光 劳尔·加西亚",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4345,8 +4297,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 陈国星 · 主演： 赵华为 林博洋 景研竣 翟宇佳",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4362,8 +4314,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 米子 米承华",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -4379,8 +4331,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 饶晓志。一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4396,8 +4348,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4413,8 +4365,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4430,8 +4382,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4447,8 +4399,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 邱晧洲。魏清越（陈飞宇 饰）有一个执念，想要找到高中时给他写信的女孩江渡（王影璐 饰），但十八年来江渡却像人间蒸发一样不知所踪。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4464,8 +4416,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 陈国辉。乐观开朗的律所女孩许倩（张艺凡 饰）与逗趣幽默的广告公司经理乔一泽（陈立农 饰）在网络因共同爱好结识并陷入爱河。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4481,8 +4433,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4498,8 +4450,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4515,8 +4467,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 何佩祺。乐美公主和爱心萌可一同来到了梦幻海底世界，她们周围的一切仿佛都被施加了神奇的魔法：乘坐星星飞往梦想的天空，翱翔在奇幻的海底世界，珊瑚…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4532,8 +4484,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 周琦。在下灌村，麻将不是赌桌上的算计，而是邻里相聚的由头，是茶余饭后几张方桌一摆、牌声轻响间说笑半日的松弛时光。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4549,8 +4501,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 陈可辛。王牌主持人沈佳（周迅 饰）在耀眼的职业光环背后，个人生活却溃不成军，婚姻破碎、家庭疏离，直到面临记忆不断流失的突发变故，一家人被迫直…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4566,8 +4518,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4583,8 +4535,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 杰克·卡斯丹。四名勇敢者好不容易逃出变幻无穷的勇敢者游戏丛林，但这次，游戏跳出主机，把灾难带到了我们的现实世界。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4600,8 +4552,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 林树健、许必贤。香港足球超级联赛金狮队深陷降级危机，前路未卜。曾一同追逐足球梦想的阿伟与阿康，在球队重组中重逢。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4617,8 +4569,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 凯瑟琳·哈德威克。因为父母离异，贝拉（克里斯汀·斯图尔特 饰）随父亲来到小镇生活。在新学校里，贝拉留意到一群举止诡异的怪人，他们特立独行，很是神秘。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4634,8 +4586,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 克里斯·韦兹。贝拉（克里斯汀•斯图尔特 Kristen Stewart 饰）的18岁生日到了，父亲送了她礼物。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4651,8 +4603,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 大卫·斯雷德。除了长久以来一直处于纷争的吸血鬼和狼人家族，一股全新的势力突然出现并崛起，以一种迅猛的势头加入了争夺战，一下子打破了本来势均力敌的平…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4668,8 +4620,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4685,8 +4637,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 史蒂夫·卓博斯基。讲述了一位有面部缺陷的小男孩如何进入普通学校，并重拾自信、积极面对生活的故事。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4702,8 +4654,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 王鲁娜。五年级小学生肖宇宙转学到牧区星航小学，结识“航天专家之子”安知道与“草原小博克手”巴特尔，三个怀揣航天梦的少年从竞争走向合作，历经文…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4719,8 +4671,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 比尔·康顿。贝拉（克里斯汀·斯图尔特 Kristen Stewart 饰）与爱德华（罗伯特·帕丁森 Robert Pattinson 饰）历经磨…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4736,8 +4688,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 比尔·康顿。所有的一切终于走向了尾声，随着贝拉变成了一个吸血鬼，她迎来的是属于她自己的生命的完整。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4753,8 +4705,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 郭帆。太阳即将毁灭，人类在地球表面建造出巨大的推进器，寻找新的家园。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4770,8 +4722,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 单丹丹、李阔。经历破产后的张一，转行进入了婚庆行业，成为了一名司仪。并在一场场婚礼中，逐渐的找到了幸福生活的密码。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4787,8 +4739,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "五月天历经25年的音乐之路，热情不曾消减，依然以舞台与音乐传递正向、坚定的力量，迎接全新的阶段与可能性。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -4804,8 +4756,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 王光利。税务干部李威（黄景瑜 饰）配合警方捣毁虚开发票窝点，在追捕行动中，霍氏集团创始人霍兆龙（姜武 饰）之子霍成因车祸意外身亡。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T00:00:00+08:00",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5860,6 +5812,7 @@
       "examined": 10,
       "kept": 3,
       "reasons": {
+        "reused": 3,
         "date": 7
       }
     },
@@ -5872,35 +5825,34 @@
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 57,
-      "kept": 33,
+      "examined": 53,
+      "kept": 32,
       "reasons": {
+        "reused": 23,
         "low_priority": 16,
-        "reused": 19,
-        "limit": 4,
-        "no_attribution": 2,
+        "no_attribution": 3,
         "no_second_report": 2
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 64,
-      "kept": 33,
+      "examined": 54,
+      "kept": 28,
       "reasons": {
         "low_priority": 16,
+        "reused": 18,
         "duplicate": 1,
-        "reused": 23,
-        "limit": 6,
+        "limit": 1,
         "no_attribution": 8
       }
     },
     "3DM 单机新闻": {
-      "examined": 48,
-      "kept": 37,
+      "examined": 42,
+      "kept": 36,
       "reasons": {
-        "unconfirmed_or_promo": 2,
-        "reused": 25,
-        "limit": 4,
-        "no_attribution": 5
+        "unconfirmed_or_promo": 1,
+        "reused": 22,
+        "limit": 1,
+        "no_attribution": 4
       }
     }
   }
