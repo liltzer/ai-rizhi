@@ -1,8 +1,58 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-26T09:40:51+08:00",
+  "exportedAt": "2026-12-26T16:32:03+08:00",
   "articles": [
+    {
+      "id": "rss-38be6131288db66923b64c25",
+      "title": "b13719",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26T10:19:39+08:00",
+      "summary": "sycl: wrap the sequence index in the FA mask scan for shared masks (#…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719"
+        }
+      ],
+      "collectedAt": "2026-12-26T16:31:54+08:00",
+      "checkedAt": "2026-12-26T16:31:54+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-078cd90cd4ef71f69b9bc3bb",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "category": "视频与动画",
+      "company": "量子位",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26T09:53:26+08:00",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/519541.html"
+        }
+      ],
+      "collectedAt": "2026-12-26T16:31:57+08:00",
+      "checkedAt": "2026-12-26T16:31:57+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-26T16:32:01+08:00",
+        "pageDate": "2026-12-26",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "rss-a913d3b40b950cbd122e7fbe",
       "title": "b13717",
@@ -40081,21 +40131,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-26T09:40:45+08:00",
-      "finishedAt": "2026-12-26T09:40:51+08:00",
-      "added": 4,
+      "startedAt": "2026-12-26T16:31:53+08:00",
+      "finishedAt": "2026-12-26T16:32:03+08:00",
+      "added": 2,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 4 条。"
+      "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2026-12-26T09:40:51+08:00",
-    "lastSuccessfulAt": "2026-12-26T09:40:51+08:00",
-    "latestArticleDate": "2026-12-25",
-    "articles": 1570,
+    "lastCheckedAt": "2026-12-26T16:32:03+08:00",
+    "lastSuccessfulAt": "2026-12-26T16:32:03+08:00",
+    "latestArticleDate": "2026-12-26",
+    "articles": 1572,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40103,7 +40153,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:47+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -40111,7 +40161,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:47+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40119,7 +40169,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:45+08:00"
+        "checkedAt": "2026-12-26T16:31:54+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -40127,7 +40177,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:47+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "Dify 更新",
@@ -40135,7 +40185,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:48+08:00"
+        "checkedAt": "2026-12-26T16:31:56+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40143,7 +40193,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:47+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "Google AI",
@@ -40151,7 +40201,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:45+08:00"
+        "checkedAt": "2026-12-26T16:31:54+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40159,7 +40209,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:45+08:00"
+        "checkedAt": "2026-12-26T16:31:54+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40167,7 +40217,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:45+08:00"
+        "checkedAt": "2026-12-26T16:31:53+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40175,7 +40225,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:45+08:00"
+        "checkedAt": "2026-12-26T16:31:54+08:00"
       },
       {
         "name": "OpenAI",
@@ -40183,7 +40233,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:45+08:00"
+        "checkedAt": "2026-12-26T16:31:54+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40191,7 +40241,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:47+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40199,15 +40249,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:47+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 4,
-        "checkedAt": "2026-12-26T09:40:46+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-26T16:31:54+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40215,18 +40265,18 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-26T09:40:46+08:00"
+        "checkedAt": "2026-12-26T16:31:55+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 17,
-        "added": 0,
-        "checkedAt": "2026-12-26T09:40:51+08:00"
+        "count": 18,
+        "added": 1,
+        "checkedAt": "2026-12-26T16:32:03+08:00"
       }
     ],
-    "lastContentAt": "2026-12-26T09:40:51+08:00",
+    "lastContentAt": "2026-12-26T16:32:03+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -40239,14 +40289,6 @@
         "reasons": {
           "reused": 2,
           "date": 79
-        }
-      },
-      "Google DeepMind": {
-        "examined": 38,
-        "kept": 0,
-        "reasons": {
-          "date": 37,
-          "date_mismatch": 1
         }
       },
       "Google AI": {
@@ -40268,6 +40310,14 @@
           "too_large": 1
         }
       },
+      "Google DeepMind": {
+        "examined": 38,
+        "kept": 0,
+        "reasons": {
+          "date": 37,
+          "date_mismatch": 1
+        }
+      },
       "ComfyUI 官方博客": {
         "examined": 20,
         "kept": 2,
@@ -40285,12 +40335,12 @@
         }
       },
       "量子位": {
-        "examined": 23,
-        "kept": 17,
+        "examined": 26,
+        "kept": 18,
         "reasons": {
           "reused": 17,
-          "unconfirmed_or_promo": 1,
-          "no_attribution": 5
+          "no_attribution": 7,
+          "unconfirmed_or_promo": 1
         }
       }
     },
@@ -40300,9 +40350,9 @@
       "pending": 0,
       "total": 424,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 1,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-26T09:42:53+08:00",
+      "checkedAt": "2026-12-26T16:34:02+08:00",
       "state": "ready"
     }
   }

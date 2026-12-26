@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T09:51:54+08:00"
+      "cardCheckedAt": "2026-12-26T16:41:10+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -1581,47 +1581,6 @@
       "attemptedAt": "2026-12-25T05:37:33+08:00"
     },
     {
-      "id": "hf-a4c84e508107c6ed049c8f84",
-      "originalTitle": "Sauers/daughter-eim1",
-      "lastActivityAt": "2026-12-24T03:01:40.000Z",
-      "cardHash": "a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85",
-      "cardSha": "1b49d8f5743cfd0d6be303f63105ca12a6844371",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "0.6M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "pytorch"
-        },
-        {
-          "label": "标注语言",
-          "value": "zh"
-        }
-      ],
-      "profile": {
-        "plain": "生成诗歌",
-        "sample": "给它一首古诗，得到一首新诗",
-        "purpose": "生成符合中文风格的诗歌",
-        "summary": "该模型基于OpenAI的EIM1报告，用于生成符合中文风格的诗歌。输入为古诗，输出为新诗，具有与原代码相近的log-probabilities，但随机数不同导致结果不同。",
-        "difference": "该版本为PyTorch框架下的Python实现，基于HTML页面的权重解包，未注明最低运行内存或显存。",
-        "example": "例如：输入《静夜思》，得到一首新诗",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "a4c145e9ef2eb97592b809afaf1be2a148e45f777614e395d9ec3b1aef5fdb85",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-25T05:37:33+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T05:36:33+08:00",
-      "attemptedAt": "2026-12-25T05:36:39+08:00"
-    },
-    {
       "id": "hf-f4f67ca8e33ba329f2b389e8",
       "originalTitle": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "lastActivityAt": "2026-12-24T14:49:01.000Z",
@@ -1822,7 +1781,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T09:51:54+08:00"
+      "cardCheckedAt": "2026-12-26T16:41:10+08:00"
     },
     {
       "id": "hf-b9bec0405921819a4816ebfd",
@@ -1850,6 +1809,90 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-26T09:51:54+08:00"
+    },
+    {
+      "id": "hf-bd09ecc87864cb40499448bb",
+      "originalTitle": "viswamaicoe/Qwen3-TTS-12Hz-1.7B-Telugu",
+      "lastActivityAt": "2026-12-25T12:09:39.000Z",
+      "cardHash": "ccf42823d9d10476bce0314b4a420bee7ce6e1a4e9cdb3ed6cc41af56394e672",
+      "cardSha": "0ca9c2c08d042a258b57af7b67988006594e06c2",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "1.93B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "te"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        },
+        {
+          "label": "架构标记",
+          "value": "qwen3_tts"
+        }
+      ],
+      "profile": {
+        "purpose": "生成Telugu语言的语音",
+        "summary": "该模型是基于Qwen3-TTS-12Hz-1.7B-Base模型进行Telugu语言的微调版本，能够将Telugu文本转换为带有自然停顿的语音。模型支持Devanagari字母的输入，且在训练过程中加入了停顿标记，以提高语音生成的自然度。模型仅用于研究和非商业用途，且需要遵守相应的许可协议。",
+        "difference": "本版本模型基于Qwen3-TTS-1.7B-Base模型进行Telugu语言的微调，支持Devanagari字母输入，并加入了停顿标记的训练，以提高语音生成的自然度。",
+        "example": "例如：给模型输入一段Telugu文本，生成带有自然停顿的语音。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "ccf42823d9d10476bce0314b4a420bee7ce6e1a4e9cdb3ed6cc41af56394e672",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-26T16:42:38+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T16:41:10+08:00",
+      "attemptedAt": "2026-12-26T16:41:14+08:00"
+    },
+    {
+      "id": "hf-af2ded554bd5418da6cee054",
+      "originalTitle": "matreek/mat-tts-v3",
+      "lastActivityAt": "2026-12-25T03:36:15.000Z",
+      "cardHash": "93ca5256ac5520f0c092291050262210c137d961e9c1ff888aee0867c70b4863",
+      "cardSha": "221edba97e34718eef57f7ed257f6c8002f7acfe",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "370.1M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "ru"
+        },
+        {
+          "label": "架构标记",
+          "value": "mat-tts-v3"
+        }
+      ],
+      "profile": {
+        "plain": "生成语音",
+        "sample": "给它一段俄语文本，得到对应的语音输出。",
+        "purpose": "俄语语音生成",
+        "summary": "Mat-TTS v3 是一个专门针对俄语的文本转语音模型，支持多种情感和风格，能够生成高质量的24kHz语音。模型训练使用了大量俄语有声书、现代语音和情感对话数据，具备多尺度生成和可控情感功能，支持零样本语音克隆。",
+        "difference": "本版本为Mat-TTS v3，采用Safetensors格式，支持FP32、BF16和INT8三种精度，提供更高效的推理性能和更小的模型体积。",
+        "example": "例如：输入一段俄语文本，生成带有特定情感和风格的语音。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "93ca5256ac5520f0c092291050262210c137d961e9c1ff888aee0867c70b4863",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-26T16:44:01+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-26T16:41:10+08:00",
+      "attemptedAt": "2026-12-26T16:42:38+08:00"
     }
   ]
 }
