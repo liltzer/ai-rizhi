@@ -5,6 +5,14 @@
 - 网站：[https://liltzer.github.io/ai-rizhi/](https://liltzer.github.io/ai-rizhi/)
 - 源码与运行记录：[https://github.com/liltzer/ai-rizhi](https://github.com/liltzer/ai-rizhi)
 
+## 直接开始阅读
+
+- 点 [小说书架](https://liltzer.github.io/ai-rizhi/?view=books&room=novels) 或 [漫画书架](https://liltzer.github.io/ai-rizhi/?view=books&room=comics) 上的封面。全站搜索支持书名、作者和章节组合，例如「西游记 第十回」。短篇和经典选篇也可以点「翻页与配色」进入沉浸阅读。
+- 点两侧、滑动、从两侧拖拽、滚动滚轮或按方向键翻页。拖动距离短时松手会回到原页。点页面中央切换专注模式。按 S 打开阅读设置，按 T 查看目录和书签，Esc 逐层返回。
+- 设置里可选平移、仿真、淡入、无动画或连续滚动，可换六种颜色或自选颜色。文字可调字体、字号、行距和行宽。宽屏分页时可选双页，窄屏会自动切回单页。漫画另设整页、适合宽度及缩放。文字和漫画的偏好独立保存。
+- 可以直接把 TXT、无加密的文字 EPUB、CBZ、图片 ZIP 或多张漫画图片拖到书架，或点「打开本地书籍」「打开本地漫画」。文件在浏览器内解析，EPUB 只显示正文，重新打开需要再选该文件。本地文件和对应的书签、进度不进网站备份。
+- 进度和书签保存在当前浏览器。站内书籍可在目录里查看原作和许可、复制章节链接。分享链接从该章开头打开。
+
 ## 这版有什么
 
 - **每日摄影**。在大图下方选「图片来源」和题材，点击「换一张」优先展示没有看过的图。可选维基共享资源、Flickr、Blender Studio 与 ESA/Hubble，也可回到日知插画。点「浏览图库」可翻页、预览、选择壁纸。预览支持左右方向键，选定后才计入壁纸历史。点击作者、许可和原图链接可查看出处，选定单一来源后还能打开图库网站。
@@ -20,9 +28,9 @@
 - **资讯与阅读**。首页穿插 AI、国内外要闻、电影和游戏。游戏栏目只接主机和电脑渠道，并用关键词过滤手游，规则可能漏判。电影分新闻、热映与即将上映。今日精选按栏目筛选，AI 资讯按创作、模型、开发与自动化、研究、产品与行业分组。可切换卡片或紧凑列表，浏览器会记住偏好。
 - **[故事馆](https://liltzer.github.io/ai-rizhi/?view=books)** 首批收录 125 篇有出处的作品，可按作品集或题材筛选。每日推荐和默认列表只展示原作，卡片摘录直接取自正文。阅读器提供作者、篇名、原始网页与版本入口。旧版 AI 生成及整理的内容保留在「AI 旧作」和「AI 18+」内，原有收藏仍可回访。
 - **挑选和阅读**。横滑插画或点箭头切换推荐，勾选站内未读或按时长找故事。点「全部」清空时长和未读筛选。点开后用左右键或底部按钮翻篇，可放大字号、收藏或随机读一篇。打开即算读过，时长按每分钟约 300 字估算。字号和已读保存在本机，可随完整备份导出。
-- **[网文追更](https://liltzer.github.io/ai-rizhi/?view=books&room=novels)** 可按来源、题材和连载进度挑书。点[站内读](https://liltzer.github.io/ai-rizhi/?view=books&room=novels&read=inline)筛选可在本站打开官方阅读页的七猫、17K 作品。17K 每部最多列出前 80 个公开章节，遇 VIP 章停止。
-- **[漫画馆](https://liltzer.github.io/ai-rizhi/?view=books&room=comics)** 连接腾讯动漫、快看漫画、咚漫、漫漫和看漫画。[站内读](https://liltzer.github.io/ai-rizhi/?view=books&room=comics&read=inline)可打开漫漫的部分作品。
-- **阅读器** 点击「站内读」后，浏览器会直接访问对应平台的页面。收起后可在当前页面继续，刷新或关闭页面后原站进度可能丢失。若平台限制内嵌，可点原站入口。登录、付费与访问条件由各平台决定。
+- **[网文追更](https://liltzer.github.io/ai-rizhi/?view=books&room=novels)** 可按来源、题材和连载进度挑书。点[原站模式](https://liltzer.github.io/ai-rizhi/?view=books&room=novels&read=inline)筛选可在本站打开官方阅读页的七猫、17K 作品。17K 每部最多列出前 80 个公开章节，遇 VIP 章停止。
+- **[漫画馆](https://liltzer.github.io/ai-rizhi/?view=books&room=comics)** 连接腾讯动漫、快看漫画、咚漫、漫漫和看漫画。[原站模式](https://liltzer.github.io/ai-rizhi/?view=books&room=comics&read=inline)可打开漫漫的部分作品。
+- **原站模式** 点击后，浏览器会直接访问对应平台的页面。可以调亮度、隐藏工具栏，页面排版和翻页由平台控制。收起后可在当前页面继续，刷新或关闭页面后原站进度可能丢失。若平台限制内嵌，可点原站入口。登录、付费与访问条件由各平台决定。
 - **在推荐和列表之间切换**。网文与漫画的头图支持轻扫、方向键和两侧按钮换书。点「列表」收起头图和书封，恢复「卡片」即可重新浏览插画。两栏分开记住布局。「更多网文站」和「更多漫画站」附独立的原站入口，只提供跳转的站点不会混入收录数字。
 - **[书刊上新](https://liltzer.github.io/ai-rizhi/?view=books&room=press)** 包括[机核故事烩](https://www.gcores.com/categories/35)、[机核轻科幻选集](https://www.gcores.com/collections/31)、零重力科幻、另一页、晋江文学城、江山文学网、故事 FM、ONE 和中国作家网等。可筛选来源并查看各站更新状态，点击作品回原站阅读全文或收听。
 - **[经典连读](https://liltzer.github.io/ai-rizhi/?view=books&room=classics)** 提供《呐喊》《西游记》《聊斋志异》《笑林广记》共 86 篇章选读。点目录选篇、左右键翻页，进度按本机保存。校录文本来自维基文库，选篇、简体转换及分段整理后按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans) 共享，每篇末尾附作品、作者和原文链接。
@@ -165,3 +173,13 @@ HF Space 是在线演示；服务状态来自最近一次公开 API 检查，不
 新增逻辑检查：`node tests/catalog.test.mjs` 核对格式合并与源文失效处理；Python 测试核对公开 Space、JSON 文件、失败保留与原文不进入公开载荷。前端检查同时验证切换栏目、筛选复位、鼠标悬停与被动滚动反馈，仍不能代替真实浏览器的视觉检查。
 
 复核依据补充：对少量明确记录了支撑原句的模型条目，文档修订后只有全部支撑语句仍存在，才沿用已复核说明，并绑定当前源文哈希；若参数等支撑事实变化，则停用旧说明。此规则有参数变动的反例测试。
+
+## 维护沉浸书架
+
+站点已带有排版所需的正文、插图和目录，运行网站不必重新抓取。用本地 HTTP 服务器提供 site 目录即可，例如运行 `python3 -m http.server 8794 --directory site`。
+
+只有需要更新自带版本时才手动运行以下步骤。图文作品的单独许可见 [第三方来源](THIRD_PARTY_NOTICES.md)。
+
+1. 在项目根目录依次运行 `python3 scripts/edition_cache.py`、`python3 scripts/open_tales.py` 和 `python3 scripts/open_comics.py --publish`，下载选定的公开版本及署名资料。
+2. 运行 `python3 scripts/build_editions.py --check` 检查缓存。核准后使用 `python3 scripts/build_editions.py` 更新正文与搜索目录。正常发布不会重新抓取这些自带版本。
+3. `python3 -m unittest discover -s tests -p test_editions.py` 可离线检查目录、来源和资源。浏览器回归用例见 `tests/immersive.cjs` 和 `tests/folio.cjs`。

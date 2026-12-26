@@ -91,6 +91,22 @@ window.RizhiFolio = (() => {
   const outside = make('a', 'folio-out', '去原站 ↗');
   outside.target = '_blank';
   outside.rel = 'noopener noreferrer';
+  const focus = button('专注', 'folio-focus', () => setFocused(!dialog.classList.contains('folio-focused')));
+  focus.setAttribute('aria-pressed', 'false');
+  focus.title = '隐藏原站阅读工具栏';
+  function setFocused(value) {
+    dialog.classList.toggle('folio-focused', value);
+    focus.setAttribute('aria-pressed', String(value));
+    focus.textContent = value ? '显示工具' : '专注';
+    focus.title = value ? '显示原站阅读工具栏' : '隐藏原站阅读工具栏';
+  }
+  dialog.addEventListener('cancel', (e) => {
+    if (dialog.classList.contains('folio-focused')) {
+      e.preventDefault();
+      setFocused(false);
+    }
+  });
+  dialog.addEventListener('close', () => setFocused(false));
   const hide = button('收起', 'folio-hide', () => dialog.close());
   hide.title = '在本页保留阅读窗口，切换作品后关闭';
   const close = button('✕', 'folio-close', () => {
@@ -110,14 +126,38 @@ window.RizhiFolio = (() => {
   jump.onchange = () => {
     if (openPage && jump.value) open(openPage.row, true, jump.value);
   };
-  status.append(jump, note, retry);
   const canvas = make('div', 'folio-window');
-  head.append(label, outside, hide, close);
+  const dimmer = make('label', 'folio-light', '亮度');
+  const level = make('input', '');
+  level.type = 'range';
+  level.setAttribute('aria-label', '原站阅读亮度');
+  level.min = '50';
+  level.max = '100';
+  level.step = '5';
+  level.value = '100';
+  try {
+    const saved = Number(localStorage.getItem('rizhi-folio-brightness'));
+    if (saved >= 50 && saved <= 100) level.value = String(saved);
+  } catch {}
+  const setLight = () => {
+    canvas.style.filter = level.value === '100' ? 'none' : 'brightness(' + level.value + '%)';
+    level.setAttribute('aria-valuetext', level.value + '%');
+  };
+  setLight();
+  level.oninput = setLight;
+  level.onchange = () => {
+    try {
+      localStorage.setItem('rizhi-folio-brightness', level.value);
+    } catch {}
+  };
+  dimmer.append(level);
+  status.append(jump, note, dimmer, retry);
+  head.append(label, outside, focus, hide, close);
   dialog.append(head, canvas, status);
   document.body.append(dialog);
   function renew() {
     for (const b of document.querySelectorAll('button[data-folio]')) {
-      b.textContent = openPage?.row.id === b.dataset.folio ? '接着读' : '站内读';
+      b.textContent = openPage?.row.id === b.dataset.folio ? '接着读' : '原站模式';
     }
     for (const strip of document.querySelectorAll('.folio-pickup')) {
       strip.hidden = !openPage || String(!!openPage.row.comic) !== strip.dataset.comic;
@@ -145,16 +185,16 @@ window.RizhiFolio = (() => {
       jump.value = '';
     }
     title.textContent = row.title;
-    source.textContent = target.source + ' · 官方阅读页';
+    source.textContent = target.source + ' · 原站模式';
     outside.href = row.sources[0].url;
-    note.textContent = '正在打开原站，空白或需登录时可前往原站。';
+    note.textContent = '正在打开原站…';
     const frame = make('iframe', 'folio-frame');
     if (target.name) frame.name = target.name;
     frame.referrerPolicy = 'no-referrer';
     frame.setAttribute('sandbox', 'allow-scripts allow-same-origin');
     frame.title = target.source + '《' + row.title + '》';
     frame.onload = () => {
-      if (frame.isConnected) note.textContent = '收起可留在当前页。空白或需登录时，请去原站。';
+      if (frame.isConnected) note.textContent = '原站排版，遇到空白或登录提示可点「去原站」。';
     };
     frame.src = target.href;
     canvas.replaceChildren(frame);
@@ -172,11 +212,11 @@ window.RizhiFolio = (() => {
   function launch(row, cls = 'folio-go') {
     const target = entry(row);
     if (!target) return;
-    const b = button(openPage?.row.id === row.id ? '接着读' : '站内读', cls, () => open(row));
+    const b = button(openPage?.row.id === row.id ? '接着读' : '原站模式', cls, () => open(row));
     b.title = '在这里打开' + target.source + '的阅读页';
     b.dataset.folio = row.id;
     b.setAttribute('aria-haspopup', 'dialog');
-    b.setAttribute('aria-label', '站内读《' + row.title + '》');
+    b.setAttribute('aria-label', '在日知使用原站模式读《' + row.title + '》');
     return b;
   }
   function append(root, row) {

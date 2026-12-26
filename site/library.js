@@ -203,6 +203,7 @@
       comics.load();
     }
     nav.hidden = !active;
+    window.RizhiReader?.shelf(active ? room : '', q);
     get('reading').dataset.room = active ? room : '';
     panel.hidden = !active || room === 'short';
     finder.hidden = panel.hidden;
@@ -372,7 +373,7 @@
     const matches = filtered.filter(
       (a) =>
         (!kind || a.category === kind) &&
-        [a.title, a.summary, a.company, a.author, a.category].join(' ').toLowerCase().includes(search),
+        window.RizhiSearch.match(window.RizhiSearch.fields(a),search),
     );
     const grid = el('div', null, 'press-grid');
     const list = publisher ? matches : mix(matches);
@@ -492,8 +493,10 @@
       const title = el('h3', book.title);
       text.append(el('small', book.genre + '　·　选收 ' + count + ' 篇章'), title, el('p', book.summary));
       const actions = el('div', null, 'volume-actions');
+      const expanded = () => window.RizhiReader.classic(book, search && found >= 0 ? found : undefined);
       actions.append(
-        btn(markFor(book) && index === chapterIndex(book) ? '接着读 →' : '开始读 →', start, 'volume-start'),
+        btn('沉浸读', expanded, 'volume-immersive'),
+        btn(markFor(book) && index === chapterIndex(book) ? '接着读' : '速览', start, 'volume-start'),
         btn('目录', () => contents(book), 'volume-contents'),
       );
       text.append(
@@ -570,6 +573,11 @@
         'chapter-menu',
       ),
     );
+    if (window.RizhiReader) {
+      get('volume-heading').append(btn('翻页与配色', () =>
+        window.RizhiReader.classic(book, index, vol.scrollTop / Math.max(1, vol.scrollHeight - vol.clientHeight), true),
+      'read-expanded'));
+    }
     const body = el('div', null, 'chapter-body');
     body.append(el('small', book.author + '　/　' + book.genre), el('h2', chapter.title));
     for (const line of chapter.text.split(/\n+/)) {
@@ -644,6 +652,10 @@
   });
   window.addEventListener('pagehide', savePlace);
   window.RizhiLibrary = {
+    async searchable() {
+      await Promise.all([load(), novels.load(), comics.load()]);
+      return [...novels.rows(), ...comics.rows(), ...entries];
+    },
     current: (a) => (a.comic ? comics : novels)?.current(a) || a,
     init,
     load,

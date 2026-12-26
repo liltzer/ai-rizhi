@@ -611,6 +611,10 @@
     }
     update();
     bar.append(node('small', '', r.author || 'AI 旧作'), smaller, larger, favorite);
+    if (window.RizhiReader && r.author) {
+      bar.append(button('翻页与配色', () => window.RizhiReader.story(r,
+        dialog.scrollTop / Math.max(1, dialog.scrollHeight - dialog.clientHeight), true), 'read-expanded'));
+    }
     const chapter = node('div', 'reader-text');
     const headline = node('h2', '', r.title);
     headline.tabIndex = -1;

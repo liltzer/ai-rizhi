@@ -6,7 +6,9 @@ from urllib.request import Request, urlopen
 from core import clean
 
 BASE = 'https://www.qimao.com'
-GENRES = {'204': '悬疑奇闻', '64': '科幻', '200': '游戏竞技', '205': '武侠仙侠'}
+GENRES = {'204': '悬疑奇闻', '64': '科幻', '200': '游戏竞技', '205': '武侠仙侠',
+          '202': '玄幻奇幻', '56': '历史', '207': '二次元', '203': '都市',
+          '306': '现实题材', '60': '军事', '206': '体育'}
 SOURCES = [
     ('七猫·男生大热', BASE + '/paihang/'),
     ('七猫·女生大热', BASE + '/paihang/girl/hot/date/'),

@@ -814,9 +814,7 @@ function render() {
     (a) =>
       (!selected || view !== 'archive' || a.eventDate === selected) &&
       (cat === '全部' || a.category === cat) &&
-      (!q ||
-        JSON.stringify(a).toLowerCase().includes(q) ||
-        (a.kind === 'model' && JSON.stringify(modelSummary(a)).toLowerCase().includes(q))),
+      window.RizhiSearch.contains(a, q),
   );
   if (view === 'discover') {
     pool = filterShelf($('#resource-sort').value === 'curated' ? window.RizhiCatalog.group(pool) : pool, q);
@@ -1078,6 +1076,10 @@ function render() {
       if (!event.target.closest('button,a,input,select') && !window.getSelection()?.toString())
         openArticle(a);
     });
+    if (i === 0 && !q && !a.isResource && !books.story(a) && !a.releaseDate && ['all','ai','films','games','world'].includes(view)) {
+      card.classList.add('lead-story');
+      window.RizhiDesk?.feature(card, text.title);
+    }
     list.append(card);
   });
   $('#articles').replaceChildren(list);
@@ -1970,6 +1972,7 @@ $('#export').onclick = () => {
       daily: window.RizhiDay.backup(),
       books: books.backup(),
       chapters: newsroom.backup(),
+      reader: window.RizhiReader?.backup(),
       saved: [...saved],
       exportedAt: new Date().toISOString(),
     },
@@ -1998,6 +2001,7 @@ $('#import').onchange = async (ev) => {
     localArticles = [...m.values()];
     books.restore(b.books);
     newsroom.restore(b.chapters);
+    window.RizhiReader?.restore(b.reader);
     window.RizhiDay.restore(b.daily);
     for (const id of b.saved || b.bookmarks || []) if (typeof id === 'string') saved.add(id);
     persist();
@@ -2152,7 +2156,10 @@ load().then(() => {
       if (['GitHub', 'Hugging Face'].includes(params.get('platform'))) selectPlatform(params.get('platform'));
       if (charts.supported(params.get('rank'))) selectRank(params.get('rank'));
     }
-    if (initialGuide === 'books') newsroom.go(new URLSearchParams(location.search).get('room'));
+    if (initialGuide === 'books') {
+      newsroom.go(new URLSearchParams(location.search).get('room'));
+      if (!location.hash) window.RizhiReader?.openLink();
+    }
     const requested = new URLSearchParams(location.search).get('genre');
     if (initialGuide === 'books' && books.genres.includes(requested) && requested !== books.adult) {
       sectionFilter = requested;

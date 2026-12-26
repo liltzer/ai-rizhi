@@ -1,7 +1,7 @@
 /* A common masthead and two reading modes for the periodicals and classics. */
 #reading:is([data-room='novels'], [data-room='comics'], [data-room='press'], [data-room='classics'])
   .feed
-  > :not(#library-nav, #library-panel),
+  > :not(#library-nav, #native-shelf, #library-panel),
 #reading:not([data-section='books']) #shelf-stage,
 #shelf-stage:has(#book-feature[hidden]) {
   display: none !important;

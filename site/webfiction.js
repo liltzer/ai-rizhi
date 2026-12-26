@@ -39,14 +39,14 @@ window.RizhiNovels = ({
   const genres = comic
     ? [
         ['冒险热血', /冒险|热血|动作|战斗|格斗|武侠/],
-        ['玄幻奇幻', /奇幻|玄幻|仙侠|魔幻|异能|修真|魔法|异世/],
+        ['玄幻奇幻', /奇幻|玄幻|仙侠|魔幻|异能|修真|魔法|异世|西幻/],
         ['恋爱', /爱情|言情|甜宠|恋爱|恋情|情感|浪漫/],
         ['悬疑推理', /悬疑|恐怖|惊悚|推理|灵异/],
         ['校园青春', /校园|青春/],
-        ['都市日常', /日常|都市|现代|生活|治愈|职场/],
+        ['都市日常', /日常|都市|现代|生活|治愈|职场|暖萌/],
         ['搞笑', /搞笑|喜剧|幽默/],
         ['科幻游戏', /科幻|游戏|电竞|末日|末世/],
-        ['古风穿越', /古风|历史|穿越|宫廷|古代/],
+        ['古风穿越', /古风|历史|穿越|宫廷|古代|重生/],
         ['其他', /.*/],
       ]
     : [
@@ -56,7 +56,8 @@ window.RizhiNovels = ({
         ['悬疑', /悬疑|奇闻|灵异/, '恐怖小说'],
         ['科幻末世', /科幻|末世/, '逸闻趣事'],
         ['言情', /言情|爱情|古代|婚恋|甜宠|青春|现言|古言/, '小说'],
-        ['历史', /历史|军事/, '笑话'],
+        ['历史军事', /历史|军事/, '笑话'],
+        ['体育竞技', /体育/, '治愈短篇'],
         ['游戏电竞', /游戏|电竞/, '悬疑推理'],
         ['无限流', /无限流|诸天/, '恐怖小说'],
         ['同人', /同人|二次元/, '小说'],
@@ -373,10 +374,7 @@ window.RizhiNovels = ({
     const hits = base.filter(
       (a) =>
         (!genre || genre === a.category) &&
-        [a.title, a.author, a.tag, a.category, a.summary, a.company, a.searchable]
-          .join(' ')
-          .toLowerCase()
-          .includes(query),
+        window.RizhiSearch.match(window.RizhiSearch.fields(a),query),
     );
     const all = unique(source ? hits : mix(hits));
     const inside = all.filter((a) => folio.entry(a));
@@ -387,7 +385,7 @@ window.RizhiNovels = ({
     tabs.setAttribute('aria-label', '阅读方式');
     for (const [key, label] of [
       [false, '全部作品'],
-      [true, '站内读 · ' + inside.length],
+      [true, '原站模式 · ' + inside.length],
     ]) {
       const action = btn(label, () => {
         if (inSite === key) return;
@@ -402,7 +400,7 @@ window.RizhiNovels = ({
     bar.append(
       tabs,
       folio.pickup(comic),
-      el('small', comic ? '漫漫漫画提供站内阅读' : '七猫、17K 提供站内阅读'),
+      el('small', comic ? '漫漫官方阅读页 · 按原站排版' : '七猫、17K 官方阅读页 · 按原站排版'),
     );
     const caption = el('div', null, 'library-caption web-caption');
     const fresh = when(
@@ -543,5 +541,6 @@ window.RizhiNovels = ({
     reset,
     current: (a) => (a.webNovel ? byId.get(a.id) || a : a),
     sources: () => sources,
+    rows: () => unique(entries),
   };
 };

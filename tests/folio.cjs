@@ -69,6 +69,18 @@ base.searchParams.set('read', 'inline');
             await $('.web-card .web-foot a').getAttribute('href'),
           );
           assert.ok(await $('.folio-reader').evaluate((d) => d.clientWidth + 1 >= d.scrollWidth));
+          assert.equal(await $('.folio-reader').evaluate((d) => d.offsetHeight), 850);
+          await $('.folio-light input').fill('75');
+          assert.equal(
+            await $('.folio-window').evaluate((d) => getComputedStyle(d).filter),
+            'brightness(0.75)',
+          );
+          const before = (await $('.folio-frame').boundingBox()).height;
+          await tap('.folio-focus');
+          assert((await $('.folio-frame').boundingBox()).height > before);
+          assert.equal(await $('.folio-hint').isVisible(), false);
+          await tap('.folio-focus');
+          assert.equal(await $('.folio-hint').isVisible(), true);
           const menu = $('.folio-jump');
           if (await menu.isVisible()) {
             const next = await $('.folio-jump option:nth-child(3)').getAttribute('value');

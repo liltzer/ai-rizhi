@@ -19,7 +19,11 @@ SOURCES = [
     ('漫漫·悬疑', _MAN + '15.html'),
     ('漫漫·搞笑', _MAN + '6.html'),
     ('看漫画·人气', _KAN),
-]
+] + [('漫漫·' + genre, _MAN + code + '.html') for code, genre in (
+    ('29', '奇幻'), ('7', '古风'), ('17', '热血'), ('12', '日常'),
+    ('26', '穿越'), ('10', '暖萌'), ('16', '仙侠'), ('18', '都市'),
+    ('4', '恋爱'), ('19', '恐怖'), ('28', '重生'), ('24', '西幻'),
+)]
 
 # Reading notes for titles currently on the lists. Selection and order stay with the publisher.
 _NOTES = {
