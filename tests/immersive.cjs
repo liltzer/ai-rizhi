@@ -91,6 +91,19 @@ function site(args) {
           await sleepTurn();
           assert.equal(Number((await txt('.rd-pos')).split('/')[0]), expected);
         }
+        // Focus mode and a succession of reflows must not move the reader backwards.
+        const before = await txt('.rd-pos');
+        await page.waitForTimeout(400);
+        const focusPoint = [bounds.x + bounds.width / 2, y];
+        await page.mouse.click(...focusPoint);
+        await page.waitForSelector('#ink-reader.rd-focus');
+        await page.mouse.click(...focusPoint);
+        await page.waitForSelector('#ink-reader.rd-focus', { state: 'detached' });
+        assert.equal(await txt('.rd-pos'), before, 'toolbar round trip');
+        await click('.rd-prefs');
+        for (const n of ['25', '29', '18', '21']) await $('.rd-slider input[aria-label=字号]').fill(n);
+        await key('Escape');
+        assert.equal(await txt('.rd-pos'), before, 'font size round trip');
         await key('End');
         assert(
           await $('.rd-view').evaluate((e) => Math.abs(e.scrollWidth - e.scrollLeft - e.clientWidth) <= 1),

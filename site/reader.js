@@ -520,9 +520,14 @@
     }
     view.scrollTo(0, 0);
   }
-  // Track a real paragraph and text offset so a font or orientation change keeps the same passage.
+  // Keep the same passage across a series of layout changes. Remeasuring the
+  // first line of every newly sized page progressively walks back in the book.
+  // Only explicit navigation (or an actual scroll) replaces this anchor.
+  let pinnedPoint = null,
+    pinnedTop = 0;
   function anchor() {
     if (!book || !geometry) return null;
+    if (pinnedPoint && (!isScroll() || Math.abs(view.scrollTop - pinnedTop) < 1)) return pinnedPoint;
     if (comic) return { page: leaf, t: comicScrollFraction() };
     const bounds = view.getBoundingClientRect(),
       scale = isScroll();
@@ -638,24 +643,29 @@
         where = bound((top + frame.clientHeight * (at.t || 0)) / Math.max(1, view.scrollHeight - height));
       } else where = i / Math.max(1, total - 1);
     } else if (at) where = anchorRatio(at) ?? where;
-    seek(where);
+    seek(where, at);
   }
-  function seek(to) {
+  function seek(to, point = null) {
     if (!book || !geometry) return;
+    pinnedPoint = null;
     ratio = bound(to);
     if (isScroll()) {
       view.scrollTop = ratio * Math.max(0, view.scrollHeight - view.clientHeight);
+      pinnedPoint = point;
+      pinnedTop = view.scrollTop;
       scrollPosition();
     } else {
       leaf = Math.round(ratio * (total - 1));
       if (comic) showImage(leaf);
       else view.scrollLeft = leaf * geometry.stride;
       ratio = leaf / Math.max(1, total - 1);
+      pinnedPoint = point || anchor();
       report();
     }
   }
   function scrollPosition() {
     if (!geometry || !book || !isScroll()) return;
+    if (Math.abs(view.scrollTop - pinnedTop) >= 1) pinnedPoint = null;
     const height = view.clientHeight;
     ratio = bound(view.scrollTop / Math.max(1, view.scrollHeight - height));
     if (comic) {
@@ -792,8 +802,8 @@
     if (currentSlide?.from) {
       const old = currentSlide.from;
       finishSlide();
-      if (old.chapter === section) seek(old.ratio);
-      else jump(old.chapter, old.ratio);
+      if (old.chapter === section) seek(old.ratio, old.point);
+      else jump(old.chapter, old.ratio, old.point);
     }
     if (direction < 0 ? prev.disabled : next.disabled) {
       tell(direction < 0 ? '已经在开头了' : '已经读完了');
@@ -832,14 +842,20 @@
       return;
     clearTimeout(resizeTimer);
     const last = positions[book.id],
-      at = last?.index === section && Math.abs(last.ratio - ratio) < 0.002 ? last.location : null;
+      at =
+        pinnedPoint ??
+        (last?.index === section && Math.abs(last.ratio - ratio) < 0.002 ? last.location : null);
     resizeTimer = setTimeout(() => layout(ratio, at), 80);
   });
   watch.observe(view);
   wide.addEventListener('change', () => {
     if (book && geometry && dlg.open && dlg.dataset.spread === 'double') {
       const last = positions[book.id];
-      layout(ratio, last?.index === section && Math.abs(last.ratio - ratio) < 0.002 ? last.location : null);
+      layout(
+        ratio,
+        pinnedPoint ??
+          (last?.index === section && Math.abs(last.ratio - ratio) < 0.002 ? last.location : null),
+      );
     }
   });
   // Keep native vertical scrolling, text selection and zoom. In a paginated
@@ -868,8 +884,8 @@
       const restore = () => {
         if (currentSlide !== s) return;
         finishSlide();
-        if (old.chapter === section) seek(old.ratio);
-        else jump(old.chapter, old.ratio);
+        if (old.chapter === section) seek(old.ratio, old.point);
+        else jump(old.chapter, old.ratio, old.point);
       };
       if (s.fraction < 0.015) {
         restore();
@@ -913,7 +929,7 @@
           view.setPointerCapture(e.pointerId);
         } catch {}
       if (cfg.mode === 'snap' || noMotion()) return;
-      const from = { chapter: section, ratio };
+      const from = { chapter: section, ratio, point: pinnedPoint };
       step(start.dir, true);
       if (!currentSlide) return;
       start.sheet = currentSlide;
@@ -1005,9 +1021,24 @@
     else if (e.key.toLowerCase() === 's') panel('prefs');
   });
   function markIndex() {
-    return (marks[book.id] || []).findIndex(
-      (m) => m.i === section && Math.abs(m.r - ratio) < (isScroll() ? 0.012 : 0.49 / Math.max(1, total - 1)),
-    );
+    return (marks[book.id] || []).findIndex((m) => {
+      if (m.i !== section) return false;
+      if (pinnedPoint && m.location) {
+        if (
+          comic &&
+          pinnedPoint.page === m.location.page &&
+          (!isScroll() || Math.abs(pinnedPoint.t - m.location.t) < 0.01)
+        )
+          return true;
+        if (!comic && pinnedPoint.para === m.location.para && pinnedPoint.letter === m.location.letter)
+          return true;
+      }
+      if (!isScroll() && m.location) {
+        if (comic) return m.location.page === leaf;
+        return total === 1 || Math.round((anchorRatio(m.location) ?? m.r) * (total - 1)) === leaf;
+      }
+      return Math.abs(m.r - ratio) < (isScroll() ? 0.012 : 0.49 / Math.max(1, total - 1));
+    });
   }
   function toggleMark() {
     const i = markIndex(),
