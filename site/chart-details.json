@@ -597,7 +597,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T16:00:47+08:00"
+      "cardCheckedAt": "2026-12-27T07:46:11+08:00"
     },
     {
       "id": "hf-198df6d678d3ef3015694168",
@@ -682,7 +682,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:28+08:00"
+      "cardCheckedAt": "2026-12-27T07:46:11+08:00"
     },
     {
       "id": "hf-b2c4d45b1701af2203b76ec3",
@@ -1873,35 +1873,22 @@
           "value": "worldverse"
         }
       ],
+      "profile": {
+        "plain": "构建虚拟世界",
+        "sample": "给它一个场景描述，得到一个连贯的虚拟环境。",
+        "purpose": "创建沉浸式虚拟场景",
+        "summary": "WorldVerse 是一个视频扩散模型，能够根据文本描述生成连贯的虚拟场景，并支持多视角切换和一致的跨视角合成。它适用于需要构建沉浸式虚拟环境的场景，如游戏开发、虚拟现实和影视制作。",
+        "difference": "该版本基于 Wan2.1-I2V-14B-720P 模型，采用 Safetensors 格式，适配 diffusers 框架，适用于视频生成和场景构建任务。",
+        "example": "例如：输入一个森林场景描述，生成一个连贯的虚拟森林环境。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "e8e6cff13c0e87736be4512f395eb1334282fd13676ca1b7a30795c8e7144c37",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-27T07:48:25+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T03:47:24+08:00"
-    },
-    {
-      "id": "hf-12e444d15bda4f07ce594b36",
-      "originalTitle": "amx-community/TinyASR-GGUF",
-      "lastActivityAt": "2026-12-26T10:26:50.000Z",
-      "cardHash": "1a86ce836de7c27431673850b27c6a91504805df6d69f0d5fa2bb8c0775936c1",
-      "cardSha": "eb67b527357d1bf5b5c3713836cfeb913faf03fd",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "audio.cpp"
-        },
-        {
-          "label": "标注语言",
-          "value": "ar / az / cs / de / en / es / fa / fr"
-        },
-        {
-          "label": "基于模型",
-          "value": "TelegramMessenger/TinyASR"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T03:47:24+08:00"
+      "cardCheckedAt": "2026-12-27T07:46:11+08:00",
+      "attemptedAt": "2026-12-27T07:47:40+08:00"
     },
     {
       "id": "hf-1aa3312e0bcf3cef481cc376",
@@ -1925,6 +1912,47 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-27T03:47:24+08:00"
+    },
+    {
+      "id": "hf-935603e6a889c1f075117c4f",
+      "originalTitle": "OrionCAF/voxtream3-tr-release",
+      "lastActivityAt": "2026-12-26T08:33:55.000Z",
+      "cardHash": "0820a5d6ca51af40d46832c525444ac71d669354aa2d7d7f0d33f7b473abc7e2",
+      "cardSha": "bf8e8770bb680c6cc85b4052dab4674711c21426",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "472.7M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "tr"
+        },
+        {
+          "label": "基于模型",
+          "value": "herimor/voxtream3"
+        }
+      ],
+      "profile": {
+        "plain": "生成土耳其语语音",
+        "sample": "给它土耳其语句子，得到对应的语音文件",
+        "purpose": "土耳其语文本转语音",
+        "summary": "该模型基于VoXtream3，针对土耳其语进行微调，可将土耳其语文本和短语音参考生成24kHz WAV音频。支持在NVIDIA GPU上本地运行，使用Safetensors格式权重，适用于土耳其语语音合成任务。",
+        "difference": "本版本基于VoXtream3模型，针对土耳其语进行微调，使用Safetensors格式权重，支持在NVIDIA GPU上本地运行，需配合语音参考生成音频。",
+        "example": "例如：输入土耳其语句子和语音参考，生成对应的语音文件",
+        "requirements": "需要NVIDIA GPU，安装PyTorch 2.8和CUDA 12.6，需Ubuntu 24.04系统，官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "0820a5d6ca51af40d46832c525444ac71d669354aa2d7d7f0d33f7b473abc7e2",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-27T07:47:40+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T07:46:11+08:00",
+      "attemptedAt": "2026-12-27T07:46:16+08:00"
     }
   ]
 }
