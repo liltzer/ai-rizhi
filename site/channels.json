@@ -1,56 +1,122 @@
 {
-  "generatedAt": "2026-12-27T10:50:12+08:00",
+  "generatedAt": "2026-12-27T18:05:03+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-27T10:50:05+08:00",
+      "checkedAt": "2026-12-27T18:04:51+08:00",
       "ok": true,
-      "count": 29
+      "count": 31
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-27T10:50:07+08:00",
+      "checkedAt": "2026-12-27T18:04:54+08:00",
       "ok": true,
-      "count": 33
+      "count": 35
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-27T10:50:07+08:00",
+      "checkedAt": "2026-12-27T18:04:54+08:00",
       "ok": true,
       "count": 3
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-27T10:50:07+08:00",
+      "checkedAt": "2026-12-27T18:04:54+08:00",
       "ok": true,
-      "count": 37
+      "count": 39
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-27T10:50:12+08:00",
+      "checkedAt": "2026-12-27T18:05:03+08:00",
       "ok": true,
       "count": 1
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-27T10:50:12+08:00",
+      "checkedAt": "2026-12-27T18:05:03+08:00",
       "ok": true,
       "count": 31
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-27T10:50:12+08:00",
+      "checkedAt": "2026-12-27T18:05:03+08:00",
       "ok": true,
       "count": 26
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-27T10:50:12+08:00",
+      "checkedAt": "2026-12-27T18:05:03+08:00",
       "ok": true,
       "count": 31
     }
   ],
   "articles": [
+    {
+      "id": "section-c230f7194c892f89936f0e02",
+      "title": "中央军委表彰全军装备保障先进单位和先进个人",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月27日电 中央军委日前印发《关于表彰全军装备保障先进单位和先进个人的通报》，对10个先进单位、20名先进个人予以表彰。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T17:14:55+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755607.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:52+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ca948509db349801d29d5555",
+      "title": "中国最高法发布案例解决涉商标案件审判争议",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京12月27日电 (记者 张素)中国最高人民法院27日发布商标注册与保护专题指导性案例，旨在解决涉商标案件审判实践中的争议问题。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T13:16:00+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755532.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:52+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-524d5eba19606c77adb6ee32",
+      "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "单边主义和保护主义持续蔓延，地缘冲突外溢效应不断显现，主权债务高企和金融脆弱性相互交织……世界经济面临诸多挑战之际，国际社会迫切期待听到中国声音，看到中国方案。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T11:01:45+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755477.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:53+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-06d8f0d3cc3c8b6a1f94e3de",
       "title": "我国成功发射吉利星座07组卫星",
@@ -134,35 +200,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:05+08:00",
+        "checkedAt": "2026-12-27T18:04:54+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-173696a4fe937a58aa27b6a6",
-      "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "单边主义和保护主义持续蔓延，地缘冲突外溢效应不断显现，主权债务高企和金融脆弱性相互交织……世界经济面临诸多挑战之际，国际社会迫切期待听到中国声音，看到中国方案。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T12:30:48+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755176.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-26T16:32:05+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261225/c8798c298af847db966a6d9286d7b0ee/c.html"
-        }
       }
     },
     {
@@ -182,7 +222,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:05+08:00",
+        "checkedAt": "2026-12-27T18:04:54+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -204,7 +244,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:06+08:00",
+        "checkedAt": "2026-12-27T18:04:54+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -984,6 +1024,50 @@
       }
     },
     {
+      "id": "section-1544e5ba364a430f0f1be3d9",
+      "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社北京12月27日电 综合消息：黎巴嫩真主党支持者26日在该国首都贝鲁特举行抗议活动，封锁通往哈里里国际机场的道路，导致机场宣布27日6时至12时暂停所有进出港航班。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T15:47:35+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:52+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-afcf518aaa078e8146bc93e0",
+      "title": "普京签令，宣布征召28.6万俄公民参军服役",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月27日电 综合俄罗斯媒体报道，俄罗斯总统普京25日签署总统令，宣布征召28.6万俄公民参军服役。该总统令自签署之日起生效，目前已在俄法律信息网站公布。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T13:02:53+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:52+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-e8b95432cd5b4a290ef4bb65",
       "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
       "company": "中国新闻网 · 国际",
@@ -1154,7 +1238,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:05+08:00",
+        "checkedAt": "2026-12-27T18:04:53+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -1360,7 +1444,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:06+08:00",
+        "checkedAt": "2026-12-27T18:04:53+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2304,6 +2388,50 @@
       ]
     },
     {
+      "id": "section-e6220dd259a0e83033392d10",
+      "title": "Valve推出Steamworks快速身份验证 审核时长从数月缩至分钟",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "V社现已为Steamworks开发者平台推出全新身份验证流程，开发者反馈，此前需要数周乃至数月的审核，如今仅需数分钟即可完成。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T16:37:27+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964288.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:57+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-fd85fde506a36c592032fb38",
+      "title": "《暗喻幻想》总监桥野桂称新作尚远 致力进化JRPG品类",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "别指望很快就能听到桥野桂的下一款作品消息——这位主创曾打造《暗喻幻想》，也是现代《女神异闻录》系列的核心开发者。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T11:24:33+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964281.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-27T18:04:58+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-5fc5571dff2bf53d3b1c80b0",
       "title": "分析师称PS6首发价或低于预期 索尼锁定核心玩家",
       "company": "3DM 单机新闻",
@@ -2386,7 +2514,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:09+08:00",
+        "checkedAt": "2026-12-27T18:05:01+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -2562,7 +2690,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:16+08:00",
+        "checkedAt": "2026-12-27T18:05:03+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -4391,23 +4519,6 @@
       "releaseDate": "2026-12-25"
     },
     {
-      "id": "section-1d12ba57e2628479893e4625",
-      "title": "沙丘3",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258445/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-97eb43d7e77a0fc34b2304db",
       "title": "无名之辈：意义非凡",
       "company": "1905 电影网 · 片单",
@@ -4425,18 +4536,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-825d6a55f8724b08b4dae85e",
-      "title": "活久久",
+      "id": "section-1d12ba57e2628479893e4625",
+      "title": "沙丘3",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 陈国辉。乐观开朗的律所女孩许倩（张艺凡 饰）与逗趣幽默的广告公司经理乔一泽（陈立农 饰）在网络因共同爱好结识并陷入爱河。",
+      "summary": "导演 丹尼斯·维伦纽瓦。命运的前方究竟是终点？还是新的起点？站在权力之巅一呼百应，身为帝王的保罗又会在瞬息变换的局势下，做出何种选择？",
       "eventDate": "2026-12-27",
       "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259197/"
+          "url": "https://www.1905.com/mdb/film/2258445/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4459,40 +4570,6 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-fa781f85dec6973bf4ab467e",
-      "title": "见春天",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 邱晧洲。魏清越（陈飞宇 饰）有一个执念，想要找到高中时给他写信的女孩江渡（王影璐 饰），但十八年来江渡却像人间蒸发一样不知所踪。",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259152/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-3eb6b96c9ebdf87c36eb2937",
-      "title": "骗我一辈子",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259434/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-31c8dfc3806a62a23d49181a",
       "title": "愤怒的小鸟3",
       "company": "1905 电影网 · 片单",
@@ -4510,6 +4587,40 @@
       "releaseDate": "2026-12-31"
     },
     {
+      "id": "section-fa781f85dec6973bf4ab467e",
+      "title": "见春天",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邱晧洲。魏清越（陈飞宇 饰）有一个执念，想要找到高中时给他写信的女孩江渡（王影璐 饰），但十八年来江渡却像人间蒸发一样不知所踪。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259152/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-825d6a55f8724b08b4dae85e",
+      "title": "活久久",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 陈国辉。乐观开朗的律所女孩许倩（张艺凡 饰）与逗趣幽默的广告公司经理乔一泽（陈立农 饰）在网络因共同爱好结识并陷入爱河。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259197/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
       "id": "section-5aaee4320ca13e3b88d1d5ae",
       "title": "五月天5525大电影：昨日重现",
       "company": "1905 电影网 · 片单",
@@ -4522,6 +4633,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259432/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-3eb6b96c9ebdf87c36eb2937",
+      "title": "骗我一辈子",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259434/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4561,23 +4689,6 @@
       "releaseDate": "2027-01-01"
     },
     {
-      "id": "section-b04fc0e3a01da7efa3e200f8",
-      "title": "匿名玩家",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259456/"
-        }
-      ],
-      "releaseDate": "2027-01-08"
-    },
-    {
       "id": "section-50cc5f05a9c6c2942fbafe37",
       "title": "明天，会更好",
       "company": "1905 电影网 · 片单",
@@ -4595,21 +4706,21 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-6dbc52c4b148dfbe0e47b4fa",
-      "title": "绿茵追梦者",
+      "id": "section-b04fc0e3a01da7efa3e200f8",
+      "title": "匿名玩家",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 林树健、许必贤。香港足球超级联赛金狮队深陷降级危机，前路未卜。曾一同追逐足球梦想的阿伟与阿康，在球队重组中重逢。",
+      "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
       "eventDate": "2026-12-27",
       "publishedAt": "2026-12-27T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259457/"
+          "url": "https://www.1905.com/mdb/film/2259456/"
         }
       ],
-      "releaseDate": "2027-01-09"
+      "releaseDate": "2027-01-08"
     },
     {
       "id": "section-0ecd18e290dffdc701fa60b3",
@@ -4624,6 +4735,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259292/"
+        }
+      ],
+      "releaseDate": "2027-01-09"
+    },
+    {
+      "id": "section-6dbc52c4b148dfbe0e47b4fa",
+      "title": "绿茵追梦者",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 林树健、许必贤。香港足球超级联赛金狮队深陷降级危机，前路未卜。曾一同追逐足球梦想的阿伟与阿康，在球队重组中重逢。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259457/"
         }
       ],
       "releaseDate": "2027-01-09"
@@ -5882,40 +6010,44 @@
         "date": 7
       }
     },
-    "中国新闻网 · 国际": {
-      "examined": 52,
-      "kept": 33,
-      "reasons": {
-        "low_priority": 15,
-        "reused": 32,
-        "no_second_report": 2,
-        "no_attribution": 2
-      }
-    },
-    "中国新闻网 · 时政": {
-      "examined": 53,
-      "kept": 29,
-      "reasons": {
-        "low_priority": 15,
-        "duplicate": 2,
-        "reused": 28,
-        "no_attribution": 7
-      }
-    },
     "1905 电影网": {
       "examined": 2,
       "kept": 1,
       "reasons": {
+        "reused": 1,
         "no_attribution": 1
       }
     },
+    "中国新闻网 · 国际": {
+      "examined": 53,
+      "kept": 35,
+      "reasons": {
+        "low_priority": 11,
+        "reused": 31,
+        "no_attribution": 3,
+        "no_second_report": 4
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 56,
+      "kept": 31,
+      "reasons": {
+        "low_priority": 13,
+        "reused": 25,
+        "duplicate": 3,
+        "body_mismatch": 2,
+        "unconfirmed_or_promo": 1,
+        "no_attribution": 5,
+        "no_second_report": 1
+      }
+    },
     "3DM 单机新闻": {
-      "examined": 43,
-      "kept": 37,
+      "examined": 44,
+      "kept": 39,
       "reasons": {
         "unconfirmed_or_promo": 2,
-        "reused": 36,
-        "no_attribution": 4
+        "reused": 35,
+        "no_attribution": 3
       }
     }
   }

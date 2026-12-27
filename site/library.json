@@ -1,8 +1,54 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-27T10:50:04+08:00",
+  "exportedAt": "2026-12-27T18:04:49+08:00",
   "articles": [
+    {
+      "id": "rss-7d0dad569e978e7225cf5523",
+      "title": "b13729",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T14:18:44+08:00",
+      "summary": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl ( #34121 ) vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD The IQ2/IQ3 mix in Qwen3.8-27B UD-IQ3_XXS regressed on an RX 6800 XT (RDNA2, RADV). Losses on ffn_down and attn_output outweighed gains on larger matrices. Keep MMVQ for batches and let IQ4_NL use the same selection rule as IQ4_XS on AMD. Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) Website: https://llama.app Attestations: https:",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729"
+        }
+      ],
+      "collectedAt": "2026-12-27T18:04:38+08:00",
+      "checkedAt": "2026-12-27T18:04:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-5104d2961aba350a95e51a22",
+      "title": "b13728",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T12:21:38+08:00",
+      "summary": "SYCL: copy same-device tensors with a plain memcpy ( #35865 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87325233 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728"
+        }
+      ],
+      "collectedAt": "2026-12-27T18:04:38+08:00",
+      "checkedAt": "2026-12-27T18:04:38+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-2398861a6b7004da1c8973d4",
       "title": "b13727",
@@ -232,7 +278,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T16:32:01+08:00",
+        "checkedAt": "2026-12-27T18:04:49+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -40232,8 +40278,8 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-27T10:49:57+08:00",
-      "finishedAt": "2026-12-27T10:50:04+08:00",
+      "startedAt": "2026-12-27T18:04:37+08:00",
+      "finishedAt": "2026-12-27T18:04:49+08:00",
       "added": 2,
       "sourcesOk": 16,
       "sourcesTotal": 16,
@@ -40243,10 +40289,10 @@
       },
       "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2026-12-27T10:50:04+08:00",
-    "lastSuccessfulAt": "2026-12-27T10:50:04+08:00",
+    "lastCheckedAt": "2026-12-27T18:04:49+08:00",
+    "lastSuccessfulAt": "2026-12-27T18:04:49+08:00",
     "latestArticleDate": "2026-12-26",
-    "articles": 1577,
+    "articles": 1579,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40254,7 +40300,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:59+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -40262,7 +40308,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:58+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40270,7 +40316,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:57+08:00"
+        "checkedAt": "2026-12-27T18:04:37+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -40278,7 +40324,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:59+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "Dify 更新",
@@ -40286,7 +40332,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-27T10:50:00+08:00"
+        "checkedAt": "2026-12-27T18:04:39+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40294,7 +40340,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:58+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "Google AI",
@@ -40302,7 +40348,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:57+08:00"
+        "checkedAt": "2026-12-27T18:04:37+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40310,7 +40356,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:57+08:00"
+        "checkedAt": "2026-12-27T18:04:37+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40318,7 +40364,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:57+08:00"
+        "checkedAt": "2026-12-27T18:04:37+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40326,7 +40372,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:57+08:00"
+        "checkedAt": "2026-12-27T18:04:37+08:00"
       },
       {
         "name": "OpenAI",
@@ -40334,7 +40380,7 @@
         "ok": true,
         "count": 7,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:57+08:00"
+        "checkedAt": "2026-12-27T18:04:37+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40342,7 +40388,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:58+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40350,7 +40396,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:59+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "llama.cpp 更新",
@@ -40358,7 +40404,7 @@
         "ok": true,
         "count": 10,
         "added": 2,
-        "checkedAt": "2026-12-27T10:49:58+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40366,7 +40412,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-27T10:49:58+08:00"
+        "checkedAt": "2026-12-27T18:04:38+08:00"
       },
       {
         "name": "量子位",
@@ -40374,10 +40420,10 @@
         "ok": true,
         "count": 16,
         "added": 0,
-        "checkedAt": "2026-12-27T10:50:04+08:00"
+        "checkedAt": "2026-12-27T18:04:49+08:00"
       }
     ],
-    "lastContentAt": "2026-12-27T10:50:04+08:00",
+    "lastContentAt": "2026-12-27T18:04:49+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -40400,6 +40446,14 @@
           "date": 19
         }
       },
+      "Google DeepMind": {
+        "examined": 38,
+        "kept": 0,
+        "reasons": {
+          "date": 37,
+          "date_mismatch": 1
+        }
+      },
       "OpenAI": {
         "examined": 234,
         "kept": 7,
@@ -40409,14 +40463,6 @@
           "redated": 4,
           "page_date": 2,
           "too_large": 1
-        }
-      },
-      "Google DeepMind": {
-        "examined": 38,
-        "kept": 0,
-        "reasons": {
-          "date": 37,
-          "date_mismatch": 1
         }
       },
       "ComfyUI 官方博客": {
@@ -40435,11 +40481,11 @@
         }
       },
       "量子位": {
-        "examined": 24,
+        "examined": 26,
         "kept": 16,
         "reasons": {
-          "reused": 16,
-          "no_attribution": 7,
+          "reused": 15,
+          "no_attribution": 9,
           "unconfirmed_or_promo": 1
         }
       }
@@ -40450,9 +40496,9 @@
       "pending": 0,
       "total": 423,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 1,
+      "doneThisRun": 3,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-27T10:52:04+08:00",
+      "checkedAt": "2026-12-27T18:07:13+08:00",
       "state": "ready"
     }
   }

@@ -1135,43 +1135,6 @@
       "cardCheckedAt": "2026-12-20T03:51:58+08:00"
     },
     {
-      "id": "hf-73133c49c68166aa36d21225",
-      "originalTitle": "WAS/Minimax-h3_Singularity_v3_lora",
-      "lastActivityAt": "2026-12-20T08:37:59.000Z",
-      "cardHash": "c23011dc6c59667d15c558b8b11f90eaa98cb1b6a47ac4e8dafcc3b5317aea26",
-      "cardSha": "ecc94c1e266895c801c6ac4e3c5facd349afd8fc",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "基于模型",
-          "value": "DataifyResearch/Minimax-h3_Singularity_V3 / MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "生成图像",
-        "sample": "给它一个描述，比如‘一个夜晚的森林’，得到一张符合描述的图像。",
-        "purpose": "增强图像生成能力",
-        "summary": "该版本是基于MiniMax H3的LoRA模型，用于增强图像生成能力。它通过调整权重和优化训练方式，提升生成图像的质量和细节。该模型适用于ComfyUI平台，支持加载LoRA进行图像生成任务。",
-        "difference": "本版本为LoRA模型，仅修改部分权重和提示优化器，适用于ComfyUI平台，与基础模型共享部分结构。",
-        "example": "例如：使用该模型生成一个夜晚的森林场景，得到高质量的图像。",
-        "requirements": "需要安装ComfyUI平台，加载LoRA模型文件，使用MiniMax H3基础模型。",
-        "start": "通过ComfyUI平台加载LoRA模型文件，进行图像生成任务。",
-        "cardHash": "c23011dc6c59667d15c558b8b11f90eaa98cb1b6a47ac4e8dafcc3b5317aea26",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-21T02:56:21+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-21T02:54:33+08:00",
-      "attemptedAt": "2026-12-21T02:54:38+08:00"
-    },
-    {
       "id": "hf-6c8848f9652c40d73ce00e9e",
       "originalTitle": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "lastActivityAt": "2026-12-21T09:41:08.000Z",
@@ -1218,25 +1181,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-22T08:36:53+08:00"
-    },
-    {
-      "id": "hf-829fbc76e3f909aa5d5ce2ad",
-      "originalTitle": "TencentARC/GAE-D128-1B",
-      "lastActivityAt": "2026-12-21T12:33:46.000Z",
-      "cardHash": "a572f275591713a733b67fd83445d89342d64acb9431cec2d0bed60559aa4a1a",
-      "cardSha": "bb15439795f9e85a9c0e213fdbae6ead9cb64cf9",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "pytorch"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T04:56:47+08:00"
     },
     {
       "id": "hf-6f30200506c353bee924165b",
@@ -1629,29 +1573,6 @@
       "attemptedAt": "2026-12-26T00:39:47+08:00"
     },
     {
-      "id": "hf-80aaead785912baaf994e3d6",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
-      "lastActivityAt": "2026-12-25T15:10:20.000Z",
-      "cardHash": "b2da12a11ae1065ae95150c1ac7a41e428f1663726115fc3cf683b581d2eb2ea",
-      "cardSha": "73187f0d4471b076a17e82c16d0fbeab9e67fcb0",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T05:38:53+08:00"
-    },
-    {
       "id": "hf-39cb68f982caa2a28c1d1830",
       "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
       "lastActivityAt": "2026-12-25T15:10:33.000Z",
@@ -2026,7 +1947,98 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T10:56:52+08:00"
+      "cardCheckedAt": "2026-12-27T18:16:50+08:00"
+    },
+    {
+      "id": "hf-97ff7edecdfdd026abe353fd",
+      "originalTitle": "Aratako/Drama-3-Japanese-v2",
+      "lastActivityAt": "2026-12-27T02:39:58.000Z",
+      "cardHash": "88d20aff0708183cc2f28ec58218a0886aa7f54314810f29a8350debfb785437",
+      "cardSha": "32612a380cceede02ef940b89c48e32336ac5d40",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "35.90B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "ja"
+        },
+        {
+          "label": "基于模型",
+          "value": "fishaudio/drama-3"
+        },
+        {
+          "label": "架构标记",
+          "value": "fish_omni"
+        }
+      ],
+      "profile": {
+        "plain": "生成日语音频",
+        "sample": "给它日文文本和语音描述，得到符合描述的日语音频",
+        "purpose": "生成符合描述的日语音频",
+        "summary": "该模型基于Fish Audio Drama 3，专门用于生成日语音频。支持根据文本生成语音，或根据参考语音进行语音克隆，还可通过风格描述控制语音的语气和节奏。模型使用Safetensors格式，基于日本语音数据训练，适用于日语文本生成语音的场景。",
+        "difference": "本版本将单个描述拆分为语音描述和风格描述，支持更精细的控制。同时，模型基于2026-10-29版本的Drama 3进行微调，并使用了与Irodori-TTS-v5-Small相同的日本语音数据进行训练。",
+        "example": "例如：输入日文文本和语音描述，生成符合描述的日语音频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "88d20aff0708183cc2f28ec58218a0886aa7f54314810f29a8350debfb785437",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-27T18:19:04+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T18:16:49+08:00",
+      "attemptedAt": "2026-12-27T18:16:55+08:00"
+    },
+    {
+      "id": "hf-945a176ae0c351e74af325b9",
+      "originalTitle": "MatatabiAI/ideogram-4.6-schematic-lora",
+      "lastActivityAt": "2026-12-26T22:52:41.000Z",
+      "cardHash": "bd1300f5cfe38c78037776e7b84d21fd10319efb27e8362900f5f7113aba059f",
+      "cardSha": "2431033df37a7e2e84f1f2003d55aab5304dc676",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "ideogram-ai/Ideogram-4.6-dev"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T18:16:49+08:00"
+    },
+    {
+      "id": "hf-16ca2b5e4a43a5ad88945637",
+      "originalTitle": "viswamaicoe/ltx-2.5-slim-video",
+      "lastActivityAt": "2026-12-25T12:10:54.000Z",
+      "cardHash": "4f7674336ee9e875274b701cc3aaa7e8e64db7fc5726ecdf6446653916956f50",
+      "cardSha": "457e1eb98891db12487b0abe923fa3dc0c993cd9",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "Lightricks/LTX-2.5"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T18:16:49+08:00"
     }
   ]
 }
