@@ -596,8 +596,22 @@
           "value": "sam3_video"
         }
       ],
+      "profile": {
+        "plain": "识别和分割图像中的物体",
+        "sample": "给定一张包含多个动物的图片，输入‘猫’，得到所有猫的分割掩码和位置信息",
+        "purpose": "用于视频和图像中的物体识别与分割",
+        "summary": "SAM3 是一个用于视频和图像中物体识别与分割的统一基础模型。它支持通过文本或视觉提示（如点、框、掩码）检测和分割物体。相比前代模型，SAM3 能处理更广泛的开放词汇提示，并在新的 SA-CO 检验集上达到 75-80% 的人类水平表现。",
+        "difference": "本版本支持视频和图像的处理，且能够通过文本短语或示例进行穷尽分割，适用于更广泛的开放词汇提示。",
+        "example": "例如：输入一张包含多个动物的图片，使用‘猫’作为文本提示，得到所有猫的分割掩码和位置信息。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "59cc66b43fb6f6524fe6bc920287ae69cdac61acb7a61356091738e90f890c02",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-27T10:59:10+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T07:46:11+08:00"
+      "cardCheckedAt": "2026-12-27T10:56:52+08:00",
+      "attemptedAt": "2026-12-27T10:58:01+08:00"
     },
     {
       "id": "hf-198df6d678d3ef3015694168",
@@ -681,8 +695,22 @@
           "value": "bert"
         }
       ],
+      "profile": {
+        "plain": "理解文字含义",
+        "sample": "给它一段英文文章，得到其中关键名词的解释。",
+        "purpose": "辅助理解英文文本",
+        "summary": "该模型用于理解英文文本的含义，通过预训练学习语言模式，可提取文本特征用于后续任务。它支持掩码语言建模和下一句预测，主要用途是微调以完成特定任务，如分类或问答。模型不适用于生成文本，如需生成文本应选择其他模型。",
+        "difference": "本版本为基础模型，未进行任何参数调整或优化，保留原始结构和训练数据，适用于直接进行下游任务微调或基础语言理解任务。",
+        "example": "例如：输入一段英文文章，模型可以识别其中的关键名词并提供解释。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "9187b6018ea0010d884e78e098e328faa1b88b301570d0cce606bb35e4067e17",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-27T10:58:01+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T07:46:11+08:00"
+      "cardCheckedAt": "2026-12-27T10:56:52+08:00",
+      "attemptedAt": "2026-12-27T10:56:56+08:00"
     },
     {
       "id": "hf-b2c4d45b1701af2203b76ec3",
@@ -1953,6 +1981,52 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-27T07:46:11+08:00",
       "attemptedAt": "2026-12-27T07:46:16+08:00"
+    },
+    {
+      "id": "hf-12e444d15bda4f07ce594b36",
+      "originalTitle": "amx-community/TinyASR-GGUF",
+      "lastActivityAt": "2026-12-26T23:17:37.000Z",
+      "cardHash": "47ddf4a2869ece4bf858068df168ceafa4b18327948e7bbd3418ad2913893212",
+      "cardSha": "56a6230b4e486b5cd00caff028644a8051bc3992",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "audio.cpp"
+        },
+        {
+          "label": "标注语言",
+          "value": "ar / az / cs / de / en / es / fa / fr"
+        },
+        {
+          "label": "基于模型",
+          "value": "TelegramMessenger/TinyASR"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T10:56:52+08:00"
+    },
+    {
+      "id": "hf-50850eb2740230f71c88884b",
+      "originalTitle": "pyannote/speaker-diarization-community-1",
+      "lastActivityAt": "2025-09-29T08:43:24.000Z",
+      "cardHash": "72a9dbb2ce94e95ad32fbbd1c8eb0f7106e6c2ea4f58d244c7b3c2df360239b3",
+      "cardSha": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "PyTorch BIN"
+        },
+        {
+          "label": "适配框架",
+          "value": "pyannote-audio"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-27T10:56:52+08:00"
     }
   ]
 }
