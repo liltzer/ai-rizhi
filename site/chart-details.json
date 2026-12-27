@@ -435,8 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T03:47:24+08:00",
-      "attemptedAt": "2026-12-27T03:47:28+08:00"
+      "cardCheckedAt": "2026-12-28T05:32:22+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -2041,8 +2040,22 @@
           "value": "en"
         }
       ],
+      "profile": {
+        "plain": "生成语音",
+        "sample": "给它一段英文文本，得到一段自然的语音输出",
+        "purpose": "生成英文语音",
+        "summary": "Yuzu-TTS Mini 是一个小型文本转语音模型，能生成24kHz的单声道英文语音。它需要文本输入，无需参考录音，模型文件小于9MB。该模型在CPU上运行，生成的语音有轻微的杂音，尤其在高音调时更明显。",
+        "difference": "该版本使用自定义PyTorch架构，不包含Transformers管道适配器，配套文件包括推理代码、权重、发音词典和示例。",
+        "example": "例如：给它一段英文文本，生成对应的语音输出",
+        "requirements": "需要Python 3.12环境，PyTorch，NumPy，以及配套的词典文件。",
+        "start": "解压ZIP文件，打开终端，运行`python yuzu_tts.py`",
+        "cardHash": "bbb3e745a5cd6c054078c55ef0956905fd3d6d82ac2457174c8e68fe7953c647",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-28T05:34:10+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T01:05:56+08:00"
+      "cardCheckedAt": "2026-12-28T05:32:22+08:00",
+      "attemptedAt": "2026-12-28T05:32:28+08:00"
     },
     {
       "id": "hf-69da011d21e1bea087d3f64d",
@@ -2069,7 +2082,30 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T01:05:56+08:00"
+      "cardCheckedAt": "2026-12-28T05:32:22+08:00"
+    },
+    {
+      "id": "hf-ec890ace8536c5caabdf7c0c",
+      "originalTitle": "AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+      "lastActivityAt": "2026-12-25T14:59:40.000Z",
+      "cardHash": "7c510268cdbe5006fba7b51d9d996356c055463a05794a410b9fac12ce753de2",
+      "cardSha": "3b991f82e4d12371acc1d310740dbb50b946a583",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "amafloat"
+        },
+        {
+          "label": "基于模型",
+          "value": "MiniMaxAI/MiniMax-H3"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T05:32:22+08:00"
     }
   ]
 }
