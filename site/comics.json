@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T18:05:20+08:00",
+  "updatedAt": "2026-12-28T00:56:52+08:00",
   "sources": [
     {
       "name": "腾讯动漫·连载",
       "url": "https://ac.qq.com/Comic/all/finish/1",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -62,7 +62,7 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "latest": "更新至535话",
+          "latest": "更新至536话",
           "status": "连载中",
           "tag": "末日 · 怪物",
           "id": "press-0eff05230ca1890804eb",
@@ -157,8 +157,8 @@
     {
       "name": "腾讯动漫·完结",
       "url": "https://ac.qq.com/Comic/all/finish/2",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -297,8 +297,8 @@
     {
       "name": "快看漫画·人气榜",
       "url": "https://www.kuaikanmanhua.com/ranking/9",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -451,8 +451,8 @@
     {
       "name": "快看漫画·完结榜",
       "url": "https://www.kuaikanmanhua.com/ranking/12",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -713,8 +713,8 @@
     {
       "name": "咚漫·每周推荐",
       "url": "https://www.dongmanmanhua.cn/",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1155,9 +1155,9 @@
     {
       "name": "漫漫·悬疑",
       "url": "https://www.manmanapp.com/comic/category-15.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-27T18:05:20+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -1268,14 +1268,15 @@
           "author": "幻象_FA",
           "addedAt": "2026-12-17T11:02:31+08:00"
         }
-      ]
+      ],
+      "error": "URLError"
     },
     {
       "name": "漫漫·搞笑",
       "url": "https://www.manmanapp.com/comic/category-6.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-27T18:05:20+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -1494,12 +1495,13 @@
           "author": "五彩石漫画社",
           "addedAt": "2026-12-17T11:02:31+08:00"
         }
-      ]
+      ],
+      "error": "URLError"
     },
     {
       "name": "看漫画·人气",
       "url": "https://www.kanman.com/sort/",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-20T15:57:12+08:00",
       "ok": false,
       "added": 0,
@@ -1549,9 +1551,9 @@
     {
       "name": "漫漫·奇幻",
       "url": "https://www.manmanapp.com/comic/category-29.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-27T18:05:20+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -1734,13 +1736,14 @@
           "author": "创迹文化",
           "addedAt": "2026-12-26T13:31:41+08:00"
         }
-      ]
+      ],
+      "error": "URLError"
     },
     {
       "name": "漫漫·古风",
       "url": "https://www.manmanapp.com/comic/category-7.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1941,8 +1944,8 @@
     {
       "name": "漫漫·热血",
       "url": "https://www.manmanapp.com/comic/category-17.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2107,8 +2110,8 @@
     {
       "name": "漫漫·日常",
       "url": "https://www.manmanapp.com/comic/category-12.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2249,9 +2252,9 @@
     {
       "name": "漫漫·穿越",
       "url": "https://www.manmanapp.com/comic/category-26.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-27T18:05:20+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -2482,13 +2485,14 @@
           "author": "踏雪动漫",
           "addedAt": "2026-12-26T13:31:41+08:00"
         }
-      ]
+      ],
+      "error": "URLError"
     },
     {
       "name": "漫漫·暖萌",
       "url": "https://www.manmanapp.com/comic/category-10.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2617,9 +2621,9 @@
     {
       "name": "漫漫·仙侠",
       "url": "https://www.manmanapp.com/comic/category-16.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-27T18:05:20+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -2766,13 +2770,14 @@
           "author": "脑回路文化",
           "addedAt": "2026-12-26T13:31:41+08:00"
         }
-      ]
+      ],
+      "error": "URLError"
     },
     {
       "name": "漫漫·都市",
       "url": "https://www.manmanapp.com/comic/category-18.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2949,8 +2954,8 @@
     {
       "name": "漫漫·恋爱",
       "url": "https://www.manmanapp.com/comic/category-4.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -3115,9 +3120,9 @@
     {
       "name": "漫漫·恐怖",
       "url": "https://www.manmanapp.com/comic/category-19.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
       "lastGood": "2026-12-27T18:05:20+08:00",
-      "ok": true,
+      "ok": false,
       "added": 0,
       "items": [
         {
@@ -3156,13 +3161,14 @@
           "author": "阿K",
           "addedAt": "2026-12-26T13:31:41+08:00"
         }
-      ]
+      ],
+      "error": "URLError"
     },
     {
       "name": "漫漫·重生",
       "url": "https://www.manmanapp.com/comic/category-28.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -3243,8 +3249,8 @@
     {
       "name": "漫漫·西幻",
       "url": "https://www.manmanapp.com/comic/category-24.html",
-      "checkedAt": "2026-12-27T18:05:20+08:00",
-      "lastGood": "2026-12-27T18:05:20+08:00",
+      "checkedAt": "2026-12-28T00:56:52+08:00",
+      "lastGood": "2026-12-28T00:56:52+08:00",
       "ok": true,
       "added": 0,
       "items": [

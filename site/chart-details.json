@@ -1183,41 +1183,6 @@
       "cardCheckedAt": "2026-12-22T08:36:53+08:00"
     },
     {
-      "id": "hf-6f30200506c353bee924165b",
-      "originalTitle": "Trelis/streaming-text-to-speech-1",
-      "lastActivityAt": "2026-12-22T11:34:43.000Z",
-      "cardHash": "8cb14e6df566d6d6f49c677012a10905490726e4d879156767440a9ed5b48936",
-      "cardSha": "f5d1e571fd47726334678b5ac856e8992f6d8ed1",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "914.6M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / fr / de / es / pt / it"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_tts"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T04:56:47+08:00"
-    },
-    {
       "id": "hf-950a7b1a12a000f68f015a00",
       "originalTitle": "siraxe/h3_doperef_fusion",
       "lastActivityAt": "2026-12-23T01:12:01.000Z",
@@ -1571,33 +1536,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-26T00:38:49+08:00",
       "attemptedAt": "2026-12-26T00:39:47+08:00"
-    },
-    {
-      "id": "hf-39cb68f982caa2a28c1d1830",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-Turbo",
-      "lastActivityAt": "2026-12-25T15:10:33.000Z",
-      "cardHash": "217a24ada259020b0a64c04569199840d0a04a1112533a4d4977f625f20d7131",
-      "cardSha": "7661f4d3140deb1793a6a2b96760609017ebcb98",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "33.12B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T05:38:53+08:00"
     },
     {
       "id": "hf-b9bec0405921819a4816ebfd",
@@ -2018,8 +1956,22 @@
           "value": "ideogram-ai/Ideogram-4.6-dev"
         }
       ],
+      "profile": {
+        "plain": "生成图像",
+        "sample": "给一张照片和指令，生成物体的表面颜色图。",
+        "purpose": "生成特定视觉任务的图像结果",
+        "summary": "该模型通过LoRA适配，能根据输入图像和指令生成特定视觉任务的图像结果，如深度图、法线图、表面颜色图等。它基于Ideogram-4.6模型，使用Safetensors格式的LoRA权重，适用于ComfyUI工作流，支持多种视觉任务，但存在一些局限性，如深度图仅相对，法线图可能有模糊背景，表面颜色图可能有阴影保留等。",
+        "difference": "本版本为Schematic LoRA适配，使用diffusion-single-file框架，基于Ideogram-4.6模型，支持特定视觉任务的图像生成，需配合ComfyUI工作流使用，且每个任务需单独加载LoRA。",
+        "example": "例如：给一张人像照片和指令'woman in the purple dress'，生成该人的分割图。",
+        "requirements": "需要安装ComfyUI，加载模型权重文件，需接受Hugging Face上的基础模型许可，未注明最低运行内存或显存。",
+        "start": "更新ComfyUI，打开对应任务的工作流，加载图片并运行。",
+        "cardHash": "bd1300f5cfe38c78037776e7b84d21fd10319efb27e8362900f5f7113aba059f",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-28T01:07:49+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T18:16:49+08:00"
+      "cardCheckedAt": "2026-12-28T01:05:56+08:00",
+      "attemptedAt": "2026-12-28T01:06:30+08:00"
     },
     {
       "id": "hf-16ca2b5e4a43a5ad88945637",
@@ -2039,6 +1991,85 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-27T18:16:49+08:00"
+    },
+    {
+      "id": "hf-4175a7d3d6512614c68887e9",
+      "originalTitle": "siraxe/H3_Image_GTA6_style",
+      "lastActivityAt": "2026-12-27T04:28:54.000Z",
+      "cardHash": "18975a3372eac0b7fe9ca5f7bc993c0f0b2a526b006ebd7632128604ceb96471",
+      "cardSha": "3766a622bc87efeb2cf97ba34fe101fd757a40ee",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "MiniMaxAI/MiniMax-H3-Image"
+        }
+      ],
+      "profile": {
+        "plain": "生成图像风格",
+        "sample": "给一张照片，得到类似GTA6风格的图像",
+        "purpose": "将图像转换为GTA6风格",
+        "summary": "该模型基于MiniMax-H3-Image训练，使用Safetensors格式，适用于图像风格转换。输入为图像，输出为风格化后的图像，具有GTA6的视觉风格特色。",
+        "difference": "本版本为风格化图像处理模型，基于H3视频模型训练，使用Safetensors格式，配套文件包含训练适配器。",
+        "example": "例如：将一张普通照片转换为GTA6风格的图像",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "18975a3372eac0b7fe9ca5f7bc993c0f0b2a526b006ebd7632128604ceb96471",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-28T01:06:30+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T01:05:56+08:00",
+      "attemptedAt": "2026-12-28T01:06:00+08:00"
+    },
+    {
+      "id": "hf-f2836fc27edb1e450df0bd0a",
+      "originalTitle": "Sxlo777/Yuzu-TTS-Mini",
+      "lastActivityAt": "2026-12-26T18:57:09.000Z",
+      "cardHash": "bbb3e745a5cd6c054078c55ef0956905fd3d6d82ac2457174c8e68fe7953c647",
+      "cardSha": "f3e4eb1a7604ec3551ade77f0b037c9315f73c7a",
+      "modelFacts": [
+        {
+          "label": "标注语言",
+          "value": "en"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T01:05:56+08:00"
+    },
+    {
+      "id": "hf-69da011d21e1bea087d3f64d",
+      "originalTitle": "t8star/YuE2-RS-FTW-4.6B_v2-Comfy",
+      "lastActivityAt": "2026-12-26T16:34:33.000Z",
+      "cardHash": "82cbddd5b5a90b3577e3e8a77f01a038deb62e4f450df449fbb26621615683f3",
+      "cardSha": "74c28670967de9bead88a0dafc051d348086c79b",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "4.64B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "goldhub/YuE2-RS-FTW-4.6B_v2"
+        },
+        {
+          "label": "架构标记",
+          "value": "yue2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T01:05:56+08:00"
     }
   ]
 }

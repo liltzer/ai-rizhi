@@ -1,8 +1,187 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-27T18:04:49+08:00",
+  "exportedAt": "2026-12-28T00:56:11+08:00",
   "articles": [
+    {
+      "id": "rss-7bc588e1e4b713aebcca2be3",
+      "title": "b13733",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T23:01:05+08:00",
+      "summary": "llama : opt-in BF16 activations ( --act-type bf16 ) ( #33975 ) llama : build the reserve graph in graph_build_reserve, without the scheduler llama : add type_act for BF16 activations, used for llama when the devices support it llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 common : add --act-type llama-bench : add -at, --act-type llama : qwen35 MTP head in F32 with d2t, BF16 + F32 expert sum in qwen35moe llama : BF16 activations for qwen4exp, with the gated delta net, the QSA selection and PLE in F32 llama : BF16 for the gated delta net layers of qwen35, qwen35moe and qwen4exp, with the gates and the state ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:58+08:00",
+      "checkedAt": "2026-12-28T00:55:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-626a9cf1fa76876d35b8ec4f",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "category": "模型进展",
+      "company": "Google DeepMind",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T22:50:31+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Google DeepMind · 原文",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:57+08:00",
+      "checkedAt": "2026-12-28T00:55:57+08:00",
+      "sourceType": "official",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T00:55:57+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "publisher"
+      },
+      "translation": {
+        "title": "Google DeepMind 为 Gemini 提供专用密码分析保护",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceHash": "c4b5fde6c1b428ff04f0f0ad23157d4c2464dc08343fd262c291fd1ea525f68b",
+        "engine": "Qwen3-4B-Q4_K_M",
+        "revision": "qwen3-bc640142-natural-zh-v2",
+        "translatedAt": "2026-12-28T00:58:28+08:00",
+        "style": "natural-zh",
+        "simple": ""
+      }
+    },
+    {
+      "id": "rss-50e6cf5c15174e86cd16c6bd",
+      "title": "b13732",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T22:39:30+08:00",
+      "summary": "CUDA: add mul_mat kernels for skinny matrices at few columns ( #36014 ) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than SMs. gemv16: one src1 column with BF16 weights, 16-byte loads, 1 to 8 warps per weight row picked so that there are at least 2 blocks per SM. small-M: at most 256 weight rows and 2-16 columns, one warp per row and K slice, the slices are added by a second kernel. Both take F32 or BF16 src1 and dst",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:58+08:00",
+      "checkedAt": "2026-12-28T00:55:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-63aabdc2bdba61e4fc7c7f83",
+      "title": "b13734: CUDA: workaround for unroll bug in nvcc <= 12.6 (#36042)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T21:49:43+08:00",
+      "summary": "On CUDA <= 12.6 (fixed in CUDA 12.8), cudafe++ drops #pragma unroll on a loop when it immediately follows a discarded last branch of an if constexpr. Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda.",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:58+08:00",
+      "checkedAt": "2026-12-28T00:55:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-92a3bf6916b3137818f23f0e",
+      "title": "b13731",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T20:30:24+08:00",
+      "summary": "CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 ( #35989 ) CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 When the batch pointers are not 16-byte aligned, a batched MUL_MAT with broadcast runs one cublasGemmEx per matrix ( #35567 ). With src0 broadcast across dim 3 only, each dim 3 index is a plain strided batch, so it now takes one cublasGemmStridedBatchedEx per index. The qwen4exp PLE conv reaches this path on CUDA with a BF16 kernel (im2col + MUL_MAT, 8192 x n_seqs matrices of 4 elements): one cuBLAS call per matrix costs 43% of the prefill time with 48 sequences. test CUDA: try the strided GEMM per dim",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:58+08:00",
+      "checkedAt": "2026-12-28T00:55:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-eaa898cdf9357b4298e0e1cf",
+      "title": "b13730",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T19:33:35+08:00",
+      "summary": "sycl: overlap K/V staging with compute in the DPAS decode FA kernel (…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13730"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:58+08:00",
+      "checkedAt": "2026-12-28T00:55:58+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-ac82062408721f3a0a55d50c",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T19:05:09+08:00",
+      "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/519838.html"
+        }
+      ],
+      "collectedAt": "2026-12-28T00:55:59+08:00",
+      "checkedAt": "2026-12-28T00:55:59+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T00:56:02+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "rss-7d0dad569e978e7225cf5523",
       "title": "b13729",
@@ -489,7 +668,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:10+08:00",
+        "checkedAt": "2026-12-28T00:56:07+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -516,7 +695,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:15+08:00",
+        "checkedAt": "2026-12-28T00:56:07+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -612,7 +791,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:16+08:00",
+        "checkedAt": "2026-12-28T00:56:08+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -639,7 +818,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:17+08:00",
+        "checkedAt": "2026-12-28T00:56:08+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -1245,7 +1424,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:18+08:00",
+        "checkedAt": "2026-12-28T00:56:09+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -1272,7 +1451,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:18+08:00",
+        "checkedAt": "2026-12-28T00:56:10+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2181,7 +2360,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:20+08:00",
+        "checkedAt": "2026-12-28T00:56:11+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2277,7 +2456,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:19+08:00",
+        "checkedAt": "2026-12-28T00:56:11+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -2931,60 +3110,6 @@
       ]
     },
     {
-      "id": "rss-1b7c43516c54d0d0f04655a3",
-      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-22",
-      "publishedAt": "2026-12-22T11:36:11+08:00",
-      "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/518701.html"
-        }
-      ],
-      "collectedAt": "2026-12-22T14:59:35+08:00",
-      "checkedAt": "2026-12-22T14:59:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": [],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-26T23:14:21+08:00",
-        "pageDate": "2026-12-22",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "rss-bb3c2220d977ea4bec5c9199",
-      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-      "category": "产品动态",
-      "company": "量子位",
-      "eventDate": "2026-12-22",
-      "publishedAt": "2026-12-22T11:25:17+08:00",
-      "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "量子位 · 原文",
-          "url": "https://www.qbitai.com/2026/12/518687.html"
-        }
-      ],
-      "collectedAt": "2026-12-22T14:59:35+08:00",
-      "checkedAt": "2026-12-22T14:59:35+08:00",
-      "sourceType": "media",
-      "channel": "news",
-      "tags": [],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-26T23:14:21+08:00",
-        "pageDate": "2026-12-22",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "rss-be76d5d60787e355f0c95bb2",
       "title": "b13595",
       "category": "本地部署",
@@ -3273,7 +3398,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:01+08:00",
+        "checkedAt": "2026-12-28T00:55:57+08:00",
         "pageDate": "2026-12-22",
         "basis": "author"
       },
@@ -3476,7 +3601,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-26T23:14:01+08:00",
+        "checkedAt": "2026-12-28T00:55:57+08:00",
         "pageDate": "2026-12-22",
         "basis": "publisher"
       },
@@ -40278,21 +40403,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-27T18:04:37+08:00",
-      "finishedAt": "2026-12-27T18:04:49+08:00",
-      "added": 2,
+      "startedAt": "2026-12-28T00:55:57+08:00",
+      "finishedAt": "2026-12-28T00:56:11+08:00",
+      "added": 7,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 2 条。"
+      "message": "检查完成，新增 7 条。"
     },
-    "lastCheckedAt": "2026-12-27T18:04:49+08:00",
-    "lastSuccessfulAt": "2026-12-27T18:04:49+08:00",
-    "latestArticleDate": "2026-12-26",
-    "articles": 1579,
+    "lastCheckedAt": "2026-12-28T00:56:11+08:00",
+    "lastSuccessfulAt": "2026-12-28T00:56:11+08:00",
+    "latestArticleDate": "2026-12-27",
+    "articles": 1584,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40300,7 +40425,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -40308,7 +40433,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40316,7 +40441,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:37+08:00"
+        "checkedAt": "2026-12-28T00:55:57+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -40324,7 +40449,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "Dify 更新",
@@ -40332,7 +40457,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:39+08:00"
+        "checkedAt": "2026-12-28T00:56:00+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40340,7 +40465,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "Google AI",
@@ -40348,15 +40473,15 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:37+08:00"
+        "checkedAt": "2026-12-28T00:55:57+08:00"
       },
       {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
-        "count": 0,
-        "added": 0,
-        "checkedAt": "2026-12-27T18:04:37+08:00"
+        "count": 1,
+        "added": 1,
+        "checkedAt": "2026-12-28T00:55:57+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40364,7 +40489,7 @@
         "ok": true,
         "count": 2,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:37+08:00"
+        "checkedAt": "2026-12-28T00:55:57+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40372,15 +40497,15 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:37+08:00"
+        "checkedAt": "2026-12-28T00:55:57+08:00"
       },
       {
         "name": "OpenAI",
         "url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "count": 7,
+        "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:37+08:00"
+        "checkedAt": "2026-12-28T00:55:57+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40388,7 +40513,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:59+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40396,15 +40521,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 2,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "added": 5,
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40412,18 +40537,18 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-27T18:04:38+08:00"
+        "checkedAt": "2026-12-28T00:55:58+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 16,
-        "added": 0,
-        "checkedAt": "2026-12-27T18:04:49+08:00"
+        "count": 15,
+        "added": 1,
+        "checkedAt": "2026-12-28T00:56:11+08:00"
       }
     ],
-    "lastContentAt": "2026-12-27T18:04:49+08:00",
+    "lastContentAt": "2026-12-28T00:56:11+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -40434,21 +40559,13 @@
         "examined": 81,
         "kept": 2,
         "reasons": {
-          "reused": 2,
+          "reused": 1,
           "date": 79
         }
       },
-      "Google AI": {
-        "examined": 20,
-        "kept": 1,
-        "reasons": {
-          "reused": 1,
-          "date": 19
-        }
-      },
       "Google DeepMind": {
-        "examined": 38,
-        "kept": 0,
+        "examined": 39,
+        "kept": 1,
         "reasons": {
           "date": 37,
           "date_mismatch": 1
@@ -40456,13 +40573,20 @@
       },
       "OpenAI": {
         "examined": 234,
-        "kept": 7,
+        "kept": 3,
         "reasons": {
-          "reused": 7,
-          "date": 220,
+          "reused": 3,
+          "date": 225,
           "redated": 4,
-          "page_date": 2,
+          "page_date": 1,
           "too_large": 1
+        }
+      },
+      "Google AI": {
+        "examined": 20,
+        "kept": 1,
+        "reasons": {
+          "date": 19
         }
       },
       "ComfyUI 官方博客": {
@@ -40482,23 +40606,24 @@
       },
       "量子位": {
         "examined": 26,
-        "kept": 16,
+        "kept": 15,
         "reasons": {
-          "reused": 15,
-          "no_attribution": 9,
+          "reused": 6,
+          "limit": 2,
+          "no_attribution": 8,
           "unconfirmed_or_promo": 1
         }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 423,
+      "translated": 424,
       "pending": 0,
-      "total": 423,
+      "total": 424,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 3,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-27T18:07:13+08:00",
+      "checkedAt": "2026-12-28T00:58:28+08:00",
       "state": "ready"
     }
   }
