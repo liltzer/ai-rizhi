@@ -1,56 +1,82 @@
 {
-  "generatedAt": "2026-12-28T05:24:33+08:00",
+  "generatedAt": "2026-12-28T09:38:33+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-28T05:24:09+08:00",
+      "checkedAt": "2026-12-28T09:38:22+08:00",
+      "ok": true,
+      "count": 31
+    },
+    {
+      "name": "中国新闻网 · 国际",
+      "checkedAt": "2026-12-28T09:38:25+08:00",
       "ok": true,
       "count": 30
     },
     {
-      "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-28T05:24:13+08:00",
-      "ok": true,
-      "count": 27
-    },
-    {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-28T05:24:13+08:00",
+      "checkedAt": "2026-12-28T09:38:25+08:00",
       "ok": true,
       "count": 3
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-28T05:24:33+08:00",
+      "checkedAt": "2026-12-28T09:38:25+08:00",
       "ok": true,
-      "count": 34
+      "count": 36
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-28T05:24:33+08:00",
+      "checkedAt": "2026-12-28T09:38:33+08:00",
       "ok": true,
       "count": 1
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-28T05:24:33+08:00",
+      "checkedAt": "2026-12-28T09:38:33+08:00",
       "ok": true,
       "count": 25
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-28T05:24:33+08:00",
+      "checkedAt": "2026-12-28T09:38:33+08:00",
       "ok": true,
       "count": 26
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-28T05:24:33+08:00",
+      "checkedAt": "2026-12-28T09:38:33+08:00",
       "ok": true,
       "count": 31
     }
   ],
   "articles": [
+    {
+      "id": "section-e994535a0c23e46d2663fcd3",
+      "title": "江西省委原常委任珠峰接受审查调查",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T20:03:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T09:38:23+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/legal/20261227/c39cd5130fda453dbb6cd4478145c0e6/c.html"
+        }
+      }
+    },
     {
       "id": "section-c230f7194c892f89936f0e02",
       "title": "中央军委表彰全军装备保障先进单位和先进个人",
@@ -666,7 +692,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:29+08:00",
+        "checkedAt": "2026-12-28T09:38:24+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -688,7 +714,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:29+08:00",
+        "checkedAt": "2026-12-28T09:38:24+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -710,7 +736,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:29+08:00",
+        "checkedAt": "2026-12-28T09:38:25+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1024,6 +1050,72 @@
       }
     },
     {
+      "id": "section-515c31de40ed8a31a121e666",
+      "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺｜国际早察",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T09:07:29+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T09:38:23+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-b05a08bcd83abe1b60795ea5",
+      "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，古巴拥有并正在生产导弹和无人机。",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T07:45:52+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T09:38:23+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-80ff4a559b379ef78b1a3c21",
+      "title": "普京：“希望乌克兰实现和平，俄方愿恢复与欧洲全面关系”，并称“信任特朗普”",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月28日电 综合俄罗斯媒体当地时间12月27日报道，俄罗斯总统普京在接受记者采访时表示，希望乌克兰实现和平，越快越好。",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T07:44:46+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T09:38:23+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-1544e5ba364a430f0f1be3d9",
       "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
       "company": "中国新闻网 · 国际",
@@ -1084,7 +1176,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:27+08:00",
+        "checkedAt": "2026-12-28T09:38:24+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -1598,7 +1690,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:28+08:00",
+        "checkedAt": "2026-12-28T09:38:24+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -1620,7 +1712,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:28+08:00",
+        "checkedAt": "2026-12-28T09:38:25+08:00",
         "pageDate": "2026-12-22",
         "basis": "attributed"
       }
@@ -2300,6 +2392,50 @@
       ]
     },
     {
+      "id": "section-173ae33976ca2f2308ea6109",
+      "title": "《给他爱6》日本PS5实体版大涨价 最高已经是首发价的两倍",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《给他爱6》PS5实体版里没有光盘，但这并没有阻拦日本玩家的热情。实体游戏在日本依然很受欢迎，而《给他爱6》实体版在日本的售价最高已涨到首发价的两倍。",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T09:34:06+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964334.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T09:38:26+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-1b76d26dc6cee2dabe6b72b3",
+      "title": "《上古卷轴5》《007：初露锋芒》SteamDeck评级降至不支持",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Valve近日下调了《上古卷轴5：天际》和《007：初露锋芒》的Steam Deck兼容性评级，两款游戏均从“已验证”降至“不支持”。目前两款游戏仍在Steam商店发售，已购买的玩家也没有失去访问权限。",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T06:10:58+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964319.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-28T09:38:31+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-e5f425e6f159265e725234d6",
       "title": "外媒评选2027年十大最受期待游戏 《神鬼寓言4》入选",
       "company": "3DM 单机新闻",
@@ -2844,7 +2980,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:36+08:00",
+        "checkedAt": "2026-12-28T09:38:33+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2866,7 +3002,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-27T07:35:36+08:00",
+        "checkedAt": "2026-12-28T09:38:32+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -5834,14 +5970,12 @@
     }
   ],
   "review": {
-    "中国新闻网 · 国际": {
-      "examined": 47,
-      "kept": 27,
+    "PlayStation 官方博客": {
+      "examined": 10,
+      "kept": 3,
       "reasons": {
-        "low_priority": 12,
-        "reused": 18,
-        "no_second_report": 5,
-        "no_attribution": 3
+        "reused": 3,
+        "date": 7
       }
     },
     "1905 电影网": {
@@ -5853,34 +5987,36 @@
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 54,
+      "examined": 55,
+      "kept": 31,
+      "reasons": {
+        "unconfirmed_or_promo": 2,
+        "low_priority": 14,
+        "reused": 27,
+        "duplicate": 1,
+        "no_attribution": 5,
+        "body_mismatch": 1,
+        "no_second_report": 1
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 48,
       "kept": 30,
       "reasons": {
-        "low_priority": 14,
-        "reused": 20,
-        "duplicate": 2,
-        "no_second_report": 2,
-        "body_mismatch": 1,
-        "unconfirmed_or_promo": 1,
-        "no_attribution": 4
+        "low_priority": 9,
+        "reused": 24,
+        "no_attribution": 4,
+        "no_second_report": 5
       }
     },
     "3DM 单机新闻": {
-      "examined": 43,
-      "kept": 34,
+      "examined": 42,
+      "kept": 36,
       "reasons": {
-        "reused": 20,
-        "unconfirmed_or_promo": 2,
-        "limit": 3,
-        "no_attribution": 4
-      }
-    },
-    "PlayStation 官方博客": {
-      "examined": 10,
-      "kept": 3,
-      "reasons": {
-        "reused": 2,
-        "date": 7
+        "reused": 32,
+        "no_attribution": 4,
+        "unconfirmed_or_promo": 1,
+        "no_second_report": 1
       }
     }
   }

@@ -435,7 +435,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T05:32:22+08:00"
+      "cardCheckedAt": "2026-12-28T09:50:30+08:00"
     },
     {
       "id": "hf-021c45fa00c7cefdb23bda94",
@@ -2082,7 +2082,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T05:32:22+08:00"
+      "cardCheckedAt": "2026-12-28T09:50:30+08:00"
     },
     {
       "id": "hf-ec890ace8536c5caabdf7c0c",
@@ -2106,6 +2106,74 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-28T05:32:22+08:00"
+    },
+    {
+      "id": "hf-138056f8526d604dbc060fbe",
+      "originalTitle": "Ash-Eriga/Inkling-2-Mini-Thinkingless",
+      "lastActivityAt": "2026-12-26T13:45:35.000Z",
+      "cardHash": "8478cb64ab0f5297156d89a08d224c56b94bc8da8d5aa1a514a8d6816b3c616b",
+      "cardSha": "96a512d68c85ebf5adeff07197b2cfc09f5cfb5d",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "26.39B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "基于模型",
+          "value": "thinkingmachines/Inkling-2-Mini"
+        },
+        {
+          "label": "架构标记",
+          "value": "inkling2_loop"
+        }
+      ],
+      "profile": {
+        "plain": "快速回答问题",
+        "sample": "给它一个编程问题，它会给出正确的解决方案。",
+        "purpose": "提升代码推理效率",
+        "summary": "Inkling-2-Mini-Thinkingless 是一个经过优化的代码推理模型，能够高效处理复杂编程任务。它在保持高准确率的同时，显著提升了处理速度和效率，特别适合需要快速生成代码解决方案的场景。该模型基于 thinkingmachines/Inkling-2-Mini，通过特定的优化方法，使得模型在处理高难度编程问题时表现更佳。",
+        "difference": "本版本是基于 thinkingmachines/Inkling-2-Mini 的优化版本，通过在特定层应用闭式秩-1 更新，提升了处理速度和效率，同时保持了高准确率。",
+        "example": "例如：给定一个复杂的编程问题，该模型能够快速生成正确的解决方案。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "8478cb64ab0f5297156d89a08d224c56b94bc8da8d5aa1a514a8d6816b3c616b",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-28T09:52:38+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T09:50:30+08:00",
+      "attemptedAt": "2026-12-28T09:50:35+08:00"
+    },
+    {
+      "id": "hf-92a9eff14ed5bf492173e11e",
+      "originalTitle": "Qwen/Qwen-Image-2.1",
+      "lastActivityAt": "2026-09-30T02:14:09.000Z",
+      "cardHash": "d4aee8d372df2a890b6283e7d1885e3f68b57190c7d3f4b9466a61beffc16016",
+      "cardSha": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "7.12B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T09:50:30+08:00"
     }
   ]
 }
