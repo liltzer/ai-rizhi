@@ -335,39 +335,6 @@
       "attemptedAt": "2026-12-19T13:38:31+08:00"
     },
     {
-      "id": "hf-c5a8146630f68be91dee6bd7",
-      "originalTitle": "unsloth/Qwen4-35B-A3B-GGUF",
-      "lastActivityAt": "2026-12-09T11:43:14.000Z",
-      "cardHash": "5ef6b5573cbb545ac90f877ba31b7057e0f46b97324ee1c2352c3d7147578699",
-      "cardSha": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen4-35B-A3B"
-        }
-      ],
-      "profile": {
-        "plain": "帮助完成复杂任务",
-        "sample": "给它一个项目计划，得到优化后的执行步骤",
-        "purpose": "提升长时间任务处理能力",
-        "summary": "Qwen4-35B-A3B 是一个高效的语言模型，支持长序列推理，结合n-gram嵌入和MTP技术，能处理大规模文本任务。其架构优化了缓存使用，适合需要长时间持续任务处理的场景，如项目管理、代码生成等。模型通过稀疏注意力和混合专家机制，提升推理效率和任务完成质量。",
-        "difference": "本版本采用GGUF格式，支持3-bit量化，通过Engram技术将部分权重存储到SSD，减少显存占用。配套的Unsloth Desktop应用可自动管理n-gram交换，提升本地部署的推理效率。",
-        "example": "例如：给模型一个包含多个步骤的开发任务，得到优化后的执行流程和资源分配建议",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "5ef6b5573cbb545ac90f877ba31b7057e0f46b97324ee1c2352c3d7147578699",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:38:49+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:12+08:00",
-      "attemptedAt": "2026-12-19T13:38:40+08:00"
-    },
-    {
       "id": "hf-c09efc1aa2714395c048eaae",
       "originalTitle": "BAAI/bge-small-en-v1.5",
       "lastActivityAt": "2024-02-22T03:36:23.000Z",
@@ -1167,21 +1134,6 @@
       "attemptedAt": "2026-12-22T08:36:59+08:00"
     },
     {
-      "id": "hf-e2f356e0ebc23f97c0a224b8",
-      "originalTitle": "TensorForger/AyVAE-2D",
-      "lastActivityAt": "2026-12-21T07:22:02.000Z",
-      "cardHash": "ec007b3495aa765d13b9c8141399115e3caf657a30000558e050c5355a42a176",
-      "cardSha": "7e98b5c01cb1a531032fcfabab90b5a4e44740fd",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-22T08:36:53+08:00"
-    },
-    {
       "id": "hf-5a09c79480f98af32455c118",
       "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint-Comfy",
       "lastActivityAt": "2026-12-22T13:09:05.000Z",
@@ -1263,88 +1215,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-23T15:57:46+08:00",
       "attemptedAt": "2026-12-23T15:57:50+08:00"
-    },
-    {
-      "id": "hf-dace00b49fa71ec9c63b566a",
-      "originalTitle": "twobe3/whisper-large-v3-czech-cz-max",
-      "lastActivityAt": "2026-12-23T16:22:14.000Z",
-      "cardHash": "f7176bbc9ab3a5bbe71558964fe26d5e470bc5a9f4a8509ae24d2903fc4f44dc",
-      "cardSha": "139785bc50151e143287a9963bee7274109ca3d1",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "1.54B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "cs"
-        },
-        {
-          "label": "基于模型",
-          "value": "openai/whisper-large-v3"
-        },
-        {
-          "label": "架构标记",
-          "value": "whisper"
-        }
-      ],
-      "profile": {
-        "purpose": "将 Czech 语音转换为带重音符号的文本",
-        "summary": "该模型专门用于将 Czech 语音转换为带重音符号的文本。它在 343 小时的 Czech 数据上进行训练，能够准确识别并转换语音为文本，且在测试中表现出较低的错误率。模型支持在本地运行，无需联网。",
-        "difference": "该版本是基于 OpenAI 的 Whisper Large v3 模型，适配了 Czech 语言，并使用 Safetensors 格式存储权重，适用于本地部署。",
-        "example": "例如：将一段 Czech 语音录音转换为带重音符号的文本",
-        "requirements": "需要安装 PyTorch 和 transformers 框架，支持 CPU 和 GPU 运行，官方未注明最低运行内存或显存。",
-        "start": "通过命令行运行示例脚本，使用 `ffmpeg` 提取音频片段并调用模型进行转录。",
-        "cardHash": "f7176bbc9ab3a5bbe71558964fe26d5e470bc5a9f4a8509ae24d2903fc4f44dc",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-24T10:02:34+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T10:00:06+08:00",
-      "attemptedAt": "2026-12-24T10:00:12+08:00"
-    },
-    {
-      "id": "hf-9dd8242a592802e2e8357440",
-      "originalTitle": "Trelis/streaming-text-to-speech-2",
-      "lastActivityAt": "2026-12-23T14:46:22.000Z",
-      "cardHash": "b8ab2e85bc0312a9069fc91cf203524d21ce91e6e423fc229156258598010db3",
-      "cardSha": "66df859456e10e4a648222485090067ad0d92774",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "1.93B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / fr / de / es / pt / it"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_tts"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T05:36:33+08:00"
     },
     {
       "id": "hf-b7d13f6796a9a375ad060067",
@@ -2090,51 +1960,6 @@
       "cardCheckedAt": "2026-12-28T09:50:30+08:00"
     },
     {
-      "id": "hf-297bde606cf146d54142d1c5",
-      "originalTitle": "BananaPeelLabs/peel-listen-1",
-      "lastActivityAt": "2026-12-28T01:29:15.000Z",
-      "cardHash": "a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab",
-      "cardSha": "53107e98fa259856a11193e615781767f2d0a968",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "ONNX"
-        },
-        {
-          "label": "适配框架",
-          "value": "sherpa-onnx"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "SpeedAudio261119/SpeedASR-v1-65M"
-        },
-        {
-          "label": "架构标记",
-          "value": "zipformer-transducer"
-        }
-      ],
-      "profile": {
-        "plain": "听语音转文字",
-        "sample": "给它一个英文语音文件，得到文字内容。",
-        "purpose": "语音转文字",
-        "summary": "Peel Listen 1 是一个用于将英语语音转换为文字的模型，支持在普通处理器上运行，无需显卡。它在噪声环境下表现良好，准确率高，且模型体积小，适合在本地运行。该模型基于 SpeedASR-v1-65M 训练，采用 zipformer-transducer 架构，支持多种音频格式，如 WAV、MP3、FLAC 和 OGG。",
-        "difference": "本版本为 71 MB 的模型，适用于需要较高准确率的场景，且运行速度快。它不支持其他语言，仅适用于英语语音转文字。",
-        "example": "例如：将一段英文语音文件转换为文字。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-28T17:52:27+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T17:51:02+08:00",
-      "attemptedAt": "2026-12-28T17:51:07+08:00"
-    },
-    {
       "id": "hf-a43aa81a00ed64d12ece3c26",
       "originalTitle": "Patil/looped-ideogram-4.6-dev",
       "lastActivityAt": "2026-12-28T09:41:25.000Z",
@@ -2191,27 +2016,120 @@
       "cardCheckedAt": "2026-12-28T17:51:02+08:00"
     },
     {
-      "id": "hf-b39bec376646fb663fe1df1b",
-      "originalTitle": "laion/Humaneness-Jukebox-1.0",
-      "lastActivityAt": "2026-12-27T23:47:26.000Z",
-      "cardHash": "45a244870100b578650caefcd293b51c7104c937f5b1066794e2aec2d966262b",
-      "cardSha": "5a000d1a791ff0b158a020b8011be1c9a0d4fc19",
+      "id": "hf-19f31cf46c6258f5c602c2a5",
+      "originalTitle": "mesmertech/MAGI-2-NVFP4",
+      "lastActivityAt": "2026-12-28T20:36:34.000Z",
+      "cardHash": "3c3bd9455068f993b7096085d1057673dbddcb45962315d98b0f6c5f443ccb9d",
+      "cardSha": "5a841e80c31d301f862e9677e5c2342f96176079",
       "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "271.40B"
+        },
         {
           "label": "权重格式",
           "value": "Safetensors"
         },
         {
-          "label": "标注语言",
-          "value": "en / de / fr / es / nl / ru / uk / vi"
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给一个舞蹈场景，生成一段视频",
+        "purpose": "视频生成",
+        "summary": "该模型用于生成视频内容，支持文本到视频和图片到视频的转换。它基于MAGI-2模型，使用NVFP4格式，具有较高的视频生成能力。模型支持多种工作流，如文本到视频和图片到视频，并且可以生成立体音频。模型的权重格式为Safetensors，基于Sand AI的MAGI-2模型。",
+        "difference": "本版本为NVFP4格式，包含量化权重和其缩放因子，是基于Sand AI的MAGI-2模型的非官方修改版本。模型文件包含量化权重和其对应的缩放因子，以及权重索引描述转换后的张量。",
+        "example": "例如：使用文本描述一个舞蹈场景，生成对应的视频内容。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "3c3bd9455068f993b7096085d1057673dbddcb45962315d98b0f6c5f443ccb9d",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-29T04:58:10+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T04:56:54+08:00",
+      "attemptedAt": "2026-12-29T04:56:58+08:00"
+    },
+    {
+      "id": "hf-187323b37e01e824831871d5",
+      "originalTitle": "mesmertech/MAGI-2-INT8-ConvRot",
+      "lastActivityAt": "2026-12-28T20:36:29.000Z",
+      "cardHash": "bcd6e1d5328ad2526efdfc6d544fdbfcaddbba6788ee51a5677a49c8a0add57c",
+      "cardSha": "f961f9c17ce44b196ae338962cd6ebd670d2e0d4",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "482.94B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
         },
         {
           "label": "基于模型",
-          "value": "ACE-Step/Ace-Step1.5 / laion/Humaneness-Jukebox-0.9"
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一个视频提示词，得到一个生成的视频。",
+        "purpose": "用于视频生成",
+        "summary": "该模型是基于MAGI-2的INT8 ConvRot版本，用于生成视频。它基于Sand AI的MAGI-2模型，经过量化处理，适用于ComfyUI流式加载。模型支持文本到视频和图像到视频的工作流程，具有较高的生成质量。该版本的模型文件较大，需要特定的运行环境和配套文件。",
+        "difference": "本版本是基于Sand AI的MAGI-2模型进行量化处理后的版本，使用INT8 ConvRot格式，包含量化后的权重和缩放因子。模型文件较大，需要特定的运行环境和配套文件。",
+        "example": "例如：使用该模型生成一个视频，输入一个视频提示词，输出一个生成的视频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "bcd6e1d5328ad2526efdfc6d544fdbfcaddbba6788ee51a5677a49c8a0add57c",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-29T04:59:17+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T04:56:54+08:00",
+      "attemptedAt": "2026-12-29T04:58:10+08:00"
+    },
+    {
+      "id": "hf-91861d2b7dde81949cf04685",
+      "originalTitle": "mesmertech/MAGI-2-INT4-ConvRot",
+      "lastActivityAt": "2026-12-28T20:36:34.000Z",
+      "cardHash": "b450769792c813a20f2b0271808f527225fbaaa130b3880481717953c5766084",
+      "cardSha": "a2e6bd0915853ecb9d09f7d2cfc762901feec7fd",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "241.95B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T17:51:02+08:00"
+      "cardCheckedAt": "2026-12-29T04:56:54+08:00"
+    },
+    {
+      "id": "hf-c5a8146630f68be91dee6bd7",
+      "originalTitle": "unsloth/Qwen4-35B-A3B-GGUF",
+      "lastActivityAt": "2026-12-28T15:43:36.000Z",
+      "cardHash": "a06698947cd72b006cf413818719176b5d96c1035cc937bd4a275aa13dfde6a1",
+      "cardSha": "b068eeccbecff93347583944ec4d42bca763b8ce",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "基于模型",
+          "value": "Qwen/Qwen4-35B-A3B"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T04:56:54+08:00"
     }
   ]
 }
