@@ -1182,47 +1182,6 @@
       "cardCheckedAt": "2026-12-22T08:36:53+08:00"
     },
     {
-      "id": "hf-950a7b1a12a000f68f015a00",
-      "originalTitle": "siraxe/h3_doperef_fusion",
-      "lastActivityAt": "2026-12-23T01:12:01.000Z",
-      "cardHash": "80bfc4fd615076b3fc5338576b88e1531268573f8a189a38d1dc78c2d978f7c2",
-      "cardSha": "c5932a3f9cf4db1d9355c317e5ec7e5467a11c35",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "minimax-h3"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "融合参考图像",
-        "sample": "给它一张人物照片，得到更自然的场景融合效果。",
-        "purpose": "将参考图像与场景融合",
-        "summary": "该模型用于将参考图像与场景融合，提升融合效果和流畅度。输入为参考图像和场景，输出为融合后的图像。其特色在于能更好地融合物体和人物，并跟随参考图像的细节。",
-        "difference": "本版本采用Safetensors格式，适配minimax-h3框架，标注语言为英文，基于MiniMaxAI/MiniMax-H3模型。",
-        "example": "例如：将一张人物照片与场景融合，得到更自然的融合效果。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "80bfc4fd615076b3fc5338576b88e1531268573f8a189a38d1dc78c2d978f7c2",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-23T09:27:13+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T09:26:23+08:00",
-      "attemptedAt": "2026-12-23T09:26:28+08:00"
-    },
-    {
       "id": "hf-5a09c79480f98af32455c118",
       "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint-Comfy",
       "lastActivityAt": "2026-12-22T13:09:05.000Z",
@@ -1887,51 +1846,6 @@
       "cardCheckedAt": "2026-12-27T18:16:50+08:00"
     },
     {
-      "id": "hf-97ff7edecdfdd026abe353fd",
-      "originalTitle": "Aratako/Drama-3-Japanese-v2",
-      "lastActivityAt": "2026-12-27T02:39:58.000Z",
-      "cardHash": "88d20aff0708183cc2f28ec58218a0886aa7f54314810f29a8350debfb785437",
-      "cardSha": "32612a380cceede02ef940b89c48e32336ac5d40",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "35.90B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "ja"
-        },
-        {
-          "label": "基于模型",
-          "value": "fishaudio/drama-3"
-        },
-        {
-          "label": "架构标记",
-          "value": "fish_omni"
-        }
-      ],
-      "profile": {
-        "plain": "生成日语音频",
-        "sample": "给它日文文本和语音描述，得到符合描述的日语音频",
-        "purpose": "生成符合描述的日语音频",
-        "summary": "该模型基于Fish Audio Drama 3，专门用于生成日语音频。支持根据文本生成语音，或根据参考语音进行语音克隆，还可通过风格描述控制语音的语气和节奏。模型使用Safetensors格式，基于日本语音数据训练，适用于日语文本生成语音的场景。",
-        "difference": "本版本将单个描述拆分为语音描述和风格描述，支持更精细的控制。同时，模型基于2026-10-29版本的Drama 3进行微调，并使用了与Irodori-TTS-v5-Small相同的日本语音数据进行训练。",
-        "example": "例如：输入日文文本和语音描述，生成符合描述的日语音频。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "88d20aff0708183cc2f28ec58218a0886aa7f54314810f29a8350debfb785437",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-27T18:19:04+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T18:16:49+08:00",
-      "attemptedAt": "2026-12-27T18:16:55+08:00"
-    },
-    {
       "id": "hf-945a176ae0c351e74af325b9",
       "originalTitle": "MatatabiAI/ideogram-4.6-schematic-lora",
       "lastActivityAt": "2026-12-26T22:52:41.000Z",
@@ -2174,6 +2088,130 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-28T09:50:30+08:00"
+    },
+    {
+      "id": "hf-297bde606cf146d54142d1c5",
+      "originalTitle": "BananaPeelLabs/peel-listen-1",
+      "lastActivityAt": "2026-12-28T01:29:15.000Z",
+      "cardHash": "a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab",
+      "cardSha": "53107e98fa259856a11193e615781767f2d0a968",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "ONNX"
+        },
+        {
+          "label": "适配框架",
+          "value": "sherpa-onnx"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "SpeedAudio261119/SpeedASR-v1-65M"
+        },
+        {
+          "label": "架构标记",
+          "value": "zipformer-transducer"
+        }
+      ],
+      "profile": {
+        "plain": "听语音转文字",
+        "sample": "给它一个英文语音文件，得到文字内容。",
+        "purpose": "语音转文字",
+        "summary": "Peel Listen 1 是一个用于将英语语音转换为文字的模型，支持在普通处理器上运行，无需显卡。它在噪声环境下表现良好，准确率高，且模型体积小，适合在本地运行。该模型基于 SpeedASR-v1-65M 训练，采用 zipformer-transducer 架构，支持多种音频格式，如 WAV、MP3、FLAC 和 OGG。",
+        "difference": "本版本为 71 MB 的模型，适用于需要较高准确率的场景，且运行速度快。它不支持其他语言，仅适用于英语语音转文字。",
+        "example": "例如：将一段英文语音文件转换为文字。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "a816587bdf4d5dc274cf1018ddf7ac2028ee41fd36dda0953d5436370bc33aab",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-28T17:52:27+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T17:51:02+08:00",
+      "attemptedAt": "2026-12-28T17:51:07+08:00"
+    },
+    {
+      "id": "hf-a43aa81a00ed64d12ece3c26",
+      "originalTitle": "Patil/looped-ideogram-4.6-dev",
+      "lastActivityAt": "2026-12-28T09:41:25.000Z",
+      "cardHash": "63d71696247c7b15c3dfb3948fec059a4d505b9be3bd1213e85c53261df1242b",
+      "cardSha": "a1e3611296c53c26bade21f49466b64cb5d0e495",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "looped-diffusion"
+        },
+        {
+          "label": "基于模型",
+          "value": "ideogram-ai/Ideogram-4.6-dev"
+        }
+      ],
+      "profile": {
+        "plain": "生成图像",
+        "sample": "给它一张照片，得到一张编辑后的图像。",
+        "purpose": "图像编辑与生成",
+        "summary": "该模型基于Ideogram-4.6-dev，通过替换13个Transformer块为一个共享块，使模型更小但保持相同能力。支持文本在图片中的编辑，以及从256px到4096x4096大小的调整。模型运行在24GB显存上，无需量化，可处理2048x2048图像，4096x4096需使用tiling技术。模型由Patil开发，非官方修改版，不被Ideogram公司支持。",
+        "difference": "本版本模型将原模型的13个Transformer块替换为一个共享块，运行13次，使模型体积减小27%，但保持相同功能和速度。模型使用Safetensors格式，适配looped-diffusion框架。",
+        "example": "例如：用该模型编辑一张包含文本的图片，调整其大小至4096x4096。",
+        "requirements": "需要安装looped-diffusion框架，使用Safetensors格式的权重文件，与原模型的文本编码器和VAE配合使用。",
+        "start": "通过GitHub仓库中的代码启动，需先登录Hugging Face并获取认证信息。",
+        "cardHash": "63d71696247c7b15c3dfb3948fec059a4d505b9be3bd1213e85c53261df1242b",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-28T17:53:34+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T17:51:02+08:00",
+      "attemptedAt": "2026-12-28T17:52:27+08:00"
+    },
+    {
+      "id": "hf-d7f2e8cb21ca3a0ef9ee0caa",
+      "originalTitle": "LokkenJP/LTX-2.5-22B-Distilled_optimized_learned",
+      "lastActivityAt": "2026-12-28T02:18:39.000Z",
+      "cardHash": "244d3889615a46f3fb8fda6ece4e02ef3319d3a6bda6640d31100ff557a1b90c",
+      "cardSha": "9d81139e96fdc51f38000f5269e2499899f85b04",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "Lightricks/LTX-2.5"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T17:51:02+08:00"
+    },
+    {
+      "id": "hf-b39bec376646fb663fe1df1b",
+      "originalTitle": "laion/Humaneness-Jukebox-1.0",
+      "lastActivityAt": "2026-12-27T23:47:26.000Z",
+      "cardHash": "45a244870100b578650caefcd293b51c7104c937f5b1066794e2aec2d966262b",
+      "cardSha": "5a000d1a791ff0b158a020b8011be1c9a0d4fc19",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / de / fr / es / nl / ru / uk / vi"
+        },
+        {
+          "label": "基于模型",
+          "value": "ACE-Step/Ace-Step1.5 / laion/Humaneness-Jukebox-0.9"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-28T17:51:02+08:00"
     }
   ]
 }
