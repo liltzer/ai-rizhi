@@ -1,8 +1,169 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-29T04:45:47+08:00",
+  "exportedAt": "2026-12-29T11:37:43+08:00",
   "articles": [
+    {
+      "id": "rss-1f75ac3bb8cb09d374b7e05d",
+      "title": "b13792",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T08:17:38+08:00",
+      "summary": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more ( #36129 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88114481 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-9a31239154e6db66db486691",
+      "title": "b13791",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T08:01:10+08:00",
+      "summary": "kv-cache : keep all SWA cells with --swa-full for slot save/restore ( #34469 ) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged. Add a server test: with --swa-full and a 64-token window, a restored slot reuses a prefix that ends outside the window. Assisted-by: Claude Code Website: https://llama.app Attestations: https://git",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-d94147547d8782dd98da2e94",
+      "title": "b13789",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T07:32:09+08:00",
+      "summary": "llama : do not re-apply the RoPE magnitude factor on K-shift ( #36012 ) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead. The --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases without the fix. Fixes #35930 Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88103706 macOS/iOS: macOS Apple Silico",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-034a7f2338e318c4ab67b0e2",
+      "title": "b13774",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T07:09:11+08:00",
+      "summary": "hexagon: support permuted src0/dst in binary ops ( #35758 ) hexagon: support permuted src0/dst in binary ops opencl : use the general kernel for a non-contiguous src0 in mul/sub/div tests : derive the in-place op in test_bin_perm0 and add more permuted cases hex-kparams: fix dim2 contiguity check in binary op solver hex-fusion: reject permuted and mismatched-layout tensors in op fusion Co-authored-by: Todor Boinovski tboinovski@gmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88092961 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramewo",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-e23fa3292e357766d4517ef6",
+      "title": "b13773",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T06:49:05+08:00",
+      "summary": "vulkan: run ARGMAX as TOP_K with k = 1 ( #35992 ) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test-backend-ops perf -o ARGMAX, us: | size | RTX 5090 | RTX 4070 | | 1024x10 | 5.61 -> 1.52 | 2.41 -> 1.68 | | 32000x1 | 141 -> 2.39 | 31.8 -> 2.76 | | 200000x1 | 877 -> 2.97 | 191 -> 4.93 | | 200000x8 | 906 -> 7.83 | 206 -> 20.9 | Inkling 2 Mini with its DSpark drafter (7 draft tokens, one ARGMAX over the 200K vocabulary",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-9741696af58b47f19f72f195",
+      "title": "b13782",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T06:08:45+08:00",
+      "summary": "metal : rebuild and score the fa-vec table from archived sweep logs (…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13782"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-e12edf2c8831de5959060d55",
+      "title": "b13762",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T06:06:19+08:00",
+      "summary": "model: Support MiniCPM-o 5.5 (text and vision) ( #35686 ) gguf-py : add MiniCPM-o 5.5 tensor names and projector type Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : add MiniCPM-o 5.5 text and vision converters Signed-off-by: geo-ghost geo_ghost@icloud.com mtmd : add MiniCPM-o 5.5 vision support Signed-off-by: geo-ghost geo_ghost@icloud.com docs : add MiniCPM-o 5.5 multimodal guide Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : register MiniCPM-o 5.5 as MiniCPMO and fix HF repo name Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : load MiniCPM-o 5.5 tokenizer without remote code Signed-off-by: geo-ghost geo_gh",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13762"
+        }
+      ],
+      "collectedAt": "2026-12-29T11:37:12+08:00",
+      "checkedAt": "2026-12-29T11:37:12+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-cdb3a8ee0c0b4310ce73e41c",
       "title": "b13761: CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID (#35548)",
@@ -1875,7 +2036,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T05:24:06+08:00",
+        "checkedAt": "2026-12-29T11:37:31+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -2600,7 +2761,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T09:38:20+08:00",
+        "checkedAt": "2026-12-29T11:37:31+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -3168,7 +3329,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T09:38:14+08:00",
+        "checkedAt": "2026-12-29T11:37:12+08:00",
         "pageDate": "2026-12-23",
         "basis": "publisher"
       },
@@ -3205,43 +3366,6 @@
       "tags": [
         "开源更新"
       ]
-    },
-    {
-      "id": "rss-485b3725f878d0a2ea3e616c",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-12-23",
-      "publishedAt": "2026-12-23T03:00:00+08:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates"
-        }
-      ],
-      "collectedAt": "2026-12-23T04:48:21+08:00",
-      "checkedAt": "2026-12-23T04:48:21+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-28T09:38:13+08:00",
-        "pageDate": "2026-12-22",
-        "basis": "publisher"
-      },
-      "translation": {
-        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更智能",
-        "summary": "探索新的金融服务 ChatGPT，配备 GPT-6.3 Astra：更强的金融推理、改进的金融搜索、公司筛选工具和扩展的金融数据。",
-        "sourceHash": "1a992e3e5846f83a777749b1d42c2043f7611f8f88bb99e2052fade3fd53bb95",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-23T04:50:56+08:00",
-        "style": "natural-zh",
-        "simple": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 提升智能。"
-      }
     },
     {
       "id": "rss-88cae1e7601c6d222ed7a211",
@@ -40779,21 +40903,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-29T04:45:36+08:00",
-      "finishedAt": "2026-12-29T04:45:47+08:00",
-      "added": 11,
+      "startedAt": "2026-12-29T11:37:11+08:00",
+      "finishedAt": "2026-12-29T11:37:43+08:00",
+      "added": 7,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 11 条。"
+      "message": "检查完成，新增 7 条。"
     },
-    "lastCheckedAt": "2026-12-29T04:45:47+08:00",
-    "lastSuccessfulAt": "2026-12-29T04:45:47+08:00",
+    "lastCheckedAt": "2026-12-29T11:37:43+08:00",
+    "lastSuccessfulAt": "2026-12-29T11:37:43+08:00",
     "latestArticleDate": "2026-12-29",
-    "articles": 1602,
+    "articles": 1608,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40801,7 +40925,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:38+08:00"
+        "checkedAt": "2026-12-29T11:37:13+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -40809,7 +40933,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:38+08:00"
+        "checkedAt": "2026-12-29T11:37:12+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40817,7 +40941,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:36+08:00"
+        "checkedAt": "2026-12-29T11:37:11+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -40825,7 +40949,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:38+08:00"
+        "checkedAt": "2026-12-29T11:37:13+08:00"
       },
       {
         "name": "Dify 更新",
@@ -40833,7 +40957,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:39+08:00"
+        "checkedAt": "2026-12-29T11:37:14+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40841,15 +40965,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:37+08:00"
+        "checkedAt": "2026-12-29T11:37:12+08:00"
       },
       {
         "name": "Google AI",
         "url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "count": 1,
-        "added": 1,
-        "checkedAt": "2026-12-29T04:45:36+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-29T11:37:11+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40857,7 +40981,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:36+08:00"
+        "checkedAt": "2026-12-29T11:37:11+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40865,7 +40989,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:36+08:00"
+        "checkedAt": "2026-12-29T11:37:11+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40873,15 +40997,15 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:37+08:00"
+        "checkedAt": "2026-12-29T11:37:11+08:00"
       },
       {
         "name": "OpenAI",
         "url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:36+08:00"
+        "checkedAt": "2026-12-29T11:37:11+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -40889,7 +41013,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:37+08:00"
+        "checkedAt": "2026-12-29T11:37:12+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -40897,15 +41021,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:38+08:00"
+        "checkedAt": "2026-12-29T11:37:13+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 10,
-        "checkedAt": "2026-12-29T04:45:37+08:00"
+        "added": 7,
+        "checkedAt": "2026-12-29T11:37:12+08:00"
       },
       {
         "name": "n8n 更新",
@@ -40913,7 +41037,7 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:37+08:00"
+        "checkedAt": "2026-12-29T11:37:12+08:00"
       },
       {
         "name": "量子位",
@@ -40921,10 +41045,10 @@
         "ok": true,
         "count": 14,
         "added": 0,
-        "checkedAt": "2026-12-29T04:45:47+08:00"
+        "checkedAt": "2026-12-29T11:37:43+08:00"
       }
     ],
-    "lastContentAt": "2026-12-29T04:45:47+08:00",
+    "lastContentAt": "2026-12-29T11:37:43+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -40942,32 +41066,32 @@
         "examined": 39,
         "kept": 1,
         "reasons": {
-          "date": 38
-        }
-      },
-      "OpenAI": {
-        "examined": 231,
-        "kept": 1,
-        "reasons": {
           "reused": 1,
-          "date": 224,
-          "redated": 4,
-          "page_date": 1,
-          "too_large": 1
+          "date": 38
         }
       },
       "Google AI": {
         "examined": 20,
         "kept": 1,
         "reasons": {
+          "reused": 1,
           "date": 19
+        }
+      },
+      "OpenAI": {
+        "examined": 231,
+        "kept": 0,
+        "reasons": {
+          "date": 224,
+          "redated": 4,
+          "page_date": 2,
+          "too_large": 1
         }
       },
       "ComfyUI 官方博客": {
         "examined": 20,
         "kept": 1,
         "reasons": {
-          "reused": 1,
           "date": 19
         }
       },
@@ -40982,21 +41106,23 @@
         "examined": 22,
         "kept": 14,
         "reasons": {
-          "reused": 4,
-          "too_large": 2,
-          "no_attribution": 6
+          "reused": 11,
+          "too_large": 1,
+          "no_attribution": 5,
+          "fetch_failed": 2,
+          "cached_offline": 1
         }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 420,
+      "translated": 419,
       "pending": 0,
-      "total": 420,
+      "total": 419,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 3,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-29T04:48:19+08:00",
+      "checkedAt": "2026-12-29T11:40:10+08:00",
       "state": "ready"
     }
   }

@@ -294,47 +294,6 @@
       "attemptedAt": "2026-12-19T13:38:04+08:00"
     },
     {
-      "id": "hf-26f905ef09d17e886366620c",
-      "originalTitle": "sensenova/SenseNova-Realita-V1.0",
-      "lastActivityAt": "2026-12-12T12:14:48.000Z",
-      "cardHash": "6fa5b105a4b9d4eba190452cbced371924ed2a848e3dbce04c6a2c830092eeb8",
-      "cardSha": "c251b63131951406d0febb6c307eba453ef234eb",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "生成语音和动作",
-        "sample": "给定一张角色图片，输入文本提示，生成对应的语音和动作",
-        "purpose": "实时生成语音和动作",
-        "summary": "SenseNova-Realita V1.0 可以根据一张角色图片和文本提示，实时生成对应的语音和动作。它基于 MiniMax-H3 模型，使用 FP8 权重，支持跨模态的语音和动作生成。该模型能够根据文本或音频提示动态调整动作，适用于需要同步语音和动作的场景。",
-        "difference": "该版本使用 Safetensors 格式，适配 diffusers 框架，基于 MiniMax-H3 模型，包含 Realita 特定的 transformer 和共享组件，需要配合特定配置文件和运行环境。",
-        "example": "例如：输入一张角色图片和一段文本提示，生成对应的语音和动作序列。",
-        "requirements": "需要 Linux 系统，Python 3.11.13，CUDA 12.6，PyTorch 2.13.0，FlashAttention-3，NVIDIA Hopper GPU，以及特定的配置文件和权重文件。",
-        "start": "从 inference code repository 下载 checkpoint，按照默认配置运行，使用 `hf auth login` 进行认证。",
-        "cardHash": "6fa5b105a4b9d4eba190452cbced371924ed2a848e3dbce04c6a2c830092eeb8",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-19T13:38:40+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:12+08:00",
-      "attemptedAt": "2026-12-19T13:38:31+08:00"
-    },
-    {
       "id": "hf-c09efc1aa2714395c048eaae",
       "originalTitle": "BAAI/bge-small-en-v1.5",
       "lastActivityAt": "2024-02-22T03:36:23.000Z",
@@ -1248,43 +1207,6 @@
       "cardCheckedAt": "2026-12-24T10:00:06+08:00"
     },
     {
-      "id": "hf-cfcdd709ee35bf3e09d2d410",
-      "originalTitle": "lion-ai/wilga-1.5",
-      "lastActivityAt": "2026-12-23T18:20:52.000Z",
-      "cardHash": "b14d5023e76e30ea742f26a15cc24e7f479f4f3734231626f525d1001a350f74",
-      "cardSha": "c661db7166dda606b4bf5dff0b85667b04a1e392",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "pytorch"
-        },
-        {
-          "label": "标注语言",
-          "value": "pl / en / es / de"
-        }
-      ],
-      "profile": {
-        "plain": "读出文字语音",
-        "sample": "给它一段英文文本，得到一个合成的英文语音",
-        "purpose": "将文本转换为语音",
-        "summary": "Wilga 1.5 可以将文本转换为多种语言的语音，包括波兰语、英语、西班牙语和德语。它使用合成语音，每个语言有不同数量的语音。模型基于Transformer编码器和流匹配网络，生成语音时会随机绘制节奏和旋律。模型支持CPU和GPU运行，但没有浏览器或ONNX版本。",
-        "difference": "该版本使用Safetensors格式，适配PyTorch框架，支持波兰语、英语、西班牙语和德语，每个语言有不同数量的语音。模型是合成语音，不涉及真实人的声音。",
-        "example": "例如：给它一段英文文本，得到一个合成的英文语音",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "b14d5023e76e30ea742f26a15cc24e7f479f4f3734231626f525d1001a350f74",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-25T05:39:15+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-25T05:36:33+08:00",
-      "attemptedAt": "2026-12-25T05:37:33+08:00"
-    },
-    {
       "id": "hf-f4f67ca8e33ba329f2b389e8",
       "originalTitle": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "lastActivityAt": "2026-12-24T14:49:01.000Z",
@@ -2016,103 +1938,6 @@
       "cardCheckedAt": "2026-12-28T17:51:02+08:00"
     },
     {
-      "id": "hf-19f31cf46c6258f5c602c2a5",
-      "originalTitle": "mesmertech/MAGI-2-NVFP4",
-      "lastActivityAt": "2026-12-28T20:36:34.000Z",
-      "cardHash": "3c3bd9455068f993b7096085d1057673dbddcb45962315d98b0f6c5f443ccb9d",
-      "cardSha": "5a841e80c31d301f862e9677e5c2342f96176079",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "271.40B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给一个舞蹈场景，生成一段视频",
-        "purpose": "视频生成",
-        "summary": "该模型用于生成视频内容，支持文本到视频和图片到视频的转换。它基于MAGI-2模型，使用NVFP4格式，具有较高的视频生成能力。模型支持多种工作流，如文本到视频和图片到视频，并且可以生成立体音频。模型的权重格式为Safetensors，基于Sand AI的MAGI-2模型。",
-        "difference": "本版本为NVFP4格式，包含量化权重和其缩放因子，是基于Sand AI的MAGI-2模型的非官方修改版本。模型文件包含量化权重和其对应的缩放因子，以及权重索引描述转换后的张量。",
-        "example": "例如：使用文本描述一个舞蹈场景，生成对应的视频内容。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "3c3bd9455068f993b7096085d1057673dbddcb45962315d98b0f6c5f443ccb9d",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-29T04:58:10+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T04:56:54+08:00",
-      "attemptedAt": "2026-12-29T04:56:58+08:00"
-    },
-    {
-      "id": "hf-187323b37e01e824831871d5",
-      "originalTitle": "mesmertech/MAGI-2-INT8-ConvRot",
-      "lastActivityAt": "2026-12-28T20:36:29.000Z",
-      "cardHash": "bcd6e1d5328ad2526efdfc6d544fdbfcaddbba6788ee51a5677a49c8a0add57c",
-      "cardSha": "f961f9c17ce44b196ae338962cd6ebd670d2e0d4",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "482.94B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一个视频提示词，得到一个生成的视频。",
-        "purpose": "用于视频生成",
-        "summary": "该模型是基于MAGI-2的INT8 ConvRot版本，用于生成视频。它基于Sand AI的MAGI-2模型，经过量化处理，适用于ComfyUI流式加载。模型支持文本到视频和图像到视频的工作流程，具有较高的生成质量。该版本的模型文件较大，需要特定的运行环境和配套文件。",
-        "difference": "本版本是基于Sand AI的MAGI-2模型进行量化处理后的版本，使用INT8 ConvRot格式，包含量化后的权重和缩放因子。模型文件较大，需要特定的运行环境和配套文件。",
-        "example": "例如：使用该模型生成一个视频，输入一个视频提示词，输出一个生成的视频。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "bcd6e1d5328ad2526efdfc6d544fdbfcaddbba6788ee51a5677a49c8a0add57c",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-29T04:59:17+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T04:56:54+08:00",
-      "attemptedAt": "2026-12-29T04:58:10+08:00"
-    },
-    {
-      "id": "hf-91861d2b7dde81949cf04685",
-      "originalTitle": "mesmertech/MAGI-2-INT4-ConvRot",
-      "lastActivityAt": "2026-12-28T20:36:34.000Z",
-      "cardHash": "b450769792c813a20f2b0271808f527225fbaaa130b3880481717953c5766084",
-      "cardSha": "a2e6bd0915853ecb9d09f7d2cfc762901feec7fd",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "241.95B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T04:56:54+08:00"
-    },
-    {
       "id": "hf-c5a8146630f68be91dee6bd7",
       "originalTitle": "unsloth/Qwen4-35B-A3B-GGUF",
       "lastActivityAt": "2026-12-28T15:43:36.000Z",
@@ -2130,6 +1955,134 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-29T04:56:54+08:00"
+    },
+    {
+      "id": "hf-032eb6f23d43a058b12e8b8d",
+      "originalTitle": "Mamad8/MAGI-2-experts-1-2-4-bit",
+      "lastActivityAt": "2026-12-29T02:39:22.000Z",
+      "cardHash": "04486710e71b7d0f23f3dbb7b2fbbcac040ad39248a8bc14c3d74f3c454ba9f0",
+      "cardSha": "34781b61aff81b005da92f44b94736ae3821b824",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "用于处理视频中的背景人物",
+        "sample": "给一个5秒的视频片段，得到背景中人物的简化表示",
+        "purpose": "视频背景人物简化表示",
+        "summary": "该模型基于MAGI-2，将模型权重量化为1、2或4位，用于处理视频中背景人物的简化表示。输入为视频片段，输出为背景人物的低比特表示，适用于需要压缩视频数据的场景。",
+        "difference": "模型以Safetensors格式存储，包含147,456个专家，每个专家可读取1、2或4位，平均比特率降至1.4位。",
+        "example": "例如：处理一段5秒的视频，提取背景中人物的低比特表示。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "04486710e71b7d0f23f3dbb7b2fbbcac040ad39248a8bc14c3d74f3c454ba9f0",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-29T11:50:37+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T11:49:37+08:00",
+      "attemptedAt": "2026-12-29T11:49:43+08:00"
+    },
+    {
+      "id": "hf-931794f139c493ebfc3ee782",
+      "originalTitle": "black-forest-labs/flux-3-image-klein-comfy",
+      "lastActivityAt": "2026-11-19T14:15:46.000Z",
+      "cardHash": "b1c96b05e9483a24f7edafa2a651e8e6d7b5158f87a8389b2016e269794fc09b",
+      "cardSha": "09192d1abae1e57e1a2fcbc5b701cd1d9e2abd51",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "black-forest-labs/flux-3-image-klein / black-forest-labs/flux-3-image-klein-base"
+        }
+      ],
+      "profile": {
+        "plain": "生成图片",
+        "sample": "给它一张照片和一段描述，得到一张修改后的图片。",
+        "purpose": "图像编辑与生成",
+        "summary": "该模型用于根据文本指令和参考图片生成或编辑图像。支持多参考图片组合，通过边界框指导布局。使用Qwen3-VL-4B-Instruct作为文本编码器，支持多种格式和量化版本，适用于ComfyUI平台。",
+        "difference": "本版本专为ComfyUI设计，包含图像变换器、文本编码器和图像自动编码器，支持多种量化格式，如BF16、int8和NVFP4，适用于不同硬件环境。",
+        "example": "例如：使用参考图片和描述生成一张新的图片，通过边界框调整布局。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "b1c96b05e9483a24f7edafa2a651e8e6d7b5158f87a8389b2016e269794fc09b",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-29T11:52:25+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T11:49:37+08:00",
+      "attemptedAt": "2026-12-29T11:50:37+08:00"
+    },
+    {
+      "id": "hf-6c0ca75839e91369bdba7037",
+      "originalTitle": "DAGroup-PKU/RBA-MAGI-2-NVFP4",
+      "lastActivityAt": "2026-12-28T23:58:48.000Z",
+      "cardHash": "81e7028de74ed19d9dc6c2638d68a38bbc7722e5c38b8d9f9e178c182ce1fc1d",
+      "cardSha": "ddf6826bc5e078ad756cc45f6f259a1f2b8b8ed3",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "540.24B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        },
+        {
+          "label": "架构标记",
+          "value": "magi2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T11:49:37+08:00"
+    },
+    {
+      "id": "hf-19f31cf46c6258f5c602c2a5",
+      "originalTitle": "mesmertech/MAGI-2-NVFP4",
+      "lastActivityAt": "2026-12-28T22:01:18.000Z",
+      "cardHash": "6e013fcc103834a418a0fa5438cf7d4646ef0e4d466c391191a9bd4805fc0b18",
+      "cardSha": "95c0f349df0df9356a58e0f1babaa47ace4782fa",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "271.40B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-29T11:49:37+08:00"
     }
   ]
 }
