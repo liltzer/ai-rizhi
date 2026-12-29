@@ -1,56 +1,166 @@
 {
-  "generatedAt": "2026-12-29T11:38:11+08:00",
+  "generatedAt": "2026-12-29T19:39:05+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-29T11:37:45+08:00",
+      "checkedAt": "2026-12-29T19:38:45+08:00",
       "ok": true,
-      "count": 18
+      "count": 23
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-29T11:37:48+08:00",
+      "checkedAt": "2026-12-29T19:38:50+08:00",
       "ok": true,
       "count": 27
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-29T11:37:49+08:00",
+      "checkedAt": "2026-12-29T19:38:50+08:00",
       "ok": true,
       "count": 0
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-29T11:37:49+08:00",
+      "checkedAt": "2026-12-29T19:38:50+08:00",
       "ok": true,
-      "count": 30
+      "count": 32
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-29T11:38:11+08:00",
+      "checkedAt": "2026-12-29T19:39:05+08:00",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-29T11:38:11+08:00",
+      "checkedAt": "2026-12-29T19:39:05+08:00",
       "ok": true,
       "count": 21
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-29T11:38:11+08:00",
+      "checkedAt": "2026-12-29T19:39:05+08:00",
       "ok": true,
-      "count": 32
+      "count": 33
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-29T11:38:11+08:00",
+      "checkedAt": "2026-12-29T19:39:05+08:00",
       "ok": true,
-      "count": 25
+      "count": 22
     }
   ],
   "articles": [
+    {
+      "id": "section-a02679da87c65b4fd2daa7d5",
+      "title": "福建试点进口台湾家用电器及微型计算机产品认证结果采信便利化",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社福州12月29日电 (记者 闫旭)记者从29日于福州举行的新闻发布会上获悉，福建试点实施进口台湾家用电器及微型计算机产品认证结果采信便利化措施，支持台湾企业在平潭综合实验区对台小额商品交易市场销售优势产品。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T19:13:28+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756784.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:48+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-e3047d7eb56dcd6e137c32ce",
+      "title": "中央军委表彰全军军事训练先进单位和先进个人",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月29日电 日前，中央军委印发通报，对10个全军军事训练先进单位和20名全军军事训练先进个人予以表彰。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T18:14:41+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756756.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-54fcf0cdd7e956381ba7e512",
+      "title": "西藏规划推进建设雅江国家卓越工程师学院",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社拉萨12月29日电 (记者 江飞波)西藏自治区官方29日举行新闻发布会，介绍《西藏自治区“十五五”教育事业发展规划》(以下简称规划)情况，提出将一体推进教育科技人才发展，积极推进雅江国家卓越工程师学院建设。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T17:07:06+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756724.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-a7aede7f7f1bfe7a6a16054c",
+      "title": "特朗普接连称“中国台湾”，民进党崩溃一次又一次",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月29日电(燕新台)美国总统特朗普当地时间27日在社交媒体发文称，他不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。他强调，几乎所有芯片都是中国台湾制造。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T16:43:03+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756686.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-03fdd7c58988bd3bd2131520",
+      "title": "第二届国防军工文博会将于2027年9月底至10月初在武汉举办",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京12月29日电 (记者 马帅莎)12月29日，2027年第二届国防军工文博会新闻发布会在北京举行。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T16:36:22+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756675.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-ef95295fe4a128d9616fe481",
       "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
@@ -156,7 +266,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:56+08:00",
+        "checkedAt": "2026-12-29T19:38:50+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -178,7 +288,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:58+08:00",
+        "checkedAt": "2026-12-29T19:38:50+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -270,7 +380,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:58+08:00",
+        "checkedAt": "2026-12-29T19:38:50+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -804,6 +914,94 @@
       }
     },
     {
+      "id": "section-84a2cec7f7f292ac89c672ef",
+      "title": "吉乌两国落实边界协议 逾千人获新国籍",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社阿斯塔纳12月29日电 据吉尔吉斯斯坦卡巴尔国家通讯社29日消息，随着吉尔吉斯斯坦与乌兹别克斯坦两国边界协议逐步落实，两个由乌方划归吉方的村庄共有逾千名居民获得吉尔吉斯斯坦国籍。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T19:22:13+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756785.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-fc49a9b2e5948ff08df7367f",
+      "title": "马来西亚小幅改组内阁 扎希德不再担任副总理",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社吉隆坡12月29日电(记者 刘育英)马来西亚总理安瓦尔29日宣布小幅改组内阁，相关人事调整已获最高元首易卜拉欣批准。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T17:31:58+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756737.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-2e93c9f3ac651c292df4b536",
+      "title": "国际法专家：应警惕日本扩军备武动向",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "日本政府日前通过新版“安保三文件”，在扩张军备方面又迈出一步。西班牙国际法专家在接受总台记者采访时表示，日本不断扩军备武，不仅将加重日本自身的财政负担，也给地区安全局势带来更多不稳定因素。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T15:34:18+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756571.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-7a17289e2bc30cd2e49ac19b",
+      "title": "美国古巴紧张关系升级：一年来，特朗普政府如何一步步走向动武？",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月29日电 当地时间12月28日，美国总统特朗普在社交媒体上发文称，在其指示下，美军已对古巴发动精确打击。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T15:28:44+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756594.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:49+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-badd9f50cff93cd77eedc385",
       "title": "特朗普再施压古巴：如果不能给出满意答复，将有条不紊推进“下一步”",
       "company": "中国新闻网 · 国际",
@@ -891,94 +1089,6 @@
       "review": {
         "version": 1,
         "checkedAt": "2026-12-29T11:37:46+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-a992abf6f994da791888e9c6",
-      "title": "美国对古巴动武引发国内反弹！国会民主党人喊话：明年第一件事就是弹劾总统",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月29日电 综合报道，美国对古巴发动军事打击后，美国国内质疑和反对声浪持续升高。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T08:19:01+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756360.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T11:37:47+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-177ac7881fe3329a06e355e8",
-      "title": "普京：俄导弹因技术故障侵入芬兰领空",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社莫斯科12月28日电 俄罗斯总统普京28日对俄媒表示，他当天与芬兰总统斯图布进行了通话，讨论了本月23日一枚俄罗斯导弹侵入芬兰领空并落在芬兰境内事件。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T06:33:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T11:37:47+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-ede89237840030e53770d114",
-      "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社布鲁塞尔12月28日电 (记者 德永健)在美国对古巴发动军事打击后，欧盟28日呼吁迅速缓和局势，避免军事行动进一步升级。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T06:32:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T11:37:47+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-316820d733c3b05dd087d403",
-      "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "据日本《每日新闻》12月28日报道，日本政府正在全国范围内推进用于储存枪弹、导弹等的弹药库扩建工作。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:24:51+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:49+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1154,7 +1264,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:56+08:00",
+        "checkedAt": "2026-12-29T19:38:50+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1330,13 +1440,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:58+08:00",
+        "checkedAt": "2026-12-29T19:38:50+08:00",
         "pageDate": "2026-12-26",
-        "basis": "coverage",
-        "reference": {
-          "title": "新华网",
-          "url": "https://www.news.cn/world/20261226/84cfe75e19994766a25f455836532df6/c.html"
-        }
+        "basis": "attributed"
       }
     },
     {
@@ -2124,6 +2230,50 @@
       ]
     },
     {
+      "id": "section-b82dce57c52c6063858d6001",
+      "title": "据称《给他爱6》部分PC模组已能在越狱PS5上运行",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "《给他爱6》的粉丝现在也能在PS5上运行一些为PC版制作的模组了。借助名为VIModLoader的新工具，Kerosene、Homestead等模组无需重写代码或重新编译，就能在越狱后的索尼PS5上运行。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T17:35:57+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964504.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:51+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d97869bb4a6f647ccf1403ab",
+      "title": "2027年光荣特库摩规划多款新作 《街霸》也迎40周年",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "光荣特库摩旗下AAA Studio的制作人兼总监Ryota Matsushita确认，团队正在开发多款新游戏，希望能在不久后陆续推出。团队希望通过这些新作带来不同的游戏体验，并在2027年继续迎接新的挑战。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T17:22:08+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964502.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:53+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-eb819dbc09c86f73dbe2d0f1",
       "title": "《叫魂》公开 Demo 现已上线，回到 1999 年的最后一夜",
       "company": "3DM 单机新闻",
@@ -2346,7 +2496,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:41:01+08:00",
+        "checkedAt": "2026-12-29T19:38:56+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2368,7 +2518,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:41:02+08:00",
+        "checkedAt": "2026-12-29T19:39:00+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2390,7 +2540,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:41:03+08:00",
+        "checkedAt": "2026-12-29T19:39:00+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2412,7 +2562,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:41:04+08:00",
+        "checkedAt": "2026-12-29T19:39:02+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2500,7 +2650,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:41:09+08:00",
+        "checkedAt": "2026-12-29T19:39:05+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -3386,6 +3536,28 @@
       }
     },
     {
+      "id": "section-2e5b75360b2ce26547ff76d3",
+      "title": "《恰同学少年》举行首映礼 以赤子之心赴青春之约",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261227/1769769.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:47+08:00",
+        "pageDate": "2026-12-27",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-f5e5d538aa6c112f5832db1d",
       "title": "《奇妙萌可之鲸鱼宝石传说》曝“梦幻海底”海报",
       "company": "1905 电影网",
@@ -3424,7 +3596,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:57+08:00",
+        "checkedAt": "2026-12-29T19:38:47+08:00",
         "pageDate": "2026-12-23",
         "basis": "film_material"
       }
@@ -3758,23 +3930,6 @@
       ]
     },
     {
-      "id": "section-741eef8e59e821e32f3b07cd",
-      "title": "沙丘2",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 丹尼斯·维伦纽瓦 · 主演： 提莫西·查拉梅 赞达亚 丽贝卡·弗格森 哈维尔·巴登",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2255424/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
       "id": "section-409f92a2aa968eaf7d6f41ac",
       "title": "复仇者联盟5",
       "company": "1905 电影网 · 热映",
@@ -3790,6 +3945,108 @@
         }
       ],
       "releaseDate": "2026-12-16"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-4b4e69231f1c65868c3071d1",
+      "title": "偷偷藏不住",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258988/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-741eef8e59e821e32f3b07cd",
+      "title": "沙丘2",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 丹尼斯·维伦纽瓦 · 主演： 提莫西·查拉梅 赞达亚 丽贝卡·弗格森 哈维尔·巴登",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2255424/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
     },
     {
       "id": "section-9e24c43dedf2fade51332786",
@@ -3824,23 +4081,6 @@
         }
       ],
       "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-4b4e69231f1c65868c3071d1",
-      "title": "偷偷藏不住",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258988/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-d7c504229c79fa2d86ac4300",
@@ -3911,40 +4151,6 @@
       "releaseDate": "2026-12-05"
     },
     {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -3977,23 +4183,6 @@
         }
       ],
       "releaseDate": "2026-12-18"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -4045,23 +4234,6 @@
         }
       ],
       "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-58a578dcf9d3ae333dfa0015",
@@ -4149,52 +4321,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-825d6a55f8724b08b4dae85e",
-      "title": "活久久",
+      "id": "section-58195f1181b087edbd9d05e3",
+      "title": "林冲：风雪山神庙",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 陈国辉。乐观开朗的律所女孩许倩（张艺凡 饰）与逗趣幽默的广告公司经理乔一泽（陈立农 饰）在网络因共同爱好结识并陷入爱河。",
+      "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
       "eventDate": "2026-12-29",
       "publishedAt": "2026-12-29T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259197/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-3eb6b96c9ebdf87c36eb2937",
-      "title": "骗我一辈子",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259434/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-5aaee4320ca13e3b88d1d5ae",
-      "title": "五月天5525大电影：昨日重现",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259432/"
+          "url": "https://www.1905.com/mdb/film/2259447/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4217,23 +4355,6 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-58195f1181b087edbd9d05e3",
-      "title": "林冲：风雪山神庙",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259447/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
       "id": "section-fa781f85dec6973bf4ab467e",
       "title": "见春天",
       "company": "1905 电影网 · 片单",
@@ -4246,6 +4367,57 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259152/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-825d6a55f8724b08b4dae85e",
+      "title": "活久久",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 陈国辉。乐观开朗的律所女孩许倩（张艺凡 饰）与逗趣幽默的广告公司经理乔一泽（陈立农 饰）在网络因共同爱好结识并陷入爱河。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259197/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-5aaee4320ca13e3b88d1d5ae",
+      "title": "五月天5525大电影：昨日重现",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259432/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-3eb6b96c9ebdf87c36eb2937",
+      "title": "骗我一辈子",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 李力持。罗力（陈晓东 饰）与程芯怡（胡杏儿 饰）相识不久便结了婚。婚后，两人对如何经营家庭、是否要养育孩子始终谈不拢，最终分开。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259434/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4302,23 +4474,6 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-a7f74b66313394eff148449d",
-      "title": "天使的守望",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 李一男。影片聚焦扎根闽南乡村的张医生。数十年间，她背着药箱穿行田埂古巷，奔走于家家户户，凭一把草药、一腔仁心守护全村百姓安康。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259458/"
-        }
-      ],
-      "releaseDate": "2027-01-08"
-    },
-    {
       "id": "section-b04fc0e3a01da7efa3e200f8",
       "title": "匿名玩家",
       "company": "1905 电影网 · 片单",
@@ -4331,6 +4486,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259456/"
+        }
+      ],
+      "releaseDate": "2027-01-08"
+    },
+    {
+      "id": "section-a7f74b66313394eff148449d",
+      "title": "天使的守望",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 李一男。影片聚焦扎根闽南乡村的张医生。数十年间，她背着药箱穿行田埂古巷，奔走于家家户户，凭一把草药、一腔仁心守护全村百姓安康。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259458/"
         }
       ],
       "releaseDate": "2027-01-08"
@@ -4438,23 +4610,6 @@
       "releaseDate": "2027-01-15"
     },
     {
-      "id": "section-96f6828d107c2fa9fb6a93c4",
-      "title": "养蜂人2",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 提莫·塔哈亚托。亚当·克莱（杰森·斯坦森 饰）身份曝光，随着老东家“养蜂人”组织成员的叛变，一场挟持总统、图谋政权的暗局随之揭开，他被迫孤身杀回组织…",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259460/"
-        }
-      ],
-      "releaseDate": "2027-01-15"
-    },
-    {
       "id": "section-bc137be986a409c5d14e134d",
       "title": "少年歌行",
       "company": "1905 电影网 · 片单",
@@ -4484,6 +4639,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259459/"
+        }
+      ],
+      "releaseDate": "2027-01-15"
+    },
+    {
+      "id": "section-96f6828d107c2fa9fb6a93c4",
+      "title": "养蜂人2",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 提莫·塔哈亚托。亚当·克莱（杰森·斯坦森 饰）身份曝光，随着老东家“养蜂人”组织成员的叛变，一场挟持总统、图谋政权的暗局随之揭开，他被迫孤身杀回组织…",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259460/"
         }
       ],
       "releaseDate": "2027-01-15"
@@ -4608,6 +4780,23 @@
       "releaseDate": "2027-02-06"
     },
     {
+      "id": "section-fd245a6c51607d3bed488dee",
+      "title": "熊出没·我们",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 瞿才佳。影片讲述与熊大争吵后的熊二负气离家，一觉醒来，竟再也找不到熊大。寻兄无果的绝望之际，熊二偶遇了赫爻族神秘少女吉拉。",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259448/"
+        }
+      ],
+      "releaseDate": "2027-02-06"
+    },
+    {
       "id": "section-7aa456ff6f8be87f4f52dadb",
       "title": "五月天5525大电影：飞向未来",
       "company": "1905 电影网 · 片单",
@@ -4630,7 +4819,7 @@
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 梁乐民。“寒战”系列迎来终章！1995 年，香港回归前夕，一场针对警务处处长蔡元祺（吴彦祖 饰）的暗杀，牵出全港规模最大的黑道清剿行动。",
+      "summary": "导演 梁乐民。“寒战”系列迎来终章！1995年，香港回归前夕，一场针对警务处处长蔡元祺（吴彦祖 饰）的暗杀，牵出全港规模最大的黑道清剿行动。",
       "eventDate": "2026-12-29",
       "publishedAt": "2026-12-29T00:00:00+08:00",
       "sources": [
@@ -5764,37 +5953,6 @@
     }
   ],
   "review": {
-    "中国新闻网 · 时政": {
-      "examined": 53,
-      "kept": 18,
-      "reasons": {
-        "low_priority": 12,
-        "reused": 14,
-        "duplicate": 1,
-        "limit": 8,
-        "no_second_report": 3,
-        "no_attribution": 11
-      }
-    },
-    "中国新闻网 · 国际": {
-      "examined": 48,
-      "kept": 27,
-      "reasons": {
-        "low_priority": 4,
-        "limit": 10,
-        "reused": 17,
-        "no_attribution": 5,
-        "no_second_report": 2
-      }
-    },
-    "1905 电影网": {
-      "examined": 3,
-      "kept": 2,
-      "reasons": {
-        "reused": 1,
-        "no_attribution": 1
-      }
-    },
     "PlayStation 官方博客": {
       "examined": 10,
       "kept": 0,
@@ -5802,14 +5960,45 @@
         "date": 10
       }
     },
-    "3DM 单机新闻": {
-      "examined": 41,
-      "kept": 30,
+    "1905 电影网": {
+      "examined": 4,
+      "kept": 3,
       "reasons": {
-        "limit": 6,
-        "reused": 17,
-        "no_attribution": 3,
-        "unconfirmed_or_promo": 2
+        "reused": 1,
+        "no_attribution": 1
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 50,
+      "kept": 27,
+      "reasons": {
+        "low_priority": 7,
+        "limit": 10,
+        "reused": 25,
+        "unconfirmed_or_promo": 2,
+        "no_attribution": 2,
+        "no_second_report": 2
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 48,
+      "kept": 23,
+      "reasons": {
+        "low_priority": 16,
+        "limit": 3,
+        "duplicate": 1,
+        "reused": 15,
+        "unconfirmed_or_promo": 2,
+        "no_attribution": 2,
+        "body_mismatch": 1
+      }
+    },
+    "3DM 单机新闻": {
+      "examined": 35,
+      "kept": 32,
+      "reasons": {
+        "reused": 25,
+        "no_attribution": 3
       }
     }
   }

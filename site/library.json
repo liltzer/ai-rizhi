@@ -1,8 +1,196 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-29T11:37:43+08:00",
+  "exportedAt": "2026-12-29T19:38:44+08:00",
   "articles": [
+    {
+      "id": "rss-e3a8bd827961f5ed00568882",
+      "title": "b13799",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T19:38:28+08:00",
+      "summary": "model : support MTP for K-EXAONE ( #36005 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88341125 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Lin",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-eb6ff75d4519ec301b9191ae",
+      "title": "b13797",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T19:06:37+08:00",
+      "summary": "jinja : support items of any type in join ( #36141 ) jinja : support none and boolean items in join Assisted-by: Claude Code jinja : support items of any type in join Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88327262 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-e788261132417982f46e4625",
+      "title": "b13795",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T18:23:16+08:00",
+      "summary": "model : bitnet : support Microsoft BitNet b1.58 2B4T ( #36177 ) Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88307682 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x6",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-7b1040027b8207776bb79f63",
+      "title": "n8n@1.123.113",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T17:16:40+08:00",
+      "summary": "1.123.113 (2026-12-29) Bug Fixes Bump axios, undici, vue-i18n, vite and other dependencies on 1.x ( #48026 ) ( fa529d1 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.113"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-d2528eb632f4203244fe1938",
+      "title": "n8n@2.50.21",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T16:21:53+08:00",
+      "summary": "2.50.21 (2026-12-29) Features core: Let pruning remove workflow versions saved over MCP ( #48857 ) ( 182104f )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-04ee5997cb1975b31c3d34cd",
+      "title": "b13793",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T15:33:43+08:00",
+      "summary": "CUDA: 16-byte vector paths for the DSV4_HC_PRE and DSV4_HC_POST prompt kernels ( #36036 ) The scalar kernels give each thread one element, with 64-bit index math per element. For BF16 streams that is a 2-byte load per thread. Add vector kernels in which each thread handles 16 bytes of a row: 8 BF16 or 4 F32 values. They cover the identity comb of DSV4_HC_POST and the plain and gated DSV4_HC_PRE, when dim 0 is contiguous, n_embd and the row strides are multiples of the vector width and the pointers are 16-byte aligned. The per-element math and its order are unchanged, so the results are the same. They are used from 32 tokens up. At decode size",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-830fc4ec96a22b1049673bb5",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "category": "视频与动画",
+      "company": "量子位",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T14:47:36+08:00",
+      "summary": "国产算力快速适配",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520025.html"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:33+08:00",
+      "checkedAt": "2026-12-29T19:38:33+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:34+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-4a27d379657eb5429819357e",
+      "title": "Diffusers 0.44.0: Ideogram 4.6 dev, diffusers serve, quantization, and hybrid parallelism",
+      "category": "图像与设计",
+      "company": "Diffusers 更新",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T13:29:41+08:00",
+      "summary": "Tip You can now edit images with Ideogram 4.6 dev, serve a pipeline over HTTP from the command line, and split both model weights and long sequences across GPUs. This release also adds two ways to run compressed models and two new attention backends from Comfy Kitchen. Ideogram 4.6 dev Ideogram 4.6 dev generates images from text and edits them with one or more reference images. Both Ideogram46Pipeline and the modular pipeline use 12 steps by default, with a single transformer pass per step. For an edit with Ideogram46Pipeline , pass reference_images=[[image]] and omit height and width to keep the original dimensions. When the sizes match, the",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "Diffusers 更新 · 原文",
+          "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:32+08:00",
+      "checkedAt": "2026-12-29T19:38:32+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-1f75ac3bb8cb09d374b7e05d",
       "title": "b13792",
@@ -432,6 +620,33 @@
       ]
     },
     {
+      "id": "rss-e59fc103f624be861a0a9584",
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T17:56:53+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/519961.html"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:33+08:00",
+      "checkedAt": "2026-12-29T19:38:33+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:37+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "rss-5a4b5925f378e57956685028",
       "title": "b13745",
       "category": "本地部署",
@@ -499,6 +714,33 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-0095e1493bcc6d87358f538a",
+      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T17:03:02+08:00",
+      "summary": "工业仿真迎来Scaling新维度",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/519952.html"
+        }
+      ],
+      "collectedAt": "2026-12-29T19:38:33+08:00",
+      "checkedAt": "2026-12-29T19:38:33+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-29T19:38:41+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-ce08deb7473f209fe40c2466",
@@ -706,7 +948,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T17:40:52+08:00",
+        "checkedAt": "2026-12-29T19:38:43+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2857,7 +3099,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-28T05:24:06+08:00",
+        "checkedAt": "2026-12-29T19:38:44+08:00",
         "pageDate": "2026-12-23",
         "basis": "attributed"
       }
@@ -40903,21 +41145,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-29T11:37:11+08:00",
-      "finishedAt": "2026-12-29T11:37:43+08:00",
-      "added": 7,
+      "startedAt": "2026-12-29T19:38:31+08:00",
+      "finishedAt": "2026-12-29T19:38:44+08:00",
+      "added": 10,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 7 条。"
+      "message": "检查完成，新增 10 条。"
     },
-    "lastCheckedAt": "2026-12-29T11:37:43+08:00",
-    "lastSuccessfulAt": "2026-12-29T11:37:43+08:00",
+    "lastCheckedAt": "2026-12-29T19:38:44+08:00",
+    "lastSuccessfulAt": "2026-12-29T19:38:44+08:00",
     "latestArticleDate": "2026-12-29",
-    "articles": 1608,
+    "articles": 1618,
     "sources": [
       {
         "name": "AI 超元域",
@@ -40925,7 +41167,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:13+08:00"
+        "checkedAt": "2026-12-29T19:38:33+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -40933,7 +41175,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:12+08:00"
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -40941,15 +41183,15 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:11+08:00"
+        "checkedAt": "2026-12-29T19:38:31+08:00"
       },
       {
         "name": "Diffusers 更新",
         "url": "https://github.com/huggingface/diffusers/releases.atom",
         "ok": true,
-        "count": 4,
-        "added": 0,
-        "checkedAt": "2026-12-29T11:37:13+08:00"
+        "count": 5,
+        "added": 1,
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "Dify 更新",
@@ -40957,7 +41199,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:14+08:00"
+        "checkedAt": "2026-12-29T19:38:34+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -40965,7 +41207,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:12+08:00"
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "Google AI",
@@ -40973,7 +41215,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:11+08:00"
+        "checkedAt": "2026-12-29T19:38:31+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -40981,7 +41223,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:11+08:00"
+        "checkedAt": "2026-12-29T19:38:31+08:00"
       },
       {
         "name": "Hugging Face",
@@ -40989,7 +41231,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:11+08:00"
+        "checkedAt": "2026-12-29T19:38:31+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -40997,7 +41239,7 @@
         "ok": true,
         "count": 4,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:11+08:00"
+        "checkedAt": "2026-12-29T19:38:31+08:00"
       },
       {
         "name": "OpenAI",
@@ -41005,7 +41247,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:11+08:00"
+        "checkedAt": "2026-12-29T19:38:31+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -41013,7 +41255,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:12+08:00"
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -41021,34 +41263,34 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-29T11:37:13+08:00"
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 7,
-        "checkedAt": "2026-12-29T11:37:12+08:00"
+        "added": 4,
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 0,
-        "checkedAt": "2026-12-29T11:37:12+08:00"
+        "added": 2,
+        "checkedAt": "2026-12-29T19:38:32+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 14,
-        "added": 0,
-        "checkedAt": "2026-12-29T11:37:43+08:00"
+        "count": 17,
+        "added": 3,
+        "checkedAt": "2026-12-29T19:38:44+08:00"
       }
     ],
-    "lastContentAt": "2026-12-29T11:37:43+08:00",
+    "lastContentAt": "2026-12-29T19:38:44+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -41092,6 +41334,7 @@
         "examined": 20,
         "kept": 1,
         "reasons": {
+          "reused": 1,
           "date": 19
         }
       },
@@ -41103,14 +41346,12 @@
         }
       },
       "量子位": {
-        "examined": 22,
-        "kept": 14,
+        "examined": 24,
+        "kept": 17,
         "reasons": {
-          "reused": 11,
-          "too_large": 1,
-          "no_attribution": 5,
-          "fetch_failed": 2,
-          "cached_offline": 1
+          "reused": 12,
+          "no_attribution": 6,
+          "too_large": 1
         }
       }
     },
@@ -41120,9 +41361,9 @@
       "pending": 0,
       "total": 419,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 2,
+      "doneThisRun": 3,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-29T11:40:10+08:00",
+      "checkedAt": "2026-12-29T19:40:44+08:00",
       "state": "ready"
     }
   }
