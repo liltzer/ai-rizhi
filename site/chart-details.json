@@ -1033,29 +1033,6 @@
       "attemptedAt": "2026-12-22T08:36:59+08:00"
     },
     {
-      "id": "hf-5a09c79480f98af32455c118",
-      "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint-Comfy",
-      "lastActivityAt": "2026-12-22T13:09:05.000Z",
-      "cardHash": "b5e7479153c72f3b8f68655ec8c7b514d770ac8a072ebda35e99f39fbbde94db",
-      "cardSha": "541fe431471594402b64d144be6f6612444031c8",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusion-single-file"
-        },
-        {
-          "label": "基于模型",
-          "value": "PrunaAI/P-Q-Image-2.1-Outpaint"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T09:26:23+08:00"
-    },
-    {
       "id": "hf-06430312c9b04542394d6872",
       "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint",
       "lastActivityAt": "2026-12-22T16:51:44.000Z",
@@ -1228,33 +1205,6 @@
       "attemptedAt": "2026-12-26T00:39:47+08:00"
     },
     {
-      "id": "hf-b9bec0405921819a4816ebfd",
-      "originalTitle": "inclusionAI/Ling-3.3-flash",
-      "lastActivityAt": "2026-12-25T16:51:22.000Z",
-      "cardHash": "758e42738d79b04a0bb34579a9cadede267d546e24459888ff0964d1dd688975",
-      "cardSha": "dc830a57e4d00d675978946b7a48f33115a6af6c",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "564.47B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        },
-        {
-          "label": "架构标记",
-          "value": "bailing_moe_v3_vl"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T09:51:54+08:00"
-    },
-    {
       "id": "hf-bd09ecc87864cb40499448bb",
       "originalTitle": "viswamaicoe/Qwen3-TTS-12Hz-1.7B-Telugu",
       "lastActivityAt": "2026-12-25T12:09:39.000Z",
@@ -1296,47 +1246,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-26T16:41:10+08:00",
       "attemptedAt": "2026-12-26T16:41:14+08:00"
-    },
-    {
-      "id": "hf-af2ded554bd5418da6cee054",
-      "originalTitle": "matreek/mat-tts-v3",
-      "lastActivityAt": "2026-12-25T03:36:15.000Z",
-      "cardHash": "93ca5256ac5520f0c092291050262210c137d961e9c1ff888aee0867c70b4863",
-      "cardSha": "221edba97e34718eef57f7ed257f6c8002f7acfe",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "370.1M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "ru"
-        },
-        {
-          "label": "架构标记",
-          "value": "mat-tts-v3"
-        }
-      ],
-      "profile": {
-        "plain": "生成语音",
-        "sample": "给它一段俄语文本，得到对应的语音输出。",
-        "purpose": "俄语语音生成",
-        "summary": "Mat-TTS v3 是一个专门针对俄语的文本转语音模型，支持多种情感和风格，能够生成高质量的24kHz语音。模型训练使用了大量俄语有声书、现代语音和情感对话数据，具备多尺度生成和可控情感功能，支持零样本语音克隆。",
-        "difference": "本版本为Mat-TTS v3，采用Safetensors格式，支持FP32、BF16和INT8三种精度，提供更高效的推理性能和更小的模型体积。",
-        "example": "例如：输入一段俄语文本，生成带有特定情感和风格的语音。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "93ca5256ac5520f0c092291050262210c137d961e9c1ff888aee0867c70b4863",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-26T16:44:01+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T16:41:10+08:00",
-      "attemptedAt": "2026-12-26T16:42:38+08:00"
     },
     {
       "id": "hf-ce696f11603c6ebf1387bee4",
@@ -1382,45 +1291,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-26T23:22:58+08:00",
       "attemptedAt": "2026-12-26T23:23:02+08:00"
-    },
-    {
-      "id": "hf-6ec09523513d8169bc94c403",
-      "originalTitle": "WonseokJayJung/ZERA-Voice-Global-v1",
-      "lastActivityAt": "2026-12-25T10:08:01.000Z",
-      "cardHash": "e10cee7433ecc4e68b9e58f1c3fc2c7507f76c9a923cf5b8f944b39f489bc6a4",
-      "cardSha": "1475f5338ca3dc9bdc1dd2a38b294c5c8d31d451",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "mlx-audio"
-        },
-        {
-          "label": "标注语言",
-          "value": "ko / en / ja / es"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-Base / Qwen/Qwen3-TTS-12Hz-0.6B-Base"
-        }
-      ],
-      "profile": {
-        "purpose": "多语言语音生成与合成",
-        "summary": "ZERA Voice Global v1 是一个支持四国语言（韩语、英语、日语、西班牙语）的语音生成模型，基于Qwen3-TTS-12Hz模型，通过LoRA适配训练，支持生成不同语音风格的合成语音。模型特别针对代码切换问题进行了优化，解决了技术缩写在日语、韩语和西班牙语句子中的误发音问题。模型训练过程中不使用任何人类语音克隆数据，确保零生物风险。",
-        "difference": "本版本为LoRA适配版本，基于Qwen3-TTS-12Hz模型，支持四国语言，包含196个Talker层，r=16，alpha=16。模型训练过程中不使用任何人类语音克隆数据，确保零生物风险。",
-        "example": "例如：给一个西班牙语句子生成Pico 0.6B语音",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "e10cee7433ecc4e68b9e58f1c3fc2c7507f76c9a923cf5b8f944b39f489bc6a4",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-26T23:24:28+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T23:22:58+08:00",
-      "attemptedAt": "2026-12-26T23:23:45+08:00"
     },
     {
       "id": "hf-1aa3312e0bcf3cef481cc376",
@@ -1806,39 +1676,6 @@
       "cardCheckedAt": "2026-12-28T17:51:02+08:00"
     },
     {
-      "id": "hf-032eb6f23d43a058b12e8b8d",
-      "originalTitle": "Mamad8/MAGI-2-experts-1-2-4-bit",
-      "lastActivityAt": "2026-12-29T02:39:22.000Z",
-      "cardHash": "04486710e71b7d0f23f3dbb7b2fbbcac040ad39248a8bc14c3d74f3c454ba9f0",
-      "cardSha": "34781b61aff81b005da92f44b94736ae3821b824",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "用于处理视频中的背景人物",
-        "sample": "给一个5秒的视频片段，得到背景中人物的简化表示",
-        "purpose": "视频背景人物简化表示",
-        "summary": "该模型基于MAGI-2，将模型权重量化为1、2或4位，用于处理视频中背景人物的简化表示。输入为视频片段，输出为背景人物的低比特表示，适用于需要压缩视频数据的场景。",
-        "difference": "模型以Safetensors格式存储，包含147,456个专家，每个专家可读取1、2或4位，平均比特率降至1.4位。",
-        "example": "例如：处理一段5秒的视频，提取背景中人物的低比特表示。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "04486710e71b7d0f23f3dbb7b2fbbcac040ad39248a8bc14c3d74f3c454ba9f0",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-29T11:50:37+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T11:49:37+08:00",
-      "attemptedAt": "2026-12-29T11:49:43+08:00"
-    },
-    {
       "id": "hf-931794f139c493ebfc3ee782",
       "originalTitle": "black-forest-labs/flux-3-image-klein-comfy",
       "lastActivityAt": "2026-11-19T14:15:46.000Z",
@@ -1878,37 +1715,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-29T11:49:37+08:00",
       "attemptedAt": "2026-12-29T11:50:37+08:00"
-    },
-    {
-      "id": "hf-6c0ca75839e91369bdba7037",
-      "originalTitle": "DAGroup-PKU/RBA-MAGI-2-NVFP4",
-      "lastActivityAt": "2026-12-28T23:58:48.000Z",
-      "cardHash": "81e7028de74ed19d9dc6c2638d68a38bbc7722e5c38b8d9f9e178c182ce1fc1d",
-      "cardSha": "ddf6826bc5e078ad756cc45f6f259a1f2b8b8ed3",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "540.24B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        },
-        {
-          "label": "架构标记",
-          "value": "magi2"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T11:49:37+08:00"
     },
     {
       "id": "hf-19f31cf46c6258f5c602c2a5",
@@ -2020,30 +1826,116 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T19:47:26+08:00"
+      "cardCheckedAt": "2026-12-30T04:04:20+08:00"
     },
     {
-      "id": "hf-c62b5f1799bbdb8ad2b0ecdb",
-      "originalTitle": "0ppxnhximxr/Refrain",
-      "lastActivityAt": "2026-12-29T10:30:27.000Z",
-      "cardHash": "18f825a0b40b5a0571574e930739520a5b7681370e8d2462a5ac0b6b04170939",
-      "cardSha": "73f6f8829861b00226598a0490081ef46f60d675",
+      "id": "hf-ef3f4dd4a42e625a04651076",
+      "originalTitle": "Huage001/MAGI-2-INT4-G64",
+      "lastActivityAt": "2026-12-29T19:21:00.000Z",
+      "cardHash": "3805d23dedb8009cf3fa82c149eb87bb2adb73050d35379b61b92343c151344e",
+      "cardSha": "e62cb6c25f3a8afe65b0384ef7b2720028d0b8f4",
       "modelFacts": [
         {
           "label": "权重格式",
           "value": "Safetensors"
         },
         {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
           "label": "基于模型",
-          "value": "Gazingstars123/Anima-2.9B"
+          "value": "sand-ai/MAGI-2"
         }
       ],
+      "profile": {
+        "plain": "用于生成文本",
+        "sample": "给它一个故事开头，得到一个续写",
+        "purpose": "文本生成与续写",
+        "summary": "该模型基于MAGI-2进行INT4量化，支持W4A4/W4A8/W4A16三种推理模式。量化后模型包含4650个safetensors文件，总大小283.8GB，包含音频潜变量统计信息。模型支持多种激活精度选择，适用于文本生成和续写任务，但未提供具体运行环境或显存要求。",
+        "difference": "该版本采用RedRoman s4-g64-v1转换格式，使用直接训练后量化，无低秩校正、平滑、学习输入变换或多时间步校准。模型包含独立的文本编码器和音频/视频VAE依赖。",
+        "example": "例如：给模型一个对话历史，让它生成下一步对话内容",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "3805d23dedb8009cf3fa82c149eb87bb2adb73050d35379b61b92343c151344e",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-30T04:05:19+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T19:47:26+08:00"
+      "cardCheckedAt": "2026-12-30T04:04:20+08:00",
+      "attemptedAt": "2026-12-30T04:04:24+08:00"
+    },
+    {
+      "id": "hf-fafdd2a02775a643308471cf",
+      "originalTitle": "Lightricks/LTX-2.5",
+      "lastActivityAt": "2026-11-26T10:57:37.000Z",
+      "cardHash": "0e14fa910871df4678cc31d9bdef95ee32d9871f315d894a90205b6bb3a5fe17",
+      "cardSha": "69ecadd4932572caf956135d41cbcdbd697aa442",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / de / es / fr / ja / ko / zh / it"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频和音频",
+        "sample": "给它一个场景描述，得到连贯的视频和音频输出",
+        "purpose": "生成高质量的视频和音频内容",
+        "summary": "LTX-2.5 是一个用于生成高质量视频和音频的模型，支持多镜头生成和高保真渲染。它能够根据文本、图像和视频输入生成同步的视频和音频内容，并且适用于新兴领域如机器人和物理AI。模型以分拆格式提供，适用于本地执行和微调。",
+        "difference": "LTX-2.5 以分拆格式提供，每个组件单独文件，适用于ComfyUI等框架，支持不同精度和量化方式。",
+        "example": "例如：输入一个场景描述，生成连贯的视频和音频输出。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "0e14fa910871df4678cc31d9bdef95ee32d9871f315d894a90205b6bb3a5fe17",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-30T04:06:21+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T04:04:20+08:00",
+      "attemptedAt": "2026-12-30T04:05:19+08:00"
+    },
+    {
+      "id": "hf-20bbf1b1852e28a21c6b746a",
+      "originalTitle": "MiniMaxAI/MiniMax-H3",
+      "lastActivityAt": "2026-11-24T04:56:04.000Z",
+      "cardHash": "059f4722e2e9331c8c128fd9b11e53e5afab8c002076329cfff1a12c6b3b8f2e",
+      "cardSha": "12253298adb81e36757eabebb81d2ba1c0cc70cc",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "33.12B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "标注语言",
+          "value": "sv / en / fr / de / es / nl"
+        }
+      ],
+      "profile": {
+        "purpose": "多模态视频生成与处理",
+        "summary": "MiniMax-H3 是一个通用的多模态生成系统，支持文本、图像、视频和音频的统一理解和生成，可生成分辨率达到2K、时长不超过15秒的视频，并带有原生立体音频。该模型支持多种语言输入，并通过H3-Context-IR模块进行复杂多模态指令的处理和生成，生成的视频具有更高的视觉保真度和细节准确性。",
+        "difference": "MiniMax-H3 是一个完整的多模态生成系统，包含H3-Context-IR、H3-Base和H3-Regenerate-2K三个模块，其中H3-Context-IR是专门用于处理复杂多模态指令的预处理系统，H3-Base用于生成768p分辨率的视频，H3-Regenerate-2K则用于在768p结果基础上重新生成2K分辨率的视频。",
+        "example": "例如：用户输入一段包含文本、图像和视频的复杂指令，要求生成一个2K分辨率的视频，系统会通过H3-Context-IR处理指令，生成768p视频后，再通过H3-Regenerate-2K模块生成2K分辨率的视频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "模型卡提供了使用代码；从官方 Usage / Quick Start 的示例开始，核对依赖、模型路径和示例输入后再处理自己的素材。",
+        "cardHash": "059f4722e2e9331c8c128fd9b11e53e5afab8c002076329cfff1a12c6b3b8f2e",
+        "engine": "official-model-card-reviewed",
+        "generatedAt": "2026-11-23T17:46:33+08:00",
+        "reviewSourceCardHash": "059f4722e2e9331c8c128fd9b11e53e5afab8c002076329cfff1a12c6b3b8f2e"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T04:04:20+08:00"
     }
   ]
 }
