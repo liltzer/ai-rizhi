@@ -1,8 +1,219 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-30T16:32:50+08:00",
+  "exportedAt": "2026-12-31T00:28:55+08:00",
   "articles": [
+    {
+      "id": "rss-894093139abe8422549126e4",
+      "title": "b13837: CUDA: do not read misaligned MUL_MAT views in pairs (#36267)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:21:36+08:00",
+      "summary": "The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with \"CUDA error: misaligned address\". mm_small_m checked the row strides but not the data pointers MMVF checked src0 but not src1 MMF checked the src0 strides but no data pointer Check the pointers and strides of both sources. Misaligned inputs now take a kernel that can read them or cuBLAS, aligned inputs keep their kernel. Add MUL_MAT and MUL_MAT_ID tests with odd view offsets. Assisted-by: Claude Opus 5.6",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-718aac2ec6821ef46020c6ad",
+      "title": "b13836",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:03:00+08:00",
+      "summary": "CUDA: add fusion debug API for test-fusion ( #36126 ) CUDA: add fusion debug API for test-fusion CUDA: set the fusion state before creating the context in test-fusion The fusion state changes the alloc deps and the convert scratch of graph_optimize, so a context created with the state of the previous run reserves compute buffers of the wrong size. The decode then reallocates them, which aborts in builds with GGML_SCHED_NO_REALLOC. Also add the group size to the MMVQ group label, so that a group that loses members changes the counts, and build the label strings only when the fusion stats are enabled. ci : temporarily record the CUDA fusion bas",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-471fbea6a7257599397efac5",
+      "title": "b13833",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T23:13:12+08:00",
+      "summary": "[SYCL][Refactor] Merge fp32 & fp16 code path in one built package ( #35351 ) fix conflict of fattn-tile/vec.hpp fix format errro rm matrix.build Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Update .github/workflows/build-sycl.yml Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@hu",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-2b7869b8cd9e5cf0c61d0f68",
+      "title": "b13816",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T22:39:43+08:00",
+      "summary": "HIP: classify gfx1011 as RDNA1 ( #36072 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88941218 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL) Linux arm64 (Snapdragon: CPU, Adr",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13816"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-2d3ee17322cbe5e41460dbcc",
+      "title": "n8n@3.7.8",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T22:07:49+08:00",
+      "summary": "3.7.8 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49015 ) ( 5a24683 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-de285196809af76cce073254",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T21:32:06+08:00",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520243.html"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T00:28:46+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-82d2613cd87ac4c12cfa6708",
+      "title": "b13815",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T18:45:11+08:00",
+      "summary": "vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa ( #35836 ) vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa Assisted-by: Gemini vulkan : use 2 rows for Q6_K MMVQ on Xe2 Mesa only from 4 columns Assisted-by: Claude Opus 5.6 Co-authored-by: errikozz 6326875+errikozz@users.noreply.github.com Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88850237 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-cf170b107dc5decd08017659",
+      "title": "b13813",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T17:44:25+08:00",
+      "summary": "dflash : slice output rows in draft graphs to fix reserve buffer bloat ( #33537 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88829769 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-810a3ad9caf96a87696fb644",
+      "title": "b13812",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T17:11:39+08:00",
+      "summary": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input ( #36281 ) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after every inference to release the host weights. Even a cached decode that had already finished on the NPU could not return its token while another backend context was compiling a model. This wait occurs after the inference timer stops. A static cache hit means all required model variants are already present. The call skips static_load_variants(), so it has not restored ho",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-dd87203d4240d744031c0c48",
       "title": "n8n@3.7.7",
@@ -71,6 +282,87 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-8e48c4945fe04890d38be902",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T16:09:17+08:00",
+      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520106.html"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T00:28:47+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-a07c4fc7e4c1ab8f508bce56",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T15:52:09+08:00",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520099.html"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T00:28:48+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-6b86a4fc0885f377a35c6899",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "category": "音频与语音",
+      "company": "量子位",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T14:06:28+08:00",
+      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520085.html"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T00:28:49+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-b1eb93cac4cc9ec6abb0456a",
@@ -446,6 +738,33 @@
       ]
     },
     {
+      "id": "rss-1e2f508ea2a4bd0c93d81043",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T17:20:50+08:00",
+      "summary": "连夜换上DeepSeek",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520049.html"
+        }
+      ],
+      "collectedAt": "2026-12-31T00:28:45+08:00",
+      "checkedAt": "2026-12-31T00:28:45+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T00:28:51+08:00",
+        "pageDate": "2026-12-29",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "rss-7b1040027b8207776bb79f63",
       "title": "n8n@1.123.113",
       "category": "自动化工作流",
@@ -536,7 +855,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T19:38:34+08:00",
+        "checkedAt": "2026-12-31T00:28:52+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1014,7 +1333,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T19:38:37+08:00",
+        "checkedAt": "2026-12-31T00:28:54+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1110,7 +1429,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T19:38:41+08:00",
+        "checkedAt": "2026-12-31T00:28:53+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1321,7 +1640,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T19:38:43+08:00",
+        "checkedAt": "2026-12-31T00:28:55+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -41275,21 +41594,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-30T16:32:36+08:00",
-      "finishedAt": "2026-12-30T16:32:50+08:00",
-      "added": 3,
+      "startedAt": "2026-12-31T00:28:44+08:00",
+      "finishedAt": "2026-12-31T00:28:55+08:00",
+      "added": 13,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 3 条。"
+      "message": "检查完成，新增 13 条。"
     },
-    "lastCheckedAt": "2026-12-30T16:32:50+08:00",
-    "lastSuccessfulAt": "2026-12-30T16:32:50+08:00",
-    "latestArticleDate": "2026-12-29",
-    "articles": 1626,
+    "lastCheckedAt": "2026-12-31T00:28:55+08:00",
+    "lastSuccessfulAt": "2026-12-31T00:28:55+08:00",
+    "latestArticleDate": "2026-12-30",
+    "articles": 1639,
     "sources": [
       {
         "name": "AI 超元域",
@@ -41297,7 +41616,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:38+08:00"
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -41305,7 +41624,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:38+08:00"
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -41313,7 +41632,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:36+08:00"
+        "checkedAt": "2026-12-31T00:28:44+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -41321,7 +41640,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:38+08:00"
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "Dify 更新",
@@ -41329,7 +41648,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:39+08:00"
+        "checkedAt": "2026-12-31T00:28:47+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -41337,7 +41656,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:38+08:00"
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "Google AI",
@@ -41345,7 +41664,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:36+08:00"
+        "checkedAt": "2026-12-31T00:28:44+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -41353,7 +41672,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:36+08:00"
+        "checkedAt": "2026-12-31T00:28:44+08:00"
       },
       {
         "name": "Hugging Face",
@@ -41361,7 +41680,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:36+08:00"
+        "checkedAt": "2026-12-31T00:28:44+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -41369,7 +41688,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:37+08:00"
+        "checkedAt": "2026-12-31T00:28:44+08:00"
       },
       {
         "name": "OpenAI",
@@ -41377,7 +41696,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:36+08:00"
+        "checkedAt": "2026-12-31T00:28:44+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -41385,7 +41704,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:37+08:00"
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -41393,34 +41712,34 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T16:32:38+08:00"
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 0,
-        "checkedAt": "2026-12-30T16:32:37+08:00"
+        "added": 7,
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 3,
-        "checkedAt": "2026-12-30T16:32:37+08:00"
+        "added": 1,
+        "checkedAt": "2026-12-31T00:28:45+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 13,
-        "added": 0,
-        "checkedAt": "2026-12-30T16:32:50+08:00"
+        "count": 15,
+        "added": 5,
+        "checkedAt": "2026-12-31T00:28:55+08:00"
       }
     ],
-    "lastContentAt": "2026-12-30T16:32:50+08:00",
+    "lastContentAt": "2026-12-31T00:28:55+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -41474,12 +41793,10 @@
       },
       "量子位": {
         "examined": 20,
-        "kept": 13,
+        "kept": 15,
         "reasons": {
-          "reused": 12,
-          "no_attribution": 5,
-          "fetch_failed": 1,
-          "too_large": 1
+          "reused": 6,
+          "no_attribution": 5
         }
       }
     },
@@ -41491,7 +41808,7 @@
       "scope": "news-title-and-summary; developer-release-logs-excluded",
       "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-30T16:35:00+08:00",
+      "checkedAt": "2026-12-31T00:31:50+08:00",
       "state": "ready"
     }
   }

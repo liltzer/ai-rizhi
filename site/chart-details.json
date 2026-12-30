@@ -1325,78 +1325,6 @@
       "attemptedAt": "2026-12-28T01:06:00+08:00"
     },
     {
-      "id": "hf-69da011d21e1bea087d3f64d",
-      "originalTitle": "t8star/YuE2-RS-FTW-4.6B_v2-Comfy",
-      "lastActivityAt": "2026-12-26T16:34:33.000Z",
-      "cardHash": "82cbddd5b5a90b3577e3e8a77f01a038deb62e4f450df449fbb26621615683f3",
-      "cardSha": "74c28670967de9bead88a0dafc051d348086c79b",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "4.64B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "goldhub/YuE2-RS-FTW-4.6B_v2"
-        },
-        {
-          "label": "架构标记",
-          "value": "yue2"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T09:50:30+08:00"
-    },
-    {
-      "id": "hf-138056f8526d604dbc060fbe",
-      "originalTitle": "Ash-Eriga/Inkling-2-Mini-Thinkingless",
-      "lastActivityAt": "2026-12-26T13:45:35.000Z",
-      "cardHash": "8478cb64ab0f5297156d89a08d224c56b94bc8da8d5aa1a514a8d6816b3c616b",
-      "cardSha": "96a512d68c85ebf5adeff07197b2cfc09f5cfb5d",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "26.39B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "基于模型",
-          "value": "thinkingmachines/Inkling-2-Mini"
-        },
-        {
-          "label": "架构标记",
-          "value": "inkling2_loop"
-        }
-      ],
-      "profile": {
-        "plain": "快速回答问题",
-        "sample": "给它一个编程问题，它会给出正确的解决方案。",
-        "purpose": "提升代码推理效率",
-        "summary": "Inkling-2-Mini-Thinkingless 是一个经过优化的代码推理模型，能够高效处理复杂编程任务。它在保持高准确率的同时，显著提升了处理速度和效率，特别适合需要快速生成代码解决方案的场景。该模型基于 thinkingmachines/Inkling-2-Mini，通过特定的优化方法，使得模型在处理高难度编程问题时表现更佳。",
-        "difference": "本版本是基于 thinkingmachines/Inkling-2-Mini 的优化版本，通过在特定层应用闭式秩-1 更新，提升了处理速度和效率，同时保持了高准确率。",
-        "example": "例如：给定一个复杂的编程问题，该模型能够快速生成正确的解决方案。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "8478cb64ab0f5297156d89a08d224c56b94bc8da8d5aa1a514a8d6816b3c616b",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-28T09:52:38+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T09:50:30+08:00",
-      "attemptedAt": "2026-12-28T09:50:35+08:00"
-    },
-    {
       "id": "hf-92a9eff14ed5bf492173e11e",
       "originalTitle": "Qwen/Qwen-Image-2.1",
       "lastActivityAt": "2026-09-30T02:14:09.000Z",
@@ -1417,7 +1345,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T09:50:30+08:00"
+      "cardCheckedAt": "2026-12-31T00:40:41+08:00"
     },
     {
       "id": "hf-a43aa81a00ed64d12ece3c26",
@@ -1736,12 +1664,94 @@
       "cardCheckedAt": "2026-12-30T09:25:38+08:00"
     },
     {
+      "id": "hf-3b83f0993bc24660ac426936",
+      "originalTitle": "ByteDance/DreamLite2",
+      "lastActivityAt": "2026-12-30T15:07:17.000Z",
+      "cardHash": "b671223ccc4c8ddc3a1e4b9d351ad8b5f1b4d840a6a770e54c72a1a88a485d64",
+      "cardSha": "0fd38b007a9bfdda5da831b92fb06727c757fa92",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        }
+      ],
+      "profile": {
+        "plain": "生成图片",
+        "sample": "给它一张照片，得到一张修改后的照片。",
+        "purpose": "手机上生成和编辑图片",
+        "summary": "DreamLite2 是一个轻量级的扩散模型，支持在手机上进行文本生成和图片编辑。它能根据指令对图片进行单图编辑或多图组合，生成过程使用分类器自由引导，适合移动设备运行。模型采用Safetensors格式，适配diffusers框架。",
+        "difference": "DreamLite2 Mobile 是经过蒸馏的四步模型，专为移动端设计，不使用分类器自由引导，生成和编辑过程仅用四步去噪。",
+        "example": "例如：用一张照片生成另一张相似的图片，或者修改照片中的某些部分。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "b671223ccc4c8ddc3a1e4b9d351ad8b5f1b4d840a6a770e54c72a1a88a485d64",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T00:41:46+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T00:40:41+08:00",
+      "attemptedAt": "2026-12-31T00:40:46+08:00"
+    },
+    {
+      "id": "hf-33d9be31bd60b3665c20b7bd",
+      "originalTitle": "collabo-tech/Lansy-ASR-Arabic-v1",
+      "lastActivityAt": "2026-12-30T09:16:56.000Z",
+      "cardHash": "8b2b7adb3d58399c848a3b8283a9df8e0ddfba8f8537dd313d546b4b3a0e1aa3",
+      "cardSha": "06e429af2480364b03f21959967712efea725a97",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "764.5M"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pytorch"
+        },
+        {
+          "label": "标注语言",
+          "value": "ar / en"
+        },
+        {
+          "label": "架构标记",
+          "value": "lansy-asr"
+        }
+      ],
+      "profile": {
+        "plain": "听懂阿拉伯语和英语",
+        "sample": "给它一段阿拉伯语录音，就能得到文字转录结果。",
+        "purpose": "阿拉伯语和英语语音转文字",
+        "summary": "Lansy-ASR-Arabic-v1 是一个支持阿拉伯语和英语语音识别的模型，能在CPU上运行，无需GPU。它在多个测试集上表现优异，平均词错误率低于43个模型。模型使用Zapformer编码器和RNN-T解码器，参数量为0.76B。支持阿拉伯语方言和英语单词的混合识别，英语单词以小写拉丁字母书写。",
+        "difference": "本版本为CPU版本，无需GPU，适合低功耗设备。模型使用Safetensors格式，适配PyTorch框架，支持阿拉伯语和英语的语音转文字。",
+        "example": "例如：将一段阿拉伯语录音输入模型，得到文字转录结果。",
+        "requirements": "需要Python 3.9或更高版本和PyTorch 2.1或更高版本。",
+        "start": "通过pip安装lansy-asr包，然后使用LansyASR类加载模型并进行转录。",
+        "cardHash": "8b2b7adb3d58399c848a3b8283a9df8e0ddfba8f8537dd313d546b4b3a0e1aa3",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T00:44:10+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T00:40:41+08:00",
+      "attemptedAt": "2026-12-31T00:41:46+08:00"
+    },
+    {
       "id": "hf-e089b73d2c68707330191565",
       "originalTitle": "bilgicoderteam/Ebruli",
-      "lastActivityAt": "2026-12-29T18:13:31.000Z",
-      "cardHash": "654696197d6831b44eb3bf05b71006b37460bce161827b94bba81fdd049b8431",
-      "cardSha": "0002457d532ddb02214ea26c588c5757d5fcea42",
+      "lastActivityAt": "2026-12-30T10:51:20.000Z",
+      "cardHash": "0272501b23cd4e2f859b87178591e9065fdc24aec1109a49318d80ac2d38bc9a",
+      "cardSha": "6fd92f862535bf6d07108861cec081effde1904a",
       "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "6.15B"
+        },
         {
           "label": "权重格式",
           "value": "Safetensors"
@@ -1759,111 +1769,8 @@
           "value": "Tongyi-MAI/Z-Image"
         }
       ],
-      "profile": {
-        "plain": "生成土耳其语文字",
-        "sample": "给一张图片，得到里面用土耳其语写的文字",
-        "purpose": "生成图片内土耳其语文字",
-        "summary": "Ebruli 是一个用于生成图片内土耳其语文字的模型，基于 Z-Image，支持土耳其语特殊字符。它能准确识别并生成图片中的土耳其语文字，特别适用于需要在图片中添加土耳其语说明的场景。模型使用 Safetensors 格式，通过 diffusers 框架适配，支持土耳其语和英语标注。",
-        "difference": "本版本为 Ebruli 2.5.0，使用 Safetensors 格式，适配 diffusers 框架，支持土耳其语和英语标注，基于 Z-Image 模型，适用于生成图片内土耳其语文字。",
-        "example": "例如：给一张图片，生成其中的土耳其语文字",
-        "requirements": "需要支持 bf16 的 NVIDIA 显卡（RTX 30 系列及以后），至少 20 GB 显存。官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "654696197d6831b44eb3bf05b71006b37460bce161827b94bba81fdd049b8431",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-30T16:42:42+08:00"
-      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T16:41:48+08:00",
-      "attemptedAt": "2026-12-30T16:41:52+08:00"
-    },
-    {
-      "id": "hf-3e12e7b8e2c11f9c40a0d7c1",
-      "originalTitle": "FenrirData/Furedo-TTS-1-Nano",
-      "lastActivityAt": "2026-12-30T07:34:35.000Z",
-      "cardHash": "b6cbd0d67c1a9ab6e864de2989df9428b4cbfdbb30a86931dbbc84c2d8c017d7",
-      "cardSha": "a330eb5a4c58708b66d4e5d1eb053d4e740cccae",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "ONNX"
-        },
-        {
-          "label": "标注语言",
-          "value": "zh / nan / en / ja / ko"
-        },
-        {
-          "label": "架构标记",
-          "value": "furedo_tts"
-        }
-      ],
-      "profile": {
-        "plain": "生成语音",
-        "sample": "给视频添加台湾口音的中文语音，得到自然流畅的发音。",
-        "purpose": "生成台湾方言及多语言语音",
-        "summary": "Furedo-TTS-1-Nano 可生成台湾普通话、台湾话、英语、日语和韩语的语音。支持中文注音、日语假名等发音纠正，可控制语调和停顿。模型体积小，可在浏览器或CPU上运行，无需联网。支持多种格式输出，如WAV、SRT、WebVTT等。",
-        "difference": "该版本为ONNX格式，适用于浏览器或CPU运行，支持五种语言，包含发音纠正和语调控制功能，模型包大小为25.1 MiB。",
-        "example": "例如：生成一段带有台湾口音的中文语音，并在其中插入英文单词。",
-        "requirements": "需要安装ONNX Runtime Web，模型包大小为25.1 MiB，官方未注明最低运行内存或显存。",
-        "start": "通过Python或浏览器加载SDK，从Web服务器提供文件夹。",
-        "cardHash": "b6cbd0d67c1a9ab6e864de2989df9428b4cbfdbb30a86931dbbc84c2d8c017d7",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-30T16:43:12+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T16:41:48+08:00",
-      "attemptedAt": "2026-12-30T16:42:42+08:00"
-    },
-    {
-      "id": "hf-351657498adea56199f42c3c",
-      "originalTitle": "IHaBiS/MAGI-2-FITQ",
-      "lastActivityAt": "2026-12-30T08:32:58.000Z",
-      "cardHash": "fb06c0b7afbe8c556159cded9396f16619a762a324cfa676bda1d0a789e28911",
-      "cardSha": "c5c8869ac77759481806e33b4f3d24b85fee78d5",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "运行视频生成",
-        "sample": "给它一个视频片段，得到一个更清晰的视频输出。",
-        "purpose": "视频生成与优化",
-        "summary": "该模型基于MAGI-2，通过FITQ 2.0量化技术，将原本960GB的BF16检查点压缩至152.26GB，适用于消费级硬件和ComfyUI推理。支持多种格式加载，包括单文件和分层目录，适用于视频生成和优化任务，具有高精度和低资源消耗的特点。",
-        "difference": "本版本为FITQ 2.0量化版本，采用统一文件或分层目录格式，支持NVMe流式加载和敏感度分配，包含校准和探针缓存，适用于不同硬件配置的推理需求。",
-        "example": "例如：使用该模型对一段视频进行超清化处理，提升视频的分辨率和画质。",
-        "requirements": "需要安装comfyui-fitq和ComfyUI-MAGI2-FITQ插件，支持NVMe SSD和至少4GB–6GB VRAM + 32GB RAM的硬件环境。",
-        "start": "通过ComfyUI的MAGI-2 FITQ2 Model Loader加载模型文件，选择NVMe流式加载模式。",
-        "cardHash": "fb06c0b7afbe8c556159cded9396f16619a762a324cfa676bda1d0a789e28911",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-30T16:44:04+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T16:41:48+08:00",
-      "attemptedAt": "2026-12-30T16:43:12+08:00"
-    },
-    {
-      "id": "hf-277539fc5b7ad5fa11c6e0d4",
-      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2026-12-30T04:39:51.000Z",
-      "cardHash": "a82e169112af5bbd3adb27a9b716c4ae65ca5f89729ac8daf53fe80c12a36cee",
-      "cardSha": "577887840a84a1471d778e1b2d31974982b75475",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T16:41:48+08:00"
+      "cardCheckedAt": "2026-12-31T00:40:41+08:00"
     }
   ]
 }
