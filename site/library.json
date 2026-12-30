@@ -1,8 +1,77 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-30T09:18:01+08:00",
+  "exportedAt": "2026-12-30T16:32:50+08:00",
   "articles": [
+    {
+      "id": "rss-dd87203d4240d744031c0c48",
+      "title": "n8n@3.7.7",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T16:31:30+08:00",
+      "summary": "3.7.7 (2026-12-30) Bug Fixes editor: Keep expressions when typing with an IME ( #48894 ) ( 5fc7125 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.7"
+        }
+      ],
+      "collectedAt": "2026-12-30T16:32:37+08:00",
+      "checkedAt": "2026-12-30T16:32:37+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-fc23490984c2a69561a5d363",
+      "title": "n8n@2.50.22",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T16:20:37+08:00",
+      "summary": "2.50.22 (2026-12-30) Bug Fixes core, editor: Fix slow workflow lists that filter by trigger node type ( #48914 ) ( 4e405b0 ) editor: Keep expressions when typing with an IME ( #48895 ) ( 48cc127 ) Microsoft SQL Node: Update tedious to 20.6.0 ( #48588 ) ( 9e34c79 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.22"
+        }
+      ],
+      "collectedAt": "2026-12-30T16:32:37+08:00",
+      "checkedAt": "2026-12-30T16:32:37+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-8bc8881ffb60cb4f6dbdd260",
+      "title": "n8n@3.8.3",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T16:18:42+08:00",
+      "summary": "3.8.3 (2026-12-30) Bug Fixes ai-builder: Fix Assistant browser approvals not showing until the page is refreshed ( #48896 ) ( 46f9998 ) editor: Keep expressions when typing with an IME ( #48893 ) ( de920d8 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.3"
+        }
+      ],
+      "collectedAt": "2026-12-30T16:32:37+08:00",
+      "checkedAt": "2026-12-30T16:32:37+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-b1eb93cac4cc9ec6abb0456a",
       "title": "b13810",
@@ -2582,7 +2651,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T11:37:31+08:00",
+        "checkedAt": "2026-12-30T16:32:49+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -41206,21 +41275,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2026-12-30T09:17:44+08:00",
-      "finishedAt": "2026-12-30T09:18:01+08:00",
-      "added": 4,
+      "startedAt": "2026-12-30T16:32:36+08:00",
+      "finishedAt": "2026-12-30T16:32:50+08:00",
+      "added": 3,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 4 条。"
+      "message": "检查完成，新增 3 条。"
     },
-    "lastCheckedAt": "2026-12-30T09:18:01+08:00",
-    "lastSuccessfulAt": "2026-12-30T09:18:01+08:00",
+    "lastCheckedAt": "2026-12-30T16:32:50+08:00",
+    "lastSuccessfulAt": "2026-12-30T16:32:50+08:00",
     "latestArticleDate": "2026-12-29",
-    "articles": 1623,
+    "articles": 1626,
     "sources": [
       {
         "name": "AI 超元域",
@@ -41228,7 +41297,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:46+08:00"
+        "checkedAt": "2026-12-30T16:32:38+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -41236,7 +41305,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:46+08:00"
+        "checkedAt": "2026-12-30T16:32:38+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -41244,7 +41313,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:44+08:00"
+        "checkedAt": "2026-12-30T16:32:36+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -41252,7 +41321,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:46+08:00"
+        "checkedAt": "2026-12-30T16:32:38+08:00"
       },
       {
         "name": "Dify 更新",
@@ -41260,7 +41329,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:47+08:00"
+        "checkedAt": "2026-12-30T16:32:39+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -41268,7 +41337,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:45+08:00"
+        "checkedAt": "2026-12-30T16:32:38+08:00"
       },
       {
         "name": "Google AI",
@@ -41276,7 +41345,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:44+08:00"
+        "checkedAt": "2026-12-30T16:32:36+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -41284,7 +41353,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:44+08:00"
+        "checkedAt": "2026-12-30T16:32:36+08:00"
       },
       {
         "name": "Hugging Face",
@@ -41292,7 +41361,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:44+08:00"
+        "checkedAt": "2026-12-30T16:32:36+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -41300,7 +41369,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:44+08:00"
+        "checkedAt": "2026-12-30T16:32:37+08:00"
       },
       {
         "name": "OpenAI",
@@ -41308,7 +41377,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:44+08:00"
+        "checkedAt": "2026-12-30T16:32:36+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -41316,7 +41385,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:46+08:00"
+        "checkedAt": "2026-12-30T16:32:37+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -41324,23 +41393,23 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-30T09:17:46+08:00"
+        "checkedAt": "2026-12-30T16:32:38+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 4,
-        "checkedAt": "2026-12-30T09:17:45+08:00"
+        "added": 0,
+        "checkedAt": "2026-12-30T16:32:37+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 0,
-        "checkedAt": "2026-12-30T09:17:45+08:00"
+        "added": 3,
+        "checkedAt": "2026-12-30T16:32:37+08:00"
       },
       {
         "name": "量子位",
@@ -41348,10 +41417,10 @@
         "ok": true,
         "count": 13,
         "added": 0,
-        "checkedAt": "2026-12-30T09:18:01+08:00"
+        "checkedAt": "2026-12-30T16:32:50+08:00"
       }
     ],
-    "lastContentAt": "2026-12-30T09:18:01+08:00",
+    "lastContentAt": "2026-12-30T16:32:50+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -41373,19 +41442,20 @@
           "redated": 3
         }
       },
-      "Google AI": {
-        "examined": 20,
-        "kept": 3,
-        "reasons": {
-          "reused": 2,
-          "date": 17
-        }
-      },
       "Google DeepMind": {
         "examined": 39,
         "kept": 1,
         "reasons": {
+          "reused": 1,
           "date": 38
+        }
+      },
+      "Google AI": {
+        "examined": 20,
+        "kept": 3,
+        "reasons": {
+          "reused": 3,
+          "date": 17
         }
       },
       "ComfyUI 官方博客": {
@@ -41406,8 +41476,9 @@
         "examined": 20,
         "kept": 13,
         "reasons": {
-          "reused": 5,
-          "no_attribution": 6,
+          "reused": 12,
+          "no_attribution": 5,
+          "fetch_failed": 1,
           "too_large": 1
         }
       }
@@ -41418,9 +41489,9 @@
       "pending": 0,
       "total": 416,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 3,
+      "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-30T09:20:32+08:00",
+      "checkedAt": "2026-12-30T16:35:00+08:00",
       "state": "ready"
     }
   }

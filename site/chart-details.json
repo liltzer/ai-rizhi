@@ -1205,94 +1205,6 @@
       "attemptedAt": "2026-12-26T00:39:47+08:00"
     },
     {
-      "id": "hf-bd09ecc87864cb40499448bb",
-      "originalTitle": "viswamaicoe/Qwen3-TTS-12Hz-1.7B-Telugu",
-      "lastActivityAt": "2026-12-25T12:09:39.000Z",
-      "cardHash": "ccf42823d9d10476bce0314b4a420bee7ce6e1a4e9cdb3ed6cc41af56394e672",
-      "cardSha": "0ca9c2c08d042a258b57af7b67988006594e06c2",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "1.93B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "te"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_tts"
-        }
-      ],
-      "profile": {
-        "purpose": "生成Telugu语言的语音",
-        "summary": "该模型是基于Qwen3-TTS-12Hz-1.7B-Base模型进行Telugu语言的微调版本，能够将Telugu文本转换为带有自然停顿的语音。模型支持Devanagari字母的输入，且在训练过程中加入了停顿标记，以提高语音生成的自然度。模型仅用于研究和非商业用途，且需要遵守相应的许可协议。",
-        "difference": "本版本模型基于Qwen3-TTS-1.7B-Base模型进行Telugu语言的微调，支持Devanagari字母输入，并加入了停顿标记的训练，以提高语音生成的自然度。",
-        "example": "例如：给模型输入一段Telugu文本，生成带有自然停顿的语音。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "ccf42823d9d10476bce0314b4a420bee7ce6e1a4e9cdb3ed6cc41af56394e672",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-26T16:42:38+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T16:41:10+08:00",
-      "attemptedAt": "2026-12-26T16:41:14+08:00"
-    },
-    {
-      "id": "hf-ce696f11603c6ebf1387bee4",
-      "originalTitle": "hynt/Qwen3-ASR-Enhanced-0.6B",
-      "lastActivityAt": "2026-12-26T09:39:34.000Z",
-      "cardHash": "0743c19e350204bfd6eb05fa8720dc8700a8011bc79d146c8bc0ef6a7c578b3b",
-      "cardSha": "6362c7389ac55a6ab9cbff8bbc1c8b2fc9fbec3c",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "782.4M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "vi / en / zh / ja / ko / th / id / hi"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-ASR-0.6B"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_asr"
-        }
-      ],
-      "profile": {
-        "plain": "识别语音",
-        "sample": "给它一段越南语录音，得到准确的文本转写。",
-        "purpose": "提升多语言语音识别准确性",
-        "summary": "该模型是基于Qwen3-ASR-0.6B的增强版本，专门优化了越南语的语音识别能力，同时保持其他29种语言的识别质量。模型在多种噪声和回声条件下表现更优，且在非语音音频上减少幻觉输出。模型使用相同的架构和提示格式，与基础模型兼容。",
-        "difference": "本版本基于Qwen3-ASR-0.6B，使用Safetensors格式，标注语言包括越南语、英语、中文、日语、韩语、泰语、印度尼西亚语、印地语和豪萨语。模型在越南语识别上进行了专门优化，同时保持其他语言的识别质量。",
-        "example": "例如：给模型一段越南语录音，它能更准确地转写成文本，尤其在嘈杂环境中表现更好。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "0743c19e350204bfd6eb05fa8720dc8700a8011bc79d146c8bc0ef6a7c578b3b",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-26T23:23:45+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T23:22:58+08:00",
-      "attemptedAt": "2026-12-26T23:23:02+08:00"
-    },
-    {
       "id": "hf-1aa3312e0bcf3cef481cc376",
       "originalTitle": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "lastActivityAt": "2026-12-21T00:34:32.000Z",
@@ -1314,47 +1226,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-27T03:47:24+08:00"
-    },
-    {
-      "id": "hf-935603e6a889c1f075117c4f",
-      "originalTitle": "OrionCAF/voxtream3-tr-release",
-      "lastActivityAt": "2026-12-26T08:33:55.000Z",
-      "cardHash": "0820a5d6ca51af40d46832c525444ac71d669354aa2d7d7f0d33f7b473abc7e2",
-      "cardSha": "bf8e8770bb680c6cc85b4052dab4674711c21426",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "472.7M"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "tr"
-        },
-        {
-          "label": "基于模型",
-          "value": "herimor/voxtream3"
-        }
-      ],
-      "profile": {
-        "plain": "生成土耳其语语音",
-        "sample": "给它土耳其语句子，得到对应的语音文件",
-        "purpose": "土耳其语文本转语音",
-        "summary": "该模型基于VoXtream3，针对土耳其语进行微调，可将土耳其语文本和短语音参考生成24kHz WAV音频。支持在NVIDIA GPU上本地运行，使用Safetensors格式权重，适用于土耳其语语音合成任务。",
-        "difference": "本版本基于VoXtream3模型，针对土耳其语进行微调，使用Safetensors格式权重，支持在NVIDIA GPU上本地运行，需配合语音参考生成音频。",
-        "example": "例如：输入土耳其语句子和语音参考，生成对应的语音文件",
-        "requirements": "需要NVIDIA GPU，安装PyTorch 2.8和CUDA 12.6，需Ubuntu 24.04系统，官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "0820a5d6ca51af40d46832c525444ac71d669354aa2d7d7f0d33f7b473abc7e2",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-27T07:47:40+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T07:46:11+08:00",
-      "attemptedAt": "2026-12-27T07:46:16+08:00"
     },
     {
       "id": "hf-50850eb2740230f71c88884b",
@@ -1417,25 +1288,6 @@
       "attemptedAt": "2026-12-28T01:06:30+08:00"
     },
     {
-      "id": "hf-16ca2b5e4a43a5ad88945637",
-      "originalTitle": "viswamaicoe/ltx-2.5-slim-video",
-      "lastActivityAt": "2026-12-25T12:10:54.000Z",
-      "cardHash": "4f7674336ee9e875274b701cc3aaa7e8e64db7fc5726ecdf6446653916956f50",
-      "cardSha": "457e1eb98891db12487b0abe923fa3dc0c993cd9",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "Lightricks/LTX-2.5"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-27T18:16:49+08:00"
-    },
-    {
       "id": "hf-4175a7d3d6512614c68887e9",
       "originalTitle": "siraxe/H3_Image_GTA6_style",
       "lastActivityAt": "2026-12-27T04:28:54.000Z",
@@ -1473,35 +1325,6 @@
       "attemptedAt": "2026-12-28T01:06:00+08:00"
     },
     {
-      "id": "hf-f2836fc27edb1e450df0bd0a",
-      "originalTitle": "Sxlo777/Yuzu-TTS-Mini",
-      "lastActivityAt": "2026-12-26T18:57:09.000Z",
-      "cardHash": "bbb3e745a5cd6c054078c55ef0956905fd3d6d82ac2457174c8e68fe7953c647",
-      "cardSha": "f3e4eb1a7604ec3551ade77f0b037c9315f73c7a",
-      "modelFacts": [
-        {
-          "label": "标注语言",
-          "value": "en"
-        }
-      ],
-      "profile": {
-        "plain": "生成语音",
-        "sample": "给它一段英文文本，得到一段自然的语音输出",
-        "purpose": "生成英文语音",
-        "summary": "Yuzu-TTS Mini 是一个小型文本转语音模型，能生成24kHz的单声道英文语音。它需要文本输入，无需参考录音，模型文件小于9MB。该模型在CPU上运行，生成的语音有轻微的杂音，尤其在高音调时更明显。",
-        "difference": "该版本使用自定义PyTorch架构，不包含Transformers管道适配器，配套文件包括推理代码、权重、发音词典和示例。",
-        "example": "例如：给它一段英文文本，生成对应的语音输出",
-        "requirements": "需要Python 3.12环境，PyTorch，NumPy，以及配套的词典文件。",
-        "start": "解压ZIP文件，打开终端，运行`python yuzu_tts.py`",
-        "cardHash": "bbb3e745a5cd6c054078c55ef0956905fd3d6d82ac2457174c8e68fe7953c647",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-28T05:34:10+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T05:32:22+08:00",
-      "attemptedAt": "2026-12-28T05:32:28+08:00"
-    },
-    {
       "id": "hf-69da011d21e1bea087d3f64d",
       "originalTitle": "t8star/YuE2-RS-FTW-4.6B_v2-Comfy",
       "lastActivityAt": "2026-12-26T16:34:33.000Z",
@@ -1527,29 +1350,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-28T09:50:30+08:00"
-    },
-    {
-      "id": "hf-ec890ace8536c5caabdf7c0c",
-      "originalTitle": "AmaLS367/MiniMax-H3-Pruned-AmaFloat",
-      "lastActivityAt": "2026-12-25T14:59:40.000Z",
-      "cardHash": "7c510268cdbe5006fba7b51d9d996356c055463a05794a410b9fac12ce753de2",
-      "cardSha": "3b991f82e4d12371acc1d310740dbb50b946a583",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "amafloat"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T05:32:22+08:00"
     },
     {
       "id": "hf-138056f8526d604dbc060fbe",
@@ -1841,39 +1641,6 @@
       "attemptedAt": "2026-12-30T09:25:43+08:00"
     },
     {
-      "id": "hf-ef3f4dd4a42e625a04651076",
-      "originalTitle": "Huage001/MAGI-2-INT4-G64",
-      "lastActivityAt": "2026-12-29T19:21:00.000Z",
-      "cardHash": "3805d23dedb8009cf3fa82c149eb87bb2adb73050d35379b61b92343c151344e",
-      "cardSha": "e62cb6c25f3a8afe65b0384ef7b2720028d0b8f4",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "用于生成文本",
-        "sample": "给它一个故事开头，得到一个续写",
-        "purpose": "文本生成与续写",
-        "summary": "该模型基于MAGI-2进行INT4量化，支持W4A4/W4A8/W4A16三种推理模式。量化后模型包含4650个safetensors文件，总大小283.8GB，包含音频潜变量统计信息。模型支持多种激活精度选择，适用于文本生成和续写任务，但未提供具体运行环境或显存要求。",
-        "difference": "该版本采用RedRoman s4-g64-v1转换格式，使用直接训练后量化，无低秩校正、平滑、学习输入变换或多时间步校准。模型包含独立的文本编码器和音频/视频VAE依赖。",
-        "example": "例如：给模型一个对话历史，让它生成下一步对话内容",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "3805d23dedb8009cf3fa82c149eb87bb2adb73050d35379b61b92343c151344e",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-30T04:05:19+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T04:04:20+08:00",
-      "attemptedAt": "2026-12-30T04:04:24+08:00"
-    },
-    {
       "id": "hf-fafdd2a02775a643308471cf",
       "originalTitle": "Lightricks/LTX-2.5",
       "lastActivityAt": "2026-11-26T10:57:37.000Z",
@@ -1969,11 +1736,122 @@
       "cardCheckedAt": "2026-12-30T09:25:38+08:00"
     },
     {
+      "id": "hf-e089b73d2c68707330191565",
+      "originalTitle": "bilgicoderteam/Ebruli",
+      "lastActivityAt": "2026-12-29T18:13:31.000Z",
+      "cardHash": "654696197d6831b44eb3bf05b71006b37460bce161827b94bba81fdd049b8431",
+      "cardSha": "0002457d532ddb02214ea26c588c5757d5fcea42",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusers"
+        },
+        {
+          "label": "标注语言",
+          "value": "tr / en"
+        },
+        {
+          "label": "基于模型",
+          "value": "Tongyi-MAI/Z-Image"
+        }
+      ],
+      "profile": {
+        "plain": "生成土耳其语文字",
+        "sample": "给一张图片，得到里面用土耳其语写的文字",
+        "purpose": "生成图片内土耳其语文字",
+        "summary": "Ebruli 是一个用于生成图片内土耳其语文字的模型，基于 Z-Image，支持土耳其语特殊字符。它能准确识别并生成图片中的土耳其语文字，特别适用于需要在图片中添加土耳其语说明的场景。模型使用 Safetensors 格式，通过 diffusers 框架适配，支持土耳其语和英语标注。",
+        "difference": "本版本为 Ebruli 2.5.0，使用 Safetensors 格式，适配 diffusers 框架，支持土耳其语和英语标注，基于 Z-Image 模型，适用于生成图片内土耳其语文字。",
+        "example": "例如：给一张图片，生成其中的土耳其语文字",
+        "requirements": "需要支持 bf16 的 NVIDIA 显卡（RTX 30 系列及以后），至少 20 GB 显存。官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "654696197d6831b44eb3bf05b71006b37460bce161827b94bba81fdd049b8431",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-30T16:42:42+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T16:41:48+08:00",
+      "attemptedAt": "2026-12-30T16:41:52+08:00"
+    },
+    {
+      "id": "hf-3e12e7b8e2c11f9c40a0d7c1",
+      "originalTitle": "FenrirData/Furedo-TTS-1-Nano",
+      "lastActivityAt": "2026-12-30T07:34:35.000Z",
+      "cardHash": "b6cbd0d67c1a9ab6e864de2989df9428b4cbfdbb30a86931dbbc84c2d8c017d7",
+      "cardSha": "a330eb5a4c58708b66d4e5d1eb053d4e740cccae",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "ONNX"
+        },
+        {
+          "label": "标注语言",
+          "value": "zh / nan / en / ja / ko"
+        },
+        {
+          "label": "架构标记",
+          "value": "furedo_tts"
+        }
+      ],
+      "profile": {
+        "plain": "生成语音",
+        "sample": "给视频添加台湾口音的中文语音，得到自然流畅的发音。",
+        "purpose": "生成台湾方言及多语言语音",
+        "summary": "Furedo-TTS-1-Nano 可生成台湾普通话、台湾话、英语、日语和韩语的语音。支持中文注音、日语假名等发音纠正，可控制语调和停顿。模型体积小，可在浏览器或CPU上运行，无需联网。支持多种格式输出，如WAV、SRT、WebVTT等。",
+        "difference": "该版本为ONNX格式，适用于浏览器或CPU运行，支持五种语言，包含发音纠正和语调控制功能，模型包大小为25.1 MiB。",
+        "example": "例如：生成一段带有台湾口音的中文语音，并在其中插入英文单词。",
+        "requirements": "需要安装ONNX Runtime Web，模型包大小为25.1 MiB，官方未注明最低运行内存或显存。",
+        "start": "通过Python或浏览器加载SDK，从Web服务器提供文件夹。",
+        "cardHash": "b6cbd0d67c1a9ab6e864de2989df9428b4cbfdbb30a86931dbbc84c2d8c017d7",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-30T16:43:12+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T16:41:48+08:00",
+      "attemptedAt": "2026-12-30T16:42:42+08:00"
+    },
+    {
+      "id": "hf-351657498adea56199f42c3c",
+      "originalTitle": "IHaBiS/MAGI-2-FITQ",
+      "lastActivityAt": "2026-12-30T08:32:58.000Z",
+      "cardHash": "fb06c0b7afbe8c556159cded9396f16619a762a324cfa676bda1d0a789e28911",
+      "cardSha": "c5c8869ac77759481806e33b4f3d24b85fee78d5",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "运行视频生成",
+        "sample": "给它一个视频片段，得到一个更清晰的视频输出。",
+        "purpose": "视频生成与优化",
+        "summary": "该模型基于MAGI-2，通过FITQ 2.0量化技术，将原本960GB的BF16检查点压缩至152.26GB，适用于消费级硬件和ComfyUI推理。支持多种格式加载，包括单文件和分层目录，适用于视频生成和优化任务，具有高精度和低资源消耗的特点。",
+        "difference": "本版本为FITQ 2.0量化版本，采用统一文件或分层目录格式，支持NVMe流式加载和敏感度分配，包含校准和探针缓存，适用于不同硬件配置的推理需求。",
+        "example": "例如：使用该模型对一段视频进行超清化处理，提升视频的分辨率和画质。",
+        "requirements": "需要安装comfyui-fitq和ComfyUI-MAGI2-FITQ插件，支持NVMe SSD和至少4GB–6GB VRAM + 32GB RAM的硬件环境。",
+        "start": "通过ComfyUI的MAGI-2 FITQ2 Model Loader加载模型文件，选择NVMe流式加载模式。",
+        "cardHash": "fb06c0b7afbe8c556159cded9396f16619a762a324cfa676bda1d0a789e28911",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-30T16:44:04+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T16:41:48+08:00",
+      "attemptedAt": "2026-12-30T16:43:12+08:00"
+    },
+    {
       "id": "hf-277539fc5b7ad5fa11c6e0d4",
       "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2026-12-29T19:58:48.000Z",
+      "lastActivityAt": "2026-12-30T04:39:51.000Z",
       "cardHash": "a82e169112af5bbd3adb27a9b716c4ae65ca5f89729ac8daf53fe80c12a36cee",
-      "cardSha": "aafa18a5baa0fea3de6416834b935026ef3745db",
+      "cardSha": "577887840a84a1471d778e1b2d31974982b75475",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1985,30 +1863,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T09:25:38+08:00"
-    },
-    {
-      "id": "hf-c62b5f1799bbdb8ad2b0ecdb",
-      "originalTitle": "0ppxnhximxr/Refrain",
-      "lastActivityAt": "2026-12-29T14:43:49.000Z",
-      "cardHash": "c9a6ccde5e989af93f33a8605f541deff41ed30580b2a26119dc882b5131fe35",
-      "cardSha": "2a6006115f4000ecbbafa332888f2b179f7cebe1",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Gazingstars123/Anima-2.9B"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T09:25:38+08:00"
+      "cardCheckedAt": "2026-12-30T16:41:48+08:00"
     }
   ]
 }
