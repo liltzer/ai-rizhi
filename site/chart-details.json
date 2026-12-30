@@ -1344,8 +1344,22 @@
           "value": "diffusers"
         }
       ],
+      "profile": {
+        "plain": "生成图片",
+        "sample": "给它一个描述，比如‘一个阳光下的森林’，得到一张符合描述的图片。",
+        "purpose": "生成和编辑图像",
+        "summary": "Qwen-Image-2.1 是一个用于文本生成图像和图像编辑的模型，支持生成透明图像、多参考图像编辑和精细纹理。其特点包括轻量架构、透明生成和统一编辑功能，适用于需要高质量图像生成和编辑的场景。",
+        "difference": "本版本支持透明图像生成，可使用最多10张参考图像进行局部编辑，并提供统一的创建和编辑功能。",
+        "example": "例如：用描述生成一张透明背景的图片，或者用多张参考图编辑特定区域。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "d4aee8d372df2a890b6283e7d1885e3f68b57190c7d3f4b9466a61beffc16016",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T06:34:01+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T00:40:41+08:00"
+      "cardCheckedAt": "2026-12-31T06:32:25+08:00",
+      "attemptedAt": "2026-12-31T06:33:29+08:00"
     },
     {
       "id": "hf-a43aa81a00ed64d12ece3c26",
@@ -1769,8 +1783,64 @@
           "value": "Tongyi-MAI/Z-Image"
         }
       ],
+      "profile": {
+        "plain": "生成图片",
+        "sample": "给一张图片，得到里面带有土耳其语文字的图像。",
+        "purpose": "生成包含土耳其语文字的图像",
+        "summary": "Ebruli 2.6.0 是一个基于 Z-Image 的土耳其语图像生成模型，能够根据土耳其语指令生成包含特定土耳其语文字的图像。该模型特别优化了对土耳其语中特殊字符（如 ı, ğ 等）的处理能力，适用于需要在图像中准确嵌入土耳其语文字的场景。模型使用 Safetensors 格式，适配 diffusers 框架，支持 tr/en 两种语言。",
+        "difference": "本版本专注于提升对土耳其语指令的理解能力，特别是在处理土耳其语中特殊字符方面。模型使用与 2.5.0 相同的权重，但优化了理解部分，以提高生成准确性。",
+        "example": "例如：给定一张图片，要求在图片中添加土耳其语文字，模型会生成包含正确土耳其语文字的图像。",
+        "requirements": "需要支持 bf16 的 NVIDIA 显卡（如 RTX 30 系列、L4、A100）。官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "0272501b23cd4e2f859b87178591e9065fdc24aec1109a49318d80ac2d38bc9a",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T06:33:29+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T00:40:41+08:00"
+      "cardCheckedAt": "2026-12-31T06:32:25+08:00",
+      "attemptedAt": "2026-12-31T06:32:29+08:00"
+    },
+    {
+      "id": "hf-277539fc5b7ad5fa11c6e0d4",
+      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
+      "lastActivityAt": "2026-12-30T15:12:14.000Z",
+      "cardHash": "ea7918e34c0f9c90eea755aea42ec9456c8f888875b723d1c496a2396c99101b",
+      "cardSha": "5f01759a886fd50ac3a2fc9cffba4ea8b6f70659",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T06:32:25+08:00"
+    },
+    {
+      "id": "hf-3e12e7b8e2c11f9c40a0d7c1",
+      "originalTitle": "FenrirData/Furedo-TTS-1-Nano",
+      "lastActivityAt": "2026-12-30T11:24:10.000Z",
+      "cardHash": "e642f9cf3c94e8886623dbdc19fab26d174b804ab574a05a06094ef3de1e6bad",
+      "cardSha": "6f610743fc28a9455b482653e9f9667deab245c6",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "ONNX"
+        },
+        {
+          "label": "标注语言",
+          "value": "zh / nan / en / ja / ko"
+        },
+        {
+          "label": "架构标记",
+          "value": "furedo_tts"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T06:32:25+08:00"
     }
   ]
 }

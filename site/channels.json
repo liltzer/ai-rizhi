@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-31T00:29:12+08:00",
+  "generatedAt": "2026-12-31T06:25:47+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-31T00:28:56+08:00",
+      "checkedAt": "2026-12-31T06:25:18+08:00",
       "ok": true,
       "count": 27
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-31T00:29:00+08:00",
+      "checkedAt": "2026-12-31T06:25:27+08:00",
       "ok": true,
       "count": 25
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-31T00:29:00+08:00",
+      "checkedAt": "2026-12-31T06:25:47+08:00",
       "ok": true,
       "count": 0
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-31T00:29:00+08:00",
+      "checkedAt": "2026-12-31T06:25:47+08:00",
       "ok": true,
-      "count": 36
+      "count": 38
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-31T00:29:12+08:00",
+      "checkedAt": "2026-12-31T06:25:47+08:00",
       "ok": true,
       "count": 1
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-31T00:29:12+08:00",
+      "checkedAt": "2026-12-31T06:25:47+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-31T00:29:12+08:00",
+      "checkedAt": "2026-12-31T06:25:47+08:00",
       "ok": true,
       "count": 27
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-31T00:29:12+08:00",
+      "checkedAt": "2026-12-31T06:25:47+08:00",
       "ok": true,
       "count": 16
     }
@@ -184,6 +184,28 @@
       }
     },
     {
+      "id": "section-392aff635569e85c7bddb2d4",
+      "title": "国家发展改革委有关负责人就2027年“两新”政策答记者问",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月29日电 题：国家发展改革委有关负责人就2027年“两新”政策答记者问",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T16:48:20+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757295.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T06:25:26+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-415ea76cfd404e26dfcc5ded",
       "title": "大陆渔民救起6名遇险台湾船员 国台办：展现两岸手足情谊",
       "company": "中国新闻网 · 时政",
@@ -196,28 +218,6 @@
         {
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757314.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-30T16:32:53+08:00",
-        "pageDate": "2026-12-30",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-9dfedb29769999253124c4c6",
-      "title": "武汉至台南航线复航 国台办：欢迎台湾南部乡亲多来走走看看",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月30日电 (记者 陈建新 张晓曦)武汉至台南航线在停飞10年后于2026年12月30日复航。",
-      "eventDate": "2026-12-30",
-      "publishedAt": "2026-12-30T16:00:49+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757305.shtml"
         }
       ],
       "review": {
@@ -244,7 +244,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T03:53:05+08:00",
+        "checkedAt": "2026-12-31T06:25:26+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -266,7 +266,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T03:53:06+08:00",
+        "checkedAt": "2026-12-31T06:25:26+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -288,7 +288,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T03:53:07+08:00",
+        "checkedAt": "2026-12-31T06:25:27+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1238,7 +1238,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T03:53:06+08:00",
+        "checkedAt": "2026-12-31T06:25:27+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -2314,6 +2314,50 @@
       ]
     },
     {
+      "id": "section-d98f6551a03c0ce551f4ee13",
+      "title": "2027年17款值得关注的PC游戏 《生化维罗妮卡》《神鬼寓言4》等",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "2027年，PC玩家将迎来《腐烂国度3》《不义联盟3》等系列新作，久违的《神鬼寓言》也将重启。想体验全新故事的玩家，还可以留意科幻动作角色扮演游戏《Exodus》。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T05:51:23+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964657.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T06:25:22+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-c9c78478a4b84a8ac572a9e3",
+      "title": "《超级变色龙》2026年度销量达2200万份 开发者正制作对战新作",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "レモリオン于2026年12月30日宣布，捉迷藏游戏《超级变色龙》在2026财年的销量已达2200万份。レモリオン还透露，一款新的对战游戏正在开发中。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T05:31:15+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964653.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T06:25:24+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-5b5a766b019765078c6df639",
       "title": "任天堂公布2026年下载版游戏榜《宝可梦波可皮亚》登顶台日Switch 2榜",
       "company": "3DM 单机新闻",
@@ -2440,7 +2484,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T03:53:09+08:00",
+        "checkedAt": "2026-12-31T06:25:29+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -4146,142 +4190,6 @@
       ]
     },
     {
-      "id": "section-409f92a2aa968eaf7d6f41ac",
-      "title": "复仇者联盟5",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258199/"
-        }
-      ],
-      "releaseDate": "2026-12-16"
-    },
-    {
-      "id": "section-a3b619f0ea238b911cb38c71",
-      "title": "悲惨世界",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259412/"
-        }
-      ],
-      "releaseDate": "2026-12-04"
-    },
-    {
-      "id": "section-571769a216de489b9503d9e4",
-      "title": "王俊凯“当·潮汐漫溢”演唱会",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "主演： 王俊凯",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259436/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
-      "id": "section-4b4e69231f1c65868c3071d1",
-      "title": "偷偷藏不住",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2258988/"
-        }
-      ],
-      "releaseDate": "2026-12-12"
-    },
-    {
-      "id": "section-825d6a55f8724b08b4dae85e",
-      "title": "活久久",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 陈国辉 · 主演： 张艺凡 陈立农 林永健 郭柯宇",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259197/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-fa781f85dec6973bf4ab467e",
-      "title": "见春天",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 邱晧洲 · 主演： 陈飞宇 王影璐 刘奕铁 董思怡",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259152/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-49cdcaaff739166c8fc8ece1",
-      "title": "喜欢了你一整个青春",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259410/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
-      "id": "section-31350be1823ce2955f58dde0",
-      "title": "西游记之真假美猴王",
-      "company": "1905 电影网 · 热映",
-      "category": "影院热映",
-      "channel": "section",
-      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 热映",
-          "url": "https://www.1905.com/mdb/film/2259417/"
-        }
-      ],
-      "releaseDate": "2026-12-05"
-    },
-    {
       "id": "section-741eef8e59e821e32f3b07cd",
       "title": "沙丘2",
       "company": "1905 电影网 · 热映",
@@ -4314,6 +4222,23 @@
         }
       ],
       "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-409f92a2aa968eaf7d6f41ac",
+      "title": "复仇者联盟5",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258199/"
+        }
+      ],
+      "releaseDate": "2026-12-16"
     },
     {
       "id": "section-9e24c43dedf2fade51332786",
@@ -4379,6 +4304,57 @@
         {
           "title": "1905 电影网 · 热映",
           "url": "https://www.1905.com/mdb/film/2258893/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-4b4e69231f1c65868c3071d1",
+      "title": "偷偷藏不住",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2258988/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
+    },
+    {
+      "id": "section-fa781f85dec6973bf4ab467e",
+      "title": "见春天",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 邱晧洲 · 主演： 陈飞宇 王影璐 刘奕铁 董思怡",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259152/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-825d6a55f8724b08b4dae85e",
+      "title": "活久久",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 陈国辉 · 主演： 张艺凡 陈立农 林永健 郭柯宇",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259197/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4452,6 +4428,40 @@
       "releaseDate": "2026-12-05"
     },
     {
+      "id": "section-49cdcaaff739166c8fc8ece1",
+      "title": "喜欢了你一整个青春",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259410/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
+    },
+    {
+      "id": "section-a3b619f0ea238b911cb38c71",
+      "title": "悲惨世界",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259412/"
+        }
+      ],
+      "releaseDate": "2026-12-04"
+    },
+    {
       "id": "section-9a17303677ca7b2a937abbac",
       "title": "目击者约瑟芬",
       "company": "1905 电影网 · 热映",
@@ -4484,6 +4494,23 @@
         }
       ],
       "releaseDate": "2026-12-18"
+    },
+    {
+      "id": "section-31350be1823ce2955f58dde0",
+      "title": "西游记之真假美猴王",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259417/"
+        }
+      ],
+      "releaseDate": "2026-12-05"
     },
     {
       "id": "section-ce5a53c1d1be1b73559c65b8",
@@ -4569,6 +4596,23 @@
         }
       ],
       "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "section-571769a216de489b9503d9e4",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "company": "1905 电影网 · 热映",
+      "category": "影院热映",
+      "channel": "section",
+      "summary": "主演： 王俊凯",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 热映",
+          "url": "https://www.1905.com/mdb/film/2259436/"
+        }
+      ],
+      "releaseDate": "2026-12-12"
     },
     {
       "id": "section-58a578dcf9d3ae333dfa0015",
@@ -4673,23 +4717,6 @@
       "releaseDate": "2027-01-01"
     },
     {
-      "id": "section-50cc5f05a9c6c2942fbafe37",
-      "title": "明天，会更好",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 陈可辛。王牌主持人沈佳（周迅 饰）在耀眼的职业光环背后，个人生活却溃不成军，婚姻破碎、家庭疏离，直到面临记忆不断流失的突发变故，一家人被迫直…",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259156/"
-        }
-      ],
-      "releaseDate": "2027-01-08"
-    },
-    {
       "id": "section-b04fc0e3a01da7efa3e200f8",
       "title": "匿名玩家",
       "company": "1905 电影网 · 片单",
@@ -4724,6 +4751,23 @@
       "releaseDate": "2027-01-08"
     },
     {
+      "id": "section-50cc5f05a9c6c2942fbafe37",
+      "title": "明天，会更好",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 陈可辛。王牌主持人沈佳（周迅 饰）在耀眼的职业光环背后，个人生活却溃不成军，婚姻破碎、家庭疏离，直到面临记忆不断流失的突发变故，一家人被迫直…",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259156/"
+        }
+      ],
+      "releaseDate": "2027-01-08"
+    },
+    {
       "id": "section-a183ad7e5ad0e549e9226f38",
       "title": "听 风在耳后",
       "company": "1905 电影网 · 片单",
@@ -4739,6 +4783,23 @@
         }
       ],
       "releaseDate": "2027-01-08"
+    },
+    {
+      "id": "section-76f02d2cf08b99d8a5570dbc",
+      "title": "魔法珊瑚",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259462/"
+        }
+      ],
+      "releaseDate": "2027-01-09"
     },
     {
       "id": "section-0ecd18e290dffdc701fa60b3",
@@ -4770,23 +4831,6 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259457/"
-        }
-      ],
-      "releaseDate": "2027-01-09"
-    },
-    {
-      "id": "section-76f02d2cf08b99d8a5570dbc",
-      "title": "魔法珊瑚",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259462/"
         }
       ],
       "releaseDate": "2027-01-09"
@@ -4860,23 +4904,6 @@
       "releaseDate": "2027-01-15"
     },
     {
-      "id": "section-bc137be986a409c5d14e134d",
-      "title": "少年歌行",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259438/"
-        }
-      ],
-      "releaseDate": "2027-01-15"
-    },
-    {
       "id": "section-e33170c5a7b9043fcd2cbdae",
       "title": "消失的金凤娜",
       "company": "1905 电影网 · 片单",
@@ -4923,6 +4950,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259461/"
+        }
+      ],
+      "releaseDate": "2027-01-15"
+    },
+    {
+      "id": "section-bc137be986a409c5d14e134d",
+      "title": "少年歌行",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259438/"
         }
       ],
       "releaseDate": "2027-01-15"
@@ -5013,23 +5057,6 @@
       "releaseDate": "2027-02-06"
     },
     {
-      "id": "section-fd245a6c51607d3bed488dee",
-      "title": "熊出没·我们",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 瞿才佳。影片讲述与熊大争吵后的熊二负气离家，一觉醒来，竟再也找不到熊大。寻兄无果的绝望之际，熊二偶遇了赫爻族神秘少女吉拉。",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259448/"
-        }
-      ],
-      "releaseDate": "2027-02-06"
-    },
-    {
       "id": "section-17502bc84cfe135988916fc8",
       "title": "人逢喜事",
       "company": "1905 电影网 · 片单",
@@ -5042,6 +5069,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259330/"
+        }
+      ],
+      "releaseDate": "2027-02-06"
+    },
+    {
+      "id": "section-fd245a6c51607d3bed488dee",
+      "title": "熊出没·我们",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 瞿才佳。影片讲述与熊大争吵后的熊二负气离家，一觉醒来，竟再也找不到熊大。寻兄无果的绝望之际，熊二偶遇了赫爻族神秘少女吉拉。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259448/"
         }
       ],
       "releaseDate": "2027-02-06"
@@ -6262,40 +6306,43 @@
       "examined": 5,
       "kept": 1,
       "reasons": {
+        "reused": 1,
         "date": 2,
         "no_attribution": 2
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 56,
+      "examined": 50,
       "kept": 27,
       "reasons": {
         "low_priority": 15,
-        "limit": 9,
-        "reused": 19,
+        "reused": 24,
         "duplicate": 1,
         "no_second_report": 1,
-        "no_attribution": 3
-      }
-    },
-    "中国新闻网 · 国际": {
-      "examined": 50,
-      "kept": 25,
-      "reasons": {
-        "low_priority": 13,
-        "unconfirmed_or_promo": 2,
-        "reused": 19,
-        "no_attribution": 3,
-        "no_second_report": 2,
-        "limit": 5
+        "no_attribution": 5,
+        "limit": 1
       }
     },
     "3DM 单机新闻": {
-      "examined": 40,
-      "kept": 36,
+      "examined": 45,
+      "kept": 38,
       "reasons": {
-        "reused": 27,
-        "no_attribution": 4
+        "unconfirmed_or_promo": 1,
+        "reused": 35,
+        "no_attribution": 6
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 47,
+      "kept": 25,
+      "reasons": {
+        "reused": 23,
+        "low_priority": 13,
+        "unconfirmed_or_promo": 2,
+        "no_attribution": 3,
+        "no_second_report": 2,
+        "cached_offline": 1,
+        "limit": 2
       }
     }
   }
