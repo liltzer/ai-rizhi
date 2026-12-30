@@ -1825,8 +1825,20 @@
           "value": "Qwen/Qwen4-35B-A3B"
         }
       ],
+      "profile": {
+        "purpose": "提升长文本处理效率",
+        "summary": "Qwen4-35B-A3B 是一个基于视觉编码器的因果语言模型，支持100万token的上下文长度，通过混合线性注意力和稀疏注意力，实现高效推理。模型结合n-gram嵌入，提升质量而不增加计算开销。适用于需要长时间任务处理的场景，如代码生成和创意工作。",
+        "difference": "本版本采用GGUF格式，支持在18GB RAM上运行3-bit量化版本，包含MTP（混合专家）模块，提升推理速度和任务效率。",
+        "example": "例如：给它一个需要长时间处理的编程任务，得到优化的代码生成建议",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "df96c95e3e5dbe1bf4ae648892e728a1b91bc944da1cc6b6eae6dfeb80d7e46d",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-30T09:27:32+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-30T04:04:20+08:00"
+      "cardCheckedAt": "2026-12-30T09:25:38+08:00",
+      "attemptedAt": "2026-12-30T09:25:43+08:00"
     },
     {
       "id": "hf-ef3f4dd4a42e625a04651076",
@@ -1936,6 +1948,67 @@
       },
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-30T04:04:20+08:00"
+    },
+    {
+      "id": "hf-032eb6f23d43a058b12e8b8d",
+      "originalTitle": "Mamad8/MAGI-2-experts-1-2-4-bit",
+      "lastActivityAt": "2026-12-29T17:01:39.000Z",
+      "cardHash": "06c27e66686cab011b79281cf03557b162e0b92290ed3883fb3c186871173ccd",
+      "cardSha": "0a5f83eb31ea4a8ac06aff92d7aec9d7d384ea66",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T09:25:38+08:00"
+    },
+    {
+      "id": "hf-277539fc5b7ad5fa11c6e0d4",
+      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
+      "lastActivityAt": "2026-12-29T19:58:48.000Z",
+      "cardHash": "a82e169112af5bbd3adb27a9b716c4ae65ca5f89729ac8daf53fe80c12a36cee",
+      "cardSha": "aafa18a5baa0fea3de6416834b935026ef3745db",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T09:25:38+08:00"
+    },
+    {
+      "id": "hf-c62b5f1799bbdb8ad2b0ecdb",
+      "originalTitle": "0ppxnhximxr/Refrain",
+      "lastActivityAt": "2026-12-29T14:43:49.000Z",
+      "cardHash": "c9a6ccde5e989af93f33a8605f541deff41ed30580b2a26119dc882b5131fe35",
+      "cardSha": "2a6006115f4000ecbbafa332888f2b179f7cebe1",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "Gazingstars123/Anima-2.9B"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-30T09:25:38+08:00"
     }
   ]
 }

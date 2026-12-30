@@ -1,56 +1,78 @@
 {
-  "generatedAt": "2026-12-30T03:53:10+08:00",
+  "generatedAt": "2026-12-30T09:18:22+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-30T03:53:04+08:00",
+      "checkedAt": "2026-12-30T09:18:03+08:00",
       "ok": true,
-      "count": 26
+      "count": 22
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-30T03:53:07+08:00",
+      "checkedAt": "2026-12-30T09:18:07+08:00",
       "ok": true,
-      "count": 28
+      "count": 23
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-30T03:53:07+08:00",
+      "checkedAt": "2026-12-30T09:18:08+08:00",
       "ok": true,
       "count": 0
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-30T03:53:10+08:00",
+      "checkedAt": "2026-12-30T09:18:08+08:00",
       "ok": true,
       "count": 33
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-30T03:53:10+08:00",
+      "checkedAt": "2026-12-30T09:18:22+08:00",
       "ok": true,
       "count": 2
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-30T03:53:10+08:00",
+      "checkedAt": "2026-12-30T09:18:22+08:00",
       "ok": true,
       "count": 21
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-30T03:53:10+08:00",
+      "checkedAt": "2026-12-30T09:18:22+08:00",
       "ok": true,
-      "count": 33
+      "count": 34
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-30T03:53:10+08:00",
+      "checkedAt": "2026-12-30T09:18:22+08:00",
       "ok": true,
       "count": 22
     }
   ],
   "articles": [
+    {
+      "id": "section-4f9d28a298b24c8648285786",
+      "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网12月30日电 据俄罗斯卫星通讯社报道，当地时间29日，俄罗斯总统普京同古巴国家主席迪亚斯-卡内尔通电话，表达了对古巴政府和人民的坚定支持。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T07:47:28+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-30T09:18:04+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-3c420d7872e28dc1f0b5901c",
       "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
@@ -266,7 +288,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:49+08:00",
+        "checkedAt": "2026-12-30T09:18:05+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -288,7 +310,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:49+08:00",
+        "checkedAt": "2026-12-30T09:18:05+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -310,7 +332,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
+        "checkedAt": "2026-12-30T09:18:06+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -376,7 +398,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
+        "checkedAt": "2026-12-30T09:18:06+08:00",
         "pageDate": "2026-12-27",
         "basis": "coverage",
         "reference": {
@@ -402,7 +424,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
+        "checkedAt": "2026-12-30T09:18:06+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -424,7 +446,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
+        "checkedAt": "2026-12-30T09:18:07+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -448,116 +470,6 @@
         "version": 1,
         "checkedAt": "2026-12-29T19:38:50+08:00",
         "pageDate": "2026-12-27",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-7285d10ec49bff19be019e27",
-      "title": "中国成功发射遥感五十六号04-09星",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月26日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T21:29:24+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-b67437d098c0e1de195e5859",
-      "title": "我国成功发射遥感五十六号04-09星",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新网北京12月26日电 (马帅莎 张艳)北京时间12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04一09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T20:15:05+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755362.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-97ecef0470691c84251be4a7",
-      "title": "子弹库战国帛书第一卷回归祖国 三卷合璧",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "中新社北京12月26日电 (记者 应妮)记者从中国国家文物局26日在北京举行的新闻发布会获悉，子弹库战国帛书第一卷回归祖国。至此，子弹库帛书三卷全部回归，国宝终得合璧。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T14:08:04+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755210.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:52+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-6f7775949b3f40b36a78167e",
-      "title": "创新谈丨以科技筑牢大国粮仓根基",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "近日，国家统计局发布公告，2026年全国粮食总产量1.44万亿斤，较上年增加149亿斤，连续3年稳定在1.4万亿斤以上，夏粮首次突破3000亿斤，单产首超400公斤。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T11:46:45+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755164.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-430da062fa995a73ae8d5613",
-      "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "记者从国家文物局12月26日举行的新闻发布会上获悉，流失美国80年的子弹库战国帛书第一卷《四时令》已回归祖国。至此，子弹库帛书三卷全部回归，国宝终得合璧。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T10:11:02+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:52+08:00",
-        "pageDate": "2026-12-26",
         "basis": "attributed"
       }
     },
@@ -980,6 +892,102 @@
       }
     },
     {
+      "id": "section-f0e061f30f5f013628d5b142",
+      "title": "特朗普称鲁比奥正与古巴代表谈判",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "新华社华盛顿12月29日电#8195;美国总统特朗普29日称，国务卿鲁比奥正与古巴代表谈判，进展非常顺利。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T08:53:46+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-30T09:18:04+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261230/4ec61b6b611b42eb9c9ade21b2728279/c.html"
+        }
+      }
+    },
+    {
+      "id": "section-27129513b3aeb9c229fbe364",
+      "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月30日电 据路透社报道，当地时间29日，联合国安理会就古巴局势举行紧急会议，英国、法国在内的多国代表谴责或反对美国此次军事行动。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T08:21:10+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-30T09:18:04+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-c1f23e5b031d379a9a8569cc",
+      "title": "韩国济州航空空难两周年之际 韩政府发布中期调查报告",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网12月30日电 据韩联社报道，当地时间12月29日，在韩国济州航空“12·29”空难事件两周年之际，韩国航空铁道事故调查委员会(航铁委)发布了事故中期调查报告，但报告未包含对事故主要原因的分析判定。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T08:14:59+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756979.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-30T09:18:04+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-bdbc61b3dee5efbebd7faf64",
+      "title": "中方在安理会强烈谴责美国军事打击古巴",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新社联合国12月29日电 联合国安理会29日举行古巴局势紧急公开会。中国常驻联合国代表傅聪在会上发言，强烈谴责美国对古巴发动军事打击。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T06:38:07+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-30T09:18:04+08:00",
+        "pageDate": "2026-12-30",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20261230/24269ae29bec47a09d10af698747050e/c.html"
+        }
+      }
+    },
+    {
       "id": "section-382f77da3ae1e47c5863f51f",
       "title": "美国AI公司Anthropic遭全球开发者社区抵制",
       "company": "中国新闻网 · 国际",
@@ -1194,7 +1202,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:49+08:00",
+        "checkedAt": "2026-12-30T09:18:08+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1216,7 +1224,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:49+08:00",
+        "checkedAt": "2026-12-30T09:18:08+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1238,7 +1246,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:49+08:00",
+        "checkedAt": "2026-12-30T09:18:08+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1260,73 +1268,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
-        "pageDate": "2026-12-28",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-79944d80f7c91d04bf34d433",
-      "title": "古巴外长：古巴革命领袖和国家主席将为保卫国家而战，必要时不惜牺牲生命",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月28日电 综合报道，古巴外交部长罗德里格斯28日在社交媒体发文表示，古巴革命领袖劳尔·卡斯特罗和古巴国家主席迪亚斯-卡内尔目前均在古巴，他们将继续留在古巴，为保卫国家而战，必要时不惜牺牲生命。",
-      "eventDate": "2026-12-28",
-      "publishedAt": "2026-12-28T23:08:18+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756322.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
-        "pageDate": "2026-12-28",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-fe49409eb430aa303cc9d523",
-      "title": "特朗普就美国对古巴发动打击举行记者会",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "当地时间12月28日，美国总统特朗普在佛罗里达州海湖庄园举行记者会，就美国对古巴发动军事打击一事发表讲话。(央视记者 王逢冶)",
-      "eventDate": "2026-12-28",
-      "publishedAt": "2026-12-28T22:52:05+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756316.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
-        "pageDate": "2026-12-28",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-eca8a2435cf8e16dccc2b750",
-      "title": "古巴：已请求召开联合国大会和安全理事会紧急会议",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月28日电 综合外媒报道，古巴外长当地时间28日表示，在美国对古巴发动袭击后，古巴已请求召开联合国大会和安全理事会的紧急会议。",
-      "eventDate": "2026-12-28",
-      "publishedAt": "2026-12-28T22:47:25+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756315.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
+        "checkedAt": "2026-12-30T09:18:08+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1354,50 +1296,6 @@
       }
     },
     {
-      "id": "section-1544e5ba364a430f0f1be3d9",
-      "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新社北京12月27日电 综合消息：黎巴嫩真主党支持者26日在该国首都贝鲁特举行抗议活动，封锁通往哈里里国际机场的道路，导致机场宣布27日6时至12时暂停所有进出港航班。",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T15:47:35+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:50+08:00",
-        "pageDate": "2026-12-27",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-afcf518aaa078e8146bc93e0",
-      "title": "普京签令，宣布征召28.6万俄公民参军服役",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月27日电 综合俄罗斯媒体报道，俄罗斯总统普京25日签署总统令，宣布征召28.6万俄公民参军服役。该总统令自签署之日起生效，目前已在俄法律信息网站公布。",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T13:02:53+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-27",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "section-e8b95432cd5b4a290ef4bb65",
       "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
       "company": "中国新闻网 · 国际",
@@ -1416,94 +1314,6 @@
         "version": 1,
         "checkedAt": "2026-12-29T11:37:48+08:00",
         "pageDate": "2026-12-27",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-f17c81c46109743194cb0c00",
-      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T21:51:32+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-459c57bd45fa49a80f3fd7f1",
-      "title": "英媒：全球舆论朝对中国有利方向转变",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T21:13:09+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-5d66899e57c0927bb450fccf",
-      "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月26日电 据俄罗斯卫星通讯社26日报道，俄罗斯国防部表示，俄空天军从普列谢茨克航天发射场成功发射一枚“联盟-2.1b”运载火箭。",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T20:43:31+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:51+08:00",
-        "pageDate": "2026-12-26",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-f1780f37a9a8d39ab9eae43d",
-      "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "12月18日，日本政府内阁会议正式通过新版“安保三文件”(下称新版三文件)，即《国家安全保障战略》《国家防卫战略》及《防卫力量整备计划》，将防卫费增幅提到战后最高，强化进攻性军事力量，并称将研究引进核动力潜艇，引发日本国…",
-      "eventDate": "2026-12-26",
-      "publishedAt": "2026-12-26T17:36:11+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-29T04:45:52+08:00",
-        "pageDate": "2026-12-26",
         "basis": "attributed"
       }
     },
@@ -2514,7 +2324,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:53+08:00",
+        "checkedAt": "2026-12-30T09:18:13+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2536,7 +2346,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:55+08:00",
+        "checkedAt": "2026-12-30T09:18:13+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2558,7 +2368,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:57+08:00",
+        "checkedAt": "2026-12-30T09:18:14+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2580,7 +2390,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:57+08:00",
+        "checkedAt": "2026-12-30T09:18:14+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2690,7 +2500,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:58+08:00",
+        "checkedAt": "2026-12-30T09:18:16+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -2712,7 +2522,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:58+08:00",
+        "checkedAt": "2026-12-30T09:18:16+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -2734,7 +2544,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:45:59+08:00",
+        "checkedAt": "2026-12-30T09:18:18+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -2800,7 +2610,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:46:00+08:00",
+        "checkedAt": "2026-12-30T09:18:18+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -2822,7 +2632,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:46:00+08:00",
+        "checkedAt": "2026-12-30T09:18:20+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -2976,7 +2786,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:46:01+08:00",
+        "checkedAt": "2026-12-30T09:18:20+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2998,7 +2808,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:46:01+08:00",
+        "checkedAt": "2026-12-30T09:18:21+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -3042,7 +2852,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-29T04:46:02+08:00",
+        "checkedAt": "2026-12-30T09:18:22+08:00",
         "pageDate": "2026-12-24",
         "basis": "attributed"
       }
@@ -4427,35 +4237,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-58195f1181b087edbd9d05e3",
-      "title": "林冲：风雪山神庙",
+      "id": "section-5aaee4320ca13e3b88d1d5ae",
+      "title": "五月天5525大电影：昨日重现",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
+      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
       "eventDate": "2026-12-30",
       "publishedAt": "2026-12-30T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259447/"
-        }
-      ],
-      "releaseDate": "2026-12-31"
-    },
-    {
-      "id": "section-31c8dfc3806a62a23d49181a",
-      "title": "愤怒的小鸟3",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
-      "eventDate": "2026-12-30",
-      "publishedAt": "2026-12-30T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2258893/"
+          "url": "https://www.1905.com/mdb/film/2259432/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4478,6 +4271,23 @@
       "releaseDate": "2026-12-31"
     },
     {
+      "id": "section-58195f1181b087edbd9d05e3",
+      "title": "林冲：风雪山神庙",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邹靖、黄鹤宇。北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259447/"
+        }
+      ],
+      "releaseDate": "2026-12-31"
+    },
+    {
       "id": "section-825d6a55f8724b08b4dae85e",
       "title": "活久久",
       "company": "1905 电影网 · 片单",
@@ -4495,18 +4305,18 @@
       "releaseDate": "2026-12-31"
     },
     {
-      "id": "section-5aaee4320ca13e3b88d1d5ae",
-      "title": "五月天5525大电影：昨日重现",
+      "id": "section-31c8dfc3806a62a23d49181a",
+      "title": "愤怒的小鸟3",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 魏奕旻、张天城。本片聚焦五月天巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。",
+      "summary": "导演 约翰·赖斯。胖红已从孤胆英雄升级为三娃奶爸，在爆笑育儿日常与全新岛屿危机中开启人生新篇章。这一次，胖红早已不再是孤胆英雄。",
       "eventDate": "2026-12-30",
       "publishedAt": "2026-12-30T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259432/"
+          "url": "https://www.1905.com/mdb/film/2258893/"
         }
       ],
       "releaseDate": "2026-12-31"
@@ -4580,23 +4390,6 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-b04fc0e3a01da7efa3e200f8",
-      "title": "匿名玩家",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
-      "eventDate": "2026-12-30",
-      "publishedAt": "2026-12-30T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259456/"
-        }
-      ],
-      "releaseDate": "2027-01-08"
-    },
-    {
       "id": "section-a7f74b66313394eff148449d",
       "title": "天使的守望",
       "company": "1905 电影网 · 片单",
@@ -4609,6 +4402,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259458/"
+        }
+      ],
+      "releaseDate": "2027-01-08"
+    },
+    {
+      "id": "section-b04fc0e3a01da7efa3e200f8",
+      "title": "匿名玩家",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259456/"
         }
       ],
       "releaseDate": "2027-01-08"
@@ -4643,6 +4453,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259457/"
+        }
+      ],
+      "releaseDate": "2027-01-09"
+    },
+    {
+      "id": "section-76f02d2cf08b99d8a5570dbc",
+      "title": "魔法珊瑚",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259462/"
         }
       ],
       "releaseDate": "2027-01-09"
@@ -4733,6 +4560,23 @@
       "releaseDate": "2027-01-15"
     },
     {
+      "id": "section-82121cfd14257278fb8ad555",
+      "title": "摩托GP大电影：极速传承",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 马特·怀克洛斯。鲁莽的天才摩托手埃杜·塞拉获得Aspar Moto2车队的参赛机会，却必须接受疏离多年的父亲——曾因事故退役的前冠军车手安东尼奥·贝…",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259461/"
+        }
+      ],
+      "releaseDate": "2027-01-15"
+    },
+    {
       "id": "section-e33170c5a7b9043fcd2cbdae",
       "title": "消失的金凤娜",
       "company": "1905 电影网 · 片单",
@@ -4762,23 +4606,6 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259460/"
-        }
-      ],
-      "releaseDate": "2027-01-15"
-    },
-    {
-      "id": "section-82121cfd14257278fb8ad555",
-      "title": "摩托GP大电影：极速传承",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 马特·怀克洛斯。鲁莽的天才摩托手埃杜·塞拉获得Aspar Moto2车队的参赛机会，却必须接受疏离多年的父亲——曾因事故退役的前冠军车手安东尼奥·贝…",
-      "eventDate": "2026-12-30",
-      "publishedAt": "2026-12-30T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259461/"
         }
       ],
       "releaseDate": "2027-01-15"
@@ -4952,6 +4779,54 @@
         }
       ],
       "releaseDate": "2027-04-17"
+    },
+    {
+      "id": "section-5a62177308afd161d87aac25",
+      "title": "杨怡芬：落花岛（节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《人民文学》2026年第12期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1222/c418925-40855726.html"
+        }
+      ]
+    },
+    {
+      "id": "section-9ac5b2a1609c54b3e1ec24ca",
+      "title": "张暄：直播间（中篇小说 节选）",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "选自《北京文学》2026年第12期。在中国作家网阅读节选。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1218/c418954-40853926.html"
+        }
+      ]
+    },
+    {
+      "id": "section-691d84f0a980eadcd2902b7b",
+      "title": "《山花》2026年第12期 | 邵栋：手",
+      "company": "中国作家网 · 小说",
+      "category": "小说",
+      "channel": "section",
+      "summary": "在中国作家网阅读小说。",
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "中国作家网 · 小说",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1222/c418988-40855723.html"
+        }
+      ]
     },
     {
       "id": "section-935b94236631eee30e84efeb",
@@ -6059,39 +5934,6 @@
     }
   ],
   "review": {
-    "中国新闻网 · 时政": {
-      "examined": 49,
-      "kept": 26,
-      "reasons": {
-        "low_priority": 14,
-        "reused": 23,
-        "limit": 2,
-        "no_attribution": 6,
-        "unconfirmed_or_promo": 1
-      }
-    },
-    "中国新闻网 · 国际": {
-      "examined": 52,
-      "kept": 28,
-      "reasons": {
-        "low_priority": 8,
-        "unconfirmed_or_promo": 2,
-        "reused": 27,
-        "limit": 7,
-        "no_attribution": 5,
-        "body_mismatch": 1,
-        "no_second_report": 1
-      }
-    },
-    "1905 电影网": {
-      "examined": 4,
-      "kept": 2,
-      "reasons": {
-        "reused": 2,
-        "date": 1,
-        "no_attribution": 1
-      }
-    },
     "PlayStation 官方博客": {
       "examined": 10,
       "kept": 0,
@@ -6099,12 +5941,47 @@
         "date": 10
       }
     },
+    "1905 电影网": {
+      "examined": 5,
+      "kept": 2,
+      "reasons": {
+        "reused": 2,
+        "date": 1,
+        "no_attribution": 2
+      }
+    },
+    "中国新闻网 · 时政": {
+      "examined": 49,
+      "kept": 22,
+      "reasons": {
+        "low_priority": 11,
+        "reused": 15,
+        "limit": 5,
+        "body_mismatch": 1,
+        "no_attribution": 9,
+        "unconfirmed_or_promo": 1
+      }
+    },
+    "中国新闻网 · 国际": {
+      "examined": 51,
+      "kept": 23,
+      "reasons": {
+        "low_priority": 8,
+        "reused": 15,
+        "unconfirmed_or_promo": 3,
+        "limit": 9,
+        "no_attribution": 6,
+        "body_mismatch": 1,
+        "no_second_report": 1
+      }
+    },
     "3DM 单机新闻": {
-      "examined": 37,
+      "examined": 40,
       "kept": 33,
       "reasons": {
-        "reused": 32,
-        "no_attribution": 4
+        "unconfirmed_or_promo": 2,
+        "reused": 21,
+        "no_attribution": 5
       }
     }
   }
