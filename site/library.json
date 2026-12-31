@@ -1,8 +1,238 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2026-12-31T18:38:02+08:00",
+  "exportedAt": "2027-01-01T02:09:27+08:00",
   "articles": [
+    {
+      "id": "rss-63481b6cb17588e24563c440",
+      "title": "b13871",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T01:45:49+08:00",
+      "summary": "mtmd : bound decoded image dimensions in helper ( #35120 ) mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity mtmd : simplify image dimension limit Co-authored-by: liaopinghua 334871329+liaopinghua@users.noreply.github.com Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89487441 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubun",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-87216a781bf12687eb176511",
+      "title": "b13875: jinja : support the le test and comparison aliases in filters (#36435)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T01:31:43+08:00",
+      "summary": "Assisted-by: OpenAI Codex",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-2ef800aa0bc54ddda5851427",
+      "title": "b13874",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T01:21:13+08:00",
+      "summary": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul sha…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-023da10d2f5b3488c6f78d57",
+      "title": "b13870",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T01:20:51+08:00",
+      "summary": "vulkan : add the lookup, fill and book ops of the MoE cache ( #34984 ) vulkan : add the internal ops of the MoE cache ggml_internal_cache_assign, ggml_internal_cache_fill and ggml_internal_cache_book as compute shaders, in ggml-vulkan-internal-ops.cpp. They read and write their tensors through buffer device addresses, so they need 64-bit integers and buffer device addresses in shaders. A copy is not a write to its result: only a node that takes the result of a pending copy gets a barrier, the nodes between run next to the copies. The ops that update tensors of the state in place register them as written. The copy is in units of 4 bytes, other",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13870"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-0f721cc6b537a6030facefd0",
+      "title": "b13869",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T00:49:15+08:00",
+      "summary": "jinja : accept integer indices in selectattr and rejectattr ( #36426 ) Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89466161 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVI",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13869"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-97c49576572a0133c35adf18",
+      "title": "b13868",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T00:28:21+08:00",
+      "summary": "jinja : ignore none attribute in array filters ( #36424 ) jinja : ignore none attribute in array filters Treat attribute=none as unset in sort, min, max, unique, sum, join, and map, matching Jinja2 defaults. Reject unknown keyword arguments in those filters and require attribute= in map() when no positional filter is passed. Assisted-by: Gemini Hydrogen jinja : clarify attribute=none handling in value.cpp Capitalize Jinja2 and document why map() skips lookup only for attribute=none while preserving default fallback for undefined attributes. Assisted-by: Gemini Hydrogen Website: https://llama.app Attestations: https://github.com/ggml-org/llama",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13868"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-839740567f5641062ebeec08",
+      "title": "b13866",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T23:01:18+08:00",
+      "summary": "speculative: allow DFly2 with a quantized KV cache and an mmproj ( #36345 ) speculative: allow DFly2 with a quantized KV cache and an mmproj The sparse layers of HY4 Flash write their MLA keys to the cache without the Hadamard rotation, and the draft reads the selected rows with ggml_get_rows, so a quantized cache needs no special case. The draft only proposes text tokens, the target can carry an mmproj. hy_v4_flash: rotate the MLA keys of a quantized KV cache The SWA and sparse layers stored their MLA keys unrotated. Q and K are now rotated before the store, and the latent output is rotated back before wv_b, because V is a view of the cached",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13866"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a524e2cc0911974ad2867d3d",
+      "title": "b13865",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T22:43:41+08:00",
+      "summary": "jinja : fix negative step stop bound and none handling in slice ( #36382 ) jinja : fix negative step stop bound and none handling in slice Assisted-by: Gemini Hydrogen jinja : address slice review feedback Assisted-by: Gemini Hydrogen Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89425345 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13865"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-9dc4a98bb97b909ecc81ef4b",
+      "title": "v1.3.0",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T22:33:25+08:00",
+      "summary": "Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed llama serve , shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinja/chat parser updates and Llama Chat voice/MCP/settings improvements, with ggml updated to v1.4.0. Highlights Replace std::regex with a dedicated BPE ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-63acb10bf236280beb73cecb",
+      "title": "b13863",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T22:10:05+08:00",
+      "summary": "sync : ggml Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89413770 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13863"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-56486dfbd2e87aaf4fce7e3d",
       "title": "b13853",
@@ -255,6 +485,60 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-9441f26591e7598f650c25ba",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T11:41:23+08:00",
+      "summary": "该来源未提供摘要，请打开原文阅读。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520277.html"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-01T02:08:59+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-eab6e3da0f5cfbf0ce5861c1",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "category": "本地部署",
+      "company": "量子位",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T11:16:53+08:00",
+      "summary": "让前沿模型真正服务于生产",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520260.html"
+        }
+      ],
+      "collectedAt": "2027-01-01T02:08:57+08:00",
+      "checkedAt": "2027-01-01T02:08:57+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-01T02:08:59+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-e7526c537a3b3260ac8f6cb3",
@@ -600,7 +884,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:46+08:00",
+        "checkedAt": "2027-01-01T02:09:00+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -765,7 +1049,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:47+08:00",
+        "checkedAt": "2027-01-01T02:09:02+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1219,7 +1503,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:51+08:00",
+        "checkedAt": "2027-01-01T02:09:17+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1315,7 +1599,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:52+08:00",
+        "checkedAt": "2027-01-01T02:09:19+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1793,7 +2077,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:54+08:00",
+        "checkedAt": "2027-01-01T02:09:20+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1889,7 +2173,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:53+08:00",
+        "checkedAt": "2027-01-01T02:09:22+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2100,7 +2384,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T00:28:55+08:00",
+        "checkedAt": "2027-01-01T02:09:23+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -41882,193 +42166,28 @@
         "style": "natural-zh",
         "simple": "ComfyUI 工作流可部署为生产级 API，支持多种 GPU 和应用调用。"
       }
-    },
-    {
-      "id": "rss-08aa8115cb5d9c8920990d12",
-      "title": "Introducing SynthID Bio",
-      "category": "产品动态",
-      "company": "Google DeepMind",
-      "eventDate": "2026-09-30",
-      "publishedAt": "2026-09-30T23:03:07+08:00",
-      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google DeepMind · 原文",
-          "url": "https://deepmind.google/blog/introducing-synthid-bio/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "推出 SynthID Bio",
-        "summary": "证明概念：在保留生物功能的同时，对 AI 生成的蛋白质进行水印标记。",
-        "sourceHash": "0cf899734d6a232b95602f54aff7b82e613a0b90bc2c53b69c8ec395e9fd2246",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:34+08:00",
-        "style": "natural-zh",
-        "simple": "Google DeepMind 推出新项目，用于标记 AI 生成的蛋白质。"
-      }
-    },
-    {
-      "id": "rss-90249c2a3882c6d31b88e7ce",
-      "title": "Disrupting a coordinated model-distillation campaign",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-09-30",
-      "publishedAt": "2026-09-30T18:30:00+08:00",
-      "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "颠覆协调的模型蒸馏行动",
-        "summary": "了解 OpenAI 如何颠覆一个提取受保护模型推理的行动，并加强对抗蒸馏的防御。",
-        "sourceHash": "84454fcc5864524c34bb99ebbdfce9b4d2097ef9b0a8b23182ace3f89733ea46",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:34+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI 防御 AI 模型被攻击的行动。"
-      }
-    },
-    {
-      "id": "rss-061338e668ed697490e5190c",
-      "title": "Helping small businesses put AI to work",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-09-30",
-      "publishedAt": "2026-09-30T18:00:00+08:00",
-      "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "帮助小微企业应用AI",
-        "summary": "OpenAI与美国SBDC合作，扩大对小微企业的人工智能培训和本地支持，同时发布一份关于小微企业如何使用AI的报告。",
-        "sourceHash": "bf373d1d10a00701272a96ed62787c61db067aaee4beae50235677104ad9c11b",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:39+08:00",
-        "style": "natural-zh",
-        "simple": "OpenAI与美国SBDC合作，帮助小微企业应用AI。"
-      }
-    },
-    {
-      "id": "rss-74c2ff7e2707d1f61043b51a",
-      "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
-      "category": "产品动态",
-      "company": "Hugging Face",
-      "eventDate": "2026-09-30",
-      "publishedAt": "2026-09-30T08:00:00+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Hugging Face · 原文",
-          "url": "https://huggingface.co/blog/open-tts-leaderboard"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Open TTS排行榜：多语言文本转语音与声音克隆的可扩展评估",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "89eeeae58722c67fcae6704925432154723e73c266c89eaa6a515f3a45c89593",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:39+08:00",
-        "style": "natural-zh",
-        "simple": ""
-      }
-    },
-    {
-      "id": "20260930-gemini-skills",
-      "title": "Gemini 推出可复用 Skills，把常用工作要求保存下来",
-      "category": "编程与 Agent",
-      "company": "Google",
-      "eventDate": "2026-09-30",
-      "summary": "Google 宣布向 Gemini 聊天逐步推出可复用的自定义指令 Skills。用户可用斜杠加技能名调用，也能把多个技能组合使用。公告允许技能加入文本、PDF或图片等参考文件。",
-      "impact": "把海报文案的字数、语气和禁用词写成技能，使用不同素材检查输出。",
-      "simple": "Gemini 的 Skills 可以按名称复用和组合指令资料。",
-      "analogy": "像把常做菜的配方保存好，下次叫菜名就能取出要求。",
-      "example": "示例用法（非实测）：把海报文案的字数、语气和禁用词写成技能，使用不同素材检查输出。",
-      "changes": [
-        {
-          "before": "每次工作都要重新粘贴长段格式要求。",
-          "after": "Gemini 的 Skills 可以按名称复用和组合指令资料。"
-        }
-      ],
-      "steps": [
-        "先打开文末官方来源，核对当前入口、版本和账号资格。",
-        "把海报文案的字数、语气和禁用词写成技能，使用不同素材检查输出。",
-        "用小样本完成验证：检查结果是否遵守规则；再决定是否纳入正式工作。"
-      ],
-      "limits": "Gems 的迁移按账户类型分阶段进行；技能是指令与资料，不会自动赋予访问文件或外部应用的权限。",
-      "availability": "分阶段推出；Workspace 各类组织的时点不同，不代表公告当天所有账户都已看到入口。",
-      "sources": [
-        {
-          "title": "Let skills in Gemini tackle your most repetitive tasks",
-          "url": "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/"
-        }
-      ],
-      "diagram": [
-        {
-          "label": "准备",
-          "detail": "固定规则与参考资料"
-        },
-        {
-          "label": "处理变化",
-          "detail": "Gemini 的 Skills 可以按名称复用和组合指令资料。"
-        },
-        {
-          "label": "验收",
-          "detail": "检查结果是否遵守规则"
-        }
-      ],
-      "featured": false,
-      "mode": "explained",
-      "collectedAt": "2026-10-31T14:51:14+08:00",
-      "checkedAt": "2026-10-31T14:51:14+08:00"
     }
   ],
   "status": {
     "running": false,
     "autoUpdateEnabled": true,
     "lastRun": {
-      "status": "partial",
-      "startedAt": "2026-12-31T18:36:33+08:00",
-      "finishedAt": "2026-12-31T18:38:02+08:00",
-      "added": 11,
-      "sourcesOk": 15,
+      "status": "success",
+      "startedAt": "2027-01-01T02:08:55+08:00",
+      "finishedAt": "2027-01-01T02:09:27+08:00",
+      "added": 12,
+      "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 11 条。部分来源失败，将自动重试。"
+      "message": "检查完成，新增 12 条。"
     },
-    "lastCheckedAt": "2026-12-31T18:38:02+08:00",
-    "lastSuccessfulAt": "2026-12-31T18:38:02+08:00",
-    "latestArticleDate": "2026-12-30",
-    "articles": 1659,
+    "lastCheckedAt": "2027-01-01T02:09:27+08:00",
+    "lastSuccessfulAt": "2027-01-01T02:09:27+08:00",
+    "latestArticleDate": "2026-12-31",
+    "articles": 1666,
     "sources": [
       {
         "name": "AI 超元域",
@@ -42076,7 +42195,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:35+08:00"
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -42084,7 +42203,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:35+08:00"
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -42092,7 +42211,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:34+08:00"
+        "checkedAt": "2027-01-01T02:08:56+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -42100,7 +42219,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:35+08:00"
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "Dify 更新",
@@ -42108,7 +42227,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:36+08:00"
+        "checkedAt": "2027-01-01T02:08:59+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -42116,7 +42235,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:34+08:00"
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "Google AI",
@@ -42124,7 +42243,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:34+08:00"
+        "checkedAt": "2027-01-01T02:08:56+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -42132,7 +42251,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:33+08:00"
+        "checkedAt": "2027-01-01T02:08:56+08:00"
       },
       {
         "name": "Hugging Face",
@@ -42140,7 +42259,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:33+08:00"
+        "checkedAt": "2027-01-01T02:08:56+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -42148,7 +42267,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:34+08:00"
+        "checkedAt": "2027-01-01T02:08:56+08:00"
       },
       {
         "name": "OpenAI",
@@ -42156,7 +42275,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:33+08:00"
+        "checkedAt": "2027-01-01T02:08:56+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -42164,7 +42283,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:35+08:00"
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -42172,32 +42291,34 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2026-12-31T18:36:35+08:00"
+        "checkedAt": "2027-01-01T02:08:58+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 8,
-        "checkedAt": "2026-12-31T18:36:34+08:00"
+        "added": 10,
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 3,
-        "checkedAt": "2026-12-31T18:36:34+08:00"
+        "added": 0,
+        "checkedAt": "2027-01-01T02:08:57+08:00"
       },
       {
         "name": "量子位",
-        "ok": false,
-        "error": "连接或解析失败：URLError",
-        "checkedAt": "2026-12-31T18:38:02+08:00"
+        "url": "https://www.qbitai.com/feed",
+        "ok": true,
+        "count": 13,
+        "added": 2,
+        "checkedAt": "2027-01-01T02:09:27+08:00"
       }
     ],
-    "lastContentAt": "2026-12-31T18:38:02+08:00",
+    "lastContentAt": "2027-01-01T02:09:27+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -42205,26 +42326,18 @@
     "collectionMode": "scheduled-workflow",
     "review": {
       "Hugging Face": {
-        "examined": 78,
+        "examined": 77,
         "kept": 0,
         "reasons": {
-          "date": 78
+          "date": 77
         }
       },
       "OpenAI": {
-        "examined": 227,
+        "examined": 224,
         "kept": 0,
         "reasons": {
-          "date": 224,
+          "date": 221,
           "redated": 3
-        }
-      },
-      "Google DeepMind": {
-        "examined": 39,
-        "kept": 1,
-        "reasons": {
-          "reused": 1,
-          "date": 38
         }
       },
       "Google AI": {
@@ -42233,6 +42346,14 @@
         "reasons": {
           "reused": 3,
           "date": 17
+        }
+      },
+      "Google DeepMind": {
+        "examined": 38,
+        "kept": 1,
+        "reasons": {
+          "reused": 1,
+          "date": 37
         }
       },
       "ComfyUI 官方博客": {
@@ -42248,17 +42369,27 @@
         "reasons": {
           "date": 10
         }
+      },
+      "量子位": {
+        "examined": 17,
+        "kept": 13,
+        "reasons": {
+          "reused": 2,
+          "no_attribution": 3,
+          "cached_offline": 2,
+          "fetch_failed": 1
+        }
       }
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 416,
+      "translated": 412,
       "pending": 0,
-      "total": 416,
+      "total": 412,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 5,
+      "doneThisRun": 4,
       "failedThisRun": 0,
-      "checkedAt": "2026-12-31T18:41:37+08:00",
+      "checkedAt": "2027-01-01T02:12:19+08:00",
       "state": "ready"
     }
   }

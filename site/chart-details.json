@@ -1656,34 +1656,6 @@
       "attemptedAt": "2026-12-31T11:12:17+08:00"
     },
     {
-      "id": "hf-2e97a851e00a50c85fefe913",
-      "originalTitle": "alesha-pro/TinyASR-RU-IT",
-      "lastActivityAt": "2026-12-30T20:25:59.000Z",
-      "cardHash": "959d2037a3453ae8f80ac401f83b1c7539a2975607c62799424c5b540d5243e7",
-      "cardSha": "c3d8df9b27118436ae9df41742723c4b245c2f48",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "tinyasr"
-        },
-        {
-          "label": "标注语言",
-          "value": "ru / en / uk"
-        },
-        {
-          "label": "基于模型",
-          "value": "TelegramMessenger/TinyASR"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T11:12:11+08:00",
-      "attemptedAt": "2026-12-31T11:13:36+08:00"
-    },
-    {
       "id": "hf-c542059c75957d7a6a9923df",
       "originalTitle": "mesmertech/MAGI-2-SN-QTIP-LDLQ-258",
       "lastActivityAt": "2026-12-30T16:26:45.000Z",
@@ -1705,43 +1677,6 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-31T11:12:11+08:00"
-    },
-    {
-      "id": "hf-752dd558ecf620bdb47b999d",
-      "originalTitle": "jediknight813/MAGI-2-Realism-Pruned-98GB-1231",
-      "lastActivityAt": "2026-12-31T06:59:24.000Z",
-      "cardHash": "9fb7bf12d783083a1bdf7a194d08bee00ee9650924125be01928e66f26607746",
-      "cardSha": "b9b9ae0865e810ad800c494fde4c04996a1b14b9",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "34.34B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "生成高质量视频",
-        "sample": "给它一个动作场景描述，得到一个逼真度高的视频片段",
-        "purpose": "视频生成",
-        "summary": "该模型基于MAGI-2，通过剪枝优化，专注于生成高真实感视频。输入为文本描述，输出为视频，具有较高的细节和流畅度。特别适合需要高质量视频生成的场景。",
-        "difference": "本版本为MAGI-2的剪枝版本，优化了推理速度和资源占用，适用于需要高真实感视频生成的场景，但不支持复杂的动画或风格化输出。",
-        "example": "例如：输入一个舞蹈场景的描述，生成一个高真实感的舞蹈视频",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "9fb7bf12d783083a1bdf7a194d08bee00ee9650924125be01928e66f26607746",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-31T18:48:44+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T18:48:13+08:00",
-      "attemptedAt": "2026-12-31T18:48:16+08:00"
     },
     {
       "id": "hf-afb7544644b6bfe6bb39ea44",
@@ -1804,11 +1739,101 @@
       "cardCheckedAt": "2026-12-31T18:48:13+08:00"
     },
     {
-      "id": "hf-277539fc5b7ad5fa11c6e0d4",
-      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2026-12-31T06:20:45.000Z",
-      "cardHash": "7dd65c7edb339ea67a6f81c303fee580ef02a65b9ce0fca08da16f9b53348fff",
-      "cardSha": "bfa42368ea1f95ad3432900b1d54d5f15e555e54",
+      "id": "hf-35f205b82000e0c8d1f1cf35",
+      "originalTitle": "Agnes-AI/Agnes-3.1-Pro",
+      "lastActivityAt": "2026-12-31T10:28:01.000Z",
+      "cardHash": "3788f6ea8d82df6d0d20926f55a1093c365434dfe63dadff8753f0f06153500c",
+      "cardSha": "dee00f89ec797912d6edc350e737b75887aa23d1",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "198.13B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        },
+        {
+          "label": "架构标记",
+          "value": "agnes_pro"
+        }
+      ],
+      "profile": {
+        "plain": "生成3D模型",
+        "sample": "给它一个描述，它能生成一个可以实时运行的3D场景。",
+        "purpose": "支持3D生成和视觉理解",
+        "summary": "Agnes 3.1 Pro 是一个多模态模型，支持生成3D模型和理解视觉内容。它具有强大的几何结构和空间布局理解能力，能够根据自然语言描述生成实时运行的3D场景。模型支持图像和视频输入，具备100万token的上下文长度和可选的思考深度。",
+        "difference": "本版本采用循环深度设计，无需增加参数即可加深计算。同时支持3D生成和视觉理解，具备100万token的上下文长度。",
+        "example": "例如：输入一个自然语言描述，生成一个可以实时运行的3D场景。",
+        "requirements": "需要至少400GB存储空间，8块80GB以上显卡或4块180GB显卡，以及至少345GB显存用于BF16权重。",
+        "start": "使用vLLM 0.32或更高版本，通过内置插件加载模型。",
+        "cardHash": "3788f6ea8d82df6d0d20926f55a1093c365434dfe63dadff8753f0f06153500c",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-01T02:20:10+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T02:19:06+08:00",
+      "attemptedAt": "2027-01-01T02:19:10+08:00"
+    },
+    {
+      "id": "hf-9a22f95669dd029b97156dc1",
+      "originalTitle": "Agnes-AI/Agnes-3.1-Flash",
+      "lastActivityAt": "2026-12-31T10:08:28.000Z",
+      "cardHash": "b9008ce5ac97c48a368079ca8bc340029d56964b962e969470e5ace30db9bda1",
+      "cardSha": "1dee682a8f3fd044fe6fc58c4306cb39124db1e5",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "63.62B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "transformers"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        },
+        {
+          "label": "架构标记",
+          "value": "agnes_moe"
+        }
+      ],
+      "profile": {
+        "plain": "快速生成长文本",
+        "sample": "给它一个关于旅行的提示，得到一篇详细的旅行攻略。",
+        "purpose": "支持长文本生成和多模态输入",
+        "summary": "Agnes 3.1 Flash 是一个支持长上下文和多模态输入的大型语言模型，能够处理图像和视频输入，支持1048576个token的上下文长度。它在多个基准测试中表现出色，尤其在视觉理解和推理任务上。模型采用稀疏专家架构，具有高效的推理能力。",
+        "difference": "本版本支持1048576个token的上下文长度，包含视觉和视频处理模块，使用Safetensors格式的权重，并配备图像/视频处理器。",
+        "example": "例如：输入一个包含图片的查询，模型能够理解图片内容并生成相关回答。",
+        "requirements": "需要至少130GB的存储空间，使用vLLM插件，需安装vLLM 0.36 nightly版本，官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "b9008ce5ac97c48a368079ca8bc340029d56964b962e969470e5ace30db9bda1",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-01T02:21:01+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T02:19:06+08:00",
+      "attemptedAt": "2027-01-01T02:20:10+08:00"
+    },
+    {
+      "id": "hf-9b50d0942db6b382b181c919",
+      "originalTitle": "lightx2v/MAGI-2-FP8",
+      "lastActivityAt": "2026-12-31T07:36:18.000Z",
+      "cardHash": "7a5b8098e160116c865c1d603adfada9235e8b482405f4dc568ae76d9346665d",
+      "cardSha": "2986219abe967c26bce3bcc8d4a683985d26f990",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1820,7 +1845,30 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T18:48:13+08:00"
+      "cardCheckedAt": "2027-01-01T02:19:06+08:00"
+    },
+    {
+      "id": "hf-277539fc5b7ad5fa11c6e0d4",
+      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
+      "lastActivityAt": "2026-12-31T17:41:26.000Z",
+      "cardHash": "e91153bf1173107497a5dec231182902698eeea05a56c9dfcbd0b6f7c7cecbe9",
+      "cardSha": "7011046bba65d1e65e9469bdb0444f4fbd56edae",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "magi-2"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T02:19:06+08:00"
     }
   ]
 }
