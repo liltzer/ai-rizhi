@@ -1,56 +1,188 @@
 {
-  "generatedAt": "2026-12-31T11:00:46+08:00",
+  "generatedAt": "2026-12-31T18:38:24+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2026-12-31T11:00:25+08:00",
+      "checkedAt": "2026-12-31T18:38:04+08:00",
       "ok": true,
-      "count": 30
+      "count": 35
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2026-12-31T11:00:28+08:00",
+      "checkedAt": "2026-12-31T18:38:07+08:00",
       "ok": true,
-      "count": 29
+      "count": 33
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2026-12-31T11:00:29+08:00",
+      "checkedAt": "2026-12-31T18:38:09+08:00",
       "ok": true,
       "count": 0
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2026-12-31T11:00:29+08:00",
+      "checkedAt": "2026-12-31T18:38:09+08:00",
       "ok": true,
-      "count": 41
+      "count": 39
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2026-12-31T11:00:46+08:00",
+      "checkedAt": "2026-12-31T18:38:24+08:00",
       "ok": true,
       "count": 4
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2026-12-31T11:00:46+08:00",
+      "checkedAt": "2026-12-31T18:38:24+08:00",
       "ok": true,
       "count": 29
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2026-12-31T11:00:46+08:00",
+      "checkedAt": "2026-12-31T18:38:24+08:00",
       "ok": true,
-      "count": 27
+      "count": 28
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2026-12-31T11:00:46+08:00",
+      "checkedAt": "2026-12-31T18:38:24+08:00",
       "ok": true,
       "count": 16
     }
   ],
   "articles": [
+    {
+      "id": "section-58cd796dd037b6e6ac33f5b4",
+      "title": "重庆基层法院打造“长法银晖”品牌 破解老年人诉讼数字鸿沟",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网重庆12月31日电 (梁钦卿)12月31日，重庆市长寿区人民法院适老化司法服务工作新闻发布会在重庆市第一中级人民法院举行。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T18:19:52+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758092.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-a5c24dfde37da5f23cfbd1e9",
+      "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "原标题：全国政协举行新年茶话会",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T17:34:39+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758059.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-503f6c897d51deade2a195e2",
+      "title": "受权发布丨中华人民共和国国务院令 第854号",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月31日电",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T17:32:31+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758060.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-9bfdf1d291749e7977d2531a",
+      "title": "受权发布丨国务院关于修改和废止部分行政法规的决定",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月31日电",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T17:25:51+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758058.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-c9e43c22ef48d0c4f94f5376",
+      "title": "李强签署国务院令 公布《国务院关于修改和废止部分行政法规的决定》",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京12月31日电 国务院总理李强日前签署国务院令，公布《国务院关于修改和废止部分行政法规的决定》，自公布之日起施行。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T17:22:58+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758057.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:06+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-4164b310eaf8f3e39f8d25f7",
+      "title": "刚果（布）总统萨苏将访华",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "外交部发言人宣布：",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T17:19:54+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758052.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-f86ff3b4b92dd17fc7be9ef4",
       "title": "陕西推进黄河流域生态保护和高质量发展民主监督工作落地见效",
@@ -86,28 +218,6 @@
         {
           "title": "中国新闻网 · 时政",
           "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757732.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-31T11:00:26+08:00",
-        "pageDate": "2026-12-31",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-0cac88d0188e488026d1b432",
-      "title": "十四届全国人大常委会举行第七十八次委员长会议 听取有关草案和议案审议情况汇报 赵乐际主持",
-      "company": "中国新闻网 · 时政",
-      "category": "国内要闻",
-      "channel": "section",
-      "summary": "12月30日下午，十四届全国人大常委会第七十八次委员长会议在北京人民大会堂举行。赵乐际委员长主持。新华社记者张领摄 新华社北京12月30日电 十四届全国人大常委会第七十八次委员长会议30日下午在北京人民大会堂举行。",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T07:51:36+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757644.shtml"
         }
       ],
       "review": {
@@ -288,7 +398,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:53+08:00",
+        "checkedAt": "2026-12-31T18:38:06+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -688,7 +798,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:54+08:00",
+        "checkedAt": "2026-12-31T18:38:06+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -710,7 +820,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:54+08:00",
+        "checkedAt": "2026-12-31T18:38:07+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -1090,6 +1200,94 @@
       }
     },
     {
+      "id": "section-e293ad6a1313bf0620195c56",
+      "title": "【国际微访谈】齐尚·阿里：中国空间站向世界敞开大门 和平利用太空正当时",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "国际在线报道：作为首位进入中国空间站的外籍航天员，巴基斯坦航天员齐尚·阿里(Zeeshan Ali)通过神舟二十四号载人飞行任务，亲身参与了中国空间站的国际合作实践。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T17:08:57+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758021.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-2bb35868db2fdd4fbafb599c",
+      "title": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟新空间",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "国际在线专稿：欧洲媒体《欧盟记者》近日刊发题为《2026年的中国经济：韧性、创新与高质量发展新时代》的评论文章，作者为该刊总编辑科林·史蒂文斯。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T16:43:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758000.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:05+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-4b624fdae2b71225c1ccd4aa",
+      "title": "第40届非盟峰会定档2027年1月末在亚的斯亚贝巴举行",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网约翰内斯堡12月31日电 第40届非盟峰会将于2027年1月末在非盟总部所在地、埃塞俄比亚首都亚的斯亚贝巴举行。据埃塞俄比亚通讯社30日消息，埃塞俄比亚与非洲联盟委员会(非盟委员会)正加紧推进峰会各项筹备工作。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T15:37:22+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757954.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:06+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-65cbb4ea3cf26e5cca33aad5",
+      "title": "美出口管制法案损人害己",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "美国东部时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T14:35:22+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:06+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-d1aa1432d4ad3a1b1dafa004",
       "title": "俄美元首通话讨论乌克兰问题谈判及古巴局势",
       "company": "中国新闻网 · 国际",
@@ -1308,7 +1506,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:54+08:00",
+        "checkedAt": "2026-12-31T18:38:07+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1330,7 +1528,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:54+08:00",
+        "checkedAt": "2026-12-31T18:38:07+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1352,7 +1550,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:54+08:00",
+        "checkedAt": "2026-12-31T18:38:07+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1506,7 +1704,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:55+08:00",
+        "checkedAt": "2026-12-31T18:38:08+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1528,7 +1726,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:55+08:00",
+        "checkedAt": "2026-12-31T18:38:08+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1660,7 +1858,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:56+08:00",
+        "checkedAt": "2026-12-31T18:38:09+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -1704,7 +1902,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:56+08:00",
+        "checkedAt": "2026-12-31T18:38:08+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -1726,7 +1924,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:56+08:00",
+        "checkedAt": "2026-12-31T18:38:09+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -2472,6 +2670,94 @@
       ]
     },
     {
+      "id": "section-c306329f98d720d7b59e679d",
+      "title": "任天堂国行Switch彻底谢幕！机器坏了官方也不修了",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "12月31日消息，在陆续关闭游戏商店和网络服务后，上市7年的国行Nintendo Switch如今连官方维修服务也画上了句号。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T18:02:36+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964734.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:09+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-ae269ff0d319b5be0f575a52",
+      "title": "《堕落之主2》前18天全平台数字预购量达前作同期的2.3倍",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "发行商CI Games首席执行官马雷克·蒂明斯基在社交平台X上公布了动作角色扮演游戏《Lords of the Fallen II堕落之主2》的首批预售数据。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T16:28:30+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964726.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:11+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-b9920d59075bea80ee3104db",
+      "title": "《野狗子：裂头怪》Switch 2版现身台湾地区游戏分级数据库",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "Bokeh Game Studio开发的动作恐怖游戏《野狗子：裂头怪》可能会登陆Nintendo Switch 2。台湾地区的游戏分级机构数据库已收录该版本，条目中列出的发行商为Marvelous Inc.。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T15:54:50+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964723.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:13+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-159077cefeab4938cecc34dc",
+      "title": "武术动作游戏《KUMITE: LAUNCH》定于2027年4月1日登陆Steam",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "独立游戏开发团队Esoteric Games宣布，武术动作游戏《KUMITE: LAUNCH》将于明年4月1日登陆PC端Steam平台。玩家要在大楼屋顶与对手交锋，抓准时机使出终结技，把对手沿着街道轰飞出去。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T14:33:21+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202612/3964716.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2026-12-31T18:38:14+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-23412316ceeb1cf71cb5108e",
       "title": "原版《生化危机3：复仇女神》越肩视角MOD发布试玩版",
       "company": "3DM 单机新闻",
@@ -2560,28 +2846,6 @@
       }
     },
     {
-      "id": "section-c9c78478a4b84a8ac572a9e3",
-      "title": "《超级变色龙》2026年度销量达2200万份 开发者正制作对战新作",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "レモリオン于2026年12月30日宣布，捉迷藏游戏《超级变色龙》在2026财年的销量已达2200万份。レモリオン还透露，一款新的对战游戏正在开发中。",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T05:31:15+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964653.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-31T06:25:24+08:00",
-        "pageDate": "2026-12-31",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "section-5b5a766b019765078c6df639",
       "title": "任天堂公布2026年下载版游戏榜《宝可梦波可皮亚》登顶台日Switch 2榜",
       "company": "3DM 单机新闻",
@@ -2642,7 +2906,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:56+08:00",
+        "checkedAt": "2026-12-31T18:38:17+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -2664,7 +2928,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:57+08:00",
+        "checkedAt": "2026-12-31T18:38:17+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -2686,7 +2950,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:32:59+08:00",
+        "checkedAt": "2026-12-31T18:38:19+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -2774,13 +3038,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:01+08:00",
+        "checkedAt": "2026-12-31T18:38:19+08:00",
         "pageDate": "2026-12-29",
-        "basis": "coverage",
-        "reference": {
-          "title": "机核",
-          "url": "https://www.gcores.com/articles/224146"
-        }
+        "basis": "attributed"
       }
     },
     {
@@ -2800,13 +3060,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:01+08:00",
+        "checkedAt": "2026-12-31T18:38:20+08:00",
         "pageDate": "2026-12-29",
-        "basis": "coverage",
-        "reference": {
-          "title": "机核",
-          "url": "https://www.gcores.com/articles/224147"
-        }
+        "basis": "attributed"
       }
     },
     {
@@ -2826,7 +3082,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:04+08:00",
+        "checkedAt": "2026-12-31T18:38:21+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -2848,7 +3104,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:04+08:00",
+        "checkedAt": "2026-12-31T18:38:23+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -2870,7 +3126,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:07+08:00",
+        "checkedAt": "2026-12-31T18:38:22+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -3156,7 +3412,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:06+08:00",
+        "checkedAt": "2026-12-31T18:38:24+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -3222,117 +3478,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-30T16:33:10+08:00",
-        "pageDate": "2026-12-25",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-9836d48ca3706b83413780f6",
-      "title": "《废弃神谭》Steam商店页面公开 主角无法伤敌只能保护女主角",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "独立游戏开发团队黒毛屋本舗（代表为泉水いこ）于2026年12月25日18时公开了PC新作《废弃神谭》（Haiki Shintan）的Steam商店页面，玩家现已可将游戏加入愿望单。",
-      "eventDate": "2026-12-25",
-      "publishedAt": "2026-12-25T19:54:20+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964227.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-30T16:33:10+08:00",
-        "pageDate": "2026-12-25",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-7ca1cad95d648882bff9ef21",
-      "title": "生存恐怖RPG《寄生种》通过索尼和Steam审核 近期将公布发售日",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "生存恐怖RPG《寄生种》官方宣布，游戏已通过索尼和Steam平台的审核，具体发售日将在近期公布。游戏原计划于2026年内登陆PS5和PC，支持中文。",
-      "eventDate": "2026-12-25",
-      "publishedAt": "2026-12-25T17:45:24+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964225.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-30T16:33:12+08:00",
-        "pageDate": "2026-12-25",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-a64739d7981775eef853e9a9",
-      "title": "免费射击游戏《鸽子特工》Steam好评如潮 玩家混入鸽群寻找对手",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "由Mr Anderson开发的在线对战射击游戏《鸽子特工》现已在PC（Steam）上免费推出。玩家要扮成普通鸽子混进鸽群，识破并干掉同样藏身其中的敌方特工。",
-      "eventDate": "2026-12-25",
-      "publishedAt": "2026-12-25T17:33:18+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964224.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-30T16:33:12+08:00",
-        "pageDate": "2026-12-25",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-6aaf5b908d8c5154936f75bc",
-      "title": "卡牌生存游戏《自制氧气》将于2027年2月5日登陆Steam",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "Overbaked Studio将于2027年2月5日在Steam推出支持日语的PC卡牌生存游戏《自制氧气(Homemade Oxygen)》，试玩版现已开放下载。",
-      "eventDate": "2026-12-25",
-      "publishedAt": "2026-12-25T17:19:09+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964223.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-30T16:33:14+08:00",
-        "pageDate": "2026-12-25",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-14957195c5f7fadf7eb4bb8e",
-      "title": "两款《海绵宝宝》游戏2027年登陆NS2 实体版均用钥匙卡",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "此前一度泄露的消息现已得到官方确认。《海绵宝宝：争霸比基尼海滩－再水合》和《海绵宝宝：宇宙摇摆》将于2027年在任天堂Switch 2上推出实体版。两款游戏的实体版都采用游戏钥匙卡，玩家需要联网下载完整游戏。",
-      "eventDate": "2026-12-25",
-      "publishedAt": "2026-12-25T17:12:01+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964178.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2026-12-30T16:33:13+08:00",
+        "checkedAt": "2026-12-31T18:38:24+08:00",
         "pageDate": "2026-12-25",
         "basis": "attributed"
       }
@@ -5041,23 +5187,6 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-50cc5f05a9c6c2942fbafe37",
-      "title": "明天，会更好",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 陈可辛。王牌主持人沈佳（周迅 饰）在耀眼的职业光环背后，个人生活却溃不成军，婚姻破碎、家庭疏离，直到面临记忆不断流失的突发变故，一家人被迫直…",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259156/"
-        }
-      ],
-      "releaseDate": "2027-01-08"
-    },
-    {
       "id": "section-a183ad7e5ad0e549e9226f38",
       "title": "听 风在耳后",
       "company": "1905 电影网 · 片单",
@@ -5075,21 +5204,21 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-76f02d2cf08b99d8a5570dbc",
-      "title": "魔法珊瑚",
+      "id": "section-50cc5f05a9c6c2942fbafe37",
+      "title": "明天，会更好",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
+      "summary": "导演 陈可辛。王牌主持人沈佳（周迅 饰）在耀眼的职业光环背后，个人生活却溃不成军，婚姻破碎、家庭疏离，直到面临记忆不断流失的突发变故，一家人被迫直…",
       "eventDate": "2026-12-31",
       "publishedAt": "2026-12-31T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259462/"
+          "url": "https://www.1905.com/mdb/film/2259156/"
         }
       ],
-      "releaseDate": "2027-01-09"
+      "releaseDate": "2027-01-08"
     },
     {
       "id": "section-0ecd18e290dffdc701fa60b3",
@@ -5121,6 +5250,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259457/"
+        }
+      ],
+      "releaseDate": "2027-01-09"
+    },
+    {
+      "id": "section-76f02d2cf08b99d8a5570dbc",
+      "title": "魔法珊瑚",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259462/"
         }
       ],
       "releaseDate": "2027-01-09"
@@ -5194,6 +5340,23 @@
       "releaseDate": "2027-01-15"
     },
     {
+      "id": "section-bc137be986a409c5d14e134d",
+      "title": "少年歌行",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259438/"
+        }
+      ],
+      "releaseDate": "2027-01-15"
+    },
+    {
       "id": "section-e33170c5a7b9043fcd2cbdae",
       "title": "消失的金凤娜",
       "company": "1905 电影网 · 片单",
@@ -5240,23 +5403,6 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259461/"
-        }
-      ],
-      "releaseDate": "2027-01-15"
-    },
-    {
-      "id": "section-bc137be986a409c5d14e134d",
-      "title": "少年歌行",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259438/"
         }
       ],
       "releaseDate": "2027-01-15"
@@ -5330,6 +5476,23 @@
       "releaseDate": "2027-01-22"
     },
     {
+      "id": "section-11b4ce32131a59cdce727fa0",
+      "title": "无名女孩",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邹静。影片讲述了一个女孩在三个不同的家庭中对自我身份的探索，最终在爱和自我救赎中找到人生新的起点。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2258747/"
+        }
+      ],
+      "releaseDate": "2027-01-23"
+    },
+    {
       "id": "section-d17ad8db88a3a4314e1ad772",
       "title": "流浪地球3",
       "company": "1905 电影网 · 片单",
@@ -5347,23 +5510,6 @@
       "releaseDate": "2027-02-06"
     },
     {
-      "id": "section-17502bc84cfe135988916fc8",
-      "title": "人逢喜事",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 单丹丹、李阔。经历破产后的张一，转行进入了婚庆行业，成为了一名司仪。并在一场场婚礼中，逐渐的找到了幸福生活的密码。",
-      "eventDate": "2026-12-31",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259330/"
-        }
-      ],
-      "releaseDate": "2027-02-06"
-    },
-    {
       "id": "section-fd245a6c51607d3bed488dee",
       "title": "熊出没·我们",
       "company": "1905 电影网 · 片单",
@@ -5376,6 +5522,23 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259448/"
+        }
+      ],
+      "releaseDate": "2027-02-06"
+    },
+    {
+      "id": "section-17502bc84cfe135988916fc8",
+      "title": "人逢喜事",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 单丹丹、李阔。经历破产后的张一，转行进入了婚庆行业，成为了一名司仪。并在一场场婚礼中，逐渐的找到了幸福生活的密码。",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259330/"
         }
       ],
       "releaseDate": "2027-02-06"
@@ -6649,6 +6812,16 @@
     }
   ],
   "review": {
+    "中国新闻网 · 时政": {
+      "examined": 60,
+      "kept": 35,
+      "reasons": {
+        "low_priority": 15,
+        "limit": 6,
+        "reused": 27,
+        "no_attribution": 4
+      }
+    },
     "PlayStation 官方博客": {
       "examined": 10,
       "kept": 0,
@@ -6656,41 +6829,34 @@
         "date": 10
       }
     },
-    "中国新闻网 · 时政": {
-      "examined": 53,
-      "kept": 30,
-      "reasons": {
-        "low_priority": 21,
-        "reused": 21,
-        "no_attribution": 2
-      }
-    },
     "1905 电影网": {
       "examined": 9,
       "kept": 4,
       "reasons": {
-        "reused": 1,
+        "reused": 4,
         "date": 1,
         "no_attribution": 4
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 48,
-      "kept": 29,
+      "examined": 57,
+      "kept": 33,
       "reasons": {
-        "low_priority": 13,
-        "reused": 20,
-        "unconfirmed_or_promo": 2,
-        "no_attribution": 4
+        "low_priority": 15,
+        "limit": 3,
+        "reused": 21,
+        "no_second_report": 4,
+        "no_attribution": 2
       }
     },
     "3DM 单机新闻": {
-      "examined": 44,
-      "kept": 41,
+      "examined": 49,
+      "kept": 39,
       "reasons": {
-        "reused": 27,
-        "no_attribution": 2,
-        "no_second_report": 1
+        "reused": 26,
+        "limit": 6,
+        "no_attribution": 3,
+        "body_mismatch": 1
       }
     }
   }

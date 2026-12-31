@@ -405,39 +405,6 @@
       "attemptedAt": "2026-12-20T09:57:27+08:00"
     },
     {
-      "id": "hf-ec31e4028af631f207e55d2a",
-      "originalTitle": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "lastActivityAt": "2026-12-18T17:04:41.000Z",
-      "cardHash": "04377b75aa3724b3ba83a16d51cf731c521ab82e86e7a84c9e10e48e0b2e3cee",
-      "cardSha": "5941d164b2d55751022d52304750b9878eafac29",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / fr / de / es / pt / it / ja / ko"
-        }
-      ],
-      "profile": {
-        "plain": "用于编写代码和处理复杂任务",
-        "sample": "给它一个编程问题，它能生成解决方案和步骤",
-        "purpose": "支持复杂任务和代码生成",
-        "summary": "Mistral 5 Flash Preview 是一个用于企业、开发者和政府组织的前沿模型，特别擅长代理和编码任务。它支持文本和图像输入，具有100万token的上下文窗口，能够处理长文档和复杂任务。模型在多模态输入和推理效率方面表现出色，适用于需要高精度和长周期任务的场景。",
-        "difference": "本版本采用Safetensors格式，支持多语言标注，适用于需要多语言处理和复杂推理的场景，配套文件包括模型实现、量化核和工具调用解析器。",
-        "example": "例如：处理一个需要多步骤解决的编程问题，模型能生成详细的解决方案和步骤。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "04377b75aa3724b3ba83a16d51cf731c521ab82e86e7a84c9e10e48e0b2e3cee",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-20T09:57:27+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T09:56:19+08:00",
-      "attemptedAt": "2026-12-20T09:56:22+08:00"
-    },
-    {
       "id": "hf-e25a3450309187fcc2e9300b",
       "originalTitle": "BAAI/bge-m3",
       "lastActivityAt": "2024-07-03T14:50:10.000Z",
@@ -1302,62 +1269,6 @@
       "attemptedAt": "2026-12-31T06:33:29+08:00"
     },
     {
-      "id": "hf-a43aa81a00ed64d12ece3c26",
-      "originalTitle": "Patil/looped-ideogram-4.6-dev",
-      "lastActivityAt": "2026-12-28T09:41:25.000Z",
-      "cardHash": "63d71696247c7b15c3dfb3948fec059a4d505b9be3bd1213e85c53261df1242b",
-      "cardSha": "a1e3611296c53c26bade21f49466b64cb5d0e495",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "looped-diffusion"
-        },
-        {
-          "label": "基于模型",
-          "value": "ideogram-ai/Ideogram-4.6-dev"
-        }
-      ],
-      "profile": {
-        "plain": "生成图像",
-        "sample": "给它一张照片，得到一张编辑后的图像。",
-        "purpose": "图像编辑与生成",
-        "summary": "该模型基于Ideogram-4.6-dev，通过替换13个Transformer块为一个共享块，使模型更小但保持相同能力。支持文本在图片中的编辑，以及从256px到4096x4096大小的调整。模型运行在24GB显存上，无需量化，可处理2048x2048图像，4096x4096需使用tiling技术。模型由Patil开发，非官方修改版，不被Ideogram公司支持。",
-        "difference": "本版本模型将原模型的13个Transformer块替换为一个共享块，运行13次，使模型体积减小27%，但保持相同功能和速度。模型使用Safetensors格式，适配looped-diffusion框架。",
-        "example": "例如：用该模型编辑一张包含文本的图片，调整其大小至4096x4096。",
-        "requirements": "需要安装looped-diffusion框架，使用Safetensors格式的权重文件，与原模型的文本编码器和VAE配合使用。",
-        "start": "通过GitHub仓库中的代码启动，需先登录Hugging Face并获取认证信息。",
-        "cardHash": "63d71696247c7b15c3dfb3948fec059a4d505b9be3bd1213e85c53261df1242b",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-28T17:53:34+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T17:51:02+08:00",
-      "attemptedAt": "2026-12-28T17:52:27+08:00"
-    },
-    {
-      "id": "hf-d7f2e8cb21ca3a0ef9ee0caa",
-      "originalTitle": "LokkenJP/LTX-2.5-22B-Distilled_optimized_learned",
-      "lastActivityAt": "2026-12-28T02:18:39.000Z",
-      "cardHash": "244d3889615a46f3fb8fda6ece4e02ef3319d3a6bda6640d31100ff557a1b90c",
-      "cardSha": "9d81139e96fdc51f38000f5269e2499899f85b04",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "基于模型",
-          "value": "Lightricks/LTX-2.5"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T17:51:02+08:00"
-    },
-    {
       "id": "hf-931794f139c493ebfc3ee782",
       "originalTitle": "black-forest-labs/flux-3-image-klein-comfy",
       "lastActivityAt": "2026-11-19T14:15:46.000Z",
@@ -1796,11 +1707,108 @@
       "cardCheckedAt": "2026-12-31T11:12:11+08:00"
     },
     {
+      "id": "hf-752dd558ecf620bdb47b999d",
+      "originalTitle": "jediknight813/MAGI-2-Realism-Pruned-98GB-1231",
+      "lastActivityAt": "2026-12-31T06:59:24.000Z",
+      "cardHash": "9fb7bf12d783083a1bdf7a194d08bee00ee9650924125be01928e66f26607746",
+      "cardSha": "b9b9ae0865e810ad800c494fde4c04996a1b14b9",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "34.34B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "生成高质量视频",
+        "sample": "给它一个动作场景描述，得到一个逼真度高的视频片段",
+        "purpose": "视频生成",
+        "summary": "该模型基于MAGI-2，通过剪枝优化，专注于生成高真实感视频。输入为文本描述，输出为视频，具有较高的细节和流畅度。特别适合需要高质量视频生成的场景。",
+        "difference": "本版本为MAGI-2的剪枝版本，优化了推理速度和资源占用，适用于需要高真实感视频生成的场景，但不支持复杂的动画或风格化输出。",
+        "example": "例如：输入一个舞蹈场景的描述，生成一个高真实感的舞蹈视频",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "9fb7bf12d783083a1bdf7a194d08bee00ee9650924125be01928e66f26607746",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T18:48:44+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T18:48:13+08:00",
+      "attemptedAt": "2026-12-31T18:48:16+08:00"
+    },
+    {
+      "id": "hf-afb7544644b6bfe6bb39ea44",
+      "originalTitle": "panhiuchuen/MiniMax-H3",
+      "lastActivityAt": "2026-12-31T02:01:45.000Z",
+      "cardHash": "059f4722e2e9331c8c128fd9b11e53e5afab8c002076329cfff1a12c6b3b8f2e",
+      "cardSha": "32f25c0f96bf55c0c1f8509fbd39fcba170628eb",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "标注语言",
+          "value": "sv / en / fr / de / es / nl"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给它一个视频生成指令，得到一个15秒内的2K视频。",
+        "purpose": "视频生成与编辑",
+        "summary": "MiniMax H3 是一个多功能生成系统，支持文本、图像、视频和音频的多模态理解与生成。它能够生成带有立体音频的视频，最高分辨率可达2K，时长15秒。该模型支持多种输入和输出规格，包含三个主要模块：H3-Context-IR、H3-Base 和 H3-Regenerate-2K。H3-Context-IR 负责处理和理解多模态输入，H3-Base 生成768p分辨率的视频，H3-Regenerate-2K 则利用原始上下文生成更高分辨率的视频。",
+        "difference": "本版本为 H3-Base，支持768p分辨率视频生成，未包含 H3-Context-IR 和 H3-Regenerate-2K 模块。仅提供基础生成功能，不涉及多阶段处理和高分辨率再生。",
+        "example": "例如：给它一个包含文本和图像的指令，生成一个15秒内的768p视频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "059f4722e2e9331c8c128fd9b11e53e5afab8c002076329cfff1a12c6b3b8f2e",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T18:49:49+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T18:48:13+08:00",
+      "attemptedAt": "2026-12-31T18:48:44+08:00"
+    },
+    {
+      "id": "hf-753cd0389695ce45973a2b3d",
+      "originalTitle": "hamselvduved/MiniMax-H3",
+      "lastActivityAt": "2026-12-31T01:24:16.000Z",
+      "cardHash": "3150402625efc13a999fe230cb48e095b96cdc28b056f8f6658090ad2da9428e",
+      "cardSha": "5087adade47548c7fc295caa7a0bd24e2b662ff6",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "minimax-h3"
+        },
+        {
+          "label": "标注语言",
+          "value": "sv / en / fr / de / es / nl"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T18:48:13+08:00"
+    },
+    {
       "id": "hf-277539fc5b7ad5fa11c6e0d4",
       "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2026-12-31T02:55:33.000Z",
-      "cardHash": "877b2567cfb7ccf30a23574e196a35f6ee4b1977c9b67f0b15a5cdff2f443ce5",
-      "cardSha": "dd33514c97a29495384272b6ae8166fbec9af5c0",
+      "lastActivityAt": "2026-12-31T06:20:45.000Z",
+      "cardHash": "7dd65c7edb339ea67a6f81c303fee580ef02a65b9ce0fca08da16f9b53348fff",
+      "cardSha": "bfa42368ea1f95ad3432900b1d54d5f15e555e54",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1812,7 +1820,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T11:12:11+08:00"
+      "cardCheckedAt": "2026-12-31T18:48:13+08:00"
     }
   ]
 }
