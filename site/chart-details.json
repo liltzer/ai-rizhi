@@ -1033,29 +1033,6 @@
       "attemptedAt": "2026-12-22T08:36:59+08:00"
     },
     {
-      "id": "hf-06430312c9b04542394d6872",
-      "originalTitle": "PrunaAI/P-Q-Image-2.1-Outpaint",
-      "lastActivityAt": "2026-12-22T16:51:44.000Z",
-      "cardHash": "e8dd931aa4b4839392631fc73587c56d59bac6ef6a722265dd1b0ed955576521",
-      "cardSha": "e292b13ea282a014378690341719b143bbc6ec9c",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen-Image-2.1"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T09:26:23+08:00"
-    },
-    {
       "id": "hf-bff5f40b6f176237f421d1a7",
       "originalTitle": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
       "lastActivityAt": "2026-12-22T21:07:28.000Z",
@@ -1286,43 +1263,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-28T01:05:56+08:00",
       "attemptedAt": "2026-12-28T01:06:30+08:00"
-    },
-    {
-      "id": "hf-4175a7d3d6512614c68887e9",
-      "originalTitle": "siraxe/H3_Image_GTA6_style",
-      "lastActivityAt": "2026-12-27T04:28:54.000Z",
-      "cardHash": "18975a3372eac0b7fe9ca5f7bc993c0f0b2a526b006ebd7632128604ceb96471",
-      "cardSha": "3766a622bc87efeb2cf97ba34fe101fd757a40ee",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3-Image"
-        }
-      ],
-      "profile": {
-        "plain": "生成图像风格",
-        "sample": "给一张照片，得到类似GTA6风格的图像",
-        "purpose": "将图像转换为GTA6风格",
-        "summary": "该模型基于MiniMax-H3-Image训练，使用Safetensors格式，适用于图像风格转换。输入为图像，输出为风格化后的图像，具有GTA6的视觉风格特色。",
-        "difference": "本版本为风格化图像处理模型，基于H3视频模型训练，使用Safetensors格式，配套文件包含训练适配器。",
-        "example": "例如：将一张普通照片转换为GTA6风格的图像",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "18975a3372eac0b7fe9ca5f7bc993c0f0b2a526b006ebd7632128604ceb96471",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-28T01:06:30+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-28T01:05:56+08:00",
-      "attemptedAt": "2026-12-28T01:06:00+08:00"
     },
     {
       "id": "hf-92a9eff14ed5bf492173e11e",
@@ -1678,39 +1618,6 @@
       "cardCheckedAt": "2026-12-30T09:25:38+08:00"
     },
     {
-      "id": "hf-3b83f0993bc24660ac426936",
-      "originalTitle": "ByteDance/DreamLite2",
-      "lastActivityAt": "2026-12-30T15:07:17.000Z",
-      "cardHash": "b671223ccc4c8ddc3a1e4b9d351ad8b5f1b4d840a6a770e54c72a1a88a485d64",
-      "cardSha": "0fd38b007a9bfdda5da831b92fb06727c757fa92",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        }
-      ],
-      "profile": {
-        "plain": "生成图片",
-        "sample": "给它一张照片，得到一张修改后的照片。",
-        "purpose": "手机上生成和编辑图片",
-        "summary": "DreamLite2 是一个轻量级的扩散模型，支持在手机上进行文本生成和图片编辑。它能根据指令对图片进行单图编辑或多图组合，生成过程使用分类器自由引导，适合移动设备运行。模型采用Safetensors格式，适配diffusers框架。",
-        "difference": "DreamLite2 Mobile 是经过蒸馏的四步模型，专为移动端设计，不使用分类器自由引导，生成和编辑过程仅用四步去噪。",
-        "example": "例如：用一张照片生成另一张相似的图片，或者修改照片中的某些部分。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "b671223ccc4c8ddc3a1e4b9d351ad8b5f1b4d840a6a770e54c72a1a88a485d64",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-31T00:41:46+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T00:40:41+08:00",
-      "attemptedAt": "2026-12-31T00:40:46+08:00"
-    },
-    {
       "id": "hf-33d9be31bd60b3665c20b7bd",
       "originalTitle": "collabo-tech/Lansy-ASR-Arabic-v1",
       "lastActivityAt": "2026-12-30T09:16:56.000Z",
@@ -1801,11 +1708,99 @@
       "attemptedAt": "2026-12-31T06:32:29+08:00"
     },
     {
+      "id": "hf-d15ae20b139147b0d17c0d42",
+      "originalTitle": "Green-eyedDevil/MonikaTTS",
+      "lastActivityAt": "2026-12-30T22:03:01.000Z",
+      "cardHash": "7541f79c99e4add2c7de6074cd0e11a0ad7114b32813987f7829752a1fa095f8",
+      "cardSha": "b7603498e10909d3662d8420ca1621f3dc7ea740",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF / Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "Zyphra/ZONOS3-Mini"
+        }
+      ],
+      "profile": {
+        "plain": "生成语音",
+        "sample": "给它一段文字，得到对应的语音输出。",
+        "purpose": "语音生成",
+        "summary": "该模型是基于Zyphra/ZONOS3-Mini的语音生成模型，支持本地运行，包含训练数据和推理代码。模型支持两种运行方式：SGLang slim和native ggml，前者更准确，后者更节省显存。模型训练使用LoRA微调，支持本地生成语音，无需依赖其他项目。",
+        "difference": "本版本为独立包，包含训练数据、权重、推理代码和运行环境，支持两种运行方式，无需依赖其他项目。",
+        "example": "例如：给模型一段文字，生成对应的语音输出。",
+        "requirements": "需要CUDA 12.8/13.5 toolkit headers和NVIDIA GPU，显存约10GB。",
+        "start": "运行`software/run_tts.sh`脚本，或使用`software/native/gguf/backbone-monika-refree.gguf`文件。",
+        "cardHash": "7541f79c99e4add2c7de6074cd0e11a0ad7114b32813987f7829752a1fa095f8",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2026-12-31T11:13:36+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T11:12:11+08:00",
+      "attemptedAt": "2026-12-31T11:12:17+08:00"
+    },
+    {
+      "id": "hf-2e97a851e00a50c85fefe913",
+      "originalTitle": "alesha-pro/TinyASR-RU-IT",
+      "lastActivityAt": "2026-12-30T20:25:59.000Z",
+      "cardHash": "959d2037a3453ae8f80ac401f83b1c7539a2975607c62799424c5b540d5243e7",
+      "cardSha": "c3d8df9b27118436ae9df41742723c4b245c2f48",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "tinyasr"
+        },
+        {
+          "label": "标注语言",
+          "value": "ru / en / uk"
+        },
+        {
+          "label": "基于模型",
+          "value": "TelegramMessenger/TinyASR"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T11:12:11+08:00",
+      "attemptedAt": "2026-12-31T11:13:36+08:00"
+    },
+    {
+      "id": "hf-c542059c75957d7a6a9923df",
+      "originalTitle": "mesmertech/MAGI-2-SN-QTIP-LDLQ-258",
+      "lastActivityAt": "2026-12-30T16:26:45.000Z",
+      "cardHash": "e8dc2ab3d753f56593b3c6e856b94f8cef11572a9f7d9fa63622fcb28d168188",
+      "cardSha": "edeec995e884638a801599203a39456078efd82f",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "149.93B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2026-12-31T11:12:11+08:00"
+    },
+    {
       "id": "hf-277539fc5b7ad5fa11c6e0d4",
       "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2026-12-30T15:12:14.000Z",
-      "cardHash": "ea7918e34c0f9c90eea755aea42ec9456c8f888875b723d1c496a2396c99101b",
-      "cardSha": "5f01759a886fd50ac3a2fc9cffba4ea8b6f70659",
+      "lastActivityAt": "2026-12-31T02:55:33.000Z",
+      "cardHash": "877b2567cfb7ccf30a23574e196a35f6ee4b1977c9b67f0b15a5cdff2f443ce5",
+      "cardSha": "dd33514c97a29495384272b6ae8166fbec9af5c0",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1817,30 +1812,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T06:32:25+08:00"
-    },
-    {
-      "id": "hf-3e12e7b8e2c11f9c40a0d7c1",
-      "originalTitle": "FenrirData/Furedo-TTS-1-Nano",
-      "lastActivityAt": "2026-12-30T11:24:10.000Z",
-      "cardHash": "e642f9cf3c94e8886623dbdc19fab26d174b804ab574a05a06094ef3de1e6bad",
-      "cardSha": "6f610743fc28a9455b482653e9f9667deab245c6",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "ONNX"
-        },
-        {
-          "label": "标注语言",
-          "value": "zh / nan / en / ja / ko"
-        },
-        {
-          "label": "架构标记",
-          "value": "furedo_tts"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T06:32:25+08:00"
+      "cardCheckedAt": "2026-12-31T11:12:11+08:00"
     }
   ]
 }
