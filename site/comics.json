@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T02:10:02+08:00",
+  "updatedAt": "2027-01-01T07:52:28+08:00",
   "sources": [
     {
       "name": "腾讯动漫·连载",
       "url": "https://ac.qq.com/Comic/all/finish/1",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -127,19 +127,6 @@
           "addedAt": "2026-12-21T09:32:21+08:00"
         },
         {
-          "latest": "更新至566话",
-          "status": "连载中",
-          "tag": "重生 · 女神",
-          "id": "press-557bc3962d3ed9920328",
-          "title": "我真没想重生啊",
-          "url": "https://ac.qq.com/Comic/comicInfo/id/651763",
-          "summary": "陈汉升已经在社会上混出了名堂，睡一觉却回到高中毕业那年。人生的选择题又得重做。",
-          "date": "",
-          "kind": "都市",
-          "author": "噼咔噼",
-          "addedAt": "2026-12-29T04:46:17+08:00"
-        },
-        {
           "latest": "更新至225话",
           "status": "连载中",
           "tag": "穿越 · 战斗",
@@ -153,27 +140,27 @@
           "addedAt": "2026-12-17T11:02:31+08:00"
         },
         {
-          "latest": "更新至126话",
+          "latest": "更新至566话",
           "status": "连载中",
-          "tag": "重生 · 系统",
-          "id": "press-332b731afda5a0917d17",
-          "title": "这大郎不对劲",
-          "url": "https://ac.qq.com/Comic/comicInfo/id/656856",
-          "summary": "读过《水浒传》的武植闯进了书里的世界，知道结局的他打算重新排一排好汉的座次。",
+          "tag": "重生 · 女神",
+          "id": "press-557bc3962d3ed9920328",
+          "title": "我真没想重生啊",
+          "url": "https://ac.qq.com/Comic/comicInfo/id/651763",
+          "summary": "陈汉升已经在社会上混出了名堂，睡一觉却回到高中毕业那年。人生的选择题又得重做。",
           "date": "",
-          "kind": "历史",
-          "author": "喵喵动漫 x 猫来",
-          "addedAt": "2026-12-30T03:53:24+08:00"
+          "kind": "都市",
+          "author": "噼咔噼",
+          "addedAt": "2026-12-29T04:46:17+08:00"
         }
       ]
     },
     {
       "name": "腾讯动漫·完结",
       "url": "https://ac.qq.com/Comic/all/finish/2",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
-      "added": 0,
+      "added": 2,
       "items": [
         {
           "latest": "全526话",
@@ -278,14 +265,40 @@
           "kind": "玄幻",
           "author": "飒漫画",
           "addedAt": "2026-12-17T11:02:31+08:00"
+        },
+        {
+          "latest": "全612话",
+          "status": "已完结",
+          "tag": "末日 · 战斗",
+          "id": "press-023eb366f1c6260fe1b8",
+          "title": "第一序列",
+          "url": "https://ac.qq.com/Comic/comicInfo/id/650662",
+          "summary": "“当灾难降临时，希望才是人类面对危险的第一序列武器。",
+          "date": "",
+          "kind": "冒险",
+          "author": "Restar x 肘子",
+          "addedAt": "2027-01-01T07:52:28+08:00"
+        },
+        {
+          "latest": "全101话",
+          "status": "已完结",
+          "tag": "古风 · 热血",
+          "id": "press-2f2d6f2fd61551e37215",
+          "title": "蛊真人",
+          "url": "https://ac.qq.com/Comic/comicInfo/id/637624",
+          "summary": "在一个靠养蛊获得力量的世界里，重活一世的方源把经验也变成了自己的武器。",
+          "date": "",
+          "kind": "玄幻",
+          "author": "燃绘文化",
+          "addedAt": "2027-01-01T07:52:28+08:00"
         }
       ]
     },
     {
       "name": "快看漫画·人气榜",
       "url": "https://www.kuaikanmanhua.com/ranking/9",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -450,8 +463,8 @@
     {
       "name": "快看漫画·完结榜",
       "url": "https://www.kuaikanmanhua.com/ranking/12",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -736,8 +749,8 @@
     {
       "name": "咚漫·每周推荐",
       "url": "https://www.dongmanmanhua.cn/",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1178,8 +1191,8 @@
     {
       "name": "漫漫·悬疑",
       "url": "https://www.manmanapp.com/comic/category-15.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1296,8 +1309,8 @@
     {
       "name": "漫漫·搞笑",
       "url": "https://www.manmanapp.com/comic/category-6.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1522,8 +1535,8 @@
     {
       "name": "看漫画·人气",
       "url": "https://www.kanman.com/sort/",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1649,8 +1662,8 @@
     {
       "name": "漫漫·奇幻",
       "url": "https://www.manmanapp.com/comic/category-29.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -1839,8 +1852,8 @@
     {
       "name": "漫漫·古风",
       "url": "https://www.manmanapp.com/comic/category-7.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2041,8 +2054,8 @@
     {
       "name": "漫漫·热血",
       "url": "https://www.manmanapp.com/comic/category-17.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2207,8 +2220,8 @@
     {
       "name": "漫漫·日常",
       "url": "https://www.manmanapp.com/comic/category-12.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2349,8 +2362,8 @@
     {
       "name": "漫漫·穿越",
       "url": "https://www.manmanapp.com/comic/category-26.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2587,8 +2600,8 @@
     {
       "name": "漫漫·暖萌",
       "url": "https://www.manmanapp.com/comic/category-10.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2717,8 +2730,8 @@
     {
       "name": "漫漫·仙侠",
       "url": "https://www.manmanapp.com/comic/category-16.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -2871,8 +2884,8 @@
     {
       "name": "漫漫·都市",
       "url": "https://www.manmanapp.com/comic/category-18.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -3049,8 +3062,8 @@
     {
       "name": "漫漫·恋爱",
       "url": "https://www.manmanapp.com/comic/category-4.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -3215,8 +3228,8 @@
     {
       "name": "漫漫·恐怖",
       "url": "https://www.manmanapp.com/comic/category-19.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -3261,8 +3274,8 @@
     {
       "name": "漫漫·重生",
       "url": "https://www.manmanapp.com/comic/category-28.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
@@ -3343,8 +3356,8 @@
     {
       "name": "漫漫·西幻",
       "url": "https://www.manmanapp.com/comic/category-24.html",
-      "checkedAt": "2027-01-01T02:10:02+08:00",
-      "lastGood": "2027-01-01T02:10:02+08:00",
+      "checkedAt": "2027-01-01T07:52:28+08:00",
+      "lastGood": "2027-01-01T07:52:28+08:00",
       "ok": true,
       "added": 0,
       "items": [
