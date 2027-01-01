@@ -1,8 +1,146 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2027-01-01T14:36:54+08:00",
+  "exportedAt": "2027-01-01T23:22:25+08:00",
   "articles": [
+    {
+      "id": "rss-09d8bdcbe847ae0c65fce26c",
+      "title": "b13885",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T23:03:41+08:00",
+      "summary": "mtmd : limit audio duration in helper decode ( #36168 ) mtmd : limit audio duration in helper decode Reject audio longer than audio_max_seconds (default 600) before allocating the PCM buffer. Assisted-by: deepseek-v4.1-flash mtmd : raise default audio duration limit Assisted-by: GPT-6.3 Astra mtmd : keep audio duration limit internal Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89803487 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885"
+        }
+      ],
+      "collectedAt": "2027-01-01T23:22:23+08:00",
+      "checkedAt": "2027-01-01T23:22:23+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-978021fe361561c02a0b7c24",
+      "title": "b13884",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T22:48:20+08:00",
+      "summary": "vulkan: remove hand fusion logic for rms_norm ( #35720 ) vulkan: remove the rms_norm hand fusions Codegen now covers the hand-written fusions of RMS_NORM with MUL, ADD, ROPE and SET_ROWS, so their shader variants, pipelines, matchers and graph_optimize rules are gone. ADD + RMS_NORM with partial sums stays, and codegen fuses what follows it. RMS_NORM no longer uses the push constants of the binary ops. Its own are 40 bytes, down from 116, which leaves room for more fusions on devices with 128 bytes of push constants: the test-llama-archs models then need 1.4% fewer dispatches than before. The fusions stay the same in 18 real models, at tg and",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884"
+        }
+      ],
+      "collectedAt": "2027-01-01T23:22:23+08:00",
+      "checkedAt": "2027-01-01T23:22:23+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-7e88c5ac34487433bf50e1f0",
+      "title": "b13883",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T22:31:45+08:00",
+      "summary": "vulkan : use more matmul split-k on Intel ( #36411 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89796071 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13883"
+        }
+      ],
+      "collectedAt": "2027-01-01T23:22:23+08:00",
+      "checkedAt": "2027-01-01T23:22:23+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-e0ce5f5004a80acc54a33c86",
+      "title": "b13882",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T22:13:21+08:00",
+      "summary": "CUDA: multiply the Q8_1 tile scales in FP32 without MMA ( #36369 ) Since #35431 , Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so most of its precision is lost. The K-quant kernels before #35431 and the MMA kernels multiply in FP32. Multiply in FP32 here as well, and add MUL_MAT tests with small values. Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89791513 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64,",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882"
+        }
+      ],
+      "collectedAt": "2027-01-01T23:22:23+08:00",
+      "checkedAt": "2027-01-01T23:22:23+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-564c064e15e1f82958bae86a",
+      "title": "n8n@3.8.6",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T21:39:01+08:00",
+      "summary": "3.8.6 (2027-01-01) Bug Fixes ai-builder: Keep Assistant browser task reports complete when they are slightly too long ( #49068 ) ( fa9da36 )",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.6"
+        }
+      ],
+      "collectedAt": "2027-01-01T23:22:23+08:00",
+      "checkedAt": "2027-01-01T23:22:23+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-fb2786730cfe50327ce7bf09",
+      "title": "n8n@2.50.24",
+      "category": "自动化工作流",
+      "company": "n8n 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T16:19:36+08:00",
+      "summary": "2.50.24 (2027-01-01)",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "n8n 更新 · 原文",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.24"
+        }
+      ],
+      "collectedAt": "2027-01-01T23:22:23+08:00",
+      "checkedAt": "2027-01-01T23:22:23+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-065d68d617c0441da49d0722",
       "title": "b13880",
@@ -42410,21 +42548,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2027-01-01T14:36:39+08:00",
-      "finishedAt": "2027-01-01T14:36:54+08:00",
-      "added": 7,
+      "startedAt": "2027-01-01T23:22:22+08:00",
+      "finishedAt": "2027-01-01T23:22:25+08:00",
+      "added": 6,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 7 条。"
+      "message": "检查完成，新增 6 条。"
     },
-    "lastCheckedAt": "2027-01-01T14:36:54+08:00",
-    "lastSuccessfulAt": "2027-01-01T14:36:54+08:00",
+    "lastCheckedAt": "2027-01-01T23:22:25+08:00",
+    "lastSuccessfulAt": "2027-01-01T23:22:25+08:00",
     "latestArticleDate": "2026-12-31",
-    "articles": 1675,
+    "articles": 1681,
     "sources": [
       {
         "name": "AI 超元域",
@@ -42432,7 +42570,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "checkedAt": "2027-01-01T23:22:24+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -42440,7 +42578,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "checkedAt": "2027-01-01T23:22:23+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -42448,7 +42586,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:40+08:00"
+        "checkedAt": "2027-01-01T23:22:22+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -42456,7 +42594,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "checkedAt": "2027-01-01T23:22:24+08:00"
       },
       {
         "name": "Dify 更新",
@@ -42464,7 +42602,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:42+08:00"
+        "checkedAt": "2027-01-01T23:22:25+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -42472,7 +42610,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "checkedAt": "2027-01-01T23:22:23+08:00"
       },
       {
         "name": "Google AI",
@@ -42480,7 +42618,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:40+08:00"
+        "checkedAt": "2027-01-01T23:22:22+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -42488,7 +42626,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:40+08:00"
+        "checkedAt": "2027-01-01T23:22:22+08:00"
       },
       {
         "name": "Hugging Face",
@@ -42496,7 +42634,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:39+08:00"
+        "checkedAt": "2027-01-01T23:22:22+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -42504,7 +42642,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:40+08:00"
+        "checkedAt": "2027-01-01T23:22:22+08:00"
       },
       {
         "name": "OpenAI",
@@ -42512,7 +42650,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:39+08:00"
+        "checkedAt": "2027-01-01T23:22:22+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -42520,7 +42658,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "checkedAt": "2027-01-01T23:22:23+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -42528,40 +42666,48 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "checkedAt": "2027-01-01T23:22:24+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 3,
-        "checkedAt": "2027-01-01T14:36:41+08:00"
+        "added": 4,
+        "checkedAt": "2027-01-01T23:22:23+08:00"
       },
       {
         "name": "n8n 更新",
         "url": "https://github.com/n8n-io/n8n/releases.atom",
         "ok": true,
         "count": 8,
-        "added": 0,
-        "checkedAt": "2027-01-01T14:36:40+08:00"
+        "added": 2,
+        "checkedAt": "2027-01-01T23:22:23+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
         "count": 17,
-        "added": 4,
-        "checkedAt": "2027-01-01T14:36:54+08:00"
+        "added": 0,
+        "checkedAt": "2027-01-01T23:22:25+08:00"
       }
     ],
-    "lastContentAt": "2027-01-01T14:36:54+08:00",
+    "lastContentAt": "2027-01-01T23:22:25+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
+      "Google DeepMind": {
+        "examined": 38,
+        "kept": 1,
+        "reasons": {
+          "reused": 1,
+          "date": 37
+        }
+      },
       "Hugging Face": {
         "examined": 78,
         "kept": 1,
@@ -42578,26 +42724,12 @@
           "redated": 3
         }
       },
-      "Google DeepMind": {
-        "examined": 38,
-        "kept": 1,
-        "reasons": {
-          "date": 37
-        }
-      },
       "Google AI": {
         "examined": 20,
         "kept": 3,
         "reasons": {
-          "reused": 2,
+          "reused": 3,
           "date": 17
-        }
-      },
-      "AI 超元域": {
-        "examined": 10,
-        "kept": 0,
-        "reasons": {
-          "date": 10
         }
       },
       "ComfyUI 官方博客": {
@@ -42607,11 +42739,18 @@
           "date": 20
         }
       },
+      "AI 超元域": {
+        "examined": 10,
+        "kept": 0,
+        "reasons": {
+          "date": 10
+        }
+      },
       "量子位": {
         "examined": 20,
         "kept": 17,
         "reasons": {
-          "reused": 11,
+          "reused": 17,
           "no_attribution": 3
         }
       }
@@ -42622,9 +42761,9 @@
       "pending": 0,
       "total": 413,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 2,
+      "doneThisRun": 3,
       "failedThisRun": 0,
-      "checkedAt": "2027-01-01T14:39:32+08:00",
+      "checkedAt": "2027-01-01T23:25:18+08:00",
       "state": "ready"
     }
   }

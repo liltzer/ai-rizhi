@@ -1218,76 +1218,6 @@
       "cardCheckedAt": "2026-12-29T11:49:37+08:00"
     },
     {
-      "id": "hf-ab283512b208b6edce0a8b83",
-      "originalTitle": "ELEZIOR/MAGI-2-Omega-V1-INT8",
-      "lastActivityAt": "2026-12-29T11:39:55.000Z",
-      "cardHash": "f484357c5947e584de74ff22c93df53742affbae83c9b5a4b9c8fdfcb38766f6",
-      "cardSha": "de6d58e82919772e86c74777d1be9754b3ed3ed7",
-      "modelFacts": [
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一个描述，得到一个带声音的视频。",
-        "purpose": "多机协同生成高分辨率视频",
-        "summary": "该模型基于MAGI-2，通过四台DGX Spark协同运行，可生成高分辨率带声音的视频。支持INT8量化，适用于需要高画质和音效的视频生成任务。模型在四台机器上分担计算，确保低延迟和高效率。",
-        "difference": "本版本为INT8量化版本，未包含BF16层，适用于低功耗环境。模型通过四台DGX Spark协同运行，数据直接在机器间传输，无需云服务。",
-        "example": "例如：给模型一个描述，生成一个5秒、512x896、带声音的视频。",
-        "requirements": "需要4台DGX Spark，每台约147GB空闲磁盘空间，Python 3.12，ssh无密码连接，以及Python环境配置。",
-        "start": "在第一台Spark上运行`python3 omega.py --help`，根据提示配置并启动程序。",
-        "cardHash": "f484357c5947e584de74ff22c93df53742affbae83c9b5a4b9c8fdfcb38766f6",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-29T19:48:23+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T19:47:26+08:00",
-      "attemptedAt": "2026-12-29T19:47:30+08:00"
-    },
-    {
-      "id": "hf-17d894b25e9f9b12f46532e6",
-      "originalTitle": "EverWorld/EverWorld-Omni-1.0-GGUF",
-      "lastActivityAt": "2026-12-29T05:00:11.000Z",
-      "cardHash": "207ec78c4e953caddfe0cfa409c9261f8d0a03fc28fdea9420e10fd36b49a02e",
-      "cardSha": "41141921f2e0919b2cd1545b6c64749e7ca46439",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "gguf"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        },
-        {
-          "label": "基于模型",
-          "value": "EverWorld/EverWorld-Omni-1.0"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频和音频",
-        "sample": "给它一个视频提示词，它会生成对应的视频和立体声音频。",
-        "purpose": "音视频同步生成",
-        "summary": "EverWorld-Omni-1.0-GGUF 是一个用于生成视频和音频的模型，支持多种模态同步生成。它基于 EverWorld-Omni-1.0 模型，通过 AdaLN-pruned GGUF 量化，实现无损压缩和高效推理。模型支持 T2VA、I2VA、FL2VA、Ref2VA 和 Compose2VA 等多模态生成，适用于需要音视频同步的场景。",
-        "difference": "本版本为 GGUF 格式，基于 EverWorld-Omni-1.0 模型进行 AdaLN-pruned 量化，保留了所有关键参数和结构，同时减小了文件大小，适合在 ComfyUI 或 stable-diffusion.cpp 等框架中使用。",
-        "example": "例如：使用该模型生成一个 24fps 的视频和 32kHz 立体声音频，输入视频提示词，输出同步的视频和音频。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "207ec78c4e953caddfe0cfa409c9261f8d0a03fc28fdea9420e10fd36b49a02e",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-29T19:49:42+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-29T19:47:26+08:00",
-      "attemptedAt": "2026-12-29T19:48:23+08:00"
-    },
-    {
       "id": "hf-c5a8146630f68be91dee6bd7",
       "originalTitle": "unsloth/Qwen4-35B-A3B-GGUF",
       "lastActivityAt": "2026-12-29T06:20:50.000Z",
@@ -1624,51 +1554,6 @@
       "cardCheckedAt": "2026-12-31T18:48:13+08:00"
     },
     {
-      "id": "hf-35f205b82000e0c8d1f1cf35",
-      "originalTitle": "Agnes-AI/Agnes-3.1-Pro",
-      "lastActivityAt": "2026-12-31T10:28:01.000Z",
-      "cardHash": "3788f6ea8d82df6d0d20926f55a1093c365434dfe63dadff8753f0f06153500c",
-      "cardSha": "dee00f89ec797912d6edc350e737b75887aa23d1",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "198.13B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "transformers"
-        },
-        {
-          "label": "标注语言",
-          "value": "en / zh"
-        },
-        {
-          "label": "架构标记",
-          "value": "agnes_pro"
-        }
-      ],
-      "profile": {
-        "plain": "生成3D模型",
-        "sample": "给它一个描述，它能生成一个可以实时运行的3D场景。",
-        "purpose": "支持3D生成和视觉理解",
-        "summary": "Agnes 3.1 Pro 是一个多模态模型，支持生成3D模型和理解视觉内容。它具有强大的几何结构和空间布局理解能力，能够根据自然语言描述生成实时运行的3D场景。模型支持图像和视频输入，具备100万token的上下文长度和可选的思考深度。",
-        "difference": "本版本采用循环深度设计，无需增加参数即可加深计算。同时支持3D生成和视觉理解，具备100万token的上下文长度。",
-        "example": "例如：输入一个自然语言描述，生成一个可以实时运行的3D场景。",
-        "requirements": "需要至少400GB存储空间，8块80GB以上显卡或4块180GB显卡，以及至少345GB显存用于BF16权重。",
-        "start": "使用vLLM 0.32或更高版本，通过内置插件加载模型。",
-        "cardHash": "3788f6ea8d82df6d0d20926f55a1093c365434dfe63dadff8753f0f06153500c",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2027-01-01T02:20:10+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T02:19:06+08:00",
-      "attemptedAt": "2027-01-01T02:19:10+08:00"
-    },
-    {
       "id": "hf-9b50d0942db6b382b181c919",
       "originalTitle": "lightx2v/MAGI-2-FP8",
       "lastActivityAt": "2026-12-31T07:36:18.000Z",
@@ -1827,14 +1712,42 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T14:47:17+08:00"
+      "cardCheckedAt": "2027-01-01T23:34:29+08:00"
+    },
+    {
+      "id": "hf-283d05441e1214675cd89e53",
+      "originalTitle": "huangserva/MAGI-2-LowBit-77GB",
+      "lastActivityAt": "2027-01-01T07:23:36.000Z",
+      "cardHash": "945886cc15d0fa6d1a8b40736109cbe082e2848ac376ff3d257ae9d92b22580d",
+      "cardSha": "48231ee6a0bec4b5b846a32913ab901c27d3f39a",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "75.45B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "zh / en"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T23:34:29+08:00",
+      "attemptedAt": "2027-01-01T23:34:34+08:00"
     },
     {
       "id": "hf-277539fc5b7ad5fa11c6e0d4",
       "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2027-01-01T01:57:42.000Z",
-      "cardHash": "07a287ff283a0abd92f4fa14f1c0e451c3f820a30efdc0f2f7852f88bae3b93a",
-      "cardSha": "779c34e843616c5d485be68ba2c516f01a937bb0",
+      "lastActivityAt": "2027-01-01T14:16:43.000Z",
+      "cardHash": "e101ae68fca2c625433fcea48b9ec8eb210789e0d23723e96c55a9256b14fa8f",
+      "cardSha": "2dbef52368493f0c76e2718aea50e8e3dfcf98cb",
       "modelFacts": [
         {
           "label": "权重格式",
@@ -1850,7 +1763,34 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T14:47:17+08:00"
+      "cardCheckedAt": "2027-01-01T23:34:29+08:00"
+    },
+    {
+      "id": "hf-dd2691ca39016a94117aa91c",
+      "originalTitle": "HikariDawn/CodecOPSD-MAGI-2",
+      "lastActivityAt": "2027-01-01T14:06:35.000Z",
+      "cardHash": "7dfcd3efe21495d8a7c6aeac05b9beea425d77c7a43e7de784d743af549cc387",
+      "cardSha": "54c1ea0bcc6ece92438bfc254baee015480875fa",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "magi-2"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "RadixArk/MAGI-2-INT4"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T23:34:29+08:00"
     }
   ]
 }
