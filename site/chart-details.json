@@ -1712,7 +1712,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T23:34:29+08:00"
+      "cardCheckedAt": "2027-01-02T06:01:40+08:00"
     },
     {
       "id": "hf-283d05441e1214675cd89e53",
@@ -1763,7 +1763,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T23:34:29+08:00"
+      "cardCheckedAt": "2027-01-02T06:01:40+08:00"
     },
     {
       "id": "hf-dd2691ca39016a94117aa91c",
@@ -1791,6 +1791,76 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2027-01-01T23:34:29+08:00"
+    },
+    {
+      "id": "hf-3ab4e7b28fd9581610de1144",
+      "originalTitle": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "lastActivityAt": "2026-12-09T18:20:53.000Z",
+      "cardHash": "e44427dd041cd1e6ab257f54e430733abc7174ed4ef40ebadbabcdaa1290c73f",
+      "cardSha": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "diffusion-single-file"
+        }
+      ],
+      "profile": {
+        "plain": "生成图像",
+        "sample": "给它一张照片和描述，得到修改后的图像。",
+        "purpose": "图像编辑与生成",
+        "summary": "该模型用于文本到图像生成和图像编辑任务。它支持通过详细描述生成图像，并能根据给定图像进行编辑。模型使用Safetensors格式，适配ComfyUI框架，包含LoRA扩展以增强提示生成能力。",
+        "difference": "本版本为ComfyUI专用打包，包含特定模型文件和LoRA扩展，适配diffusion-single-file框架，支持文本生成和图像编辑功能。",
+        "example": "例如：使用描述生成一张图像，或根据已有图像进行修改。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "e44427dd041cd1e6ab257f54e430733abc7174ed4ef40ebadbabcdaa1290c73f",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-02T06:02:50+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-02T06:01:40+08:00",
+      "attemptedAt": "2027-01-02T06:01:45+08:00"
+    },
+    {
+      "id": "hf-a5239c6cc98accb19053c007",
+      "originalTitle": "audio-cpp/GroovaMusic-GGUF",
+      "lastActivityAt": "2026-12-31T18:22:28.000Z",
+      "cardHash": "7b050bf82ac9df8e9360ae38104657321ee82d0322c96fae28bcb8e492c51a98",
+      "cardSha": "6dd0978e2c7b8ce08c64c3c47dd772f85dcf778d",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "GGUF"
+        },
+        {
+          "label": "适配框架",
+          "value": "audio.cpp"
+        },
+        {
+          "label": "基于模型",
+          "value": "inclusionAI/GroovaMusic"
+        }
+      ],
+      "profile": {
+        "plain": "生成音乐",
+        "sample": "给它中文流行歌词，得到一首节奏轻快的歌曲。",
+        "purpose": "生成音乐作品",
+        "summary": "该模型可基于风格提示和歌词生成48kHz立体音乐。支持离线生成、流式输出和ABC谱规划。采用GGUF格式，适配audio.cpp框架，基于inclusionAI/GroovaMusic模型。模型包含生产者、分词器和配置文件，无需单独下载解码器。CUDA性能测试显示其在RTX 5090上使用Q4_K格式时VRAM占用较低，生成速度较快。",
+        "difference": "本版本为GGUF格式，适配audio.cpp框架，包含生产者、分词器和配置文件。模型基于inclusionAI/GroovaMusic，采用Q4_K量化格式，支持离线生成和流式输出。",
+        "example": "例如：用风格提示和歌词生成一首中文流行歌曲。",
+        "requirements": "需要audio.cpp框架支持groovamusic家族，需安装对应版本。官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "7b050bf82ac9df8e9360ae38104657321ee82d0322c96fae28bcb8e492c51a98",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-02T06:04:12+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-02T06:01:40+08:00",
+      "attemptedAt": "2027-01-02T06:02:50+08:00"
     }
   ]
 }
