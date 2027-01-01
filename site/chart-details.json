@@ -940,33 +940,6 @@
       "attemptedAt": "2026-12-19T13:36:57+08:00"
     },
     {
-      "id": "hf-1b667ae1ccff94f7a35dca7c",
-      "originalTitle": "kandinskylab/Kandinsky-ImageSR-2.0-Flash",
-      "lastActivityAt": "2026-12-18T18:47:35.000Z",
-      "cardHash": "addbe2260e72313328ae1427bb48be3fc138f31349f8d71f6c42589176ad050b",
-      "cardSha": "18fa6a871d88c80bc02c92cfe36e8d8eaf98bff6",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "2.03B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "kandinskylab/Kandinsky-ImageSR-2.0"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-20T03:51:58+08:00"
-    },
-    {
       "id": "hf-6c8848f9652c40d73ce00e9e",
       "originalTitle": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "lastActivityAt": "2026-12-21T09:41:08.000Z",
@@ -1037,37 +1010,6 @@
       "attemptedAt": "2026-12-23T15:57:50+08:00"
     },
     {
-      "id": "hf-b7d13f6796a9a375ad060067",
-      "originalTitle": "SakanaAI/longtail-tts",
-      "lastActivityAt": "2026-12-23T10:39:46.000Z",
-      "cardHash": "cf7d27fe4a82d8f8f1b85bf44b6b174fa8d0035e2aa6801ec347bd81a3cdf760",
-      "cardSha": "3b3882787e4ca1bf8ee3d2768d42c7f34fcd37b2",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "1.92B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "ja"
-        },
-        {
-          "label": "基于模型",
-          "value": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
-        },
-        {
-          "label": "架构标记",
-          "value": "qwen3_tts"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-24T10:00:06+08:00"
-    },
-    {
       "id": "hf-f4f67ca8e33ba329f2b389e8",
       "originalTitle": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "lastActivityAt": "2026-12-24T14:49:01.000Z",
@@ -1090,63 +1032,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2026-12-25T09:54:12+08:00",
       "attemptedAt": "2026-12-25T09:54:18+08:00"
-    },
-    {
-      "id": "hf-8cd63dc75b6c29f13907eedc",
-      "originalTitle": "LoyalAI/Loyal-Puli-1.5-30B",
-      "lastActivityAt": "2026-12-24T15:29:08.000Z",
-      "cardHash": "e088b8c54e4e8213f84ea3dfb52c50555c29dd6f3fb65d3b90e22ef4ea6cdeec",
-      "cardSha": "0a1513241ed08e53fcc3e6695f7bb0b69249c4a4",
-      "modelFacts": [
-        {
-          "label": "基于模型",
-          "value": "meta-models/Muse-Glimmer-1.5-30B"
-        },
-        {
-          "label": "架构标记",
-          "value": "muse_glimmer"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T00:38:49+08:00",
-      "attemptedAt": "2026-12-26T00:38:53+08:00"
-    },
-    {
-      "id": "hf-bbb6b295f8003d208dbbcd36",
-      "originalTitle": "AmaLS367/MiniMax-H3-AmaFloat",
-      "lastActivityAt": "2026-12-25T14:13:14.000Z",
-      "cardHash": "9a9800edbbbc3e1c8462dd6d8940be6e9e9626afeea6479a45ac94c033c2f45a",
-      "cardSha": "298bcb670fa0cd06555a3b44eb624829f267afea",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "用这个模型生成一个关于红色狐狸在雪地里奔跑的视频，包含声音。",
-        "purpose": "视频生成",
-        "summary": "该模型基于MiniMax H3，支持在ComfyUI或Diffusers中生成带有声音的视频。模型使用Safetensors格式，适配diffusers框架，适用于需要视频生成的场景。模型通过AmaFloat技术压缩权重，减少显存占用，适合在高性能GPU上运行。",
-        "difference": "本版本采用Safetensors格式，适配diffusers框架，支持在ComfyUI或Diffusers中使用，需配合特定的文本编码器和VAE模型。",
-        "example": "例如：生成一个红色狐狸在雪地中奔跑的视频，包含声音。",
-        "requirements": "需要NVIDIA GPU且驱动版本为550或更高，支持diffusers框架，需安装AmaFloat节点，模型文件需放置在指定目录。",
-        "start": "通过ComfyUI安装AmaFloat节点，将模型文件放入指定目录，并替换加载模型节点。",
-        "cardHash": "9a9800edbbbc3e1c8462dd6d8940be6e9e9626afeea6479a45ac94c033c2f45a",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-26T00:40:29+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-26T00:38:49+08:00",
-      "attemptedAt": "2026-12-26T00:39:47+08:00"
     },
     {
       "id": "hf-1aa3312e0bcf3cef481cc376",
@@ -1817,58 +1702,6 @@
       "attemptedAt": "2027-01-01T07:59:25+08:00"
     },
     {
-      "id": "hf-277539fc5b7ad5fa11c6e0d4",
-      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2026-12-31T17:41:26.000Z",
-      "cardHash": "78d1b37c24443c1041370e0a392a51de01501795089b8bec0c327ccbda94919f",
-      "cardSha": "e700a2e6dec970a80245b06ff493c0dc1a1e7e23",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "magi-2"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "给它一个描述，得到一个有声音的视频",
-        "purpose": "视频生成",
-        "summary": "该模型用于生成带有声音的视频，支持通过专家配置文件调整风格，不依赖LoRA。模型基于MAGI-2，适配ComfyUI框架，使用Safetensors格式。支持EntroPack、QTIP和W4A8等格式，但不支持Ternary。专家配置文件可调整风格，但需注意场景长度和风格强度。",
-        "difference": "本版本为MAGI-2的ComfyUI适配版，使用Safetensors格式，支持专家配置文件调整风格，不依赖LoRA，适配框架为magi-2，基于sand-ai/MAGI-2。",
-        "example": "例如：使用专家配置文件调整视频风格，使视频更符合现实主义风格。",
-        "requirements": "需要ComfyUI 0.2.18或更高版本，以及0.2.20或更高版本的QTIP和W4A8。官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "78d1b37c24443c1041370e0a392a51de01501795089b8bec0c327ccbda94919f",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2027-01-01T08:02:26+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T07:59:20+08:00",
-      "attemptedAt": "2027-01-01T08:00:37+08:00"
-    },
-    {
-      "id": "hf-da06d84f11a5284712cca408",
-      "originalTitle": "jediknight813/MAGI-2-Realism-Pruned-98GB",
-      "lastActivityAt": "2026-12-31T17:11:51.000Z",
-      "cardHash": "21f2b9385b2b869892294b08bc0308e9bdfa96e1d21f5636658fc4101dfaeebd",
-      "cardSha": "fff33592b7eb2118c1f919f3fa27cc2201751b14",
-      "modelFacts": [
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T07:59:20+08:00"
-    },
-    {
       "id": "hf-bcb8f5e037bd5c5104086b39",
       "originalTitle": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
       "lastActivityAt": "2026-11-15T05:39:24.000Z",
@@ -1890,6 +1723,134 @@
       ],
       "detailStatus": "available",
       "cardCheckedAt": "2027-01-01T07:59:20+08:00"
+    },
+    {
+      "id": "hf-f9f112a471a84c003997da39",
+      "originalTitle": "m3at/LFM2.5-350M-Tiny-Image-Exp",
+      "lastActivityAt": "2026-12-31T23:51:17.000Z",
+      "cardHash": "396f0dfe9109b938f319c2a89d0931c55028a7a5e5896b1917221eb75a8aed49",
+      "cardSha": "c794d947884866a8158233a90cac58cf53b8bdb5",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "标注语言",
+          "value": "en"
+        },
+        {
+          "label": "基于模型",
+          "value": "LiquidAI/LFM2.5-350M"
+        }
+      ],
+      "profile": {
+        "plain": "快速生成图像",
+        "sample": "给它一个描述，比如‘一只黄色的狗在草地上奔跑’，得到一张符合描述的图片。",
+        "purpose": "快速生成小型图像",
+        "summary": "该模型用于快速生成256×256的图像，基于LFM2.5-350M模型，通过三步过程生成图像，支持在苹果设备上实时生成。模型在FLUX.2潜在空间中训练，使用LoRA和多步偏好微调，适合快速实验和小规模图像生成。",
+        "difference": "本版本为轻量级图像生成模型，基于LFM2.5-350M，使用FLUX.2潜在空间，支持在苹果设备上实时生成图像，且包含最小推理代码和演示。",
+        "example": "例如：生成一张256×256的图像，描述为‘一只黄色的狗在草地上奔跑’。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "396f0dfe9109b938f319c2a89d0931c55028a7a5e5896b1917221eb75a8aed49",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-01T14:48:35+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T14:47:17+08:00",
+      "attemptedAt": "2027-01-01T14:47:22+08:00"
+    },
+    {
+      "id": "hf-e2fc8c431200ce001ffb4055",
+      "originalTitle": "kuln4/berrah",
+      "lastActivityAt": "2026-12-31T16:56:10.000Z",
+      "cardHash": "4460f06bbfcfe8dfd71ccc68931c2322a21638de23a6a04089de984ab7b45e99",
+      "cardSha": "7c94d82200372a362908b189913e29f322b1fb60",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "2.29B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "voxcpm"
+        },
+        {
+          "label": "标注语言",
+          "value": "ary / ar / fr"
+        },
+        {
+          "label": "基于模型",
+          "value": "openbmb/VoxCPM2"
+        }
+      ],
+      "profile": {
+        "plain": "生成语音",
+        "sample": "给它一段用阿拉伯语和法语混合写的句子，得到对应的语音输出。",
+        "purpose": "将摩洛哥达里雅语文本转为语音",
+        "summary": "Berrah 是一个基于 VoxCPM2 模型的达里雅语语音生成模型，能将摩洛哥达里雅语文本转换为语音，支持在句子中切换法语。它能根据输入文本生成 48kHz 的音频，并且可以通过参考音频保持语音一致性，也可以通过添加语气词调整音调。该模型在盲听测试中表现优于原始 VoxCPM2 模型。",
+        "difference": "本版本基于 VoxCPM2 模型进行微调，专门针对摩洛哥达里雅语进行训练，支持在文本中混合使用阿拉伯语和法语，并且可以调整语气。该版本使用 Safetensors 格式，适配框架为 voxcpm。",
+        "example": "例如：输入一段包含阿拉伯语和法语混合的达里雅语句子，生成对应的语音输出。",
+        "requirements": "需要安装 PyTorch 2.10，以及 VoxCPM 框架。官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "4460f06bbfcfe8dfd71ccc68931c2322a21638de23a6a04089de984ab7b45e99",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-01T14:49:35+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T14:47:17+08:00",
+      "attemptedAt": "2027-01-01T14:48:35+08:00"
+    },
+    {
+      "id": "hf-5447331731b5f742c83eab4a",
+      "originalTitle": "mcnameface/ACE-Music-V1-Flash-Reference-Slot-LoRA-v2",
+      "lastActivityAt": "2026-12-31T16:20:22.000Z",
+      "cardHash": "0294e3128f7123971ae6a43fbb16b71143c74dd7d0ffc5d9c27543cf6ee72320",
+      "cardSha": "cf6633931e915f00efb7c267978f4bc2d80bc6e2",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "peft"
+        },
+        {
+          "label": "基于模型",
+          "value": "ACE-Music/ACE-Music-V1-Flash"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T14:47:17+08:00"
+    },
+    {
+      "id": "hf-277539fc5b7ad5fa11c6e0d4",
+      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
+      "lastActivityAt": "2027-01-01T01:57:42.000Z",
+      "cardHash": "07a287ff283a0abd92f4fa14f1c0e451c3f820a30efdc0f2f7852f88bae3b93a",
+      "cardSha": "779c34e843616c5d485be68ba2c516f01a937bb0",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "magi-2"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-01T14:47:17+08:00"
     }
   ]
 }

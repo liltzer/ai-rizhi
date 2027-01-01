@@ -1,8 +1,77 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2027-01-01T07:52:07+08:00",
+  "exportedAt": "2027-01-01T14:36:54+08:00",
   "articles": [
+    {
+      "id": "rss-065d68d617c0441da49d0722",
+      "title": "b13880",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T12:22:57+08:00",
+      "summary": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x6",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:41+08:00",
+      "checkedAt": "2027-01-01T14:36:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-a1a6ef7f33c5ce6ef20deb10",
+      "title": "b13879",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T11:16:01+08:00",
+      "summary": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89646699 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:41+08:00",
+      "checkedAt": "2027-01-01T14:36:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-e06a1ed07345fa0b85ccaa59",
+      "title": "b13877",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01T10:56:30+08:00",
+      "summary": "opencl : speed up flash attention decode for GQA 2 at head size 128 ( #36408 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89641773 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SY",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:41+08:00",
+      "checkedAt": "2027-01-01T14:36:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-1378b067cb8ffc39130e5188",
       "title": "b13876",
@@ -349,6 +418,87 @@
       ]
     },
     {
+      "id": "rss-973622f23ec17ccf5333fbc4",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T16:08:17+08:00",
+      "summary": "「我们真是一群弱智。」",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520409.html"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:43+08:00",
+      "checkedAt": "2027-01-01T14:36:43+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-01T14:36:45+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-10945b895bc8e3c6f7ad3d63",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "category": "产品动态",
+      "company": "量子位",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T15:51:19+08:00",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520392.html"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:43+08:00",
+      "checkedAt": "2027-01-01T14:36:43+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-01T14:36:46+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "rss-3e28c6cd6669f2aeff9c1f1d",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "category": "模型进展",
+      "company": "量子位",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T15:40:32+08:00",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520348.html"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:43+08:00",
+      "checkedAt": "2027-01-01T14:36:43+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-01T14:36:46+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "rss-4c4900a772b77920a6161fd1",
       "title": "b13852",
       "category": "本地部署",
@@ -416,6 +566,33 @@
       "tags": [
         "开源更新"
       ]
+    },
+    {
+      "id": "rss-bb3eeee7984867856f9da830",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "category": "编程与 Agent",
+      "company": "量子位",
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31T13:21:39+08:00",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "量子位 · 原文",
+          "url": "https://www.qbitai.com/2026/12/520306.html"
+        }
+      ],
+      "collectedAt": "2027-01-01T14:36:43+08:00",
+      "checkedAt": "2027-01-01T14:36:43+08:00",
+      "sourceType": "media",
+      "channel": "news",
+      "tags": [],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-01T14:36:49+08:00",
+        "pageDate": "2026-12-31",
+        "basis": "attributed"
+      }
     },
     {
       "id": "rss-4e32d3794f2dec11312e0d03",
@@ -1939,7 +2116,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T11:00:16+08:00",
+        "checkedAt": "2027-01-01T14:36:40+08:00",
         "pageDate": "2026-12-29",
         "basis": "publisher"
       },
@@ -2517,7 +2694,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T11:00:16+08:00",
+        "checkedAt": "2027-01-01T14:36:40+08:00",
         "pageDate": "2026-12-27",
         "basis": "publisher"
       },
@@ -2646,7 +2823,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T11:00:21+08:00",
+        "checkedAt": "2027-01-01T14:36:49+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -2926,7 +3103,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2026-12-31T11:00:21+08:00",
+        "checkedAt": "2027-01-01T14:36:53+08:00",
         "pageDate": "2026-12-26",
         "basis": "attributed"
       }
@@ -42233,21 +42410,21 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2027-01-01T07:52:02+08:00",
-      "finishedAt": "2027-01-01T07:52:07+08:00",
-      "added": 2,
+      "startedAt": "2027-01-01T14:36:39+08:00",
+      "finishedAt": "2027-01-01T14:36:54+08:00",
+      "added": 7,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 2 条。"
+      "message": "检查完成，新增 7 条。"
     },
-    "lastCheckedAt": "2027-01-01T07:52:07+08:00",
-    "lastSuccessfulAt": "2027-01-01T07:52:07+08:00",
+    "lastCheckedAt": "2027-01-01T14:36:54+08:00",
+    "lastSuccessfulAt": "2027-01-01T14:36:54+08:00",
     "latestArticleDate": "2026-12-31",
-    "articles": 1668,
+    "articles": 1675,
     "sources": [
       {
         "name": "AI 超元域",
@@ -42255,7 +42432,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -42263,7 +42440,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -42271,7 +42448,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:03+08:00"
+        "checkedAt": "2027-01-01T14:36:40+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -42279,7 +42456,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "Dify 更新",
@@ -42287,7 +42464,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:06+08:00"
+        "checkedAt": "2027-01-01T14:36:42+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -42295,7 +42472,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "Google AI",
@@ -42303,7 +42480,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:03+08:00"
+        "checkedAt": "2027-01-01T14:36:40+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -42311,15 +42488,15 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:03+08:00"
+        "checkedAt": "2027-01-01T14:36:40+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "count": 1,
-        "added": 1,
-        "checkedAt": "2027-01-01T07:52:03+08:00"
+        "added": 0,
+        "checkedAt": "2027-01-01T14:36:39+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -42327,7 +42504,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:03+08:00"
+        "checkedAt": "2027-01-01T14:36:40+08:00"
       },
       {
         "name": "OpenAI",
@@ -42335,7 +42512,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:03+08:00"
+        "checkedAt": "2027-01-01T14:36:39+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -42343,7 +42520,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -42351,15 +42528,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 1,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "added": 3,
+        "checkedAt": "2027-01-01T14:36:41+08:00"
       },
       {
         "name": "n8n 更新",
@@ -42367,24 +42544,32 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2027-01-01T07:52:04+08:00"
+        "checkedAt": "2027-01-01T14:36:40+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 13,
-        "added": 0,
-        "checkedAt": "2027-01-01T07:52:07+08:00"
+        "count": 17,
+        "added": 4,
+        "checkedAt": "2027-01-01T14:36:54+08:00"
       }
     ],
-    "lastContentAt": "2027-01-01T07:52:07+08:00",
+    "lastContentAt": "2027-01-01T14:36:54+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
+      "Hugging Face": {
+        "examined": 78,
+        "kept": 1,
+        "reasons": {
+          "reused": 1,
+          "date": 77
+        }
+      },
       "OpenAI": {
         "examined": 224,
         "kept": 0,
@@ -42397,30 +42582,15 @@
         "examined": 38,
         "kept": 1,
         "reasons": {
-          "reused": 1,
           "date": 37
-        }
-      },
-      "Hugging Face": {
-        "examined": 78,
-        "kept": 1,
-        "reasons": {
-          "date": 77
         }
       },
       "Google AI": {
         "examined": 20,
         "kept": 3,
         "reasons": {
-          "reused": 1,
+          "reused": 2,
           "date": 17
-        }
-      },
-      "ComfyUI 官方博客": {
-        "examined": 20,
-        "kept": 0,
-        "reasons": {
-          "date": 20
         }
       },
       "AI 超元域": {
@@ -42430,12 +42600,19 @@
           "date": 10
         }
       },
+      "ComfyUI 官方博客": {
+        "examined": 20,
+        "kept": 0,
+        "reasons": {
+          "date": 20
+        }
+      },
       "量子位": {
-        "examined": 17,
-        "kept": 13,
+        "examined": 20,
+        "kept": 17,
         "reasons": {
           "reused": 11,
-          "no_attribution": 4
+          "no_attribution": 3
         }
       }
     },
@@ -42447,7 +42624,7 @@
       "scope": "news-title-and-summary; developer-release-logs-excluded",
       "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2027-01-01T07:55:11+08:00",
+      "checkedAt": "2027-01-01T14:39:32+08:00",
       "state": "ready"
     }
   }
