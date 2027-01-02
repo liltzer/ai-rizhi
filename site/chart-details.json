@@ -973,43 +973,6 @@
       "attemptedAt": "2026-12-22T08:36:59+08:00"
     },
     {
-      "id": "hf-bff5f40b6f176237f421d1a7",
-      "originalTitle": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "lastActivityAt": "2026-12-22T21:07:28.000Z",
-      "cardHash": "b522d3de9a912f5577586d09a3d025325dc47ef22f3f5f48c8a25c2501be860d",
-      "cardSha": "02631ea947c2548e52b520d72a8fe63d43804bf5",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "GGUF"
-        },
-        {
-          "label": "适配框架",
-          "value": "gguf"
-        },
-        {
-          "label": "基于模型",
-          "value": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-        }
-      ],
-      "profile": {
-        "plain": "用于文本生成",
-        "sample": "给它一个文本输入，得到生成的文本输出。",
-        "purpose": "文本生成与推理",
-        "summary": "该模型是基于DeepSeek-V4.1-Flash-1214的非均匀量化版本，采用GGUF格式，支持多种量化级别，适用于文本生成和推理任务。模型基于稀疏专家混合模型，具有大参数量和长上下文窗口，适用于需要高精度和大容量的场景。",
-        "difference": "本版本采用非均匀量化，每个张量分配不同的量化类型，基于梯度搜索分配精度，符合总大小预算，文件格式为标准GGUF。",
-        "example": "例如：输入一段文本，模型生成对应的文本输出。",
-        "requirements": "需要llama.cpp版本支持DeepSeek-V4.1，并使用--ple选项。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "b522d3de9a912f5577586d09a3d025325dc47ef22f3f5f48c8a25c2501be860d",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-23T15:59:28+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-23T15:57:46+08:00",
-      "attemptedAt": "2026-12-23T15:57:50+08:00"
-    },
-    {
       "id": "hf-f4f67ca8e33ba329f2b389e8",
       "originalTitle": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "lastActivityAt": "2026-12-24T14:49:01.000Z",
@@ -1389,51 +1352,6 @@
       "attemptedAt": "2026-12-31T00:41:46+08:00"
     },
     {
-      "id": "hf-e089b73d2c68707330191565",
-      "originalTitle": "bilgicoderteam/Ebruli",
-      "lastActivityAt": "2026-12-30T10:51:20.000Z",
-      "cardHash": "0272501b23cd4e2f859b87178591e9065fdc24aec1109a49318d80ac2d38bc9a",
-      "cardSha": "6fd92f862535bf6d07108861cec081effde1904a",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "6.15B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "diffusers"
-        },
-        {
-          "label": "标注语言",
-          "value": "tr / en"
-        },
-        {
-          "label": "基于模型",
-          "value": "Tongyi-MAI/Z-Image"
-        }
-      ],
-      "profile": {
-        "plain": "生成图片",
-        "sample": "给一张图片，得到里面带有土耳其语文字的图像。",
-        "purpose": "生成包含土耳其语文字的图像",
-        "summary": "Ebruli 2.6.0 是一个基于 Z-Image 的土耳其语图像生成模型，能够根据土耳其语指令生成包含特定土耳其语文字的图像。该模型特别优化了对土耳其语中特殊字符（如 ı, ğ 等）的处理能力，适用于需要在图像中准确嵌入土耳其语文字的场景。模型使用 Safetensors 格式，适配 diffusers 框架，支持 tr/en 两种语言。",
-        "difference": "本版本专注于提升对土耳其语指令的理解能力，特别是在处理土耳其语中特殊字符方面。模型使用与 2.5.0 相同的权重，但优化了理解部分，以提高生成准确性。",
-        "example": "例如：给定一张图片，要求在图片中添加土耳其语文字，模型会生成包含正确土耳其语文字的图像。",
-        "requirements": "需要支持 bf16 的 NVIDIA 显卡（如 RTX 30 系列、L4、A100）。官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "0272501b23cd4e2f859b87178591e9065fdc24aec1109a49318d80ac2d38bc9a",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2026-12-31T06:33:29+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-31T06:32:25+08:00",
-      "attemptedAt": "2026-12-31T06:32:29+08:00"
-    },
-    {
       "id": "hf-d15ae20b139147b0d17c0d42",
       "originalTitle": "Green-eyedDevil/MonikaTTS",
       "lastActivityAt": "2026-12-30T22:03:01.000Z",
@@ -1610,43 +1528,6 @@
       "cardCheckedAt": "2027-01-01T07:59:20+08:00"
     },
     {
-      "id": "hf-f9f112a471a84c003997da39",
-      "originalTitle": "m3at/LFM2.5-350M-Tiny-Image-Exp",
-      "lastActivityAt": "2026-12-31T23:51:17.000Z",
-      "cardHash": "396f0dfe9109b938f319c2a89d0931c55028a7a5e5896b1917221eb75a8aed49",
-      "cardSha": "c794d947884866a8158233a90cac58cf53b8bdb5",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "LiquidAI/LFM2.5-350M"
-        }
-      ],
-      "profile": {
-        "plain": "快速生成图像",
-        "sample": "给它一个描述，比如‘一只黄色的狗在草地上奔跑’，得到一张符合描述的图片。",
-        "purpose": "快速生成小型图像",
-        "summary": "该模型用于快速生成256×256的图像，基于LFM2.5-350M模型，通过三步过程生成图像，支持在苹果设备上实时生成。模型在FLUX.2潜在空间中训练，使用LoRA和多步偏好微调，适合快速实验和小规模图像生成。",
-        "difference": "本版本为轻量级图像生成模型，基于LFM2.5-350M，使用FLUX.2潜在空间，支持在苹果设备上实时生成图像，且包含最小推理代码和演示。",
-        "example": "例如：生成一张256×256的图像，描述为‘一只黄色的狗在草地上奔跑’。",
-        "requirements": "官方未注明最低运行内存或显存。",
-        "start": "官方未提供可直接运行的示例。",
-        "cardHash": "396f0dfe9109b938f319c2a89d0931c55028a7a5e5896b1917221eb75a8aed49",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2027-01-01T14:48:35+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T14:47:17+08:00",
-      "attemptedAt": "2027-01-01T14:47:22+08:00"
-    },
-    {
       "id": "hf-e2fc8c431200ce001ffb4055",
       "originalTitle": "kuln4/berrah",
       "lastActivityAt": "2026-12-31T16:56:10.000Z",
@@ -1741,70 +1622,6 @@
       "detailStatus": "available",
       "cardCheckedAt": "2027-01-01T23:34:29+08:00",
       "attemptedAt": "2027-01-01T23:34:34+08:00"
-    },
-    {
-      "id": "hf-277539fc5b7ad5fa11c6e0d4",
-      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
-      "lastActivityAt": "2027-01-01T14:16:43.000Z",
-      "cardHash": "46cd23d3f5bafb6902fd10842b28f1c3946ffb6f327b967eb07642585f6201e6",
-      "cardSha": "fe39e0a6d0e597fe7bbad452e1021af36359c092",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "magi-2"
-        },
-        {
-          "label": "基于模型",
-          "value": "sand-ai/MAGI-2"
-        }
-      ],
-      "profile": {
-        "plain": "生成视频",
-        "sample": "用一张真实照片作为第一帧，生成一个有声音的视频",
-        "purpose": "视频生成",
-        "summary": "该模型可用于生成带有声音的视频，支持通过专家配置文件调整风格。输入为文本提示和种子，输出为视频。特色是通过配置文件调整风格，不依赖LoRA，支持多种格式如EntroPack、QTIP和W4A8。",
-        "difference": "本版本基于MAGI-2模型，支持通过专家配置文件调整风格，不依赖LoRA，文件大小为38MB，支持多种格式。",
-        "example": "例如：用一张真实照片作为第一帧，生成一个有声音的视频",
-        "requirements": "需要ComfyUI 0.2.18或更高版本，0.2.20支持QTIP和W4A8。",
-        "start": "通过GitHub获取工作流文件，使用MAGI-2-ComfyUI节点生成视频。",
-        "cardHash": "46cd23d3f5bafb6902fd10842b28f1c3946ffb6f327b967eb07642585f6201e6",
-        "engine": "Qwen3-4B / official-model-card",
-        "generatedAt": "2027-01-02T10:49:51+08:00"
-      },
-      "detailStatus": "available",
-      "cardCheckedAt": "2027-01-02T10:47:47+08:00",
-      "attemptedAt": "2027-01-02T10:47:53+08:00"
-    },
-    {
-      "id": "hf-dd2691ca39016a94117aa91c",
-      "originalTitle": "HikariDawn/CodecOPSD-MAGI-2",
-      "lastActivityAt": "2027-01-01T14:06:35.000Z",
-      "cardHash": "7dfcd3efe21495d8a7c6aeac05b9beea425d77c7a43e7de784d743af549cc387",
-      "cardSha": "54c1ea0bcc6ece92438bfc254baee015480875fa",
-      "modelFacts": [
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "magi-2"
-        },
-        {
-          "label": "标注语言",
-          "value": "en"
-        },
-        {
-          "label": "基于模型",
-          "value": "RadixArk/MAGI-2-INT4"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2027-01-01T23:34:29+08:00"
     },
     {
       "id": "hf-3ab4e7b28fd9581610de1144",
@@ -1923,6 +1740,129 @@
           "value": "groovamusic"
         }
       ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-02T10:47:47+08:00"
+    },
+    {
+      "id": "hf-9517514f7706c85daf3a00ea",
+      "originalTitle": "RadixArk/MAGI-2-Ludicrous-Preview",
+      "lastActivityAt": "2027-01-02T08:16:14.000Z",
+      "cardHash": "868ed24f670cd60e9f93e99ba5ae0ea94d69c23e28240d912ff32546ae21773e",
+      "cardSha": "e6bf9c5cf0d2f4b5fa2aa37c74950c1c997d03e2",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "magi-2"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "给定一段描述，生成一个关于未来城市的故事视频。",
+        "purpose": "视频生成",
+        "summary": "该模型基于Sand AI的MAGI-2，通过仅20次学生更新压缩了默认的16步去噪调度，保持基础权重和编码器不变。它是一个用于视频生成的LoRA适配器，适合生成高质量的音频视频内容。在512p（896×512）分辨率下，该模型在多个指标上与16步教师模型相当或略好，且在不同步数下有良好泛化能力。",
+        "difference": "该版本是基于MAGI-2的LoRA适配器，仅压缩了去噪调度步骤，保留了基础模型权重和编码器。适配器大小为1.14 GiB，用户无需重新下载基础模型，可以在运行时合并或卸载适配器。",
+        "example": "例如：使用该模型生成一个关于未来城市的视频，输入描述文本，输出高质量的音频视频内容。",
+        "requirements": "需要安装SGLang框架，配合MAGI-2基础模型使用，官方未注明最低运行内存或显存。",
+        "start": "按照SGLang MAGI-2 Cookbook的安装步骤，传入`--lora-path RadixArk/MAGI-2-Ludicrous-Preview`参数启动服务。",
+        "cardHash": "868ed24f670cd60e9f93e99ba5ae0ea94d69c23e28240d912ff32546ae21773e",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-02T18:27:25+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-02T18:24:07+08:00",
+      "attemptedAt": "2027-01-02T18:24:12+08:00"
+    },
+    {
+      "id": "hf-46cfc0156b0c5f7fe9812125",
+      "originalTitle": "NidAll/GroovaMusic-INT8-ConvRot-ComfyUI",
+      "lastActivityAt": "2027-01-01T18:35:33.000Z",
+      "cardHash": "5846ec0323acdfdaa0de5647923b039b90915893e7e1d3d805bd4e17a4716b60",
+      "cardSha": "ab21e5f6d74085bbce425825d22c7fb8dbc2f161",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "基于模型",
+          "value": "inclusionAI/GroovaMusic"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-02T18:24:07+08:00"
+    },
+    {
+      "id": "hf-0597e11ad861aceb80bb8b5a",
+      "originalTitle": "Blackfrost-Research/MAGI-2-FITQ2-2.5bpw",
+      "lastActivityAt": "2027-01-02T02:44:07.000Z",
+      "cardHash": "799b0f123803c1b9b8ad5c016f581a679225ab2104f818385ee141563f6760fe",
+      "cardSha": "794b41e838e66d92b62bf4462a6393431428da5f",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "39.49B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pytorch"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-02T18:24:07+08:00"
+    },
+    {
+      "id": "hf-277539fc5b7ad5fa11c6e0d4",
+      "originalTitle": "Alissonerdx/MAGI-2-ComfyUI",
+      "lastActivityAt": "2027-01-02T00:34:22.000Z",
+      "cardHash": "46cd23d3f5bafb6902fd10842b28f1c3946ffb6f327b967eb07642585f6201e6",
+      "cardSha": "fe39e0a6d0e597fe7bbad452e1021af36359c092",
+      "modelFacts": [
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "magi-2"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "生成视频",
+        "sample": "用一张真实照片作为第一帧，生成一个有声音的视频",
+        "purpose": "视频生成",
+        "summary": "该模型可用于生成带有声音的视频，支持通过专家配置文件调整风格。输入为文本提示和种子，输出为视频。特色是通过配置文件调整风格，不依赖LoRA，支持多种格式如EntroPack、QTIP和W4A8。",
+        "difference": "本版本基于MAGI-2模型，支持通过专家配置文件调整风格，不依赖LoRA，文件大小为38MB，支持多种格式。",
+        "example": "例如：用一张真实照片作为第一帧，生成一个有声音的视频",
+        "requirements": "需要ComfyUI 0.2.18或更高版本，0.2.20支持QTIP和W4A8。",
+        "start": "通过GitHub获取工作流文件，使用MAGI-2-ComfyUI节点生成视频。",
+        "cardHash": "46cd23d3f5bafb6902fd10842b28f1c3946ffb6f327b967eb07642585f6201e6",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-02T10:49:51+08:00"
+      },
       "detailStatus": "available",
       "cardCheckedAt": "2027-01-02T10:47:47+08:00"
     }

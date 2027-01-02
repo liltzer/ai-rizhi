@@ -1,56 +1,148 @@
 {
-  "generatedAt": "2027-01-02T10:38:50+08:00",
+  "generatedAt": "2027-01-02T18:11:15+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2027-01-02T10:38:35+08:00",
+      "checkedAt": "2027-01-02T18:10:56+08:00",
       "ok": true,
-      "count": 31
+      "count": 35
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2027-01-02T10:38:37+08:00",
+      "checkedAt": "2027-01-02T18:10:59+08:00",
       "ok": true,
-      "count": 37
+      "count": 39
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2027-01-02T10:38:37+08:00",
+      "checkedAt": "2027-01-02T18:10:59+08:00",
       "ok": true,
       "count": 0
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2027-01-02T10:38:37+08:00",
+      "checkedAt": "2027-01-02T18:10:59+08:00",
       "ok": true,
-      "count": 39
+      "count": 38
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2027-01-02T10:38:50+08:00",
+      "checkedAt": "2027-01-02T18:11:15+08:00",
       "ok": true,
       "count": 7
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2027-01-02T10:38:50+08:00",
+      "checkedAt": "2027-01-02T18:11:15+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2027-01-02T10:38:50+08:00",
+      "checkedAt": "2027-01-02T18:11:15+08:00",
       "ok": true,
       "count": 26
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2027-01-02T10:38:50+08:00",
+      "checkedAt": "2027-01-02T18:11:15+08:00",
       "ok": true,
       "count": 16
     }
   ],
   "articles": [
+    {
+      "id": "section-39018d82ce56d1c0b7467fe0",
+      "title": "中国外交部发言人就美国、以色列再次打击伊朗答记者问",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新社北京1月2日电 中国外交部发言人1月2日就美国、以色列再次打击伊朗答记者问。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T18:06:48+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:56+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-25b4884c11b5d27f05ae98e5",
+      "title": "海外人士热议习近平新年贺词",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网1月2日电 新年前夕，中国国家主席习近平发表二〇二七年新年贺词。海外各界人士对此高度关注，认为贺词展现了中国经济发展的韧性，推进科技现代化发展的决心，以及坚持国际合作的坚定立场，向世界传递信心。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T17:10:57+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758993.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:56+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-9d563911a4baeea2137ecef9",
+      "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网1月2日电 据外交部网站消息，外交部发言人就美国、以色列再次打击伊朗答记者问。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T17:09:20+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758998.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:56+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-6282bad09355f7ac29d86e84",
+      "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "新华社北京1月2日电 1月2日，国家主席习近平同乌兹别克斯坦总统米尔济约耶夫互致贺电，庆祝两国建交35周年。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T14:46:32+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758943.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:57+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "coverage",
+        "reference": {
+          "title": "新华网",
+          "url": "https://www.news.cn/world/20270102/6754ee3b90a240378ed4ebb505edcc90/c.html"
+        }
+      }
+    },
     {
       "id": "section-f33ca208ee34115c87cc7a8d",
       "title": "海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心",
@@ -112,7 +204,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:56+08:00",
+        "checkedAt": "2027-01-02T18:10:57+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -618,7 +710,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:57+08:00",
+        "checkedAt": "2027-01-02T18:10:57+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -640,7 +732,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:57+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -662,7 +754,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:57+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -684,7 +776,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:57+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-27",
         "basis": "coverage",
         "reference": {
@@ -710,7 +802,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:57+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -732,7 +824,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:58+08:00",
+        "checkedAt": "2027-01-02T18:10:59+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -1156,6 +1248,72 @@
       }
     },
     {
+      "id": "section-0cf4ed2bff139d87c707e7ca",
+      "title": "特朗普称打击了伊朗27个省159个地点",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "新华社快讯：美国总统特朗普2日在社交媒体上发布图片称，伊朗27个省的159个地点遭到美以打击。伊朗共有31个省。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T16:45:03+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758992.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:56+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-54128d8a8b3717a24e3e349c",
+      "title": "伊朗总统称将对侵略者予以有力回击",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "伊朗总统佩泽希齐扬2日就美国和以色列对伊朗发动袭击发表声明说，伊朗将对侵略者予以有力回击，伊朗人民的意志不可战胜。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T14:42:13+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758944.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:56+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-25d041fdcb8a2aebfc050fdc",
+      "title": "分析人士称特朗普视重启伊朗战事为“最后一击”",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "据美国有线电视新闻网2日报道，该台分析人士过去数周与美国总统特朗普进行交流后认为，特朗普视重启伊朗战事为“最后一击”，之后特朗普将宣布胜利并撤军回国。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T14:19:24+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758942.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:56+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-333e602951d526aac91c84d3",
       "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
       "company": "中国新闻网 · 国际",
@@ -1282,7 +1440,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:56+08:00",
+        "checkedAt": "2027-01-02T18:10:57+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -1304,7 +1462,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:57+08:00",
+        "checkedAt": "2027-01-02T18:10:57+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -1480,7 +1638,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:58+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1502,7 +1660,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:58+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-31",
         "basis": "coverage",
         "reference": {
@@ -1528,7 +1686,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:58+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1726,7 +1884,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:59+08:00",
+        "checkedAt": "2027-01-02T18:10:58+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -1880,7 +2038,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:59+08:00",
+        "checkedAt": "2027-01-02T18:10:59+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1902,7 +2060,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:00+08:00",
+        "checkedAt": "2027-01-02T18:10:59+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -1924,29 +2082,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:00+08:00",
-        "pageDate": "2026-12-28",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-ebbbbdfbab77676ce69c43d5",
-      "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网12月28日电 综合外媒报道，古巴外长罗德里格斯28日表示，在美国袭击古巴这“卑鄙的军事侵略”之前、期间、之后，古巴没有与美国政府进行任何谈判。",
-      "eventDate": "2026-12-28",
-      "publishedAt": "2026-12-28T23:11:30+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T14:37:00+08:00",
+        "checkedAt": "2027-01-02T18:10:59+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -2796,7 +2932,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:03+08:00",
+        "checkedAt": "2027-01-02T18:11:07+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -2818,7 +2954,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:05+08:00",
+        "checkedAt": "2027-01-02T18:11:09+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -2972,7 +3108,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:05+08:00",
+        "checkedAt": "2027-01-02T18:11:08+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -2994,7 +3130,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:07+08:00",
+        "checkedAt": "2027-01-02T18:11:10+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -3016,7 +3152,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:07+08:00",
+        "checkedAt": "2027-01-02T18:11:11+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -3346,7 +3482,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:09+08:00",
+        "checkedAt": "2027-01-02T18:11:11+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -3368,7 +3504,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:09+08:00",
+        "checkedAt": "2027-01-02T18:11:12+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -3390,7 +3526,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:11+08:00",
+        "checkedAt": "2027-01-02T18:11:12+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -3412,7 +3548,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:11+08:00",
+        "checkedAt": "2027-01-02T18:11:14+08:00",
         "pageDate": "2026-12-28",
         "basis": "attributed"
       }
@@ -3522,7 +3658,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:15+08:00",
+        "checkedAt": "2027-01-02T18:11:14+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -3544,29 +3680,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:16+08:00",
-        "pageDate": "2026-12-27",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-fd85fde506a36c592032fb38",
-      "title": "《暗喻幻想》总监桥野桂称新作尚远 致力进化JRPG品类",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "别指望很快就能听到桥野桂的下一款作品消息——这位主创曾打造《暗喻幻想》，也是现代《女神异闻录》系列的核心开发者。",
-      "eventDate": "2026-12-27",
-      "publishedAt": "2026-12-27T11:24:33+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964281.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T14:37:17+08:00",
+        "checkedAt": "2027-01-02T18:11:15+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -4424,7 +4538,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:00+08:00",
+        "checkedAt": "2027-01-02T18:10:57+08:00",
         "pageDate": "2026-12-29",
         "basis": "film_material"
       }
@@ -4446,31 +4560,9 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:37:00+08:00",
+        "checkedAt": "2027-01-02T18:10:57+08:00",
         "pageDate": "2026-12-29",
         "basis": "film_material"
-      }
-    },
-    {
-      "id": "section-d7a633db9ea25516c5342878",
-      "title": "《林冲：风雪山神庙》首映 《朝花·夕拾》曝画面",
-      "company": "1905 电影网",
-      "category": "电影新闻",
-      "channel": "section",
-      "summary": "",
-      "eventDate": "2026-12-28",
-      "publishedAt": "2026-12-28T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网",
-          "url": "https://www.1905.com/news/20261228/1769852.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T14:37:00+08:00",
-        "pageDate": "2026-12-28",
-        "basis": "attributed"
       }
     },
     {
@@ -4493,6 +4585,28 @@
         "checkedAt": "2027-01-02T10:38:37+08:00",
         "pageDate": "2026-12-28",
         "basis": "film_material"
+      }
+    },
+    {
+      "id": "section-d7a633db9ea25516c5342878",
+      "title": "《林冲：风雪山神庙》首映 《朝花·夕拾》曝画面",
+      "company": "1905 电影网",
+      "category": "电影新闻",
+      "channel": "section",
+      "summary": "",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网",
+          "url": "https://www.1905.com/news/20261228/1769852.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-02T18:10:58+08:00",
+        "pageDate": "2026-12-28",
+        "basis": "attributed"
       }
     },
     {
@@ -5400,23 +5514,6 @@
       "releaseDate": "2027-01-01"
     },
     {
-      "id": "section-b04fc0e3a01da7efa3e200f8",
-      "title": "匿名玩家",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259456/"
-        }
-      ],
-      "releaseDate": "2027-01-08"
-    },
-    {
       "id": "section-50cc5f05a9c6c2942fbafe37",
       "title": "明天，会更好",
       "company": "1905 电影网 · 片单",
@@ -5434,18 +5531,18 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-a183ad7e5ad0e549e9226f38",
-      "title": "听 风在耳后",
+      "id": "section-b04fc0e3a01da7efa3e200f8",
+      "title": "匿名玩家",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 李岩松。一次赛场上的意外冲撞，让林念亲手将挚友江川推向职业生涯的断崖，也让自己陷入舆论风波与沉重的心理枷锁。",
+      "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
       "eventDate": "2027-01-02",
       "publishedAt": "2027-01-02T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259463/"
+          "url": "https://www.1905.com/mdb/film/2259456/"
         }
       ],
       "releaseDate": "2027-01-08"
@@ -5468,18 +5565,35 @@
       "releaseDate": "2027-01-08"
     },
     {
-      "id": "section-76f02d2cf08b99d8a5570dbc",
-      "title": "魔法珊瑚",
+      "id": "section-a183ad7e5ad0e549e9226f38",
+      "title": "听 风在耳后",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
+      "summary": "导演 李岩松。一次赛场上的意外冲撞，让林念亲手将挚友江川推向职业生涯的断崖，也让自己陷入舆论风波与沉重的心理枷锁。",
       "eventDate": "2027-01-02",
       "publishedAt": "2027-01-02T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259462/"
+          "url": "https://www.1905.com/mdb/film/2259463/"
+        }
+      ],
+      "releaseDate": "2027-01-08"
+    },
+    {
+      "id": "section-0ecd18e290dffdc701fa60b3",
+      "title": "勇敢者游戏3：失控世界",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 杰克·卡斯丹。四名勇敢者好不容易逃出变幻无穷的勇敢者游戏丛林，但这次，游戏跳出主机，把灾难带到了我们的现实世界。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259292/"
         }
       ],
       "releaseDate": "2027-01-09"
@@ -5502,18 +5616,18 @@
       "releaseDate": "2027-01-09"
     },
     {
-      "id": "section-0ecd18e290dffdc701fa60b3",
-      "title": "勇敢者游戏3：失控世界",
+      "id": "section-76f02d2cf08b99d8a5570dbc",
+      "title": "魔法珊瑚",
       "company": "1905 电影网 · 片单",
       "category": "即将上映",
       "channel": "section",
-      "summary": "导演 杰克·卡斯丹。四名勇敢者好不容易逃出变幻无穷的勇敢者游戏丛林，但这次，游戏跳出主机，把灾难带到了我们的现实世界。",
+      "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
       "eventDate": "2027-01-02",
       "publishedAt": "2027-01-02T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259292/"
+          "url": "https://www.1905.com/mdb/film/2259462/"
         }
       ],
       "releaseDate": "2027-01-09"
@@ -5587,6 +5701,23 @@
       "releaseDate": "2027-01-15"
     },
     {
+      "id": "section-bc137be986a409c5d14e134d",
+      "title": "少年歌行",
+      "company": "1905 电影网 · 片单",
+      "category": "即将上映",
+      "channel": "section",
+      "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "sources": [
+        {
+          "title": "1905 电影网 · 片单",
+          "url": "https://www.1905.com/mdb/film/2259438/"
+        }
+      ],
+      "releaseDate": "2027-01-15"
+    },
+    {
       "id": "section-e33170c5a7b9043fcd2cbdae",
       "title": "消失的金凤娜",
       "company": "1905 电影网 · 片单",
@@ -5633,23 +5764,6 @@
         {
           "title": "1905 电影网 · 片单",
           "url": "https://www.1905.com/mdb/film/2259461/"
-        }
-      ],
-      "releaseDate": "2027-01-15"
-    },
-    {
-      "id": "section-bc137be986a409c5d14e134d",
-      "title": "少年歌行",
-      "company": "1905 电影网 · 片单",
-      "category": "即将上映",
-      "channel": "section",
-      "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
-      "sources": [
-        {
-          "title": "1905 电影网 · 片单",
-          "url": "https://www.1905.com/mdb/film/2259438/"
         }
       ],
       "releaseDate": "2027-01-15"
@@ -7070,38 +7184,40 @@
       "examined": 8,
       "kept": 7,
       "reasons": {
-        "reused": 5,
+        "reused": 4,
         "no_attribution": 1
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 59,
-      "kept": 31,
+      "examined": 61,
+      "kept": 35,
       "reasons": {
-        "low_priority": 26,
-        "reused": 27,
-        "no_attribution": 2
+        "low_priority": 24,
+        "duplicate": 1,
+        "reused": 24,
+        "no_attribution": 1
       }
     },
     "中国新闻网 · 国际": {
-      "examined": 62,
-      "kept": 37,
+      "examined": 66,
+      "kept": 39,
       "reasons": {
-        "low_priority": 14,
+        "low_priority": 19,
         "unconfirmed_or_promo": 3,
-        "limit": 3,
-        "reused": 29,
-        "no_attribution": 4,
-        "no_second_report": 1
+        "reused": 27,
+        "limit": 1,
+        "no_attribution": 2,
+        "no_second_report": 2
       }
     },
     "3DM 单机新闻": {
-      "examined": 49,
-      "kept": 39,
+      "examined": 48,
+      "kept": 38,
       "reasons": {
-        "unconfirmed_or_promo": 4,
-        "reused": 34,
-        "no_attribution": 6
+        "unconfirmed_or_promo": 2,
+        "reused": 27,
+        "limit": 1,
+        "no_attribution": 7
       }
     }
   }

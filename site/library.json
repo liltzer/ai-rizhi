@@ -1,8 +1,54 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2027-01-02T10:38:33+08:00",
+  "exportedAt": "2027-01-02T18:10:54+08:00",
   "articles": [
+    {
+      "id": "rss-6cacf5ac5fdd065ad48d3238",
+      "title": "b13898: cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T14:12:31+08:00",
+      "summary": "cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) Co-authored-by: fokinfs fokinfs@student.bmstu.ru",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13898"
+        }
+      ],
+      "collectedAt": "2027-01-02T18:10:41+08:00",
+      "checkedAt": "2027-01-02T18:10:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-15d7ce7322431008a0067540",
+      "title": "b13897",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T06:43:51+08:00",
+      "summary": "gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr…",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897"
+        }
+      ],
+      "collectedAt": "2027-01-02T18:10:41+08:00",
+      "checkedAt": "2027-01-02T18:10:41+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-c839d1f2c0cf9b3f377337cd",
       "title": "b13894",
@@ -715,7 +761,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:45+08:00",
+        "checkedAt": "2027-01-02T18:10:48+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -742,7 +788,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:46+08:00",
+        "checkedAt": "2027-01-02T18:10:49+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -769,7 +815,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:46+08:00",
+        "checkedAt": "2027-01-02T18:10:50+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -865,7 +911,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:49+08:00",
+        "checkedAt": "2027-01-02T18:10:50+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1589,7 +1635,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T07:52:06+08:00",
+        "checkedAt": "2027-01-02T18:10:51+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1616,7 +1662,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T07:52:07+08:00",
+        "checkedAt": "2027-01-02T18:10:51+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -2392,7 +2438,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:40+08:00",
+        "checkedAt": "2027-01-02T18:10:40+08:00",
         "pageDate": "2026-12-29",
         "basis": "publisher"
       },
@@ -2970,7 +3016,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:40+08:00",
+        "checkedAt": "2027-01-02T18:10:40+08:00",
         "pageDate": "2026-12-27",
         "basis": "publisher"
       },
@@ -3099,7 +3145,7 @@
       "tags": [],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T14:36:49+08:00",
+        "checkedAt": "2027-01-02T18:10:54+08:00",
         "pageDate": "2026-12-27",
         "basis": "attributed"
       }
@@ -42596,22 +42642,22 @@
     "running": false,
     "autoUpdateEnabled": true,
     "lastRun": {
-      "status": "partial",
-      "startedAt": "2027-01-02T10:38:11+08:00",
-      "finishedAt": "2027-01-02T10:38:33+08:00",
-      "added": 1,
-      "sourcesOk": 15,
+      "status": "success",
+      "startedAt": "2027-01-02T18:10:39+08:00",
+      "finishedAt": "2027-01-02T18:10:54+08:00",
+      "added": 2,
+      "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 1 条。部分来源失败，将自动重试。"
+      "message": "检查完成，新增 2 条。"
     },
-    "lastCheckedAt": "2027-01-02T10:38:33+08:00",
-    "lastSuccessfulAt": "2027-01-02T10:38:33+08:00",
+    "lastCheckedAt": "2027-01-02T18:10:54+08:00",
+    "lastSuccessfulAt": "2027-01-02T18:10:54+08:00",
     "latestArticleDate": "2026-12-31",
-    "articles": 1684,
+    "articles": 1686,
     "sources": [
       {
         "name": "AI 超元域",
@@ -42619,7 +42665,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:42+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -42627,7 +42673,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -42635,7 +42681,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "checkedAt": "2027-01-02T18:10:40+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -42643,7 +42689,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "Dify 更新",
@@ -42651,7 +42697,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:13+08:00"
+        "checkedAt": "2027-01-02T18:10:43+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -42659,7 +42705,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "Google AI",
@@ -42667,7 +42713,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "checkedAt": "2027-01-02T18:10:40+08:00"
       },
       {
         "name": "Google DeepMind",
@@ -42675,15 +42721,15 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "checkedAt": "2027-01-02T18:10:40+08:00"
       },
       {
         "name": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "count": 1,
-        "added": 1,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "added": 0,
+        "checkedAt": "2027-01-02T18:10:39+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -42691,7 +42737,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "checkedAt": "2027-01-02T18:10:40+08:00"
       },
       {
         "name": "OpenAI",
@@ -42699,7 +42745,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "checkedAt": "2027-01-02T18:10:39+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -42707,7 +42753,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -42715,15 +42761,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 0,
-        "checkedAt": "2027-01-02T10:38:11+08:00"
+        "added": 2,
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "n8n 更新",
@@ -42731,22 +42777,32 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2027-01-02T10:38:12+08:00"
+        "checkedAt": "2027-01-02T18:10:41+08:00"
       },
       {
         "name": "量子位",
-        "ok": false,
-        "error": "连接或解析失败：URLError",
-        "checkedAt": "2027-01-02T10:38:33+08:00"
+        "url": "https://www.qbitai.com/feed",
+        "ok": true,
+        "count": 16,
+        "added": 0,
+        "checkedAt": "2027-01-02T18:10:54+08:00"
       }
     ],
-    "lastContentAt": "2027-01-02T10:38:33+08:00",
+    "lastContentAt": "2027-01-02T18:10:54+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
     "hosting": "github-pages",
     "collectionMode": "scheduled-workflow",
     "review": {
+      "Hugging Face": {
+        "examined": 78,
+        "kept": 1,
+        "reasons": {
+          "reused": 1,
+          "date": 77
+        }
+      },
       "OpenAI": {
         "examined": 223,
         "kept": 0,
@@ -42755,27 +42811,19 @@
           "redated": 3
         }
       },
-      "Hugging Face": {
-        "examined": 78,
-        "kept": 1,
+      "Google AI": {
+        "examined": 20,
+        "kept": 3,
         "reasons": {
-          "date": 77
+          "reused": 2,
+          "date": 17
         }
       },
       "Google DeepMind": {
         "examined": 37,
         "kept": 1,
         "reasons": {
-          "reused": 1,
           "date": 36
-        }
-      },
-      "Google AI": {
-        "examined": 20,
-        "kept": 3,
-        "reasons": {
-          "reused": 1,
-          "date": 17
         }
       },
       "ComfyUI 官方博客": {
@@ -42791,6 +42839,15 @@
         "reasons": {
           "date": 10
         }
+      },
+      "量子位": {
+        "examined": 24,
+        "kept": 16,
+        "reasons": {
+          "reused": 9,
+          "no_attribution": 7,
+          "unconfirmed_or_promo": 1
+        }
       }
     },
     "translation": {
@@ -42801,7 +42858,7 @@
       "scope": "news-title-and-summary; developer-release-logs-excluded",
       "doneThisRun": 2,
       "failedThisRun": 0,
-      "checkedAt": "2027-01-02T10:42:27+08:00",
+      "checkedAt": "2027-01-02T18:14:42+08:00",
       "state": "ready"
     }
   }
