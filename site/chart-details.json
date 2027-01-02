@@ -845,33 +845,6 @@
       "cardCheckedAt": "2026-12-19T13:36:46+08:00"
     },
     {
-      "id": "hf-2144ea93173462faab325344",
-      "originalTitle": "Pika-Labs/Pika-H3-Flex",
-      "lastActivityAt": "2026-11-07T21:24:24.000Z",
-      "cardHash": "11ad974d7caaa4bcbfc85a5a73ba936e82bf0120354883eae3f4f5b4f80e1d9b",
-      "cardSha": "ca45d99f9b1d1859ffb9dc1cd6bfaaa994257f56",
-      "modelFacts": [
-        {
-          "label": "仓库参数统计",
-          "value": "33.12B"
-        },
-        {
-          "label": "权重格式",
-          "value": "Safetensors"
-        },
-        {
-          "label": "适配框架",
-          "value": "pika-h3-flex"
-        },
-        {
-          "label": "基于模型",
-          "value": "MiniMaxAI/MiniMax-H3"
-        }
-      ],
-      "detailStatus": "available",
-      "cardCheckedAt": "2026-12-19T13:36:49+08:00"
-    },
-    {
       "id": "hf-35c62fcf7f6cd88efe44277b",
       "originalTitle": "sentence-transformers/all-mpnet-base-v2",
       "lastActivityAt": "2025-08-19T10:14:25.000Z",
@@ -1718,7 +1691,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-02T10:47:47+08:00"
+      "cardCheckedAt": "2027-01-03T01:11:48+08:00"
     },
     {
       "id": "hf-b2d962f81678079602990024",
@@ -1796,8 +1769,22 @@
           "value": "inclusionAI/GroovaMusic"
         }
       ],
+      "profile": {
+        "plain": "生成音乐",
+        "sample": "给它一个旋律提示，得到一首完整的歌曲。",
+        "purpose": "用于音乐生成任务",
+        "summary": "该模型是基于GroovaMusic的INT8版本，专为ComfyUI设计，用于生成音乐。它通过量化和优化，减少了内存占用，提高了生成速度。模型在保持质量的同时，显著降低了生成时间，适合非商业研究使用。",
+        "difference": "本版本为INT8格式，基于ComfyUI的节点包，包含量化后的权重和优化后的结构，适用于在资源有限的环境中运行。",
+        "example": "例如：使用该模型生成一首基于用户提示的歌曲。",
+        "requirements": "需要安装ComfyUI-GroovaMusic-INT8节点包，模型文件需放置在指定目录，使用Python环境运行。",
+        "start": "通过克隆节点包并运行`workflows/text_to_song.json`工作流启动模型。",
+        "cardHash": "5846ec0323acdfdaa0de5647923b039b90915893e7e1d3d805bd4e17a4716b60",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-03T01:12:28+08:00"
+      },
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-02T18:24:07+08:00"
+      "cardCheckedAt": "2027-01-03T01:11:48+08:00",
+      "attemptedAt": "2027-01-03T01:11:52+08:00"
     },
     {
       "id": "hf-0597e11ad861aceb80bb8b5a",
@@ -1828,7 +1815,7 @@
         }
       ],
       "detailStatus": "available",
-      "cardCheckedAt": "2027-01-02T18:24:07+08:00"
+      "cardCheckedAt": "2027-01-03T01:11:48+08:00"
     },
     {
       "id": "hf-277539fc5b7ad5fa11c6e0d4",
@@ -1865,6 +1852,51 @@
       },
       "detailStatus": "available",
       "cardCheckedAt": "2027-01-02T10:47:47+08:00"
+    },
+    {
+      "id": "hf-0d12bc164f2220ef55401c7f",
+      "originalTitle": "Blackfrost-Research/MAGI-2-FITQ2-3.0bpw",
+      "lastActivityAt": "2027-01-02T02:44:04.000Z",
+      "cardHash": "0dd9a4c91045c2db8f31edc48748d0eea28d1e5eb3ab0d5f189402cba9a7e8a6",
+      "cardSha": "b6fed1ccffc83af5b3108f93fa9acdbfa8970f17",
+      "modelFacts": [
+        {
+          "label": "仓库参数统计",
+          "value": "47.02B"
+        },
+        {
+          "label": "权重格式",
+          "value": "Safetensors"
+        },
+        {
+          "label": "适配框架",
+          "value": "pytorch"
+        },
+        {
+          "label": "标注语言",
+          "value": "en / zh"
+        },
+        {
+          "label": "基于模型",
+          "value": "sand-ai/MAGI-2"
+        }
+      ],
+      "profile": {
+        "plain": "生成高质量视频",
+        "sample": "给它一个视频提示词，得到一个高质量的视频输出。",
+        "purpose": "视频生成与编辑",
+        "summary": "MAGI-2-FITQ2-3.0bpw 是基于 MAGI-2 的量化版本，用于生成高质量视频。它在保持视频质量的同时大幅减少了内存占用，适用于需要高画质视频生成的场景。该模型支持多种硬件平台，包括 DGX Spark 和 B300 GPU，能够高效处理视频生成任务。",
+        "difference": "本版本是基于 MAGI-2 的 FITQ 2.0 量化版本，使用 Safetensors 格式，适配 PyTorch 框架，支持中文和英文标注语言，适用于需要高画质视频生成的场景。",
+        "example": "例如：使用视频提示词生成一个高质量的 1080p 视频。",
+        "requirements": "官方未注明最低运行内存或显存。",
+        "start": "官方未提供可直接运行的示例。",
+        "cardHash": "0dd9a4c91045c2db8f31edc48748d0eea28d1e5eb3ab0d5f189402cba9a7e8a6",
+        "engine": "Qwen3-4B / official-model-card",
+        "generatedAt": "2027-01-03T01:14:06+08:00"
+      },
+      "detailStatus": "available",
+      "cardCheckedAt": "2027-01-03T01:11:48+08:00",
+      "attemptedAt": "2027-01-03T01:12:28+08:00"
     }
   ]
 }

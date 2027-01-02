@@ -1,8 +1,169 @@
 {
   "format": "ai-rizhi-independent",
   "version": 2,
-  "exportedAt": "2027-01-02T18:10:54+08:00",
+  "exportedAt": "2027-01-03T01:03:13+08:00",
   "articles": [
+    {
+      "id": "rss-d355a58449e0edebe68ddd93",
+      "title": "b13918",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T01:02:41+08:00",
+      "summary": "server : skip chat parsing for plain text completions ( #36601 ) server : skip chat parsing for streamed text completions Assisted-by: Codex server : skip chat parsing for final text completions Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/90158410 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13918"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-0fd358608e9827ff9fd5c5e0",
+      "title": "b13917",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T23:36:24+08:00",
+      "summary": "dflash : pick DFlash2 candidates on the CPU when the lm_head is split ( #36372 ) With -sm tensor the lm_head is split by vocab, so the logits are split along axis 0 and the in-graph TOP_K of the selector aborts in the meta backend. Run TOP_K and the GET_ROWS of the candidate logits on the CPU in this case. The rest of the selector stays on the devices. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/90137272 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s39",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13917"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-ed076572349d5cbfd06e1a41",
+      "title": "b13916",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T23:13:46+08:00",
+      "summary": "deepseek41 : rebuild the small-batch mask when the window mask changes ( #34914 ) deepseek41 : rebuild the small-batch mask when the window mask changes Assisted-by: Claude Opus 5.5 Assisted-by: Claude Opus 5.6 tests : update the MTL fusion baseline The DeepSeek V4.1 dummy model now has a seventh layer to cover top-k reuse after the last KV source, so its fusion counts grow by one layer's worth of matches: MUL+ADD 12->14, RMS_NORM+MUL 31->35 and the indexer pattern 6->7. The numerical checks accept the new counts. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1214-GGUF (Mac Studio, M5 Ultra, 256GB) Co-authored-by: Georgi Gerganov gg",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13916"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-574b5f51465a1ac844c165f1",
+      "title": "b13915",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T22:28:10+08:00",
+      "summary": "jinja : support printf-style fields in the format filter ( #36086 ) jinja : support printf-style fields in the format filter Assisted-by: Claude Opus 5.6 fix test no, really Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/90122517 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libra",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13915"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-75e301c8683f883660476556",
+      "title": "b13914",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T21:47:42+08:00",
+      "summary": "llama : enable prism.hadamard for gemma4 and inkling2_loop ( #36538 ) llama : enable prism.hadamard for gemma4 and inkling2_loop Assisted-by: Antigravity convert : add GEMMA4 and INKLING2_LOOP to _HADAMARD_ARCHS Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/90113493 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - ",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13914"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-433d8b0f94e9aad273edb882",
+      "title": "b13909",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T20:50:58+08:00",
+      "summary": "ggml-alloc : don't reuse a broadcast src in place ( #35455 ) ggml-alloc : don't reuse a broadcast src in place gallocr keeps the previous allocation for a graph with the same number of nodes when every tensor still fits. If an ADD (or SUB, MUL, DIV, ADD_ID) was put in place over its src1 because src1 had the same shape as the result, a later graph can broadcast that src1, and the ADD then overwrites src1 while it reads it. Only src0 always has the shape of the result, so only src0 is reused in place for these ops. Found with gemma4 in test-llama-archs (mixed batch) on a Vulkan branch where the per-layer ADD could not reuse src0: the token and",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13909"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
+    {
+      "id": "rss-9e1fc76babf8ed9c18586302",
+      "title": "b13908",
+      "category": "本地部署",
+      "company": "llama.cpp 更新",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T20:32:17+08:00",
+      "summary": "vulkan: rewrite graph_optimize with fusion groups and a wave scheduler ( #35644 ) graph_optimize now reorders the graph in two steps. First, it puts the nodes that graph_compute can fuse into groups, using one table of fusion patterns, so that each group stays together. Then it schedules the groups in waves. A wave takes the groups among the next 16 unscheduled nodes that don't depend on unscheduled work, so their dispatches can run without a barrier between them, and then the views that became ready. With codegen, the epilogue planner pulls in the epilogue of each anchor, including the RMS_NORM that consumes partial sums from an ADD chain. T",
+      "mode": "source",
+      "sources": [
+        {
+          "title": "llama.cpp 更新 · 原文",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13908"
+        }
+      ],
+      "collectedAt": "2027-01-03T01:03:05+08:00",
+      "checkedAt": "2027-01-03T01:03:05+08:00",
+      "sourceType": "official",
+      "channel": "tool-update",
+      "tags": [
+        "开源更新"
+      ]
+    },
     {
       "id": "rss-6cacf5ac5fdd065ad48d3238",
       "title": "b13898: cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)",
@@ -42428,214 +42589,6 @@
         "style": "natural-zh",
         "simple": "指导初创企业如何有效使用GPT-6系列模型。"
       }
-    },
-    {
-      "id": "rss-aacb8ca8a4a96bc0cfecf668",
-      "title": "The latest AI news we announced in September 2026",
-      "category": "产品动态",
-      "company": "Google AI",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T23:00:00+08:00",
-      "summary": "Here are Google’s latest AI updates from September 2026",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Google AI · 原文",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:17+08:00",
-      "checkedAt": "2026-10-31T14:51:17+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Google 汇总2026年9月的 AI 更新",
-        "summary": "Google 将2026年9月公布的 AI 更新整理在同一篇文章中。具体内容需要打开原文查看。",
-        "simple": "想补看九月消息，可以从这份官方汇总开始。",
-        "sourceHash": "5a175b3a25bbb7436519c8ee14908c157cb76fafde445c6b4501833461662b96",
-        "engine": "source-summary-review",
-        "revision": "source-summary-review-v1",
-        "style": "natural-zh",
-        "translatedAt": "2026-11-23T16:00:32+08:00",
-        "reviewNote": "按公开来源的标题与摘要校订，未声称阅读全文或实测。"
-      }
-    },
-    {
-      "id": "rss-56c490db040147f1def4aa82",
-      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-      "category": "编程与 Agent",
-      "company": "Hugging Face",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T12:01:31+08:00",
-      "summary": "该来源未提供摘要，请打开原文阅读。",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "Hugging Face · 原文",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "AutoSynthData：为企业AI智能体生成训练数据",
-        "summary": "该来源未提供摘要，请打开原文阅读。",
-        "sourceHash": "5b02c2b156740b0b9a2878e4950ebf7021c6c0a764a083b34c752976c5e198d9",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:45:14+08:00",
-        "style": "natural-zh",
-        "simple": ""
-      }
-    },
-    {
-      "id": "rss-882596cbc7639eb42bf210ab",
-      "title": "Chatham scales its capital markets expertise with OpenAI",
-      "category": "编程与 Agent",
-      "company": "OpenAI",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T08:00:00+08:00",
-      "summary": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/chatham-financial"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "Chatham 借助 OpenAI 提升资本市场专业能力",
-        "summary": "Chatham Financial 利用 Codex 和 GPT-5.6 构建技术并重新设计工作流程，将交易验证时间从30分钟缩短到4分钟以内。",
-        "sourceHash": "e958661d7ad0ed42bd8994d913292a5aa3ebe1ca99d7caaa627171a540685576",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:19+08:00",
-        "style": "natural-zh",
-        "simple": "Chatham 通过 OpenAI 技术提升资本市场工作效率。"
-      }
-    },
-    {
-      "id": "rss-96d9d8c65f30848261ff84b8",
-      "title": "Creating the story of YUI with 852話 Hakoniwa and Comfy Agent",
-      "category": "ComfyUI 工作流",
-      "company": "ComfyUI 官方博客",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T02:58:07+08:00",
-      "summary": "The behind-the-scenes video was made to be part of the story.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "ComfyUI 官方博客 · 原文",
-          "url": "https://blog.comfy.org/p/creating-the-story-of-yui-with-852"
-        }
-      ],
-      "collectedAt": "2026-12-15T16:31:21+08:00",
-      "checkedAt": "2026-12-15T16:31:21+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "用852話Hakoniwa和Comfy Agent创作YUI的故事",
-        "summary": "幕后视频是为了成为故事的一部分而制作的。",
-        "sourceHash": "3ed7f906d565011b8be8b596ed75b412b6cafe9dba1910e16564832c88397bcf",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-15T16:36:10+08:00",
-        "style": "natural-zh",
-        "simple": "用852話Hakoniwa和Comfy Agent创作YUI的故事"
-      }
-    },
-    {
-      "id": "rss-b8087b88cb63ae7fc829eff8",
-      "title": "The eternal complement",
-      "category": "产品动态",
-      "company": "OpenAI",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T01:00:00+08:00",
-      "summary": "Advanced AI may matter most for the routine work behind breakthrough ideas. Explore why execution could shape the next economy and the pace of progress.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/the-eternal-complement"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "永恒的互补",
-        "summary": "先进的人工智能可能最有助于突破性想法背后的常规工作。探索为何执行能力可能塑造下一个经济和进步速度。",
-        "sourceHash": "dcb5fb455295e95f2fedc3b249872865f6ffbd889c2f643375471d9db64a8384",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:22+08:00",
-        "style": "natural-zh",
-        "simple": "AI 在推动创新时，执行能力同样重要。"
-      }
-    },
-    {
-      "id": "rss-5fc31544674c6cbab2876183",
-      "title": "Comfy Agent: The First Agent for Craft",
-      "category": "ComfyUI 工作流",
-      "company": "ComfyUI 官方博客",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T00:00:16+08:00",
-      "summary": "Describe what you want right inside ComfyUI. It plans, builds and runs workflows.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "ComfyUI 官方博客 · 原文",
-          "url": "https://blog.comfy.org/p/comfy-agent-the-first-agent-for-craft"
-        }
-      ],
-      "collectedAt": "2026-12-15T16:31:21+08:00",
-      "checkedAt": "2026-12-15T16:31:21+08:00",
-      "sourceType": "official",
-      "channel": "news",
-      "tags": [],
-      "translation": {
-        "title": "Comfy Agent：首个用于创作的智能体",
-        "summary": "在ComfyUI中直接描述你想要的内容。它会规划、构建并运行工作流。",
-        "sourceHash": "66fbe3e472c194eb175a1fc54105978a4aea77e750d09d2c3028550bbe0cc32d",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-12-15T16:36:10+08:00",
-        "style": "natural-zh",
-        "simple": "Comfy Agent是首个用于创作的智能体"
-      }
-    },
-    {
-      "id": "rss-637d3dfa247fa816a4c4160f",
-      "title": "How Albertsons Companies is reimagining retail from the inside out",
-      "category": "模型进展",
-      "company": "OpenAI",
-      "eventDate": "2026-10-02",
-      "publishedAt": "2026-10-02T00:00:00+08:00",
-      "summary": "Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.",
-      "mode": "source",
-      "sources": [
-        {
-          "title": "OpenAI · 原文",
-          "url": "https://openai.com/index/albertsons-reimagining-retail"
-        }
-      ],
-      "collectedAt": "2026-10-31T14:51:16+08:00",
-      "checkedAt": "2026-10-31T14:51:16+08:00",
-      "sourceType": "official",
-      "translation": {
-        "title": "阿尔伯特森公司从内部重新定义零售",
-        "summary": "阿尔伯特森公司利用ChatGPT 企业版和OpenAI API，帮助团队提高效率，让数百万顾客的购物更便捷。",
-        "sourceHash": "8ddf93a1ddbe19467d9fb1c75f3158bf805b4ca74fbbce348cd6bd007cac1f76",
-        "engine": "Qwen3-4B-Q4_K_M",
-        "revision": "qwen3-bc640142-natural-zh-v2",
-        "translatedAt": "2026-11-23T15:35:26+08:00",
-        "style": "natural-zh",
-        "simple": "阿尔伯特森公司用AI技术提升零售效率"
-      }
     }
   ],
   "status": {
@@ -42643,19 +42596,19 @@
     "autoUpdateEnabled": true,
     "lastRun": {
       "status": "success",
-      "startedAt": "2027-01-02T18:10:39+08:00",
-      "finishedAt": "2027-01-02T18:10:54+08:00",
-      "added": 2,
+      "startedAt": "2027-01-03T01:03:04+08:00",
+      "finishedAt": "2027-01-03T01:03:13+08:00",
+      "added": 7,
       "sourcesOk": 16,
       "sourcesTotal": 16,
       "explanation": {
         "done": 0,
         "failed": 0
       },
-      "message": "检查完成，新增 2 条。"
+      "message": "检查完成，新增 7 条。"
     },
-    "lastCheckedAt": "2027-01-02T18:10:54+08:00",
-    "lastSuccessfulAt": "2027-01-02T18:10:54+08:00",
+    "lastCheckedAt": "2027-01-03T01:03:13+08:00",
+    "lastSuccessfulAt": "2027-01-03T01:03:13+08:00",
     "latestArticleDate": "2026-12-31",
     "articles": 1686,
     "sources": [
@@ -42665,7 +42618,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:42+08:00"
+        "checkedAt": "2027-01-03T01:03:06+08:00"
       },
       {
         "name": "ComfyUI 官方博客",
@@ -42673,7 +42626,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "checkedAt": "2027-01-03T01:03:06+08:00"
       },
       {
         "name": "ComfyUI 更新",
@@ -42681,7 +42634,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:40+08:00"
+        "checkedAt": "2027-01-03T01:03:04+08:00"
       },
       {
         "name": "Diffusers 更新",
@@ -42689,7 +42642,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "checkedAt": "2027-01-03T01:03:05+08:00"
       },
       {
         "name": "Dify 更新",
@@ -42697,7 +42650,7 @@
         "ok": true,
         "count": 5,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:43+08:00"
+        "checkedAt": "2027-01-03T01:03:07+08:00"
       },
       {
         "name": "Flowise 更新",
@@ -42705,7 +42658,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "checkedAt": "2027-01-03T01:03:05+08:00"
       },
       {
         "name": "Google AI",
@@ -42713,15 +42666,15 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:40+08:00"
+        "checkedAt": "2027-01-03T01:03:04+08:00"
       },
       {
         "name": "Google DeepMind",
         "url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:40+08:00"
+        "checkedAt": "2027-01-03T01:03:04+08:00"
       },
       {
         "name": "Hugging Face",
@@ -42729,7 +42682,7 @@
         "ok": true,
         "count": 1,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:39+08:00"
+        "checkedAt": "2027-01-03T01:03:04+08:00"
       },
       {
         "name": "Ollama 更新",
@@ -42737,7 +42690,7 @@
         "ok": true,
         "count": 3,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:40+08:00"
+        "checkedAt": "2027-01-03T01:03:04+08:00"
       },
       {
         "name": "OpenAI",
@@ -42745,7 +42698,7 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:39+08:00"
+        "checkedAt": "2027-01-03T01:03:04+08:00"
       },
       {
         "name": "Transformers 更新",
@@ -42753,7 +42706,7 @@
         "ok": true,
         "count": 10,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "checkedAt": "2027-01-03T01:03:05+08:00"
       },
       {
         "name": "WhisperX 更新",
@@ -42761,15 +42714,15 @@
         "ok": true,
         "count": 0,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "checkedAt": "2027-01-03T01:03:06+08:00"
       },
       {
         "name": "llama.cpp 更新",
         "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
         "ok": true,
         "count": 10,
-        "added": 2,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "added": 7,
+        "checkedAt": "2027-01-03T01:03:05+08:00"
       },
       {
         "name": "n8n 更新",
@@ -42777,18 +42730,18 @@
         "ok": true,
         "count": 8,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:41+08:00"
+        "checkedAt": "2027-01-03T01:03:05+08:00"
       },
       {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "ok": true,
-        "count": 16,
+        "count": 15,
         "added": 0,
-        "checkedAt": "2027-01-02T18:10:54+08:00"
+        "checkedAt": "2027-01-03T01:03:13+08:00"
       }
     ],
-    "lastContentAt": "2027-01-02T18:10:54+08:00",
+    "lastContentAt": "2027-01-03T01:03:13+08:00",
     "intervalMinutes": 30,
     "explanationsEnabled": false,
     "stale": false,
@@ -42796,18 +42749,18 @@
     "collectionMode": "scheduled-workflow",
     "review": {
       "Hugging Face": {
-        "examined": 78,
+        "examined": 77,
         "kept": 1,
         "reasons": {
           "reused": 1,
-          "date": 77
+          "date": 76
         }
       },
       "OpenAI": {
-        "examined": 223,
+        "examined": 220,
         "kept": 0,
         "reasons": {
-          "date": 220,
+          "date": 217,
           "redated": 3
         }
       },
@@ -42815,22 +42768,22 @@
         "examined": 20,
         "kept": 3,
         "reasons": {
-          "reused": 2,
+          "reused": 3,
           "date": 17
         }
       },
       "Google DeepMind": {
         "examined": 37,
-        "kept": 1,
+        "kept": 0,
         "reasons": {
-          "date": 36
+          "date": 37
         }
       },
       "ComfyUI 官方博客": {
-        "examined": 20,
+        "examined": 19,
         "kept": 0,
         "reasons": {
-          "date": 20
+          "date": 19
         }
       },
       "AI 超元域": {
@@ -42841,10 +42794,10 @@
         }
       },
       "量子位": {
-        "examined": 24,
-        "kept": 16,
+        "examined": 23,
+        "kept": 15,
         "reasons": {
-          "reused": 9,
+          "reused": 15,
           "no_attribution": 7,
           "unconfirmed_or_promo": 1
         }
@@ -42852,13 +42805,13 @@
     },
     "translation": {
       "engine": "Qwen3-4B-Q4_K_M",
-      "translated": 410,
+      "translated": 403,
       "pending": 0,
-      "total": 410,
+      "total": 403,
       "scope": "news-title-and-summary; developer-release-logs-excluded",
-      "doneThisRun": 2,
+      "doneThisRun": 1,
       "failedThisRun": 0,
-      "checkedAt": "2027-01-02T18:14:42+08:00",
+      "checkedAt": "2027-01-03T01:05:18+08:00",
       "state": "ready"
     }
   }

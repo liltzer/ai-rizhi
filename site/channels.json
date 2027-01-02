@@ -1,56 +1,78 @@
 {
-  "generatedAt": "2027-01-02T18:11:15+08:00",
+  "generatedAt": "2027-01-03T01:03:40+08:00",
   "sources": [
     {
       "name": "中国新闻网 · 时政",
-      "checkedAt": "2027-01-02T18:10:56+08:00",
+      "checkedAt": "2027-01-03T01:03:14+08:00",
       "ok": true,
-      "count": 35
+      "count": 33
     },
     {
       "name": "中国新闻网 · 国际",
-      "checkedAt": "2027-01-02T18:10:59+08:00",
+      "checkedAt": "2027-01-03T01:03:19+08:00",
       "ok": true,
       "count": 39
     },
     {
       "name": "PlayStation 官方博客",
-      "checkedAt": "2027-01-02T18:10:59+08:00",
+      "checkedAt": "2027-01-03T01:03:20+08:00",
       "ok": true,
       "count": 0
     },
     {
       "name": "3DM 单机新闻",
-      "checkedAt": "2027-01-02T18:10:59+08:00",
+      "checkedAt": "2027-01-03T01:03:20+08:00",
       "ok": true,
-      "count": 38
+      "count": 33
     },
     {
       "name": "1905 电影网",
-      "checkedAt": "2027-01-02T18:11:15+08:00",
+      "checkedAt": "2027-01-03T01:03:40+08:00",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "1905 电影网 · 热映",
-      "checkedAt": "2027-01-02T18:11:15+08:00",
+      "checkedAt": "2027-01-03T01:03:40+08:00",
       "ok": true,
       "count": 30
     },
     {
       "name": "1905 电影网 · 片单",
-      "checkedAt": "2027-01-02T18:11:15+08:00",
+      "checkedAt": "2027-01-03T01:03:40+08:00",
       "ok": true,
       "count": 26
     },
     {
       "name": "中国作家网 · 小说",
-      "checkedAt": "2027-01-02T18:11:15+08:00",
+      "checkedAt": "2027-01-03T01:03:40+08:00",
       "ok": true,
       "count": 16
     }
   ],
   "articles": [
+    {
+      "id": "section-b562067eff45286e42be1f81",
+      "title": "中国地震台网中心制作发布人工智能生成内容科普影片《震鉴》",
+      "company": "中国新闻网 · 时政",
+      "category": "国内要闻",
+      "channel": "section",
+      "summary": "中新网北京1月2日电 (记者 孙自法)中国地震局1月2日向媒体发布信息说，由中国地震台网中心制作的人工智能生成内容(AIGC)科普影片《震鉴》近日正式发布，旨在呈现中国地震认知发展历程。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T19:58:25+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759049.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:17+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
     {
       "id": "section-39018d82ce56d1c0b7467fe0",
       "title": "中国外交部发言人就美国、以色列再次打击伊朗答记者问",
@@ -160,7 +182,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:17+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -182,7 +204,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:17+08:00",
         "pageDate": "2027-01-01",
         "basis": "attributed"
       }
@@ -358,7 +380,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:17+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -380,7 +402,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:29+08:00",
+        "checkedAt": "2027-01-03T01:03:19+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -556,7 +578,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:29+08:00",
+        "checkedAt": "2027-01-03T01:03:18+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1248,6 +1270,72 @@
       }
     },
     {
+      "id": "section-e460b8c73f5e04e33a9e71a5",
+      "title": "“赤裸裸的保护主义” 美国对华汽车禁令将反噬自身",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "美国总统特朗普近日签署《2026年网联汽车安全法案》。根据该法案，自2027年起，与中国相关的机动车及相关软件将被禁止进入美国市场，禁令期限长达15年且可延长。",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:32:16+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-03/10759136.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:17+08:00",
+        "pageDate": "2027-01-03",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-69e01ab7619f10f1d48f64fb",
+      "title": "特朗普称此次对伊打击规模远超“史诗怒火”行动初期",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "新华社快讯：美国总统特朗普2日在新闻发布会上称，此次对伊朗的军事打击行动规模远远超过“史诗怒火”军事行动初期，已对伊朗构成极其严重且永久性的破坏。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T22:39:05+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759117.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:17+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-253e7a7b0e920a105ec98b8e",
+      "title": "特朗普最新发图：伊朗27省159地点发生爆炸袭击；美以通报战况",
+      "company": "中国新闻网 · 国际",
+      "category": "国际要闻",
+      "channel": "section",
+      "summary": "中新网1月2日电 综合外媒2日报道，美国总统特朗普在社交媒体发布了一张地图，显示了美军对伊朗的袭击情况。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T19:35:08+08:00",
+      "sources": [
+        {
+          "title": "中国新闻网 · 国际",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759056.shtml"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:17+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-0cf4ed2bff139d87c707e7ca",
       "title": "特朗普称打击了伊朗27个省159个地点",
       "company": "中国新闻网 · 国际",
@@ -1380,50 +1468,6 @@
       }
     },
     {
-      "id": "section-9d7fb04c9090ea203c3856e3",
-      "title": "特朗普发声明：美国对伊朗发动导弹、空中和无人机袭击，“规模罕见”",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "中新网1月2日电 美国总统特朗普1日在社交媒体发文宣布，美国对伊朗发动了新一轮导弹和无人机打击。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T09:15:39+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758825.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-02T10:38:36+08:00",
-        "pageDate": "2027-01-02",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-53827f36c8b9af206cf19d60",
-      "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
-      "company": "中国新闻网 · 国际",
-      "category": "国际要闻",
-      "channel": "section",
-      "summary": "当地时间2日凌晨，伊朗最高国家安全委员会秘书处就美以袭击伊朗发表声明。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T08:43:29+08:00",
-      "sources": [
-        {
-          "title": "中国新闻网 · 国际",
-          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-02T10:38:37+08:00",
-        "pageDate": "2027-01-02",
-        "basis": "attributed"
-      }
-    },
-    {
       "id": "section-e474a4c25ce5b83378275860",
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
       "company": "中国新闻网 · 国际",
@@ -1550,7 +1594,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:18+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1572,7 +1616,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:18+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1594,7 +1638,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:18+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1616,7 +1660,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:18+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -1818,7 +1862,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:28+08:00",
+        "checkedAt": "2027-01-03T01:03:19+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1840,7 +1884,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:29+08:00",
+        "checkedAt": "2027-01-03T01:03:19+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1862,7 +1906,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:29+08:00",
+        "checkedAt": "2027-01-03T01:03:19+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -1994,7 +2038,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:29+08:00",
+        "checkedAt": "2027-01-03T01:03:19+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -2016,7 +2060,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:29+08:00",
+        "checkedAt": "2027-01-03T01:03:20+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -2894,6 +2938,72 @@
       ]
     },
     {
+      "id": "section-477c7d172c9121b0c484131e",
+      "title": "机构估算《使命召唤》圣诞周跌出Xbox热门游戏榜前六",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "市场研究机构Alinea Analytics估算，2026年12月22日至28日圣诞周期间，《使命召唤》系列跌出Xbox最热门游戏榜前六名，日均玩家约100万。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T20:51:02+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202701/3964837.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:23+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-8e9d30c40416fb44fd1d8409",
+      "title": "三消恐怖视觉小说《回向旧货店》免费登陆Steam",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "八番通于2027年1月2日在Steam免费推出了PC游戏《回向旧货店》。这款恐怖视觉小说融入了限时三消玩法，玩家可以用消除方块赚来的货币解锁7名角色的35篇故事。 本作采用二值化风格的画面。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T20:08:33+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202701/3964836.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:24+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
+      "id": "section-d31f6edcf70b10bdb27d2341",
+      "title": "AI发展太快了 2026年Steam新游发行量突破3.6万款",
+      "company": "3DM 单机新闻",
+      "category": "电脑与主机",
+      "channel": "section",
+      "summary": "SteamDB最新公布的统计数据显示，2026年，V社旗下的Steam平台共有超过3.6万款游戏发售，创下全球单个平台年度游戏发行量新纪录。2025年，Steam上发售的游戏略多于2.1万款。",
+      "eventDate": "2027-01-02",
+      "publishedAt": "2027-01-02T20:02:01+08:00",
+      "sources": [
+        {
+          "title": "3DM 单机新闻",
+          "url": "https://www.3dmgame.com/news/202701/3964835.html"
+        }
+      ],
+      "review": {
+        "version": 1,
+        "checkedAt": "2027-01-03T01:03:26+08:00",
+        "pageDate": "2027-01-02",
+        "basis": "attributed"
+      }
+    },
+    {
       "id": "section-4be45d21a94b0a7aee24417a",
       "title": "索尼将停产PS新作光盘 Red Art Games2027优先实体发行",
       "company": "3DM 单机新闻",
@@ -3020,7 +3130,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:37+08:00",
+        "checkedAt": "2027-01-03T01:03:33+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -3042,7 +3152,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:35+08:00",
+        "checkedAt": "2027-01-03T01:03:35+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -3064,7 +3174,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:37+08:00",
+        "checkedAt": "2027-01-03T01:03:35+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -3086,7 +3196,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:39+08:00",
+        "checkedAt": "2027-01-03T01:03:36+08:00",
         "pageDate": "2026-12-31",
         "basis": "attributed"
       }
@@ -3240,7 +3350,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:39+08:00",
+        "checkedAt": "2027-01-03T01:03:37+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -3262,7 +3372,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:42+08:00",
+        "checkedAt": "2027-01-03T01:03:38+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -3284,7 +3394,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:42+08:00",
+        "checkedAt": "2027-01-03T01:03:38+08:00",
         "pageDate": "2026-12-30",
         "basis": "attributed"
       }
@@ -3372,95 +3482,7 @@
       ],
       "review": {
         "version": 1,
-        "checkedAt": "2027-01-01T23:22:43+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-978470eee29d66f5cd5e5545",
-      "title": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "近日，由内容创作工作室-空想企划部开发的二次元互动影游《NOIA-伊始之梦与终焉之境》正式首曝，首曝PV同步公开，Steam商店页已正式上线，愿望单同步开放。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T11:02:09+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964460.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T23:22:43+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-fc2f33dbcf91bbb228cf189c",
-      "title": "Steam今年新作首破3万款 有多少付费新作卖到了1000美元？",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "市场调查公司Sensor Tower旗下Video Game Insights的估算数据显示，2026年1月1日至12月20日，Steam上线新游戏约3.2万款，年度新作数量首次突破3万款，比2025年全年增长约58%…",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T11:01:17+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964459.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T23:22:46+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-a092b0d2b6dba89bd8a1785e",
-      "title": "《龙珠斗士Z》还在更新！万代南梦宫预告新平衡补丁即将上线",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "万代南梦宫已预告《龙珠斗士Z》将推出新的平衡性补丁。官方表示，补丁“即将推出”，具体上线时间尚未确定。过去一段时间里，万代南梦宫一直在为这次更新预热。《龙珠斗士Z》以往的平衡性补丁曾对角色的强度和能力作出调整。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T10:47:17+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964458.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T23:22:46+08:00",
-        "pageDate": "2026-12-29",
-        "basis": "attributed"
-      }
-    },
-    {
-      "id": "section-6e2ab20bfe967aa2a3ba0648",
-      "title": "《世界大战：西伯利亚》公开测试首周吸引10万名Steam玩家",
-      "company": "3DM 单机新闻",
-      "category": "电脑与主机",
-      "channel": "section",
-      "summary": "《世界大战：西伯利亚》开发团队在官方频道公布，公开测试首周，有10万名Steam用户试玩了这款游戏。МГЛА工作室在社交平台上收到了数万条申请和评论。团队打算在后续开发中把这些反馈考虑进去。",
-      "eventDate": "2026-12-29",
-      "publishedAt": "2026-12-29T08:10:53+08:00",
-      "sources": [
-        {
-          "title": "3DM 单机新闻",
-          "url": "https://www.3dmgame.com/news/202612/3964449.html"
-        }
-      ],
-      "review": {
-        "version": 1,
-        "checkedAt": "2027-01-01T23:22:49+08:00",
+        "checkedAt": "2027-01-03T01:03:40+08:00",
         "pageDate": "2026-12-29",
         "basis": "attributed"
       }
@@ -5010,8 +5032,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安东尼·罗素 乔·罗素 · 主演： 小罗伯特·唐尼 克里斯·埃文斯 克里斯·海姆斯沃斯 安东尼·麦凯",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5027,8 +5049,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 弗雷德·卡瓦耶 · 主演： 文森特·林顿 塔哈·拉希姆 卡米尔·科坦 本杰明·拉维赫尼",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5044,8 +5066,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "主演： 王俊凯",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5061,8 +5083,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 张裕笛 · 主演： 朱珞宁 周皓崎 夏浩然 张浩蕾",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5078,8 +5100,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 陈国辉 · 主演： 张艺凡 陈立农 林永健 郭柯宇",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5095,8 +5117,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 邱晧洲 · 主演： 陈飞宇 王影璐 刘奕铁 董思怡",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5112,8 +5134,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 庄景燊 · 主演： 陈妍霏 项婕如 邱以太",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5129,8 +5151,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 刘炜 高俊杰 · 主演： 胡谦 翟巍 蒋可",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5146,8 +5168,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 丹尼斯·维伦纽瓦 · 主演： 提莫西·查拉梅 赞达亚 丽贝卡·弗格森 哈维尔·巴登",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5163,8 +5185,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 饶晓志 · 主演： 陈建斌 刘德华 王俊凯 杨超越",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5180,8 +5202,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 吴家伟 · 主演： 方中信 吕良伟 安志杰 张文杰",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5197,8 +5219,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 丹尼斯·维伦纽瓦 · 主演： 提莫西·查拉梅 赞达亚 丽贝卡·弗格森 弗洛伦丝·皮尤",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5214,8 +5236,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 谭华 · 主演： 张子贤 黄璐 王昊泽 刘洋",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5231,8 +5253,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 约翰·赖斯 · 主演： 杰森·苏戴奇斯 乔什·盖德 蕾切尔·布鲁姆 丹尼·麦克布耐德",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5248,8 +5270,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安东·鲍德里 · 主演： 西蒙·阿布卡瑞安",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5265,8 +5287,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安东·鲍德里 · 主演： 西蒙·阿布卡瑞安",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5282,8 +5304,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 · 主演： 奥利维娅·科尔曼 亚历山大·斯卡斯加德 彼特·丁拉基 伊丽莎白·德比茨基",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5299,8 +5321,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 贝丝·德阿拉霍 · 主演： 查宁·塔图姆 嘉玛·陈 梅森·里夫斯",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5316,8 +5338,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 吴俊贤 · 主演： 萧浩冉 张皓承 再米热·艾海提 阿依夏",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5333,8 +5355,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 李康",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5350,8 +5372,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 张忠华 · 主演： 郭富城 韩童生 夏力薪 林威",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5367,8 +5389,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 安格尔·戈麦斯·埃尔南德斯 · 主演： 玛蒂尔达·鲁茨",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5384,8 +5406,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 魏奕旻 张天城 · 主演： 陈信宏 温尚翊 石锦航 蔡升晏",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5401,8 +5423,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 李力持 · 主演： 胡杏儿 陈晓东 吴孟达 谢天华",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5418,8 +5440,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 韩蕴光 劳尔·加西亚",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5435,8 +5457,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 邹靖 黄鹤宇",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5452,8 +5474,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 陈国星 · 主演： 赵华为 林博洋 景研竣 翟宇佳",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5469,8 +5491,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 米子 米承华",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5486,8 +5508,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 何佩祺 · 主演： 王愫稣 林敏 陈伟",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5503,8 +5525,8 @@
       "category": "影院热映",
       "channel": "section",
       "summary": "导演： 周琦 · 主演： 于清斌 尚晓仪 李军 李宝安",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 热映",
@@ -5520,8 +5542,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 陈可辛。王牌主持人沈佳（周迅 饰）在耀眼的职业光环背后，个人生活却溃不成军，婚姻破碎、家庭疏离，直到面临记忆不断流失的突发变故，一家人被迫直…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5537,8 +5559,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 王巍。这是一个关于主角小龙作为程序代码，如何在宿命的数字世界里逆天改命，并最终诞生自由意识的过程中，探讨人类面对AI的未知与挑战时，最关键…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5554,8 +5576,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 李一男。影片聚焦扎根闽南乡村的张医生。数十年间，她背着药箱穿行田埂古巷，奔走于家家户户，凭一把草药、一腔仁心守护全村百姓安康。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5571,8 +5593,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 李岩松。一次赛场上的意外冲撞，让林念亲手将挚友江川推向职业生涯的断崖，也让自己陷入舆论风波与沉重的心理枷锁。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5588,8 +5610,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 杰克·卡斯丹。四名勇敢者好不容易逃出变幻无穷的勇敢者游戏丛林，但这次，游戏跳出主机，把灾难带到了我们的现实世界。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5605,8 +5627,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 林树健、许必贤。香港足球超级联赛金狮队深陷降级危机，前路未卜。曾一同追逐足球梦想的阿伟与阿康，在球队重组中重逢。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5622,8 +5644,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 彼得·波普。当拖网渔船破坏了赖以生存的珊瑚礁家园，精力充沛的小鱼肖蒂、聪明机灵的姐姐英迪戈和勇敢的锯鳐杰克，决定携手踏上寻找传说中“魔法珊瑚礁”…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5639,8 +5661,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 凯瑟琳·哈德威克。因为父母离异，贝拉（克里斯汀·斯图尔特 饰）随父亲来到小镇生活。在新学校里，贝拉留意到一群举止诡异的怪人，他们特立独行，很是神秘。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5656,8 +5678,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 克里斯·韦兹。贝拉（克里斯汀•斯图尔特 Kristen Stewart 饰）的18岁生日到了，父亲送了她礼物。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5673,8 +5695,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 大卫·斯雷德。除了长久以来一直处于纷争的吸血鬼和狼人家族，一股全新的势力突然出现并崛起，以一种迅猛的势头加入了争夺战，一下子打破了本来势均力敌的平…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5690,8 +5712,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 朱塞佩·托纳多雷。意大利南部小镇，古灵精怪的小男孩多多（萨瓦特利·卡西欧 饰）喜欢看电影，更喜欢看放映师艾佛特（菲利浦·诺瓦雷 饰）放电影，他和艾佛特…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5707,8 +5729,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 邱家伟。北离六皇子萧楚河在武功被废并被逐出天启城后，隐姓埋名为萧瑟，躲在一间客栈之中。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5724,8 +5746,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 谢庭菡。昔日当红巨星身陷寿命赌局，人命被标价，活法死法都任人支配。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5741,8 +5763,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 提莫·塔哈亚托。亚当·克莱（杰森·斯坦森 饰）身份曝光，随着老东家“养蜂人”组织成员的叛变，一场挟持总统、图谋政权的暗局随之揭开，他被迫孤身杀回组织…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5758,8 +5780,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 马特·怀克洛斯。鲁莽的天才摩托手埃杜·塞拉获得Aspar Moto2车队的参赛机会，却必须接受疏离多年的父亲——曾因事故退役的前冠军车手安东尼奥·贝…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5775,8 +5797,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 史蒂夫·卓博斯基。讲述了一位有面部缺陷的小男孩如何进入普通学校，并重拾自信、积极面对生活的故事。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5792,8 +5814,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 王鲁娜。五年级小学生肖宇宙转学到牧区星航小学，结识“航天专家之子”安知道与“草原小博克手”巴特尔，三个怀揣航天梦的少年从竞争走向合作，历经文…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5809,8 +5831,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 比尔·康顿。贝拉（克里斯汀·斯图尔特 Kristen Stewart 饰）与爱德华（罗伯特·帕丁森 Robert Pattinson 饰）历经磨…",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5826,8 +5848,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 比尔·康顿。所有的一切终于走向了尾声，随着贝拉变成了一个吸血鬼，她迎来的是属于她自己的生命的完整。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5843,8 +5865,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 邹静。影片讲述了一个女孩在三个不同的家庭中对自我身份的探索，最终在爱和自我救赎中找到人生新的起点。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5860,8 +5882,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 郭帆。太阳即将毁灭，人类在地球表面建造出巨大的推进器，寻找新的家园。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5877,8 +5899,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 瞿才佳。影片讲述与熊大争吵后的熊二负气离家，一觉醒来，竟再也找不到熊大。寻兄无果的绝望之际，熊二偶遇了赫爻族神秘少女吉拉。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5894,8 +5916,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 单丹丹、李阔。经历破产后的张一，转行进入了婚庆行业，成为了一名司仪。并在一场场婚礼中，逐渐的找到了幸福生活的密码。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5911,8 +5933,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "五月天历经25年的音乐之路，热情不曾消减，依然以舞台与音乐传递正向、坚定的力量，迎接全新的阶段与可能性。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5928,8 +5950,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 梁乐民。“寒战”系列迎来终章！1995年，香港回归前夕，一场针对警务处处长蔡元祺（吴彦祖 饰）的暗杀，牵出全港规模最大的黑道清剿行动。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -5945,8 +5967,8 @@
       "category": "即将上映",
       "channel": "section",
       "summary": "导演 王光利。税务干部李威（黄景瑜 饰）配合警方捣毁虚开发票窝点，在追捕行动中，霍氏集团创始人霍兆龙（姜武 饰）之子霍成因车祸意外身亡。",
-      "eventDate": "2027-01-02",
-      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "eventDate": "2027-01-03",
+      "publishedAt": "2027-01-03T00:00:00+08:00",
       "sources": [
         {
           "title": "1905 电影网 · 片单",
@@ -7182,41 +7204,42 @@
     },
     "1905 电影网": {
       "examined": 8,
-      "kept": 7,
+      "kept": 6,
       "reasons": {
-        "reused": 4,
+        "reused": 6,
+        "date": 1,
         "no_attribution": 1
       }
     },
     "中国新闻网 · 时政": {
-      "examined": 61,
-      "kept": 35,
+      "examined": 58,
+      "kept": 33,
       "reasons": {
-        "low_priority": 24,
-        "duplicate": 1,
-        "reused": 24,
-        "no_attribution": 1
-      }
-    },
-    "中国新闻网 · 国际": {
-      "examined": 66,
-      "kept": 39,
-      "reasons": {
-        "low_priority": 19,
-        "unconfirmed_or_promo": 3,
+        "low_priority": 22,
         "reused": 27,
-        "limit": 1,
-        "no_attribution": 2,
+        "duplicate": 1,
         "no_second_report": 2
       }
     },
+    "中国新闻网 · 国际": {
+      "examined": 67,
+      "kept": 39,
+      "reasons": {
+        "low_priority": 21,
+        "unconfirmed_or_promo": 1,
+        "reused": 29,
+        "no_attribution": 2,
+        "no_second_report": 2,
+        "limit": 2
+      }
+    },
     "3DM 单机新闻": {
-      "examined": 48,
-      "kept": 38,
+      "examined": 46,
+      "kept": 33,
       "reasons": {
         "unconfirmed_or_promo": 2,
-        "reused": 27,
-        "limit": 1,
+        "reused": 22,
+        "limit": 4,
         "no_attribution": 7
       }
     }
